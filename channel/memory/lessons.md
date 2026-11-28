@@ -52,3 +52,12 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Cause:** the time was chosen from "views by posting hour", which mixed the first week's strongest topics with the hour.
 - **Rule:** choose posting times from YouTube Studio's "When your viewers are on YouTube" heatmap (audience activity), not
   from a few videos' view counts; re-check it in the weekly review.
+
+## 2026-11-28: a Short's Blender shot didn't fit the long video (caught before posting)
+- **What:** the turkey Short's flying-turkey shot (9:16) was planned for the 16:9 cold open; in landscape the bird flew
+  out of the top of the frame, and it rendered at ~25 s a frame (an hour for two shots). Plates at 1920x1080 / 40 samples
+  also took ~4-5 min each on 2 cores (50 min for 13).
+- **Cause:** the shot's camera was framed for a vertical frame, and nobody previewed it in 16:9 before rendering.
+- **Rule:** before reusing a Short's `blender` shot in a long video, preview one 16:9 frame
+  (`BK_FRAMES=1,40 python -m autopilot.blendrun <script> /tmp/pv <dur> 15 864 486 10`) and only use it if the subject stays
+  in frame; otherwise use cut-outs over 16:9 plates. Budget ~5 min per full-size plate when planning a Deep Dive.

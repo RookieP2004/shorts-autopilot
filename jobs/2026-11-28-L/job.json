@@ -1,0 +1,3489 @@
+{
+ "id": "2026-11-28-L",
+ "kind": "long",
+ "title": "Why Can't Your Turkey Fly?",
+ "description": "A wild turkey can fly at 55 mph. The turkey on most Thanksgiving tables can't fly at all, and can't even breed without our help. Professor Ved follows the two birds: the first tame turkeys in Mexico more than 2,000 years ago, the Maya bones that show turkeys were traded, the late-1920s breeders who chose for size, the Broad Breasted White (13 lb in 1929, about 30 lb today), and the wild turkey's crash to about 30,000 and its comeback to around 7 million. Plus the truth about Ben Franklin and the turkey.\n\nSources: U.S. National Park Service (wild turkey facts); University of York and the Florida Museum of Natural History (domestication, El Mirador, PLoS One 2012); Modern Farmer and Wikipedia (Broad Breasted White); AVMA / USDA data and Popular Science (weights); History.com and The Nature Conservancy (restoration); The Franklin Institute (Franklin's 1784 letter). Reconstructions are illustrations, not archival footage.",
+ "tags": [
+  "turkey",
+  "thanksgiving",
+  "wild turkey",
+  "broad breasted white",
+  "domestication",
+  "animal history",
+  "conservation",
+  "benjamin franklin",
+  "explained",
+  "documentary"
+ ],
+ "chapters": [
+  {
+   "scene": 0,
+   "title": "The bird that can't fly"
+  },
+  {
+   "scene": 4,
+   "title": "The first farmers"
+  },
+  {
+   "scene": 11,
+   "title": "Bigger, faster, whiter"
+  },
+  {
+   "scene": 20,
+   "title": "Down to 30,000"
+  },
+  {
+   "scene": 29,
+   "title": "Franklin's bird"
+  },
+  {
+   "scene": 33,
+   "title": "Two turkeys"
+  }
+ ],
+ "thumbnail": {
+  "title": "CAN'T *FLY?*",
+  "title_y": 0.15,
+  "title_size": 190,
+  "glow": "#f2b04a",
+  "glow_x": 0.45,
+  "glow_y": 0.58,
+  "blur": 16,
+  "glow_strength": 1.6,
+  "bg_saturation": 1.7,
+  "bg_brightness": 0.9,
+  "tint": [
+   "#2a5bd7",
+   "#f08a24"
+  ],
+  "tint_amount": 0.45,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-28-L/assets/plate_barn_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.0,
+    "enter": "none",
+    "blur": 0
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-26-a/assets/farm_turkey.png",
+    "x": 0.17,
+    "y": 0.7,
+    "w": 0.24,
+    "enter": "none",
+    "rot": -6
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.47,
+    "y": 1.2,
+    "h": 1.7,
+    "enter": "none",
+    "acting": "none",
+    "ground": false,
+    "allow_outside_safe": true,
+    "talk": false
+   },
+   {
+    "type": "image",
+    "path": "jobs/2026-11-26-a/assets/wild_turkey.png",
+    "x": 0.82,
+    "y": 0.62,
+    "w": 0.3,
+    "enter": "none",
+    "rot": 8
+   }
+  ]
+ },
+ "privacy": "private",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-11-28-L/assets.py",
+ "scenes": [
+  {
+   "say": "This is a wild turkey. It runs at twenty-five miles an hour... and flies at *fifty-five*.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "pan": [
+      -0.03,
+      0,
+      0.06
+     ]
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-26-a/assets/wild_turkey.png",
+     "x": 0.0,
+     "y": 0.62,
+     "w": 0.22,
+     "enter": "none",
+     "at": 0.0,
+     "sfx": "whoosh",
+     "keys": [
+      {
+       "t": 0,
+       "x": -0.12,
+       "y": 0.66,
+       "rot": -6
+      },
+      {
+       "t": 2.2,
+       "x": 0.5,
+       "y": 0.44,
+       "rot": -10,
+       "ease": "linear"
+      },
+      {
+       "t": 4.4,
+       "x": 1.15,
+       "y": 0.22,
+       "rot": -12,
+       "ease": "linear"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "wild turkey",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 60,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 0.6,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "up to *55 mph* in the air",
+     "font": "serif",
+     "x": 0.5,
+     "y": 0.27,
+     "size": 66,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 2.6,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: U.S. NATIONAL PARK SERVICE",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 2.8
+    }
+   ],
+   "letterbox": 0.11,
+   "letterbox_in": 0.8,
+   "transition": "cut",
+   "min_dur": 5.0
+  },
+  {
+   "say": "This is the turkey on most American tables this week. It can't fly at all. It can't even have chicks without our help.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "text",
+     "text": "farm turkey",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 60,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 0.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "can't fly. can't *breed* alone.",
+     "font": "serif",
+     "x": 0.5,
+     "y": 0.27,
+     "size": 62,
+     "max_w": 0.8,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 4.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "letterbox": 0.11,
+   "transition": "cut"
+  },
+  {
+   "say": "Same species. So in the next five minutes: how we built a bird that can't fly... and how we nearly lost the one that can.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 6,
+       "scale": 1.196
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.27,
+     "y": 0.86,
+     "h": 1.2,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       2.6
+      ],
+      [
+       "serious",
+       5.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "one bird we *built*",
+     "font": "serif_i",
+     "x": 0.7,
+     "y": 0.32,
+     "size": 66,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 2.8,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "one bird we nearly *lost*",
+     "font": "serif_i",
+     "x": 0.7,
+     "y": 0.45,
+     "size": 66,
+     "max_w": 0.5,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 5.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "letterbox": 0.11,
+   "transition": "cut"
+  },
+  {
+   "dur": 3.4,
+   "captions": false,
+   "transition": "dip",
+   "transition_frames": 16,
+   "sfx": "hit",
+   "sfx_at": 0.3,
+   "bg": {
+    "type": "solid",
+    "colors": [
+     "#0b0d10"
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       18
+      ]
+     ],
+     "opacity": 0.55
+    },
+    {
+     "type": "shape",
+     "shape": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 0.6,
+     "color": "#07090b",
+     "opacity": 0.55,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "TWO TURKEYS",
+     "font": "serif",
+     "x": 0.5,
+     "y": 0.45,
+     "size": 120,
+     "max_w": 0.9,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 1.2,
+     "at": 0.35,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "ONE WE BUILT. ONE WE SAVED.",
+     "font": "cond",
+     "x": 0.5,
+     "y": 0.57,
+     "size": 30,
+     "max_w": 0.8,
+     "color": "accent",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 1.2,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.0,
+     1.03
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "letterbox": 0.11
+  },
+  {
+   "dur": 2.8,
+   "transition": "dip",
+   "transition_frames": 14,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_village_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       4
+      ],
+      [
+       1.2,
+       16
+      ]
+     ],
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "chapter",
+     "num": 1,
+     "title": "The first farmers",
+     "at": 0.15
+    }
+   ],
+   "sfx": "hit",
+   "camera": {
+    "zoom": [
+     1.02,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "The story starts in Mexico. More than two thousand years ago, people there began taming wild turkeys.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_village_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2705,
+     "y": 0.5592,
+     "h": 0.2104,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "give",
+       3.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#9a6440",
+       "hat": [
+        "headscarf",
+        "#b5533c"
+       ],
+       "top": [
+        "#e8dcc2",
+        "dress"
+       ],
+       "hair": [
+        "#140f0c",
+        "bun"
+       ],
+       "shoes": "#7a5232"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3566,
+     "y": 0.5932,
+     "h": 0.2808,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       3.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a8704a",
+       "top": [
+        "#efe3c8",
+        "kurta"
+       ],
+       "bottom": [
+        "#c9a46a",
+        "shorts"
+       ],
+       "hair": [
+        "#140f0c",
+        "long"
+       ],
+       "shoes": "#7a5232"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.1233,
+       "y": 0.6162,
+       "scale": 1.1695
+      },
+      {
+       "t": 2.6,
+       "x": 0.3566,
+       "y": 0.5932,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "lower_third",
+     "title": "South-central Mexico",
+     "sub": "more than 2,000 years ago: the first domestic turkeys",
+     "x": 0.055,
+     "y": 0.78,
+     "at": 1.0
+    }
+   ],
+   "look": "archival",
+   "sfx": "projector",
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.55,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "Penned birds became tame birds. Over generations, they were fed, kept and bred by people. Domesticated.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_village_pen.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "give",
+     "x": 0.0177,
+     "y": 0.5013,
+     "h": 0.9917,
+     "enter": "none",
+     "acting": [
+      [
+       "give",
+       0.4
+      ],
+      [
+       "happy",
+       3.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a8704a",
+       "top": [
+        "#efe3c8",
+        "kurta"
+       ],
+       "bottom": [
+        "#c9a46a",
+        "shorts"
+       ],
+       "hair": [
+        "#140f0c",
+        "long"
+       ],
+       "shoes": "#7a5232"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "domesticated",
+     "font": "hand",
+     "x": 0.62,
+     "y": 0.15,
+     "size": 84,
+     "max_w": 0.6,
+     "color": "#f2d06a",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 4.0,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "look": "archival",
+   "transition": "cut",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 6,
+      "zoom": 1.08,
+      "focus": [
+       0.6,
+       0.6
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "How do we know? In twenty twelve, archaeologists reported turkey bones at the Maya city of El Mirador, in today's Guatemala, from around three hundred BC.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "pan": [
+      0.01,
+      0,
+      0.03
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "photo",
+     "path": "jobs/2026-11-28-L/assets/plate_village_pen.png",
+     "tone": "sepia",
+     "x": 0.22,
+     "y": 0.36,
+     "w": 0.28,
+     "rotate": -4,
+     "at": 0.3,
+     "enter": "slam",
+     "enter_dur": 0.35,
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ],
+     "caption": "a Mexican turkey, kept"
+    },
+    {
+     "type": "paper",
+     "kind": "clip",
+     "masthead": "PLoS One, August 2012",
+     "title": "Earliest Mexican turkeys in the Maya region",
+     "w": 0.32,
+     "x": 0.56,
+     "y": 0.4,
+     "rotate": 2,
+     "at": 2.2,
+     "enter": "slam",
+     "sfx": "paper",
+     "stamp": "2012"
+    },
+    {
+     "type": "paper",
+     "kind": "doc",
+     "title": "EL MIRADOR, GUATEMALA",
+     "text": "Turkey bones, 300 BC to AD 100.\nA Mexican subspecies, far from its home.",
+     "w": 0.3,
+     "x": 0.8,
+     "y": 0.66,
+     "rotate": 4,
+     "at": 5.6,
+     "enter": "slam",
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ]
+    },
+    {
+     "type": "string",
+     "points": [
+      [
+       0.22,
+       0.5
+      ],
+      [
+       0.52,
+       0.26
+      ],
+      [
+       0.78,
+       0.56
+      ]
+     ],
+     "at": 8.0,
+     "sfx": "tape"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: FLORIDA MUSEUM OF NATURAL HISTORY",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 2.6
+    }
+   ],
+   "transition": "paper",
+   "transition_frames": 14,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 8.0,
+      "zoom": 1.07,
+      "focus": [
+       0.62,
+       0.52
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Those birds weren't local. They'd been carried south from Mexico. Turkeys were worth trading, a thousand years earlier than anyone thought.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "pan": [
+      0.01,
+      0,
+      0.03
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "photo",
+     "path": "jobs/2026-11-28-L/assets/plate_village_pen.png",
+     "tone": "sepia",
+     "x": 0.22,
+     "y": 0.36,
+     "w": 0.28,
+     "rotate": -4,
+     "at": 0.0,
+     "enter": "none",
+     "enter_dur": 0.35,
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ],
+     "caption": "a Mexican turkey, kept"
+    },
+    {
+     "type": "paper",
+     "kind": "clip",
+     "masthead": "PLoS One, August 2012",
+     "title": "Earliest Mexican turkeys in the Maya region",
+     "w": 0.32,
+     "x": 0.56,
+     "y": 0.4,
+     "rotate": 2,
+     "at": 0.0,
+     "enter": "none",
+     "sfx": "paper",
+     "stamp": "2012"
+    },
+    {
+     "type": "paper",
+     "kind": "doc",
+     "title": "EL MIRADOR, GUATEMALA",
+     "text": "Turkey bones, 300 BC to AD 100.\nA Mexican subspecies, far from its home.",
+     "w": 0.3,
+     "x": 0.8,
+     "y": 0.66,
+     "rotate": 4,
+     "at": 0.0,
+     "enter": "none",
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ]
+    },
+    {
+     "type": "marker",
+     "shape": "circle",
+     "at": 1.0,
+     "sfx": "marker",
+     "box": [
+      0.66,
+      0.6,
+      0.94,
+      0.76
+     ],
+     "color": "#d9534f"
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "1,000 years earlier than thought",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.26,
+     "x": 0.3,
+     "y": 0.76,
+     "rotate": -3,
+     "at": 5.0,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.07,
+     1.1
+    ],
+    "focus": [
+     0.6,
+     0.55
+    ]
+   }
+  },
+  {
+   "say": "Then, in the early fifteen hundreds, Spanish ships carried them across the Atlantic, to Europe. A Mexican bird went global.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "opacity": 0.45
+    },
+    {
+     "type": "timeline",
+     "x0": 0.1,
+     "x1": 0.9,
+     "y": 0.78,
+     "draw_dur": 1.6,
+     "at": 0.2,
+     "active": 2,
+     "events": [
+      {
+       "pos": 0.0,
+       "year": "2,000+ yrs ago",
+       "label": "Mexico: first pens"
+      },
+      {
+       "pos": 0.28,
+       "year": "300 BC",
+       "label": "traded to the Maya"
+      },
+      {
+       "pos": 0.56,
+       "year": "early 1500s",
+       "label": "to Europe"
+      },
+      {
+       "pos": 0.78,
+       "year": "1929",
+       "label": "bred for size"
+      },
+      {
+       "pos": 0.97,
+       "year": "today",
+       "label": "30 lb birds"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-26-a/assets/wild_turkey.png",
+     "x": 0.5,
+     "y": 0.38,
+     "w": 0.24,
+     "enter": "fade",
+     "at": 1.2
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: UNIVERSITY OF YORK",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 2.0
+    }
+   ],
+   "bg": {
+    "type": "solid",
+    "colors": [
+     "#120e0b"
+    ]
+   },
+   "transition": "paper",
+   "transition_frames": 14,
+   "camera": {
+    "zoom": [
+     1.0,
+     1.04
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "dur": 2.8,
+   "captions": false,
+   "transition": "cut",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_village_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "Born in Mexico.\nNamed after a country\nit never lived in.",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.34,
+     "x": 0.5,
+     "y": 0.45,
+     "rotate": -4,
+     "at": 0.2,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.04,
+     1.08
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "dur": 2.8,
+   "transition": "dip",
+   "transition_frames": 14,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_farm1930.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       4
+      ],
+      [
+       1.2,
+       16
+      ]
+     ],
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "chapter",
+     "num": 2,
+     "title": "Bigger, faster, whiter",
+     "at": 0.15
+    }
+   ],
+   "sfx": "hit",
+   "camera": {
+    "zoom": [
+     1.02,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "For centuries, a farm turkey still looked a lot like a wild one. Then, in the late nineteen-twenties, American breeders began choosing birds that grew fast, with huge breasts.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_farm1930.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6757,
+     "y": 0.562,
+     "h": 0.7215,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       5.0
+      ],
+      [
+       "explain",
+       8.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#ecc6a2",
+       "hat": [
+        "straw",
+        "#d9b24a"
+       ],
+       "top": [
+        "#efe3c8",
+        "shirt"
+       ],
+       "bottom": [
+        "#3f5f8f",
+        "trousers"
+       ],
+       "shoes": "#3a2a1e",
+       "build": "regular"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.3627,
+       "y": 0.5733,
+       "scale": 1.0776
+      },
+      {
+       "t": 3.0,
+       "x": 0.6757,
+       "y": 0.562,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "lower_third",
+     "title": "A turkey farm, United States",
+     "sub": "late 1920s: breeding for size begins",
+     "x": 0.055,
+     "y": 0.78,
+     "at": 1.4,
+     "until": 7.0,
+     "exit_dur": 0.4
+    }
+   ],
+   "look": "archival",
+   "sfx": "projector",
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.55,
+     0.55
+    ]
+   }
+  },
+  {
+   "say": "The result was the Broad Breasted Bronze. In the nineteen-sixties, a *white* version took over. White feathers leave no dark specks on the skin, so the bird looks cleaner in the shop.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "pan": [
+      0.01,
+      0,
+      0.03
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "photo",
+     "path": "jobs/2026-11-28-L/assets/plate_farm1930.png",
+     "tone": "sepia",
+     "x": 0.25,
+     "y": 0.38,
+     "w": 0.3,
+     "rotate": -3,
+     "at": 0.3,
+     "enter": "slam",
+     "enter_dur": 0.35,
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ],
+     "caption": "the Broad Breasted Bronze"
+    },
+    {
+     "type": "paper",
+     "kind": "photo",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_mid.png",
+     "tone": "bw",
+     "x": 0.72,
+     "y": 0.42,
+     "w": 0.3,
+     "rotate": 3,
+     "at": 4.0,
+     "enter": "slam",
+     "enter_dur": 0.35,
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ],
+     "caption": "the Broad Breasted White"
+    },
+    {
+     "type": "string",
+     "points": [
+      [
+       0.32,
+       0.5
+      ],
+      [
+       0.5,
+       0.42
+      ],
+      [
+       0.64,
+       0.5
+      ]
+     ],
+     "at": 5.4,
+     "sfx": "tape"
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "white = cleaner-looking skin",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.26,
+     "x": 0.5,
+     "y": 0.76,
+     "rotate": 3,
+     "at": 8.0,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: MODERN FARMER; WIKIPEDIA",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 1.0
+    }
+   ],
+   "transition": "paper",
+   "transition_frames": 14,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 9,
+      "zoom": 1.06,
+      "focus": [
+       0.62,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "And they kept getting bigger. In nineteen twenty-nine, an average turkey weighed about thirteen pounds. In the sixties, about seventeen. Today, about *thirty*.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 12,
+     "opacity": 0.6
+    },
+    {
+     "type": "shape",
+     "shape": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "color": "#07090b",
+     "opacity": 0.45,
+     "enter": "none"
+    },
+    {
+     "type": "bignum",
+     "text": "13 lb",
+     "label": "1929",
+     "x": 0.2,
+     "y": 0.5,
+     "size": 90,
+     "tone": "cream",
+     "at": 2.6
+    },
+    {
+     "type": "bignum",
+     "text": "17 lb",
+     "label": "1960s",
+     "x": 0.5,
+     "y": 0.5,
+     "size": 90,
+     "tone": "cream",
+     "at": 5.2
+    },
+    {
+     "type": "bignum",
+     "text": "30 lb",
+     "label": "today",
+     "x": 0.8,
+     "y": 0.5,
+     "size": 110,
+     "tone": "gold",
+     "at": 7.4,
+     "sting": "slam"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: AVMA (USDA DATA); POPULAR SCIENCE",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 3.0
+    }
+   ],
+   "bg": {
+    "type": "solid",
+    "colors": [
+     "#0b0d10"
+    ]
+   },
+   "transition": "cut",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 7.2,
+      "zoom": 1.03,
+      "focus": [
+       0.6,
+       0.5
+      ]
+     },
+     {
+      "t": 7.6,
+      "zoom": 1.1,
+      "focus": [
+       0.75,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Today, more than ninety-nine percent of America's turkey breeding stock comes from a few strains of this one bird.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5,
+     "y": 0.6009,
+     "h": 0.435,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       2.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.5393,
+       "scale": 0.6798
+      },
+      {
+       "t": 2.2,
+       "x": 0.5,
+       "y": 0.6009,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "*99%* of breeding stock",
+     "font": "serif",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 76,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 3.2,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: MODERN FARMER",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 3.6
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  {
+   "say": "To farmers, that's efficiency: more meat, faster. To critics, it's a bird built for us, not for itself. But there's one thing almost nobody knows.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_mid.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 6,
+       "scale": 1.196
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "shrug",
+     "x": 0.73,
+     "y": 0.86,
+     "h": 1.2,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ],
+      [
+       "serious",
+       5.4
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "paper",
+     "kind": "doc",
+     "title": "FARMERS",
+     "text": "More meat, faster,\nfrom one reliable bird.",
+     "w": 0.28,
+     "x": 0.3,
+     "y": 0.32,
+     "rotate": -3,
+     "at": 0.8,
+     "enter": "slam",
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "doc",
+     "title": "CRITICS",
+     "text": "A bird bred for us,\nnot for itself.",
+     "w": 0.28,
+     "x": 0.3,
+     "y": 0.62,
+     "rotate": 3,
+     "at": 3.2,
+     "enter": "slam",
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ]
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "say": "The males are so heavy in front... they can't mate with the hens.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    }
+   ],
+   "transition": "cut",
+   "lead": 1.0,
+   "pad": 0.6,
+   "camera": {
+    "zoom": [
+     1.0,
+     1.07
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "say": "So every chick on a commercial turkey farm starts the same way: by *artificial insemination*. The farm bird can't fly, and it can't breed without us.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_mid.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "text",
+     "text": "every chick:",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 60,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 0.6,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "*artificial insemination*",
+     "font": "serif",
+     "x": 0.5,
+     "y": 0.26,
+     "size": 72,
+     "max_w": 0.8,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 1.6,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "stamp",
+     "text": "BRED BY HAND",
+     "x": 0.5,
+     "y": 0.6,
+     "tone": "red",
+     "angle": -8,
+     "size": 110,
+     "at": 4.6,
+     "sfx": "thud",
+     "sting": "turn"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: MODERN FARMER; WIKIPEDIA",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 2.0
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 4.4,
+      "zoom": 1.03,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 4.8,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.58
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "dur": 2.8,
+   "captions": false,
+   "transition": "cut",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "Chest day.\nEvery day.\nSince 1929.",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.34,
+     "x": 0.5,
+     "y": 0.45,
+     "rotate": 4,
+     "at": 0.2,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.04,
+     1.08
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "dur": 2.8,
+   "transition": "dip",
+   "transition_frames": 14,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       4
+      ],
+      [
+       1.2,
+       16
+      ]
+     ],
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "chapter",
+     "num": 3,
+     "title": "Down to 30,000",
+     "at": 0.15
+    }
+   ],
+   "sfx": "hit",
+   "camera": {
+    "zoom": [
+     1.02,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "Meanwhile, out in the woods, the wild turkey was vanishing. By the nineteen-thirties it was gone from at least twenty states.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.5126,
+     "y": 0.6463,
+     "h": 0.3639,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "sad",
+       4.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e2b48d",
+       "hat": [
+        "cap",
+        "#5a6a3a"
+       ],
+       "top": [
+        "#7a8a5a",
+        "shirt"
+       ],
+       "bottom": [
+        "#5a4636",
+        "trousers"
+       ],
+       "build": "slim"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.7589,
+       "y": 0.6621,
+       "scale": 1.1083
+      },
+      {
+       "t": 2.4,
+       "x": 0.5126,
+       "y": 0.6463,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "gone from *20+* states",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 74,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 4.6,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: HISTORY.COM",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 5.0
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "By some estimates, only about *thirty thousand* were left.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 6,
+       "scale": 1.196
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 1.2,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "transition": "cut",
+   "lead": 0.9,
+   "pad": 0.6,
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "say": "The first fix seemed obvious: raise turkeys on farms and set them free. It failed. The pen-raised birds acted like farm birds, and predators, hunters, disease and weather took them fast.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_ground.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "give",
+     "x": 0.054,
+     "y": 0.414,
+     "h": 0.7055,
+     "enter": "none",
+     "acting": [
+      [
+       "give",
+       0.4
+      ],
+      [
+       "shrug",
+       6.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e2b48d",
+       "hat": [
+        "cap",
+        "#5a6a3a"
+       ],
+       "top": [
+        "#7a8a5a",
+        "shirt"
+       ],
+       "bottom": [
+        "#5a4636",
+        "trousers"
+       ],
+       "build": "slim"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-26-a/assets/farm_turkey.png",
+     "x": 0.66,
+     "y": 0.6,
+     "w": 0.16,
+     "enter": "fade",
+     "at": 1.6
+    },
+    {
+     "type": "marker",
+     "shape": "cross",
+     "at": 5.0,
+     "sfx": "marker",
+     "box": [
+      0.58,
+      0.48,
+      0.74,
+      0.72
+     ],
+     "color": "#d9534f"
+    },
+    {
+     "type": "text",
+     "text": "farm birds don't make it",
+     "font": "hand",
+     "x": 0.62,
+     "y": 0.15,
+     "size": 74,
+     "max_w": 0.6,
+     "color": "#f2d06a",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 5.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: THE NATURE CONSERVANCY",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 6.0
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "say": "What worked came in two parts. In nineteen thirty-seven, the Pittman-Robertson Act put a tax on hunting guns and ammunition, and the money paid for wildlife restoration.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "pan": [
+      0.01,
+      0,
+      0.03
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "clip",
+     "masthead": "U.S. Congress, 1937",
+     "title": "Federal Aid in Wildlife Restoration Act",
+     "w": 0.34,
+     "x": 0.32,
+     "y": 0.4,
+     "rotate": -2,
+     "at": 0.6,
+     "enter": "slam",
+     "sfx": "paper",
+     "stamp": "1937"
+    },
+    {
+     "type": "paper",
+     "kind": "doc",
+     "title": "HOW IT PAID",
+     "text": "A tax on hunting guns and ammunition\n-> money for wildlife restoration.",
+     "w": 0.32,
+     "x": 0.72,
+     "y": 0.46,
+     "rotate": 3,
+     "at": 4.4,
+     "enter": "slam",
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ]
+    },
+    {
+     "type": "marker",
+     "shape": "underline",
+     "at": 8.0,
+     "sfx": "marker",
+     "box": [
+      0.6,
+      0.53,
+      0.86,
+      0.53
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: HISTORY.COM",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 1.0
+    }
+   ],
+   "transition": "paper",
+   "transition_frames": 14,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 8,
+      "zoom": 1.06,
+      "focus": [
+       0.6,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "And in the nineteen-fifties, biologists found the trick: catch *wild* turkeys with nets fired by rockets or cannons, and move them into empty forests.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "point",
+     "x": 0.4081,
+     "y": 0.6374,
+     "h": 0.342,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0.6
+      ],
+      [
+       "cheer",
+       5.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e2b48d",
+       "hat": [
+        "cap",
+        "#5a6a3a"
+       ],
+       "top": [
+        "#7a8a5a",
+        "shirt"
+       ],
+       "bottom": [
+        "#5a4636",
+        "trousers"
+       ],
+       "build": "slim"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6354,
+     "y": 0.6582,
+     "h": 0.4059,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       3.0
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "lower_third",
+     "title": "Trap and transfer",
+     "sub": "1950s onward: wild birds moved to empty forests",
+     "x": 0.055,
+     "y": 0.78,
+     "at": 1.0,
+     "until": 6.0,
+     "exit_dur": 0.4
+    },
+    {
+     "type": "text",
+     "text": "wild birds, not farm birds",
+     "font": "hand",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 74,
+     "max_w": 0.6,
+     "color": "#f2d06a",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 4.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "It worked. From about thirty thousand... to around *seven million* wild turkeys across North America.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "pan": [
+      0.01,
+      0,
+      0.03
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "30,000",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.24,
+     "x": 0.25,
+     "y": 0.4,
+     "rotate": -4,
+     "at": 0.3,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    },
+    {
+     "type": "marker",
+     "shape": "cross",
+     "at": 1.6,
+     "sfx": "marker",
+     "box": [
+      0.15,
+      0.3,
+      0.35,
+      0.5
+     ],
+     "color": "#d9534f"
+    },
+    {
+     "type": "bignum",
+     "to": 7000000,
+     "from": 30000,
+     "count_dur": 2.6,
+     "indian": false,
+     "label": "wild turkeys today",
+     "x": 0.66,
+     "y": 0.45,
+     "size": 100,
+     "tone": "gold",
+     "at": 2.4,
+     "sting": "reveal"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: THE NATURE CONSERVANCY",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 3.0
+    }
+   ],
+   "transition": "paper",
+   "transition_frames": 14,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.08,
+      "focus": [
+       0.6,
+       0.48
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Today they roost in trees again, and fly at fifty-five miles an hour. One of the biggest comebacks in American conservation.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_roost.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "pan": [
+      0,
+      -0.02,
+      0.06
+     ]
+    },
+    {
+     "type": "text",
+     "text": "back in the trees",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.86,
+     "size": 64,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 1.2,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: U.S. NATIONAL PARK SERVICE",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 2.0
+    }
+   ],
+   "transition": "cut",
+   "leak": [
+    0.4,
+    2.4,
+    0.45
+   ],
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  {
+   "dur": 2.8,
+   "captions": false,
+   "transition": "cut",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_ground.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "Population: 30,000.\nThen: 7 million.\nComeback of the century.",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.34,
+     "x": 0.5,
+     "y": 0.45,
+     "rotate": 3,
+     "at": 0.2,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    }
+   ],
+   "camera": {
+    "zoom": [
+     1.04,
+     1.08
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "dur": 2.8,
+   "transition": "dip",
+   "transition_frames": 14,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_desk_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       4
+      ],
+      [
+       1.2,
+       16
+      ]
+     ],
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "chapter",
+     "num": 4,
+     "title": "Franklin's bird",
+     "at": 0.15
+    }
+   ],
+   "sfx": "hit",
+   "camera": {
+    "zoom": [
+     1.02,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "And one myth. You may have heard Benjamin Franklin wanted the turkey as America's national bird. He didn't. Not officially.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_desk_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2265,
+     "y": 0.5432,
+     "h": 0.6233,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       5.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#f0c8a8",
+       "build": "round",
+       "hair": [
+        "#cfcfcf",
+        "long"
+       ],
+       "top": [
+        "#6b4a2e",
+        "jacket"
+       ],
+       "bottom": [
+        "#6b4a2e",
+        "trousers"
+       ],
+       "shoes": "#1a1410"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "lower_third",
+     "title": "Benjamin Franklin",
+     "sub": "Passy, near Paris, 1784",
+     "x": 0.055,
+     "y": 0.78,
+     "at": 1.6,
+     "until": 6.6,
+     "exit_dur": 0.4
+    }
+   ],
+   "look": "archival",
+   "sfx": "projector",
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.06
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "In a private letter to his daughter in seventeen eighty-four, he mocked the bald eagle, and praised the turkey instead.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_desk_close.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       3.0,
+       14
+      ]
+     ]
+    },
+    {
+     "type": "shape",
+     "shape": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "color": "#07090b",
+     "opacity": 0.5,
+     "enter": "fade",
+     "at": 3.0
+    },
+    {
+     "type": "text",
+     "text": "“...a much more respectable Bird... though a little vain & silly, a Bird of Courage.”",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 54,
+     "max_w": 0.74,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 1.4,
+     "at": 3.2,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "BENJAMIN FRANKLIN, LETTER TO HIS DAUGHTER, 1784",
+     "font": "cond",
+     "x": 0.5,
+     "y": 0.64,
+     "size": 26,
+     "max_w": 0.8,
+     "color": "accent",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 4.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "bg": {
+    "type": "solid",
+    "colors": [
+     "#0b0d10"
+    ]
+   },
+   "transition": "dip",
+   "transition_frames": 12,
+   "min_dur": 8.0,
+   "pad": 0.8
+  },
+  {
+   "say": "It was a joke between family, never a proposal. The eagle was already on the Great Seal.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_desk_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 6,
+       "scale": 1.196
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "smirk",
+     "x": 0.27,
+     "y": 0.86,
+     "h": 1.2,
+     "enter": "none",
+     "acting": [
+      [
+       "smirk",
+       0
+      ],
+      [
+       "explain",
+       2.4
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "paper",
+     "kind": "note",
+     "text": "Franklin: team turkey.\nOfficially: no.",
+     "paper": "#f6e27f",
+     "font": "hand",
+     "text_size": 0.11,
+     "w": 0.3,
+     "x": 0.7,
+     "y": 0.4,
+     "rotate": 4,
+     "at": 1.0,
+     "enter": "slam",
+     "enter_dur": 0.3,
+     "sfx": "paper",
+     "tape": [
+      "tc"
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: THE FRANKLIN INSTITUTE",
+     "x": 0.965,
+     "y": 0.84,
+     "align": "right",
+     "at": 1.4
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "dur": 2.8,
+   "transition": "dip",
+   "transition_frames": 14,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/plate_cafe_table.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "blur_keys": [
+      [
+       0,
+       4
+      ],
+      [
+       1.2,
+       16
+      ]
+     ],
+     "pan": [
+      0,
+      0,
+      0.05
+     ]
+    },
+    {
+     "type": "chapter",
+     "num": 5,
+     "title": "Two turkeys",
+     "at": 0.15
+    }
+   ],
+   "sfx": "hit",
+   "camera": {
+    "zoom": [
+     1.02,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "So this Thanksgiving, there were really two turkeys. One we rebuilt for the table, over two thousand years, and mostly in the last hundred.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/plate_cafe_mid.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6137,
+     "y": 0.4873,
+     "h": 0.4057,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "give",
+       3.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "round",
+       "hair": [
+        "#1d1712",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f6f8f"
+       ],
+       "top": [
+        "#e8e2d4",
+        "shirt"
+       ],
+       "apron": "#f6efe2",
+       "bottom": [
+        "#3a3e48",
+        "trousers"
+       ]
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/fg_cafe_mid.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.6986,
+     "y": 0.5512,
+     "h": 0.6288,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "hat": [
+        "headscarf",
+        "#d9534f"
+       ],
+       "top": [
+        "#f2b04a",
+        "dress"
+       ],
+       "necklace": "#6fc3c0",
+       "earrings": "#f2b04a",
+       "bag": "#8a5a3c",
+       "hair": [
+        "#140f0c",
+        "long"
+       ]
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.2658,
+     "y": 0.6008,
+     "h": 0.8428,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       3.4
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/roast_turkey.png",
+     "x": 0.615,
+     "y": 0.66,
+     "w": 0.12,
+     "enter": "fade",
+     "at": 1.0
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "And one we nearly wiped out, then carried back, forest by forest.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "warm",
+     "x": 0.4652,
+     "y": 0.6524,
+     "h": 0.391,
+     "enter": "none",
+     "acting": [
+      [
+       "warm",
+       0
+      ],
+      [
+       "welcome",
+       2.0
+      ]
+     ],
+     "allow_outside_safe": true
+    }
+   ],
+   "transition": "cut",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.0
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "say": "Same species. One can't fly. The other hits fifty-five miles an hour.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/doc/cork.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.04,
+     "enter": "none",
+     "pan": [
+      0.01,
+      0,
+      0.03
+     ]
+    },
+    {
+     "type": "paper",
+     "kind": "photo",
+     "path": "jobs/2026-11-28-L/assets/plate_barn_low.png",
+     "tone": "bw",
+     "x": 0.28,
+     "y": 0.42,
+     "w": 0.34,
+     "rotate": -3,
+     "at": 0.2,
+     "enter": "slam",
+     "enter_dur": 0.35,
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ],
+     "caption": "the farm bird"
+    },
+    {
+     "type": "paper",
+     "kind": "photo",
+     "path": "jobs/2026-11-28-L/assets/plate_forest_roost.png",
+     "tone": "sepia",
+     "x": 0.72,
+     "y": 0.42,
+     "w": 0.34,
+     "rotate": 3,
+     "at": 2.2,
+     "enter": "slam",
+     "enter_dur": 0.35,
+     "sfx": "paper",
+     "tape": [
+      "tl",
+      "tr"
+     ],
+     "caption": "the wild bird"
+    },
+    {
+     "type": "text",
+     "text": "can't fly",
+     "font": "hand",
+     "x": 0.28,
+     "y": 0.8,
+     "size": 76,
+     "max_w": 0.6,
+     "color": "#f6efe2",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 1.0,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "55 mph",
+     "font": "hand",
+     "x": 0.72,
+     "y": 0.8,
+     "size": 80,
+     "max_w": 0.6,
+     "color": "#f2d06a",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 3.0,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "transition": "cut",
+   "min_dur": 5.0
+  },
+  {
+   "say": "We built one turkey. We *saved* the other.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/plate_cafe_table.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "opacity": 0.5
+    },
+    {
+     "type": "shape",
+     "shape": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "color": "#07090b",
+     "opacity": 0.55,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "We built one turkey.",
+     "font": "serif",
+     "x": 0.5,
+     "y": 0.42,
+     "size": 84,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 0.2,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "We *saved* the other.",
+     "font": "serif_i",
+     "x": 0.5,
+     "y": 0.56,
+     "size": 84,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 1.6,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "bg": {
+    "type": "solid",
+    "colors": [
+     "#0b0d10"
+    ]
+   },
+   "transition": "dip",
+   "transition_frames": 12,
+   "letterbox": 0.11,
+   "min_dur": 4.8,
+   "pad": 1.2
+  },
+  {
+   "say": "If that changed how you see your Thanksgiving plate, subscribe. Every week, one big idea, made simple.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/plate_cafe_mid.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "wave",
+     "x": 0.6137,
+     "y": 0.4873,
+     "h": 0.4057,
+     "enter": "none",
+     "acting": [
+      [
+       "wave",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "round",
+       "hair": [
+        "#1d1712",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f6f8f"
+       ],
+       "top": [
+        "#e8e2d4",
+        "shirt"
+       ],
+       "apron": "#f6efe2",
+       "bottom": [
+        "#3a3e48",
+        "trousers"
+       ]
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-14-L/assets/fg_cafe_mid.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "wave",
+     "x": 0.6986,
+     "y": 0.5512,
+     "h": 0.6288,
+     "enter": "none",
+     "acting": [
+      [
+       "wave",
+       0.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "hat": [
+        "headscarf",
+        "#d9534f"
+       ],
+       "top": [
+        "#f2b04a",
+        "dress"
+       ],
+       "necklace": "#6fc3c0",
+       "earrings": "#f2b04a",
+       "bag": "#8a5a3c",
+       "hair": [
+        "#140f0c",
+        "long"
+       ]
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.2658,
+     "y": 0.6008,
+     "h": 0.8428,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "warm",
+       2.0
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "THE EXPLAINER",
+     "font": "cond",
+     "x": 0.62,
+     "y": 0.14,
+     "size": 46,
+     "max_w": 0.6,
+     "color": "accent",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 0.5,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    },
+    {
+     "type": "text",
+     "text": "one big idea, every week",
+     "font": "serif_i",
+     "x": 0.62,
+     "y": 0.23,
+     "size": 58,
+     "max_w": 0.6,
+     "color": "primary",
+     "highlight": "accent",
+     "enter": "rise",
+     "enter_dur": 0.7,
+     "at": 1.4,
+     "shadow": true,
+     "align": "center",
+     "stroke": "#120e0a",
+     "stroke_width": 3
+    }
+   ],
+   "transition": "cut"
+  }
+ ],
+ "music": {
+  "cues": [
+   {
+    "scene": 0,
+    "style": "wonder",
+    "key": "D",
+    "scale": "dorian",
+    "bpm": 66
+   },
+   {
+    "scene": 4,
+    "style": "doc",
+    "key": "D"
+   },
+   {
+    "scene": 11,
+    "style": "doc",
+    "key": "A",
+    "scale": "dorian"
+   },
+   {
+    "scene": 17,
+    "style": "none"
+   },
+   {
+    "scene": 18,
+    "style": "tension",
+    "key": "A",
+    "scale": "minor",
+    "gain": 1.2
+   },
+   {
+    "scene": 20,
+    "style": "tension",
+    "key": "E",
+    "scale": "minor"
+   },
+   {
+    "scene": 22,
+    "style": "none",
+    "gain": 0.0
+   },
+   {
+    "scene": 23,
+    "style": "tension",
+    "key": "E",
+    "scale": "minor"
+   },
+   {
+    "scene": 26,
+    "style": "wonder",
+    "key": "D",
+    "scale": "dorian",
+    "gain": 1.1
+   },
+   {
+    "scene": 29,
+    "style": "doc",
+    "key": "A",
+    "scale": "minor"
+   },
+   {
+    "scene": 33,
+    "style": "wonder",
+    "key": "D",
+    "scale": "dorian"
+   }
+  ]
+ },
+ "meta": {
+  "format": "deep-dive",
+  "hook": "contradiction",
+  "topic": "why farm turkeys can't fly: wild turkeys fly up to 55 mph; domesticated in Mexico 2,000+ years ago (El Mirador bones 300 BC-AD 100, PLoS One 2012); to Europe early 1500s; breeding for size from the late 1920s (Broad Breasted Bronze), Broad Breasted White from the 1960s (99% of US breeding stock); 13 lb (1929) -> 17 lb (1960s) -> ~30 lb; can't mate, artificial insemination; wild turkey down to ~30,000, pen-raised releases failed, Pittman-Robertson 1937, rocket/cannon nets 1950s, ~7 million today; Franklin's 1784 letter myth",
+  "idea_source": "this week's best Short (2026-11-26-a, turkeys can't fly? wild ones hit 55 mph, 1,075 views) taken much deeper, two days after Thanksgiving",
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://www.nps.gov/articles/netn-species-spotlight-wild-turkey.htm",
+   "https://www.york.ac.uk/news-and-events/features/turkey-domestication/",
+   "https://www.floridamuseum.ufl.edu/science/earliest-use-of-mexican-turkeys-by-ancient-maya/",
+   "https://modernfarmer.com/2014/11/turkeys-got-broad-white-breasts/",
+   "https://en.wikipedia.org/wiki/Broad_Breasted_White",
+   "https://www.avma.org/javma-news/2014-03-15/gaining-weight",
+   "https://www.popsci.com/science/why-are-turkeys-so-big/",
+   "https://www.history.com/articles/turkeys-great-depression-extinction",
+   "https://blog.nature.org/2013/11/26/wild-turkey-restoration-the-greatest-conservation-success-story/",
+   "https://www.fi.edu/en/science-and-education/benjamin-franklin/national-bird"
+  ],
+  "overrides": "documentary cut (doc toolkit), treatment in TREATMENT.md; cold open: wild/farm turkey cut-outs over the new sets (the 11-26 Blender shots were framed for 9:16 and dropped)",
+  "humour": {
+   "trend": "dry handwritten sticky notes: 'Named after a country it never lived in', 'Chest day. Every day. Since 1929.', 'Comeback of the century'",
+   "beat": "sticky-note inserts",
+   "scene": [
+    4,
+    10,
+    11,
+    19,
+    20,
+    28,
+    29,
+    33
+   ]
+  },
+  "claims": [
+   {
+    "claim": "wild turkeys run up to 25 mph, fly up to 55 mph, roost in trees",
+    "tag": "PROVEN",
+    "source": "https://www.nps.gov/articles/netn-species-spotlight-wild-turkey.htm"
+   },
+   {
+    "claim": "turkeys first domesticated in south-central Mexico, over 2,000 years ago; to Europe in the early 1500s",
+    "tag": "PROVEN",
+    "source": "https://www.york.ac.uk/news-and-events/features/turkey-domestication/"
+   },
+   {
+    "claim": "Mexican turkey bones at El Mirador (Guatemala), 300 BC-AD 100, 1,000+ years earlier than thought (PLoS One, Aug 2012)",
+    "tag": "PROVEN",
+    "source": "https://www.floridamuseum.ufl.edu/science/earliest-use-of-mexican-turkeys-by-ancient-maya/"
+   },
+   {
+    "claim": "breeding for fast growth and big breasts from the late 1920s (Broad Breasted Bronze); White developed/dominant from the 1960s; white pin feathers less visible",
+    "tag": "PROVEN",
+    "source": "https://modernfarmer.com/2014/11/turkeys-got-broad-white-breasts/"
+   },
+   {
+    "claim": "more than 99% of US breeding stock tied to a few strains of Broad Breasted White; cannot mate naturally, hens artificially inseminated; flightless",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Broad_Breasted_White"
+   },
+   {
+    "claim": "average turkey 13.2 lb in 1929, 17 lb in the 1960s, ~30 lb today",
+    "tag": "PROVEN",
+    "source": "https://www.avma.org/javma-news/2014-03-15/gaining-weight"
+   },
+   {
+    "claim": "wild turkey gone from at least 20 states by the 1930s, ~30,000 left; Pittman-Robertson Act 1937 taxed guns and ammunition; rocket/cannon nets from the 1950s",
+    "tag": "PROVEN",
+    "source": "https://www.history.com/articles/turkeys-great-depression-extinction"
+   },
+   {
+    "claim": "pen-raised releases failed (predators, hunters, disease, weather); trap-and-transfer of wild birds worked; ~7 million today",
+    "tag": "PROVEN",
+    "source": "https://blog.nature.org/2013/11/26/wild-turkey-restoration-the-greatest-conservation-success-story/"
+   },
+   {
+    "claim": "Franklin praised the turkey in a 1784 letter to his daughter; never proposed it for the Great Seal",
+    "tag": "PROVEN",
+    "source": "https://www.fi.edu/en/science-and-education/benjamin-franklin/national-bird"
+   }
+  ]
+ }
+}

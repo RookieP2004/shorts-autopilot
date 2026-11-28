@@ -187,3 +187,6 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [myth-bust | animals and nature] "Dogs only see in black and white" · dichromats (blue-yellow); runner-up 2026-11-26 · verify
 - [big-question | animals and nature] Why do cats' eyes glow in the dark? · tapetum lucidum mirror; runner-up 2026-11-26 · https://www.allaboutvision.com/eye-care/pets-animals/cat-vision/
 - [scale-shock | animals and nature] Farm turkeys doubled in weight since 1929 (13 lb -> 30 lb) · breeding made visible; runner-up 2026-11-26 · https://www.popsci.com/science/why-are-turkeys-so-big/
+- [deep-dive | animals and nature] Why are chickens everywhere? · the red junglefowl to ~70 billion birds a year; runner-up for 2026-11-28-L (same domestication grammar, verify numbers) · https://en.wikipedia.org/wiki/Red_junglefowl
+- [deep-dive | engineering and megaprojects] How does a 660-ton ball save a skyscraper? · Taipei 101's damper taken deeper (tuned mass dampers, wind vs earthquakes); runner-up for 2026-11-28-L · https://en.wikipedia.org/wiki/Taipei_101
+- [myth-bust | history's wild stories] "Ben Franklin wanted the turkey as the national bird" · a private 1784 letter, never a proposal (Franklin Institute) · https://www.fi.edu/en/science-and-education/benjamin-franklin/national-bird
