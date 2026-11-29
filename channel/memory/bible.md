@@ -158,14 +158,14 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
 | format | weight | length | structure | hooks |
 |---|---|---|---|---|
 | big-question | 0.14 | 25-35 s | Ved asks, question on screen at frame 0 → the mechanism as full-screen 2D/3D visuals (voice-over) → Ved reaction beat → payoff that answers it | question |
-| myth-bust | 0.19 | 20-30 s | "MYTH:" headline + Ved deadpan → the truth shown as visuals/evidence (voice-over) → why the myth exists | myth-bust |
+| myth-bust | 0.21 | 20-30 s | "MYTH:" headline + Ved deadpan → the truth shown as visuals/evidence (voice-over) → why the myth exists | myth-bust |
 | scale-shock | 0.13 | 20-30 s | huge number counting up at frame 0 → make it visible in full-screen 3D (voice-over) → a comparison the viewer feels | number-shock |
 | what-if | 0.08 | 30-40 s | "WHAT IF...?" at frame 0 → the real science it starts from (PROVEN tag) → play it out step by step in the town, each leap tagged THEORY or SPECULATION → the surprising consequence → what it means for us today | what-if |
 | frontier | 0.08 | 30-40 s | "HOW COULD WE REALLY...?" (teleportation, interstellar travel, fusion, CERN) → what already works today (PROVEN) → what the best current research is trying (R&D, with the lab or experiment named) → what is still missing → how far away it really is | question |
 | wild-story | 0.07 | 30-45 s | a true, crazy story behind a discovery, experiment or thinker, told as a mini-drama with the townspeople as the cast → the twist → what it taught us | story |
 | deep-question | 0.05 | 35-45 s | occasional philosophy ("Are humans a kind of AI?", "Can communism actually work?", "Are your facts real or propaganda?") → the strongest answers on each side, fairly → a thinking tool the viewer can use → Ved leaves the final call to the viewer | question |
 | dark-files | 0.08 | 30-45 s (and Deep Dives) | a hidden economy or crime world (drug markets, cartels, mafias and the underworld, hawala, money laundering, gambling, smuggling, illegal trades) → one true case as a mini-drama → how the system really works, at the level of a news documentary → where it touches your everyday world (prices, banks, sport, phones, elections) → what it costs people and how it ends for those involved → what actually works against it (the evidence) | story / number-shock |
-| build-it | 0.12 | 30-40 s | "HOW TO BUILD THE PERFECT...?" (soldier, fighter, athlete, a human with four arms, a city on Mars, an unsinkable ship) → the design brief → one upgrade per shot from real science (training, genetics, biology, tech), each with its cost and an honesty tag → the trade-off nobody escapes → the closest real thing today | build-it / what-if |
+| build-it | 0.10 | 30-40 s | "HOW TO BUILD THE PERFECT...?" (soldier, fighter, athlete, a human with four arms, a city on Mars, an unsinkable ship) → the design brief → one upgrade per shot from real science (training, genetics, biology, tech), each with its cost and an honesty tag → the trade-off nobody escapes → the closest real thing today | build-it / what-if |
 | fiction-made-real | 0.06 | 30-40 s | "COULD <A FAMOUS FICTIONAL WORLD OR POWER> BE REAL?" (a wardrobe portal to another world, dragons, invisibility, flying carpets, a hollow Earth) → what the story asks of physics or biology → the real science that comes closest (PROVEN / THEORY / R&D) → where it breaks → the coolest real thing that does part of it | what-if |
 
 **Added 2026-11-13 by the owner (additions only; nothing above changes):** what-if thought experiments, frontier
@@ -262,7 +262,12 @@ question · myth-bust · number-shock · "you've been told X" · countdown. The 
 - "You've been told X" tested 2026-11-15 to 11-19 (4 Shorts: 990, 434, 989, 977 views; 15.6 likes per 1k): no better than the
   median (1,042), so it is an occasional hook only, not preferred. Myth-bust (median 1,089 as a hook) and number-shock (1,042,
   21 likes per 1k) stay preferred.
-- Untested: countdown (next week's experiment, at most 2 slots).
+- Untested: countdown (planned for 11-23 to 11-28 but not run; carried over, at most 2 slots).
+- Review 2026-11-29: the week's two best Shorts were tied to the US calendar (turkeys on Thanksgiving week 1,079 views; returns
+  the day after Black Friday 825), while three off-calendar Shorts stalled at 221-476. Prefer a topical US hook (a holiday,
+  season or shopping moment that week) when one fits the day's lane; it is a tie-in, never a reason to skip the lane rule.
+- A myth-bust needs a myth the viewer actually believes and can picture (blood, brain, Great Wall: 1,284-1,466). Straw-man
+  premises ("Skyscrapers stand still?", 354) don't hook.
 
 ## 8. Titles & descriptions 🔄
 Title ≤ 60 characters, at most one emoji, true curiosity. Description: one-line summary, then "Sources:" with links.
@@ -277,7 +282,7 @@ Title ≤ 60 characters, at most one emoji, true curiosity. Description: one-lin
 Every factual claim is checked with a search in the same run, with sources in `meta.sources`. Anything unverified is dropped.
 
 ## 10. Schedule 🔄
-- Audience (YouTube Analytics, 2026-11-08 to 11-12): ~78% United States, then India, Indonesia, Philippines; ~97% of views
+- Audience (YouTube Analytics, 2026-11-08 to 11-12; 28-day figure on 2026-11-27: US 56.6%): ~78% United States, then India, Indonesia, Philippines; ~97% of views
   come from the Shorts feed. So posting times target US Eastern hours (IST = ET + 10:30 until US daylight saving starts on
   2027-03-14, then ET + 9:30: re-check the times then).
 - Spacing rule (owner, 2026-11-12): at least ~5 hours between Shorts. Our first week showed it: the first Short after an
@@ -287,11 +292,6 @@ Every factual claim is checked with a search in the same run, with sources in `m
   peak; b 16:36, c 21:06. This replaces the 11-22 midday test (that data mixed topic with time).
 - Runs start early enough for real moving 3D and **post as soon as the gate passes**, in the same run; never wait
   for a later time (2026-11-25: a run told to wait ended without posting).
-- **Times moved (owner, 2026-11-22, from his YouTube Studio view by posting hour: ~1,300 views for 13:00-14:30 IST posts,
-  ~1,200-1,360 for 18:30-20:00, ~1,000-1,150 for 22:30-23:30).** Shorts now go live at about **13:30 IST** (slot a = the
-  regular daily Short; run starts 12:36), **19:00 IST** (bonus slot b; starts 18:06) and **23:30 IST** (bonus slot c; starts
-  22:36). Caveat: the midday numbers come mostly from the first week's strongest myth-busts, so topic and time are mixed up;
-  the review compares slot a's new midday posts with the old 23:30 ones after 2 weeks (~14 Shorts) and reports to the owner.
 - Free plan (100 tasks/month): slot a daily; bonus slots b/c only near the end of the billing cycle.
 - Deep Dive (long video): Saturday, live ~21:30 IST (11 AM ET Saturday; run starts 19:56), weekly (1 upload + 1 thumbnail call). On the free plan it replaces that
   Saturday's regular Short (`budget --need upload --ref <id>-a` exits 4 on Saturdays, since slot a now runs before it).
@@ -318,10 +318,17 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
   hand-wash card 22/1k, Jupiter 'glow-up' 20/1k); 'I Got So Mad' landed (Voyager 23/1k); 'My Type Quiz' (hawala 8.8/1k) and the
   Tony Stark head-turn (senses 8/1k) flopped; 'foot.exe has stopped responding' 6/1k. When no rising trend fits, a timeless
   card is fine.
+- Review 2026-11-29 (provisional, topic confounded): 5 of 6 Shorts used timeless cards; 'I was promised a shelf' (returns,
+  19.4/1k) held up; 'all leg day, no wing day' (turkey, 11.1/1k) and the Charlie Conspiracy evidence-board card (sugar,
+  13.6/1k) were below the channel's 18.8/1k. 'Skill issue' (emus) too new to judge.
 
 ## 12. Change log
 | date | section | change | evidence |
 |---|---|---|---|
+| 2026-11-29 | 6 | weights: build-it 0.12 -> 0.10, myth-bust 0.19 -> 0.21 | review: build-it's first Short 476 views (12.6 likes/1k) vs channel median 1,023; myth-bust 13 Shorts median 1,084 |
+| 2026-11-29 | 7 | prefer US-calendar tie-ins when they fit the lane; myth-busts only for myths people believe; countdown carried over | review: turkey 1,079 and returns 825 vs off-calendar 221-476 |
+| 2026-11-29 | 10 | removed the superseded 11-22 midday times paragraph (replaced by the 11-27 heatmap times); audience share updated | owner's 11-27 heatmap |
+| 2026-11-29 | 11 | humour notes for the week (provisional) | review: likes per 1k |
 | 2026-11-27 | 10 | Slot a starts 13:06 (live ~15:00-17:30, before the 18:00-23:59 IST viewer peak); b 16:36; c 21:06; midday test dropped | owner's 'When your viewers are on YouTube' heatmap + geography (US 56.6%) |
 | 2026-11-23 | 3, 10 | The bar = the Wi-Fi Short: render gate (shots every <=3.5 s, >= 8 s moving 3D, <= 2 text pieces, role visible, 2-word captions); caption default 2 words at y 0.70; runs start ~6 h early | owner on the 11-23 sugar Short: "is it really the improved version?" |
 | 2026-11-22 | 10 | Slot times: a ~13:30 IST (run 12:36), b ~19:00 (18:06), c ~23:30 (22:36); Saturday's slot a skips by date on the free plan; review re-checks times after 2 weeks | owner's YouTube Studio data by posting hour |

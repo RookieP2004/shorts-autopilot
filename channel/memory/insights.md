@@ -2,6 +2,29 @@
 
 The weekly review writes a new entry at the top: date · data window · findings with numbers · decisions · next week's experiment.
 
+## 2026-11-29 · window 2026-11-01 to 2026-11-29 (28 days; YouTube API, 44 public Shorts + 3 public long, 1 held long)
+- Totals (all 47): 37,544 views. 43 public videos older than 48 h: channel median 1,023 views (last week 1,042), 18.8 likes
+  per 1k for myth-bust. Still no breakout: best ever is still blue blood 1,466.
+- **This week fell back.** Shorts 11-22 to 11-27 (all >= 40 h old): Wi-Fi 967, sugar 221, infrared eyes 476, Taipei 101
+  damper 354, turkeys 1,079, returns 825: median 651 vs 993 for 11-15 to 11-21. Three of six stalled under 500 with low
+  likes (12.6-14.1 per 1k), so the feed's first test pool didn't take them. Emus has 140 after 17 h (weak start).
+  These are the first Shorts made under the 11-23 "bar" (moving 3D, versatility roles, lanes, 2-word captions), and the
+  first on one-per-day posting; the API can't separate those from topic. **Owner: please compare average view % for these
+  six with 11-15 to 11-21 in YouTube Studio**: if retention fell, the edit is the problem; if it held, it's the topics.
+- What did work: the two US-calendar topics (turkeys on Thanksgiving week 1,079; returns after Black Friday 825). The
+  Wi-Fi experiment (m1) settled at 967 with 24.8 likes per 1k (the week's best rate): polish earns likes, not reach.
+- Formats (28 d): myth-bust 13 Shorts median 1,084 (still the floor-safe format, but sugar 221 / skyscraper 354 show the myth
+  must be one people believe); scale-shock 1,059 (21.9/1k); wild-story 1,052; big-question 990 (16.1/1k); build-it 1 Short, 476.
+  Dark-files 206 median (no new ones this week).
+- Length: every Short still 36-38 s; the 25-35 s target has not been tested yet.
+- Long videos get no traffic: Money 33 views, Empty Space 33, Semmelweis 1 view in 15 h. Turkey long is held until 12-05.
+  Suggestion for the owner (not changed: Deep Dive is your rule): set Turkeys (Erf-VxvTCqY) as the Related video on the
+  turkey long when it goes public, and consider whether the weekly long video is worth its run while Shorts carry ~97% of views.
+- Decisions (Bible §6, §7, §10, §11): build-it 0.12 -> 0.10, myth-bust 0.19 -> 0.21; prefer US-calendar tie-ins when the lane
+  fits; myth-busts only on believed myths; stale 11-22 times paragraph removed; humour notes. No owner edits in the Bible doc.
+- Next week's experiment: (1) December US tie-ins on 2-3 Shorts (Christmas lights, Santa / reindeer, winter solstice
+  Dec 21) and (2) the countdown hook on 2 Shorts (carried over). Hold Shorts to 25-35 s. Compare 48 h views with 1,023.
+
 ## 2026-11-27 (owner's YouTube Studio: viewer heatmap + geography, last 28 days)
 - When viewers are on YouTube (IST): peak 18:00-23:59 every day, brightest Sat 19:00-22:00, strong Sun evening and Sun/Mon
   00:00-01:00, Sat/Sun mornings 06:00-09:00 fair; the quietest block is 12:00-17:59 (Tue 17:00 the exception).
