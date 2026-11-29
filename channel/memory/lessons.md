@@ -61,3 +61,10 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** before reusing a Short's `blender` shot in a long video, preview one 16:9 frame
   (`BK_FRAMES=1,40 python -m autopilot.blendrun <script> /tmp/pv <dur> 15 864 486 10`) and only use it if the subject stays
   in frame; otherwise use cut-outs over 16:9 plates. Budget ~5 min per full-size plate when planning a Deep Dive.
+
+## 2026-11-29: postcheck demanded a thumbnail the budget couldn't pay for (bonus slot c)
+- **What:** the 11-29-c bonus Short was posted with its Reel, but `postcheck` said MISSING because no thumbnail was set.
+- **Cause:** skill 3h step 4 skips the thumbnail when `budget --spare` shows SPARE 0, but postcheck didn't know that rule,
+  so a correct run could never reach POSTCHECK OK.
+- **Rule:** postcheck now accepts a missing thumbnail only when SPARE is 0, and prints a note; the report then gives the
+  owner the hosted cover link to set by hand in YouTube Studio.
