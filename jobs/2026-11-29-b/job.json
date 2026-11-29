@@ -1,0 +1,843 @@
+{
+ "id": "2026-11-29-b",
+ "title": "What if you dropped 14 wolves into Yellowstone? 🐺",
+ "description": "In 1995, the US released 14 gray wolves into Yellowstone, the first of 41 by 1997. Before they came, the northern range had more than 20,000 elk, and young willows and aspens were browsed down hard. With wolves back, elk numbers fell (bears, cougars, hunters and weather played their part too), and along some streams willows came roaring back: a 2025 study (Ripple et al., Global Ecology and Conservation) measured willow crown volume up about 1,500% from 2001 to 2020. But scientists still argue how much of that is the wolves: a 2025 review led by Chris Wilmers found the effects 'a lot more complicated and weaker than what was initially thought', and the famous 'wolves changed the rivers' story is a theory, not a proven fact. The wolves started a chain reaction, just a tangled one.\n\nSources: US National Park Service (Wolf Restoration; Smith et al., Yellowstone Science); Discover Wildlife on Ripple et al. 2025; Inside Climate News (Nov 2025) on the Wilmers review; Discover Magazine (2026).",
+ "tags": [
+  "yellowstone wolves",
+  "wolf reintroduction",
+  "trophic cascade",
+  "what if",
+  "yellowstone",
+  "elk",
+  "wolves",
+  "ecology",
+  "nature",
+  "explained"
+ ],
+ "hashtags": [
+  "#wolves",
+  "#nature"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#nature",
+   "#yellowstone",
+   "#wolves",
+   "#wildlife",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "what-if",
+  "topic": "what happened when 14 wolves were dropped into Yellowstone (1995): 20,000+ elk before, elk fell (with bears, cougars, hunters), willow crowns up ~1,500% along some streams (Ripple et al. 2025), but the cascade is debated (Wilmers review 2025: weaker and more complicated; rivers story = theory)",
+  "hook": "what-if",
+  "idea_source": "viral-shaped (the famous 'how wolves change rivers' story, made honest) + trending (new 2025-26 studies and replies on the Yellowstone cascade) + US-first; lane animals and nature",
+  "lane": "animals and nature",
+  "role": "time traveller",
+  "explain": "what-if simulation",
+  "role_visual": "Time-traveller Ved (goggles in two scenes) on a timber overlook above the valley, beside his brass time ring with a glowing rim and a big pocket watch on a lectern; he walks out of the ring and runs the valley forward from 1995; a park ranger watches",
+  "styles": [
+   "blender-3d",
+   "overlook",
+   "RS-09",
+   "hud",
+   "FlowDiagram",
+   "tag",
+   "stamp",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://www.nps.gov/yell/learn/nature/wolf-restoration.htm",
+   "https://home.nps.gov/articles/wolf-restoration-in-yellowstone-reintroduction-to-recovery.htm",
+   "https://www.nps.gov/yell/learn/nature/wolf.htm",
+   "https://www.discoverwildlife.com/environment/trophic-cascade-yellowstone-national-park",
+   "https://insideclimatenews.org/news/22112025/predator-impact-on-ecosystems/",
+   "https://www.discovermagazine.com/wolf-reintroduction-to-yellowstone-national-park-helped-restore-aspen-trees-but-there-is-still-much-to-learn-48808"
+  ],
+  "humour": {
+   "trend": "timeless dry deadpan (no current US trend fitted naturally this week; the 'great meme reset' and 'Remember November 2026' were off-topic or political)",
+   "beat": "deadpan",
+   "scene": 5
+  },
+  "claims": [
+   {
+    "claim": "14 gray wolves released in Yellowstone in 1995 (41 by 1997)",
+    "tag": "PROVEN",
+    "source": "https://www.nps.gov/yell/learn/nature/wolf-restoration.htm"
+   },
+   {
+    "claim": "more than 20,000 elk before the wolves; elk declined with more carnivores and other factors",
+    "tag": "PROVEN",
+    "source": "https://home.nps.gov/articles/wolf-restoration-in-yellowstone-reintroduction-to-recovery.htm"
+   },
+   {
+    "claim": "bears, cougars and hunters also cut elk numbers",
+    "tag": "PROVEN",
+    "source": "https://insideclimatenews.org/news/22112025/predator-impact-on-ecosystems/"
+   },
+   {
+    "claim": "willow crown volume up ~1,500% (2001-2020) along streams",
+    "tag": "PROVEN",
+    "source": "https://www.discoverwildlife.com/environment/trophic-cascade-yellowstone-national-park"
+   },
+   {
+    "claim": "how much is due to wolves is debated; effects weaker and more complicated than first thought",
+    "tag": "THEORY",
+    "source": "https://insideclimatenews.org/news/22112025/predator-impact-on-ecosystems/"
+   },
+   {
+    "claim": "'wolves changed the rivers' is a theory, not proven",
+    "tag": "THEORY",
+    "source": "https://insideclimatenews.org/news/22112025/predator-impact-on-ecosystems/"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "*14* WOLVES",
+  "title_y": 0.2,
+  "title_size": 170,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd27a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.25,
+  "tint": [
+   "#3a5a2a",
+   "#d9a53a"
+  ],
+  "tint_amount": 0.2,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-29-b/out/shots/s00_l00/0060.png",
+    "x": 0.42,
+    "y": 0.5,
+    "w": 1.25,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-11-29-b/assets.py",
+ "scenes": [
+  {
+   "say": "What if you dropped *fourteen wolves* into Yellowstone? America did.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 4.4,
+     "type": "blender",
+     "script": "jobs/2026-11-29-b/shots/a_wolves.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 14
+    },
+    {
+     "type": "text",
+     "text": "WHAT IF: *14 WOLVES?*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "Yellowstone, USA",
+     "text": "1995",
+     "x": 0.5,
+     "y": 0.27,
+     "at": 2.9,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold"
+    }
+   ]
+  },
+  {
+   "say": "I'm Ved, from the future. Back then: *twenty thousand* elk.",
+   "transition": "slide_left",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 4.2,
+      "zoom": 1.08,
+      "focus": [
+       0.54,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/assets/plate_ov_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.095,
+     "y": 0.5793,
+     "h": 0.2902,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       2.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "regular",
+       "hat": [
+        "straw",
+        "#8a6d3b"
+       ],
+       "top": [
+        "#7a8450",
+        "shirt"
+       ],
+       "bottom": [
+        "#4a4636",
+        "trousers"
+       ],
+       "shoes": "#3a2a1e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.6062,
+     "y": 0.6134,
+     "h": 0.3722,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ],
+      [
+       "point",
+       2.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.7596,
+       "y": 0.5372,
+       "scale": 0.5637
+      },
+      {
+       "t": 1.0,
+       "x": 0.6062,
+       "y": 0.6134,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "goggles"
+     }
+    },
+    {
+     "type": "hud",
+     "label": "northern range elk",
+     "text": "20,000+",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 2.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "say": "They munched young willows and aspens down to *stubs*.",
+   "transition": "zoom",
+   "caption_y": 0.8,
+   "pad": 0.3,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/assets/plate_ov_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 14,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.6,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-09",
+     "x": 0.5,
+     "y": 0.42,
+     "w": 1.0,
+     "h": 0.7,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "props": {
+      "words": [
+       "MUNCH",
+       "MUNCH",
+       "MUNCH",
+       "STUBS"
+      ],
+      "key": 3,
+      "palette": "house"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Wolves hunted. Elk fell, helped by bears, cougars and *hunters*.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-11-29-b/shots/b_herd.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 14
+    },
+    {
+     "type": "hud",
+     "label": "elk on the northern range",
+     "text": "FEWER",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.9,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red"
+    },
+    {
+     "type": "tag",
+     "text": "PROVEN: NPS COUNTS",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 1.4,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "say": "Some streams? Willows boomed: crowns up *fifteen hundred percent*.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-11-29-b/shots/c_willows.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 14
+    },
+    {
+     "type": "hud",
+     "label": "willow crowns, 2001-2020",
+     "text": "+1,500%",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 1.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green"
+    },
+    {
+     "type": "tag",
+     "text": "PROVEN: RIPPLE ET AL. 2025",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 2.0,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "transition": "cut",
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/assets/plate_ov_watch.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "deadpan",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "deadpan",
+    "at": 0.1,
+    "dur": 1.45,
+    "who": "ved",
+    "text": "14 wolves. *zero* ecology degrees.",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "say": "But scientists still argue how much was the *wolves*.",
+   "transition": "cut",
+   "caption_y": 0.8,
+   "pad": 0.3,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/assets/plate_ov_watch.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 14,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.08
+      },
+      {
+       "t": 4.0,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "motion",
+     "comp": "FlowDiagram",
+     "props": {
+      "nodes": [
+       {
+        "id": "w",
+        "label": "WOLVES",
+        "x": 0.3,
+        "y": 0.18
+       },
+       {
+        "id": "o",
+        "label": "BEARS, COUGARS, HUNTERS",
+        "x": 0.66,
+        "y": 0.3,
+        "w": 0.4
+       },
+       {
+        "id": "e",
+        "label": "FEWER ELK",
+        "x": 0.4,
+        "y": 0.46,
+        "color": "#ffd9d2"
+       },
+       {
+        "id": "v",
+        "label": "MORE WILLOWS?",
+        "x": 0.6,
+        "y": 0.62,
+        "color": "#d8f2df"
+       }
+      ],
+      "edges": [
+       [
+        "w",
+        "e"
+       ],
+       [
+        "o",
+        "e"
+       ],
+       [
+        "e",
+        "v"
+       ]
+      ],
+      "step": 0.5
+     },
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "at": 0.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.84,
+     "y": 0.95,
+     "h": 0.5,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ]
+  },
+  {
+   "say": "'Wolves changed the rivers'? Many scientists say: too *simple*.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.1,
+      "focus": [
+       0.42,
+       0.5
+      ]
+     },
+     {
+      "t": 3.8,
+      "zoom": 1.1,
+      "focus": [
+       0.58,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/assets/plate_ov_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.0
+      },
+      {
+       "t": 4.0,
+       "scale": 1.05
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.7559,
+     "y": 0.5297,
+     "h": 0.5066,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "shrug",
+       2.2
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "THEORY, NOT PROVEN",
+     "tone": "red",
+     "angle": -7,
+     "size": 64,
+     "x": 0.5,
+     "y": 0.18,
+     "at": 2.0,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "say": "Wolves didn't fix Yellowstone *alone*.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/out/shots/s04_l00/0069.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.05
+      },
+      {
+       "t": 2.6,
+       "scale": 1.14
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.66,
+     "y": 0.86,
+     "h": 0.84,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "crossed",
+       1.2
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1.25
+      },
+      {
+       "t": 0.6,
+       "x": 0.66,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They started a *chain reaction*.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "pad": 0.5,
+   "min_dur": 3.0,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-b/assets/plate_ov_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.095,
+     "y": 0.5793,
+     "h": 0.2902,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "happy",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "regular",
+       "hat": [
+        "straw",
+        "#8a6d3b"
+       ],
+       "top": [
+        "#7a8450",
+        "shirt"
+       ],
+       "bottom": [
+        "#4a4636",
+        "trousers"
+       ],
+       "shoes": "#3a2a1e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6062,
+     "y": 0.6134,
+     "h": 0.3722,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "smirk",
+       1.3
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "goggles"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "REAL, BUT TANGLED",
+     "tone": "green",
+     "angle": -6,
+     "size": 72,
+     "x": 0.5,
+     "y": 0.18,
+     "at": 0.8,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}
