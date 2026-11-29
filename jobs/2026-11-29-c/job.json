@@ -1,0 +1,1045 @@
+{
+ "id": "2026-11-29-c",
+ "title": "Can you spot the fake shop before Cyber Monday? 🛍️",
+ "description": "About one in three Americans (36%, Pew Research Center 2025) say they paid for something online that never arrived or turned out to be a fake, and weren't refunded. Fake shops are booming: a 2026 holiday report from Scamwise flags a new fake store roughly every three minutes, and about 85% of them vanish within two weeks. Three clues give most of them away: a giant discount on everything with a countdown, asking to be paid by gift card, crypto or wire transfer, and no real address, copied reviews and a brand-new site. All shops in this video are fictional.\n\nSources: Pew Research Center (Nov 2025); Scamwise 2026 Holiday Shopping Scam Report (via Capital.com and Latin Times, Nov 2026); Norton, fake e-shop red flags.",
+ "tags": [
+  "fake online stores",
+  "cyber monday",
+  "online shopping scams",
+  "scam websites",
+  "black friday scams",
+  "how to spot a fake website",
+  "scams",
+  "online shopping",
+  "explained",
+  "consumer tips"
+ ],
+ "hashtags": [
+  "#cybermonday",
+  "#scams"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#money",
+   "#cybermonday",
+   "#onlineshopping",
+   "#scamalert",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "scale-shock",
+  "topic": "fake online shops before Cyber Monday: 36% of US adults paid for an item online that never arrived or was fake (Pew 2025); a new fake store flagged ~every 3 minutes, 85% vanish within two weeks (Scamwise 2026); red flags: 80% off everything + countdown, gift card/crypto/wire only, no address, copied reviews, brand-new site",
+  "hook": "number-shock",
+  "idea_source": "trending (Cyber Monday 30 Nov 2026; fake-store warnings all over US news this week) + unique angle (played as a quiz the viewer can win) + US-first; lane dark side of the real world",
+  "lane": "dark side of the real world",
+  "role": "game-show host",
+  "explain": "quiz",
+  "role_visual": "Game-show-host Ved in a headset on his own quiz stage 'SPOT THE FAKE': giant screen with shops A/B/C, glowing contestant podiums with three townspeople, marquee bulbs, a HOST lectern",
+  "styles": [
+   "blender-3d",
+   "quiz-stage",
+   "phone",
+   "optcard",
+   "RS-08",
+   "hud",
+   "tag",
+   "stamp",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/",
+   "https://capital.com/en-eu/news/a-new-fake-store-every-3-minutes-scamwise-holiday-report",
+   "https://www.latintimes.com/ai-built-fake-stores-black-friday-shopping-scams-601938",
+   "https://us.norton.com/blog/online-scams/fake-e-shops.html"
+  ],
+  "humour": {
+   "trend": "'POV:' caption format (#1 meme format on MemeStand's Nov 22-28 2026 chart, 'POV: Your First Time in a Fancy Cafe'), bent to the counterfeit sneakers",
+   "beat": "side_eye",
+   "scene": 6
+  },
+  "claims": [
+   {
+    "claim": "36% of US adults bought an item online that never arrived or was counterfeit and weren't refunded",
+    "tag": "PROVEN",
+    "source": "https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/"
+   },
+   {
+    "claim": "a new fake store is flagged roughly every three minutes (~500 a day)",
+    "tag": "PROVEN",
+    "source": "https://capital.com/en-eu/news/a-new-fake-store-every-3-minutes-scamwise-holiday-report"
+   },
+   {
+    "claim": "about 85% of fake stores vanish within two weeks",
+    "tag": "PROVEN",
+    "source": "https://www.latintimes.com/ai-built-fake-stores-black-friday-shopping-scams-601938"
+   },
+   {
+    "claim": "red flags: huge blanket discounts, wire/crypto/gift-card payment, fake company info, fake reviews",
+    "tag": "PROVEN",
+    "source": "https://us.norton.com/blog/online-scams/fake-e-shops.html"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "FAKE *SHOP?*",
+  "title_y": 0.2,
+  "title_size": 170,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ff9ad5",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#2a2470",
+   "#ff5c78"
+  ],
+  "tint_amount": 0.2,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-29-c/assets/plate_gs_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-29-c/assets/store.png",
+    "x": 0.27,
+    "y": 0.62,
+    "w": 0.48,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-11-29-c/assets.py",
+ "scenes": [
+  {
+   "say": "One in three Americans paid an online shop and got nothing, or a *fake*.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 4.8,
+     "type": "blender",
+     "script": "jobs/2026-11-29-c/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 14
+    },
+    {
+     "type": "text",
+     "text": "1 IN 3 GOT *SCAMMED*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 100,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "US adults, Pew 2025",
+     "text": "36%",
+     "x": 0.5,
+     "y": 0.27,
+     "at": 2.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "say": "Welcome to *Spot the Fake*! Three shops. One is a trap.",
+   "transition": "slide_left",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 4.0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2995,
+     "y": 0.5691,
+     "h": 0.1223,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.8
+      ],
+      [
+       "idle",
+       1.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "regular",
+       "hat": [
+        "cap",
+        "#3fa9ff"
+       ],
+       "top": [
+        "#3fa9ff",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.5,
+     "y": 0.5691,
+     "h": 0.1223,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.8
+      ],
+      [
+       "idle",
+       1.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hat": [
+        "headscarf",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ff5c78",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7005,
+     "y": 0.5691,
+     "h": 0.1223,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.8
+      ],
+      [
+       "idle",
+       1.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hat": [
+        "straw",
+        "#c9a25a"
+       ],
+       "top": [
+        "#5ad696",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/fg_gs_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.28,
+     "y": 0.6836,
+     "h": 0.3834,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ],
+      [
+       "point",
+       2.7
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.3514,
+       "y": 0.678,
+       "scale": 0.9674
+      },
+      {
+       "t": 1.1,
+       "x": 0.28,
+       "y": 0.6836,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "headset"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Clue one: *eighty percent* off everything, with a ticking clock.",
+   "transition": "zoom",
+   "caption_y": 0.8,
+   "pad": 0.2,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_host.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 12,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.06
+      },
+      {
+       "t": 4.0,
+       "scale": 1.14
+      }
+     ]
+    },
+    {
+     "type": "phone",
+     "sprite": "jobs/2026-11-29-c/assets/phone.png",
+     "screen": {
+      "kind": "pay",
+      "name": "SNKR OUTLET",
+      "sub": "official store",
+      "title": "MEGA SALE",
+      "note": "80% OFF EVERYTHING",
+      "price_label": "WAS $110",
+      "price": "$22",
+      "countdown": 599,
+      "button": "BUY NOW"
+     },
+     "x": 0.36,
+     "y": 0.4,
+     "w": 0.5,
+     "at": 0.0,
+     "enter": "pop",
+     "sfx": "notify",
+     "tilt": [
+      [
+       0,
+       -14,
+       4
+      ],
+      [
+       3.6,
+       10,
+       -2
+      ]
+     ]
+    },
+    {
+     "type": "text",
+     "text": "CLUE *1*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.09,
+     "size": 80,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.8,
+     "y": 0.98,
+     "h": 0.62,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A new fake store pops up about every *three minutes*.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.8,
+     "type": "blender",
+     "script": "jobs/2026-11-29-c/shots/b_stores.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 14
+    },
+    {
+     "type": "hud",
+     "label": "new fake store",
+     "text": "EVERY 3 MIN",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: SCAMWISE 2026",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 1.0,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "Clue two: pay by gift card, crypto or wire *only*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.06,
+      "focus": [
+       0.45,
+       0.5
+      ]
+     },
+     {
+      "t": 4.4,
+      "zoom": 1.1,
+      "focus": [
+       0.55,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.4431,
+     "y": 0.554,
+     "h": 0.4286,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "serious",
+       2.6
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "optcard",
+     "label": "real shops",
+     "text": "CARD\nOR PAYPAL",
+     "tone": "green",
+     "x": 0.27,
+     "y": 0.22,
+     "w": 0.4,
+     "enter": "pop",
+     "at": 0.3,
+     "sfx": "pop",
+     "rotate": -3,
+     "verdict": "tick",
+     "verdict_at": 1.4
+    },
+    {
+     "type": "optcard",
+     "label": "shop B",
+     "text": "GIFT CARD\nCRYPTO, WIRE",
+     "tone": "red",
+     "x": 0.73,
+     "y": 0.22,
+     "w": 0.4,
+     "enter": "pop",
+     "at": 0.9,
+     "sfx": "pop",
+     "rotate": 3,
+     "verdict": "cross",
+     "verdict_at": 2.2
+    }
+   ]
+  },
+  {
+   "say": "Clue three: no real address. Copied reviews. A brand-new *site*.",
+   "transition": "cut",
+   "caption_y": 0.8,
+   "pad": 0.2,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_host.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.12
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-08",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 1.0,
+     "h": 0.66,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "props": {
+      "title": "SCANNING: SNKR OUTLET",
+      "rpm": 22,
+      "readout": "3 RED FLAGS",
+      "blips": [
+       {
+        "label": "ADDRESS: NONE",
+        "angle": 40,
+        "dist": 0.6,
+        "tone": "red"
+       },
+       {
+        "label": "REVIEWS: COPIED",
+        "angle": 160,
+        "dist": 0.7,
+        "tone": "red"
+       },
+       {
+        "label": "SITE AGE: NEW",
+        "angle": 280,
+        "dist": 0.55,
+        "tone": "red"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "transition": "cut",
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_host.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.5,
+    "who": "ved",
+    "text": "POV: your $22 'designer' sneakers *arrive*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "say": "The trap? Shop *B*. Did you get it?",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.12,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2995,
+     "y": 0.5691,
+     "h": 0.1223,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "regular",
+       "hat": [
+        "cap",
+        "#3fa9ff"
+       ],
+       "top": [
+        "#3fa9ff",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.5,
+     "y": 0.5691,
+     "h": 0.1223,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hat": [
+        "headscarf",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ff5c78",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.3,
+       0.05,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7005,
+     "y": 0.5691,
+     "h": 0.1223,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hat": [
+        "straw",
+        "#c9a25a"
+       ],
+       "top": [
+        "#5ad696",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/fg_gs_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.28,
+     "y": 0.6836,
+     "h": 0.3834,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "smirk",
+       1.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "SHOP B = FAKE",
+     "tone": "red",
+     "angle": -7,
+     "size": 70,
+     "x": 0.5,
+     "y": 0.12,
+     "at": 0.9,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "say": "And most fake shops vanish within *two weeks*.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-11-29-c/shots/c_vanish.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 14
+    },
+    {
+     "type": "hud",
+     "label": "gone within 2 weeks",
+     "text": "85%",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: SCAMWISE 2026",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.7,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "That ticking clock? Not a deal. It's *clue one*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "pad": 0.5,
+   "min_dur": 3.2,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.4,
+      "zoom": 1.08,
+      "focus": [
+       0.45,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-c/assets/plate_gs_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.3766,
+     "y": 0.5334,
+     "h": 0.5626,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "crossed",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "SPOT THE FAKE",
+     "tone": "green",
+     "angle": -6,
+     "size": 72,
+     "x": 0.5,
+     "y": 0.15,
+     "at": 1.5,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}
