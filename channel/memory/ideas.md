@@ -189,7 +189,9 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | animals and nature] How does a mantis shrimp punch faster than a bullet? · cavitation bubbles boil the water · verify
 - [big-question | animals and nature] Do trees talk to each other? · fungal networks, what is proven and what is hype · verify
 - [big-question | animals and nature] Why can't you outrun a volcano's ash cloud? · pyroclastic flows at 100+ km/h · verify
-- [big-question | tech and the internet] How does a message cross the ocean in 0.1 s? · undersea cables, light in glass · verify
+- [myth-bust | tech and the internet] "Closing apps saves your battery" · iOS/Android freeze background apps; relaunching costs more; runner-up 2026-11-29 · verify
+- [big-question | tech and the internet] How does your Cyber Monday card tap clear in 2 seconds? · card network, issuer, authorisation vs settlement; wallet-first; runner-up 2026-11-29 · verify
+- [dark-files | tech and the internet] Who cuts undersea cables? · anchors drag (Baltic 2024-25, Red Sea 2024 = ~25% of Europe-Asia traffic), repair ships, documentary view; runner-up 2026-11-29 · https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our
 - [big-question | tech and the internet] How does GPS know where you are? · four satellites, timing to a billionth of a second · verify
 - [big-question | tech and the internet] How does an AI "learn" a cat? · weights nudged millions of times, shown with dials · verify
 - [myth-bust | animals and nature] "Dogs only see in black and white" · dichromats (blue-yellow); runner-up 2026-11-26 · verify

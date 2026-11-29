@@ -1,0 +1,880 @@
+{
+ "id": "2026-11-29-a",
+ "title": "The internet isn't in space. It's under the sea 🌊",
+ "description": "When your video loads from another continent, it almost certainly didn't come from a satellite. About 99% of international internet traffic runs through submarine cables: more than 500 of them, about 1.7 million km in total, each roughly as thick as a garden hose. Inside, glass fibres about as thin as a hair carry pulses of light at around 200,000 km/s, so New York to London (~5,600 km) takes about 0.028 seconds; repeaters on the sea floor boost the light along the way. The biggest danger isn't sharks: about 80% of the 150-200 cable faults a year come from human activity like ship anchors and fishing trawlers. Every Cyber Monday click from another continent rides these cables too.\n\nSources: ITU / UN Geneva, \"Invisible highways\" (2026); Ilya Grigorik, High Performance Browser Networking (latency primer); Hackaday, \"Under the sea: optical repeaters for submarine cables\" (2023).",
+ "tags": [
+  "undersea cables",
+  "submarine cable",
+  "how the internet works",
+  "internet",
+  "fiber optics",
+  "satellites",
+  "myth busted",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#internet",
+  "#technology"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#technology",
+   "#internet",
+   "#fiberoptic",
+   "#techfacts",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "myth-bust",
+  "topic": "the internet runs under the sea, not through space: ~99% of intercontinental traffic via submarine cables (500+, ~1.7 million km, garden-hose thick); glass fibres thin as a hair carry light at ~200,000 km/s (NY-London ~5,600 km = ~0.028 s); repeaters; ~80% of 150-200 faults/yr from anchors and fishing, not sharks",
+  "hook": "myth-bust",
+  "idea_source": "viral-shaped + believed myth (most people picture satellites) + trending (FCC cable rules, cable sabotage stories, Cyber Monday 30 Nov); lane tech and the internet (ideas.md: 'How does a message cross the ocean in 0.1 s?')",
+  "lane": "tech and the internet",
+  "role": "magician",
+  "explain": "scale zoom",
+  "role_visual": "Magician Ved (blazer) at his street-magic table on a seaside boardwalk: round table with a red cloth and gold trim, a top hat, a deck and a fanned spread of cards; two tourists watch the trick and cheer at the reveal",
+  "styles": [
+   "blender-3d",
+   "boardwalk",
+   "RS-06",
+   "hud",
+   "eqbar",
+   "stamp",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our",
+   "https://hpbn.co/primer-on-latency-and-bandwidth/",
+   "https://hackaday.com/2023/08/08/under-the-sea-optical-repeaters-for-submarine-cables",
+   "https://subtelforum.com/new-submarine-cable-rules-take-effect-nov-26/"
+  ],
+  "humour": {
+   "trend": "the rising US TikTok format 'In this town everybody ___ except me' (Virlo, week of 23-29 Nov 2026), bent into a dry card",
+   "beat": "side_eye",
+   "scene": 7
+  },
+  "claims": [
+   {
+    "claim": "~99% of international internet traffic goes through submarine cables",
+    "tag": "PROVEN",
+    "source": "https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our"
+   },
+   {
+    "claim": "over 500 commercial cables, ~1.7 million km, roughly the width of a garden hose",
+    "tag": "PROVEN",
+    "source": "https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our"
+   },
+   {
+    "claim": "light in fibre ~200,000 km/s; NY-London ~5,600 km -> ~0.028 s one way",
+    "tag": "PROVEN",
+    "source": "https://hpbn.co/primer-on-latency-and-bandwidth/"
+   },
+   {
+    "claim": "glass fibres about as thin as a hair; repeaters boost the light along the way",
+    "tag": "PROVEN",
+    "source": "https://hackaday.com/2023/08/08/under-the-sea-optical-repeaters-for-submarine-cables"
+   },
+   {
+    "claim": "150-200 incidents a year, ~80% from human activity (ship anchors, fishing trawlers)",
+    "tag": "PROVEN",
+    "source": "https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "NOT *SPACE*",
+  "title_y": 0.2,
+  "title_size": 170,
+  "max_w": 0.95,
+  "blur": 14,
+  "glow": "#7fe9ff",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.2,
+  "bg_saturation": 1.3,
+  "tint": [
+   "#0f3b5a",
+   "#2a8fb0"
+  ],
+  "tint_amount": 0.22,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-29-a/out/shots/s00_l00/0060.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.0,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-29-a/assets/xsec.png",
+    "x": 0.28,
+    "y": 0.6,
+    "w": 0.48,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.64,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-11-29-a/assets.py",
+ "scenes": [
+  {
+   "say": "The internet isn't in space. It's on the *ocean floor*.",
+   "layers": [
+    {
+     "dur": 4.4,
+     "type": "blender",
+     "script": "jobs/2026-11-29-a/shots/a_dive.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.45,
+     "samples": 16
+    },
+    {
+     "type": "text",
+     "text": "MYTH: IT'S *SATELLITES*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "say": "Watch. I send this card to London. No satellite.",
+   "transition": "slide_left",
+   "caption_y": 0.72,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.07,
+      "focus": [
+       0.52,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/assets/plate_board_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.1646,
+     "y": 0.5584,
+     "h": 0.2129,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       2.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hat": [
+        "straw",
+        "#f2d27a"
+       ],
+       "top": [
+        "#e0702e",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f5a7a",
+        "shorts"
+       ],
+       "shoes": "#f6efe2",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8525,
+     "y": 0.565,
+     "h": 0.2294,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "slim",
+       "hat": [
+        "cap",
+        "#2e86c1"
+       ],
+       "top": [
+        "#7aa83a",
+        "tshirt"
+       ],
+       "bottom": [
+        "#3a3530",
+        "shorts"
+       ],
+       "shoes": "#d9534f"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.4944,
+     "y": 0.5367,
+     "h": 0.1641,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "explain",
+       1.1
+      ],
+      [
+       "point",
+       2.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "blazer"
+     }
+    }
+   ]
+  },
+  {
+   "say": "About *ninety-nine percent* of data between continents runs through cables.",
+   "transition": "zoom",
+   "caption_y": 0.8,
+   "pad": 0.3,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/assets/plate_board_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 14,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 4.5,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-06",
+     "x": 0.5,
+     "y": 0.42,
+     "w": 0.92,
+     "h": 0.62,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "props": {
+      "title": "BETWEEN CONTINENTS",
+      "items": [
+       [
+        "CABLES",
+        99,
+        "#6fc3c0"
+       ],
+       [
+        "SPACE",
+        1,
+        "#b98ce0"
+       ]
+      ],
+      "focus": 0,
+      "suffix": "%",
+      "backdrop": "dim"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Over *five hundred* cables, lying on the sea floor.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 3.8,
+     "type": "blender",
+     "script": "jobs/2026-11-29-a/shots/b_cable.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.45,
+     "samples": 16
+    },
+    {
+     "type": "hud",
+     "label": "total length",
+     "text": "1.7 MILLION KM",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.9,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "say": "Each one? About as thick as a *garden hose*.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.78,
+   "layers": [
+    {
+     "dur": 4.2,
+     "type": "blender",
+     "script": "jobs/2026-11-29-a/shots/c_xsec.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.45,
+     "samples": 16
+    },
+    {
+     "type": "text",
+     "text": "CABLE",
+     "font": "display",
+     "x": 0.36,
+     "y": 0.2,
+     "size": 84,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.2,
+     "until": 2.3
+    },
+    {
+     "type": "text",
+     "text": "*HOSE*",
+     "font": "display",
+     "x": 0.74,
+     "y": 0.2,
+     "size": 84,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.5,
+     "until": 2.3
+    }
+   ]
+  },
+  {
+   "say": "Inside: glass threads thin as a hair, carrying *light*.",
+   "transition": "cut",
+   "caption_y": 0.72,
+   "pad": 0.3,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.4,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/out/shots/s04_l00/0040.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 3,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.05
+      },
+      {
+       "t": 3.8,
+       "scale": 1.15
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.7,
+     "y": 0.84,
+     "h": 0.84,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1.25
+      },
+      {
+       "t": 0.7,
+       "x": 0.7,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "what's inside",
+     "text": "GLASS + LIGHT",
+     "x": 0.5,
+     "y": 0.12,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "say": "New York to London? About *three hundredths* of a second.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.74,
+   "pad": 0.2,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/out/shots/s03_l00/0050.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 4.2,
+       "scale": 1.25
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "NEW YORK -> LONDON",
+     "text": "5,600 KM",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.1,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue"
+    },
+    {
+     "type": "eqbar",
+     "x": 0.5,
+     "y": 0.22,
+     "at": 0.4,
+     "tone": "gold",
+     "keys": [
+      [
+       0.0,
+       "5,600 km ÷ 200,000 km/s"
+      ],
+      [
+       1.6,
+       "= *0.028* seconds"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "transition": "cut",
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/assets/plate_board_table.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.45,
+    "who": "ved",
+    "text": "in this town everyone blames satellites. *except me*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "say": "Biggest danger? Not sharks. Ship *anchors* and fishing nets.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.72,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.1,
+      "focus": [
+       0.42,
+       0.5
+      ]
+     },
+     {
+      "t": 3.4,
+      "zoom": 1.1,
+      "focus": [
+       0.58,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/assets/plate_board_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.0
+      },
+      {
+       "t": 3.6,
+       "scale": 1.05
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.5851,
+     "y": 0.589,
+     "h": 0.2097,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "shrug",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "~80% ANCHORS + NETS",
+     "tone": "red",
+     "angle": -7,
+     "size": 64,
+     "x": 0.5,
+     "y": 0.18,
+     "at": 1.6,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "say": "So the trick? No magic. Just *light in a hose*.",
+   "transition": "cut",
+   "caption_y": 0.72,
+   "pad": 0.5,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 4.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-29-a/assets/plate_board_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.1646,
+     "y": 0.5584,
+     "h": 0.2129,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       1.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hat": [
+        "straw",
+        "#f2d27a"
+       ],
+       "top": [
+        "#e0702e",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f5a7a",
+        "shorts"
+       ],
+       "shoes": "#f6efe2",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.9,
+       0.08,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "cheer",
+     "x": 0.8525,
+     "y": 0.565,
+     "h": 0.2294,
+     "enter": "none",
+     "acting": [
+      [
+       "cheer",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "slim",
+       "hat": [
+        "cap",
+        "#2e86c1"
+       ],
+       "top": [
+        "#7aa83a",
+        "tshirt"
+       ],
+       "bottom": [
+        "#3a3530",
+        "shorts"
+       ],
+       "shoes": "#d9534f"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.4944,
+     "y": 0.5367,
+     "h": 0.1641,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "smirk",
+       1.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "blazer"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH BUSTED",
+     "tone": "green",
+     "angle": -6,
+     "size": 80,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 1.9,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}
