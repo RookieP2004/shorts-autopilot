@@ -473,14 +473,14 @@ def draw_scene(ctx, scene_idx, t):
         cam = {"zoom": [z_a, z_b], "focus": [0.5 + (0.02 if scene_idx % 3 == 0 else -0.015), 0.5]}
     elif not cam and st_auto_camera(ctx):               # Shorts: a clearly moving camera on every shot (owner 2026-11-30)
         mv = scene_idx % 4                              # push in, pull out, pan right, pan left: alternate so cuts feel alive
-        if mv == 0:
-            cam = {"keys": [{"t": 0, "zoom": 1.0, "focus": [0.5, 0.52]}, {"t": dur, "zoom": 1.16, "focus": [0.52, 0.48]}]}
+        if mv == 0:                                     # zoom kept <= 1.10 so the picture is never blown up soft
+            cam = {"keys": [{"t": 0, "zoom": 1.0, "focus": [0.5, 0.52]}, {"t": dur, "zoom": 1.10, "focus": [0.52, 0.48]}]}
         elif mv == 1:
-            cam = {"keys": [{"t": 0, "zoom": 1.17, "focus": [0.47, 0.5]}, {"t": dur, "zoom": 1.02, "focus": [0.5, 0.5]}]}
+            cam = {"keys": [{"t": 0, "zoom": 1.10, "focus": [0.47, 0.5]}, {"t": dur, "zoom": 1.0, "focus": [0.5, 0.5]}]}
         elif mv == 2:
-            cam = {"keys": [{"t": 0, "zoom": 1.12, "focus": [0.42, 0.5]}, {"t": dur, "zoom": 1.14, "focus": [0.58, 0.48]}]}
+            cam = {"keys": [{"t": 0, "zoom": 1.08, "focus": [0.44, 0.5]}, {"t": dur, "zoom": 1.08, "focus": [0.56, 0.48]}]}
         else:
-            cam = {"keys": [{"t": 0, "zoom": 1.14, "focus": [0.58, 0.48]}, {"t": dur, "zoom": 1.12, "focus": [0.42, 0.52]}]}
+            cam = {"keys": [{"t": 0, "zoom": 1.08, "focus": [0.56, 0.48]}, {"t": dur, "zoom": 1.08, "focus": [0.44, 0.52]}]}
     z0, z1 = cam.get("zoom", [1.0, 1.0])
     z = z0 + (z1 - z0) * ease_in_out(clamp(t / max(dur, 0.01)))
     if cam.get("keys"):                                  # camera moves: [{"t", "zoom", "focus": [x, y]}, ...]
@@ -518,7 +518,7 @@ def draw_scene(ctx, scene_idx, t):
             x0 = clamp(fx * W - cw / 2 + ox, 0, W - cw)
             y0 = clamp(fy * H - chh / 2 + oy, 0, H - chh)
             canvas = canvas.transform((W, H), Image.AFFINE, (cw / W, 0, x0, 0, chh / H, y0),
-                                      resample=Image.BILINEAR)   # sub-pixel: slow moves glide, never step
+                                      resample=Image.BICUBIC)    # sub-pixel glide; bicubic keeps edges crisp when zoomed
     out = apply_grade(ctx.style, canvas)
     if look == "night":
         from . import night

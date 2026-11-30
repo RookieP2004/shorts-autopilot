@@ -124,7 +124,7 @@ def render_shots(ctx, log=print):
                 continue
             dur = L.get("dur", ctx.dur[i] - L.get("at", 0.0))
             fps = L.get("fps", ctx.fps)
-            res = L.get("res", 0.5)
+            res = L.get("res", 0.85)                        # was 0.5: half-size 3D looked soft once the camera moved (2026-11-30)
             w = int(round(ctx.W * L.get("w", 1.0) * res / 2)) * 2
             h = int(round(ctx.H * L.get("h", 1.0) * res / 2)) * 2
             out = os.path.join(ctx.shots_dir, f"s{i:02d}_l{j:02d}")
