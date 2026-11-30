@@ -135,6 +135,14 @@ every week, and edits the owner makes in the Google Doc are pulled back in by th
   ~6 h before posting to make room for the 3D. The bar is quality, not a template: all the owner's other rules (style mix,
   versatility, lanes, wardrobe, reference photos, sound, humour) still apply and the gate checks the style mix and the
   variety choices too. Match the Wi-Fi Short's polish; never copy its look.
+- **🔒 Live style changes (owner, 2026-12-01: "this one is nice... remember the style change")**: reference is the
+  black-hole showcase (lessons.md, 11-30). In every Short the style changes happen smoothly inside the picture, never as a hard
+  cut from one style to another: the world itself morphs (real space -> blueprint grid -> real -> glowing grid -> clock HUD),
+  or a fast whip / zoom (0.3-0.5 s) carries the camera into the next style. Each Short has at least one stretch rendered as a
+  native 3D world (1080x1920, 30 fps, never a 2D zoom on a rendered plate) with one moving camera and 2+ style shifts inside it;
+  Ved stands in that world as a lit, lip-synced standee and comes and goes. Anti-alias fine lines (fwidth) so nothing shimmers.
+  Check: repeated frames under 1%, no still stretch, no hard cut between styles (the gate fails it). About 2 min of CPU per
+  second of native 3D, so plan it into the ~6 h before posting. Added to the house style and all other rules, never replacing them.
 
 ## 4. Cast 🔒
 | id | name | role | personality | voice | poses |
@@ -375,3 +383,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-11-08 | 3 | 3D world from stills + cut-outs animated in 2D (smooth, fast); Ved walks/jumps/talks to camera; multi-angle cuts | owner request |
 | 2026-11-08 | 1, 3 | style = 2D characters in a 3D world (Rick's Clips) + 2D infographic panels + clean 3D objects | owner request |
 | 2026-11-08 | 1, 2, 3 | niche = complex topics made simple; cinematic Blender 3D + infographic text; even-handed politics/economics; callbacks only when essential | owner request |
+- 2026-12-01 (owner): 🔒 Live style changes added to §3 (black-hole showcase approved: "this one is nice and also remember the style change").

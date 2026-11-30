@@ -130,6 +130,14 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 - **Mix, never replace (owner rule)**: every new style reference or toolkit is added to the existing house style and adapted
   to fit it, never swapped in for it. Ved, the townspeople, the bright town, cream cards, house captions, his voice and the comic
   beat always stay; each video mixes old and new pieces to suit its topic.
+- **Live style changes (owner, permanent, 2026-12-01: "this one is nice... remember the style change")**: reference is the
+  black-hole showcase (lessons.md, 11-30). In every Short the style changes happen smoothly inside the picture, never as a hard
+  cut from one style to another: the world itself morphs (real space -> blueprint grid -> real -> glowing grid -> clock HUD),
+  or a fast whip / zoom (0.3-0.5 s) carries the camera into the next style. Each Short has at least one stretch rendered as a
+  native 3D world (1080x1920, 30 fps, never a 2D zoom on a rendered plate) with one moving camera and 2+ style shifts inside it;
+  Ved stands in that world as a lit, lip-synced standee and comes and goes. Anti-alias fine lines (fwidth) so nothing shimmers.
+  Check: repeated frames under 1%, no still stretch, no hard cut between styles (the gate fails it). About 2 min of CPU per
+  second of native 3D, so plan it into the ~6 h before posting. Added to the house style and all other rules, never replacing them.
 - **Mix styles inside every Short (owner, permanent, 2026-11-22: "Permanent rule that you mix the styles")**: no Short is
   made in one style only. Each one cuts between at least three different visual styles that suit its beats, e.g. Ved and
   the townspeople in the 3D town, a Cutaway or Blender 3D shot of the mechanism, a cream infographic card or hud chip, a
