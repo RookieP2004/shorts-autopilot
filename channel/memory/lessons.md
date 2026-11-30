@@ -68,3 +68,11 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   so a correct run could never reach POSTCHECK OK.
 - **Rule:** postcheck now accepts a missing thumbnail only when SPARE is 0, and prints a note; the report then gives the
   owner the hosted cover link to set by hand in YouTube Studio.
+
+## 2026-11-30: a moving 3D shot looked out of the set into the lighting room (caught before posting)
+- **What:** the pool skim shot (11-30-a) turned the camera towards -Y, where the hall had no wall, so Blender showed the
+  HDRI's real brick room behind the pool.
+- **Cause:** the set was built and previewed only from the plate cameras (all looking +Y); the shot's camera faced the
+  other way and nobody previewed a frame of it before the full 15-minute render.
+- **Rule:** close every set on every side a shot camera can face (walls + ceiling), and preview one middle frame of every
+  moving shot (`BK_FRAMES=30 python -m autopilot.blendrun <shot> /tmp/pv <dur> 15 454 806 10`) before the full render.
