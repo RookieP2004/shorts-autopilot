@@ -89,3 +89,10 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   inside one style, a moving morph / zoom-blur / whip / luma / push when the style changes); Ved speaks at 1.1x. The gate
   fails a Short with > 6% repeated frames, a still stretch over 0.5 s, fewer than one shot per 2.5 s, < 2.6 words/s, or a
   style change on a hard cut.
+
+## 11-30 showcase: how to make a shot "live" like the jet/dragon references
+- Render 3D natively at 1080x1920, 30 fps (no 2D zoom on a rendered plate): camera moves stay sharp. A 25 s world took ~50 min on 2 CPUs.
+- One world, one camera; change style INSIDE the world (real space -> blueprint grid -> real -> horizon grid -> clock HUD) instead of cutting between styles. Fast whips (0.3-0.5 s) replace cuts.
+- Ved as a lit standee on a set (lip-synced frames from make.py, baked floor shadow removed), seen again at the end: he comes and goes.
+- Fine grids/lines in shaders need fwidth anti-aliasing, or the frame-diff check reads moire as 50 hard cuts.
+- Measured: 0.1% repeated frames, no still stretch, 5 whips, voice 17.6 dB over the bed, -14.2 LUFS.
