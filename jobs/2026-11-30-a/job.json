@@ -1,0 +1,1007 @@
+{
+ "id": "2026-11-30-a",
+ "title": "How do you hold your breath for 29 minutes? 🫁",
+ "description": "In June 2025 Croatian freediver Vitomir Maricic held his breath underwater for 29 minutes 3 seconds, a Guinness World Record. Three upgrades made it possible. The dive reflex: cold water on the face slows the heart by roughly 10-25% and pulls blood from the arms and legs towards the brain and heart. The spleen squeeze: the spleen contracts and releases extra red blood cells, a spare oxygen tank. The Bajau 'sea nomads', who dive for hours a day, evolved spleens about 50% larger (Cell, 2018). And the cheat: breathing pure oxygen before the attempt, which Guinness allows. Without it, the static apnea record is 11 minutes 35 seconds. This is an explainer about the body, not a challenge: breath-holding can make you black out without warning, so never practise it alone or in water.\n\nSources: Guinness World Records (Sept 2025); Ilardo et al., Cell 2018 (via UC Berkeley); diving reflex and static apnea records (Wikipedia, AIDA).",
+ "tags": [
+  "breath hold",
+  "freediving",
+  "world record",
+  "dive reflex",
+  "spleen",
+  "human body",
+  "Bajau",
+  "how long can humans hold their breath",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#freediving",
+  "#science"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#freediving",
+   "#humanbody",
+   "#worldrecord",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "how a human holds his breath 29 minutes: Maricic 29:03 (Guinness, June 2025) after pure oxygen; dive reflex (cold face water slows heart 10-25%, blood shifts from limbs to brain/heart); spleen contracts and releases red blood cells; Bajau spleens ~50% bigger (Cell 2018, PDE10A); no-oxygen record 11:35 (Mifsud 2009)",
+  "hook": "number-shock",
+  "idea_source": "viral-shaped (an 'impossible' 29-minute breath made simple in three steps) + unique angle (played as a mission countdown); lane human upgrades; countdown hook (insights' experiment)",
+  "lane": "human upgrades",
+  "role": "mission control",
+  "explain": "countdown list",
+  "role_visual": "Mission-control Ved in a headset at his own DIVE CONTROL desk beside a training pool: three glowing monitors (heart rate, T-MINUS 03, oxygen), a DIVE CONTROL sign, the 29:03 scoreboard, and a T-minus 3-2-1 countdown",
+  "styles": [
+   "blender-3d",
+   "pool-hall",
+   "body-interior",
+   "RS-05",
+   "hud",
+   "tracker",
+   "tag",
+   "stamp",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://www.guinnessworldrecords.com/news/2025/9/freediver-holds-breath-underwater-for-almost-half-an-hour-to-smash-iconic-record",
+   "https://en.wikipedia.org/wiki/Diving_reflex",
+   "https://news.berkeley.edu/2018/04/19/enlarged-spleen-key-to-diving-endurance-of-sea-nomads/",
+   "https://en.wikipedia.org/wiki/Static_apnea"
+  ],
+  "humour": {
+   "trend": "'___ era' slang ('main character era'), still common in US TikTok captions; timeless-leaning dry card, since no rising format fit the body topic",
+   "beat": "side_eye",
+   "scene": 7
+  },
+  "claims": [
+   {
+    "claim": "Vitomir Maricic held his breath underwater 29 min 3 s (Guinness, 2025) after breathing pure oxygen",
+    "tag": "PROVEN",
+    "source": "https://www.guinnessworldrecords.com/news/2025/9/freediver-holds-breath-underwater-for-almost-half-an-hour-to-smash-iconic-record"
+   },
+   {
+    "claim": "cold water on the face slows the heart 10-25% and shifts blood from the limbs to the core",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Diving_reflex"
+   },
+   {
+    "claim": "the spleen contracts and releases extra red blood cells",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Diving_reflex"
+   },
+   {
+    "claim": "Bajau spleens are about 50% larger than their neighbours'",
+    "tag": "PROVEN",
+    "source": "https://news.berkeley.edu/2018/04/19/enlarged-spleen-key-to-diving-endurance-of-sea-nomads/"
+   },
+   {
+    "claim": "the no-oxygen static apnea record is 11:35",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Static_apnea"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "29 MIN, *ONE* BREATH",
+  "title_y": 0.2,
+  "title_size": 150,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#7fe6f0",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#0f3d6e",
+   "#18b4d2"
+  ],
+  "tint_amount": 0.2,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-30-a/assets/plate_pw_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-11-30-a/assets/spleen.png",
+    "x": 0.28,
+    "y": 0.62,
+    "w": 0.5,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-11-30-a/assets.py",
+ "scenes": [
+  {
+   "say": "This man held his breath for *twenty-nine* minutes. Here's how.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 4.0,
+     "type": "blender",
+     "script": "jobs/2026-11-30-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "*29* MINUTES",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.13,
+     "size": 120,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "tag",
+     "text": "ONE BREATH. GUINNESS, 2025",
+     "x": 0.42,
+     "y": 0.22,
+     "at": 0.9,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "Dive Control: countdown is *go*.",
+   "transition": "slide_left",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.08,
+      "focus": [
+       0.52,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.6096,
+     "y": 0.653,
+     "h": 0.5079,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     }
+    }
+   ]
+  },
+  {
+   "say": "T-minus *three*: the dive reflex.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.06,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2282,
+     "y": 0.564,
+     "h": 0.1651,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hat": [
+        "cap",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ff5c78",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5208,
+     "y": 0.693,
+     "h": 0.3797,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.0056,
+       "y": 0.6716,
+       "scale": 0.9081
+      },
+      {
+       "t": 1.0,
+       "x": 0.5208,
+       "y": 0.693,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "tracker",
+     "n": 3,
+     "done": [
+      0.5
+     ],
+     "x": 0.5,
+     "y": 0.22,
+     "at": 0.2,
+     "size": 1.0,
+     "enter": "pop",
+     "sfx": "tick"
+    },
+    {
+     "type": "text",
+     "text": "T-MINUS *3*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.12,
+     "size": 110,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Cold water on your face slows your heart by up to a *quarter*.",
+   "transition": "cut",
+   "sfx": "splash",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 4.0,
+     "type": "blender",
+     "script": "jobs/2026-11-30-a/shots/b_skim.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "heart rate",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "steps": [
+      [
+       0.3,
+       72
+      ],
+      [
+       1.6,
+       64
+      ],
+      [
+       2.8,
+       56
+      ]
+     ],
+     "suffix": " BPM"
+    },
+    {
+     "type": "tag",
+     "text": "PROVEN: THE DIVE REFLEX",
+     "x": 0.5,
+     "y": 0.23,
+     "at": 1.2,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "Blood leaves your arms and legs to guard your brain and *heart*.",
+   "transition": "cut",
+   "caption_y": 0.8,
+   "pad": 0.3,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 4.0,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-05",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 1.0,
+     "h": 0.68,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "backdrop": "dim",
+     "props": {
+      "title": "BLOOD SHIFT",
+      "sheet": "DIVE CONTROL / SHEET 3",
+      "parts": [
+       {
+        "label": "FACE",
+        "shape": "circle",
+        "note": "cold water = trigger"
+       },
+       {
+        "label": "ARMS + LEGS",
+        "shape": "box",
+        "note": "vessels squeeze shut"
+       },
+       {
+        "label": "BRAIN + HEART",
+        "shape": "gear",
+        "note": "keep the oxygen"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "say": "T-minus *two*: your spleen squeezes out spare red blood cells.",
+   "transition": "zoom",
+   "sfx": "whoosh",
+   "caption_y": 0.78,
+   "layers": [
+    {
+     "dur": 4.2,
+     "type": "blender",
+     "script": "jobs/2026-11-30-a/shots/c_spleen.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "T-MINUS *2*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 100,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.0
+    },
+    {
+     "type": "tag",
+     "text": "SPLEEN: YOUR SPARE TANK",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 1.6,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "Sea nomads who dive all day evolved spleens *fifty percent* bigger.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.06,
+      "focus": [
+       0.45,
+       0.5
+      ]
+     },
+     {
+      "t": 4.2,
+      "zoom": 1.12,
+      "focus": [
+       0.55,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.7,
+     "y": 0.99,
+     "h": 0.72,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.8
+      ],
+      [
+       "surprised",
+       3.0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "Bajau spleens",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "indian": false,
+     "text": "+50%"
+    },
+    {
+     "type": "tag",
+     "text": "SOURCE: CELL, 2018",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 1.4,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "transition": "cut",
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     }
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.5,
+    "who": "ved",
+    "text": "your spleen, finally in its *main character* era",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "say": "T-minus *one*: the cheat. He breathed pure oxygen first.",
+   "transition": "cut",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.6096,
+     "y": 0.653,
+     "h": 0.5079,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       1.6
+      ],
+      [
+       "smirk",
+       2.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "THE CHEAT: PURE O2",
+     "tone": "red",
+     "angle": -7,
+     "size": 64,
+     "x": 0.5,
+     "y": 0.16,
+     "at": 1.0,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "say": "Without it, the record is eleven and a half *minutes*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.07,
+      "focus": [
+       0.45,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2282,
+     "y": 0.564,
+     "h": 0.1651,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hat": [
+        "cap",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ff5c78",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5208,
+     "y": 0.693,
+     "h": 0.3797,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "think",
+       2.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.0056,
+       "y": 0.6716,
+       "scale": 0.9081
+      },
+      {
+       "t": 1.0,
+       "x": 0.5208,
+       "y": 0.693,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "record without oxygen",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "11:35"
+    },
+    {
+     "type": "tag",
+     "text": "AIDA RECORD, 2009",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 1.2,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "Not a superpower. Three upgrades, *stacked*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "pad": 0.5,
+   "min_dur": 3.0,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2282,
+     "y": 0.564,
+     "h": 0.1651,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hat": [
+        "cap",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ff5c78",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.5,
+       0.05,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.6012,
+     "y": 0.6978,
+     "h": 0.3875,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "smirk",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "tracker",
+     "n": 3,
+     "done": [
+      0.2,
+      0.5,
+      0.8
+     ],
+     "x": 0.5,
+     "y": 0.22,
+     "at": 0.0,
+     "size": 1.0,
+     "enter": "pop",
+     "sfx": "tick"
+    },
+    {
+     "type": "stamp",
+     "text": "3 UPGRADES",
+     "tone": "green",
+     "angle": -6,
+     "size": 74,
+     "x": 0.5,
+     "y": 0.12,
+     "at": 1.2,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}

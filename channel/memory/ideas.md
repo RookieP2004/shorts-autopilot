@@ -50,6 +50,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 - [build-it | human upgrades] A robotic third thumb rewires your brain · UCL's Third Thumb (2021): wearers learned it in days, and the brain's map of the hand shifted; runner-up 2026-11-24 · https://www.ucl.ac.uk/news/2021/may/robotic-third-thumb-use-can-alter-brain-representation-hand
 - [big-question | animals and nature] Why do cats' eyes glow in the dark? · the tapetum lucidum mirror sends light through the retina twice; cats need ~1/6 of our light; runner-up 2026-11-24 · https://www.allaboutvision.com/eye-care/pets-animals/cat-vision/
 
+- [big-question | human upgrades] How did a 61-year-old plank for 5 hours? · endurance vs strength fibres, what actually fails first (focus, not muscle); runner-up 2026-11-30 · https://mothership.sg/2026/10/61-year-old-world-record-planking-5-hours/
+- [big-question | the body] Sea-nomad kids see sharply underwater. You can't · Moken children shrink their pupils and squeeze their lenses (Gislen 2003); trainable in weeks; runner-up 2026-11-30 · verify
 - [myth-bust | money and power] "Black Friday has the year's best prices" · price-tracking studies on pre-sale price bumps; wallet-first; runner-up 2026-11-27 · https://www.nrf.com/research/2025-retail-returns-landscape
 - [big-question | tech and the internet] How do fake stores fool AI shopping assistants? · NordVPN: 10,000+ template domains impersonating 166 brands, Perplexity recommended two in tests (Nov 2026); runner-up 2026-11-29 · https://www.latintimes.com/ai-built-fake-stores-black-friday-shopping-scams-601938
 - [myth-bust | money and power] "Online scams only fool older people" · Pew 2025: 42% of 18-29s vs 26% of 65+ had an online shopping scam; runner-up 2026-11-29 · https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/
@@ -141,7 +143,6 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [build-it | human upgrades] How to build the perfect soldier · training, sleep, genetics, exoskeletons, the limits; documentary, never a doping how-to · verify
 - [build-it | human upgrades] How to build the perfect fighter · reach, fast-twitch fibres, chin, cardio, reaction time; what each costs · verify
 - [build-it | human upgrades] How to build the perfect sprinter · Bolt's stride maths, tendon springs, why taller isn't always faster · verify
-- [build-it | human upgrades] How to build the perfect free diver · the mammalian dive reflex, spleen squeeze, the Bajau people's bigger spleens · verify
 - [build-it | human upgrades] How to build a human who never sleeps · the short-sleeper gene (DEC2), what sleep cleans out, why it fails · verify
 - [build-it | bio-engineering what-ifs] How to add a second pair of arms to a human · Hox genes, where the shoulder goes, the brain's body map, extra heart load · SPECULATION tags
 - [build-it | bio-engineering what-ifs] Could a human breathe underwater with gills? · oxygen in water vs air, gill surface you'd need (a body-sized cape) · verify
