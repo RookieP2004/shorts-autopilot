@@ -383,4 +383,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-11-08 | 3 | 3D world from stills + cut-outs animated in 2D (smooth, fast); Ved walks/jumps/talks to camera; multi-angle cuts | owner request |
 | 2026-11-08 | 1, 3 | style = 2D characters in a 3D world (Rick's Clips) + 2D infographic panels + clean 3D objects | owner request |
 | 2026-11-08 | 1, 2, 3 | niche = complex topics made simple; cinematic Blender 3D + infographic text; even-handed politics/economics; callbacks only when essential | owner request |
-- 2026-12-01 (owner): 🔒 Live style changes added to §3 (black-hole showcase approved: "this one is nice and also remember the style change").
+| 2026-12-01 | 3 | 🔒 Live style changes: style shifts happen inside one native-res 3D world or through fast whips, never as a hard cut | owner: "this one is nice and also remember the style change" |
