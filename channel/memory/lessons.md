@@ -76,3 +76,16 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   other way and nobody previewed a frame of it before the full 15-minute render.
 - **Rule:** close every set on every side a shot camera can face (walls + ceiling), and preview one middle frame of every
   moving shot (`BK_FRAMES=30 python -m autopilot.blendrun <shot> /tmp/pv <dur> 15 454 806 10`) before the full render.
+
+## 2026-11-30: Shorts looked laggy, slow and had hard jumps between styles
+- **What:** next to two reference Shorts (a jet landing on ice, a flying dragon), ours stuttered, felt slow, and cut hard
+  from one style to another.
+- **Cause, measured:** (1) 3D shots were rendered at 15 fps and clips were slowed down, so 14-44% of frames were exact
+  copies of the one before (the references: 0%); (2) most shots had almost no camera move (median frame change 0.75 vs
+  6-10 in the references); (3) shots lasted ~4 s and speech ran at 2.3 words/s (references: a new picture every 1-2 s,
+  ~2.8-3 words/s); (4) a change of style was a plain cut.
+- **Rule (all in the pipeline now):** low-frame-rate 3D and slowed clips are motion-interpolated to 30 fps (`smooth_to`);
+  every Short shot gets a clear camera move (push, pull or pan) plus drift; scenes default to the `auto` transition (a cut
+  inside one style, a moving morph / zoom-blur / whip / luma / push when the style changes); Ved speaks at 1.1x. The gate
+  fails a Short with > 6% repeated frames, a still stretch over 0.5 s, fewer than one shot per 2.5 s, < 2.6 words/s, or a
+  style change on a hard cut.

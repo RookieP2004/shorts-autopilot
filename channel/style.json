@@ -42,7 +42,7 @@
   },
   "voice": {
     "voice": "bm_lewis",
-    "speed": 1.0,
+    "speed": 1.1,
     "lang": "en-us"
   },
   "music": {
@@ -66,8 +66,8 @@
     "volume": 0.45
   },
   "transition": {
-    "type": "slide_left",
-    "frames": 8
+    "type": "auto",
+    "frames": 9
   },
   "progress_bar": {
     "enabled": true,
@@ -232,5 +232,8 @@
       ],
       "night_vignette": 0.38
     }
+  },
+  "camera": {
+    "auto": true
   }
 }

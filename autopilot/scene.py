@@ -468,9 +468,19 @@ def draw_scene(ctx, scene_idx, t):
     cam = scene.get("camera") or {}
     dur = ctx.dur[scene_idx]
     docst = ctx.style.get("doc", {})
-    if docst.get("enabled") and not cam and docst.get("auto_camera", True):   # a slow push or pull on every shot
+    if not cam and docst.get("enabled"):               # documentaries: a slow push or pull on every shot
         z_a, z_b = (1.02, 1.075) if scene_idx % 2 == 0 else (1.075, 1.02)
         cam = {"zoom": [z_a, z_b], "focus": [0.5 + (0.02 if scene_idx % 3 == 0 else -0.015), 0.5]}
+    elif not cam and st_auto_camera(ctx):               # Shorts: a clearly moving camera on every shot (owner 2026-11-30)
+        mv = scene_idx % 4                              # push in, pull out, pan right, pan left: alternate so cuts feel alive
+        if mv == 0:
+            cam = {"keys": [{"t": 0, "zoom": 1.0, "focus": [0.5, 0.52]}, {"t": dur, "zoom": 1.16, "focus": [0.52, 0.48]}]}
+        elif mv == 1:
+            cam = {"keys": [{"t": 0, "zoom": 1.17, "focus": [0.47, 0.5]}, {"t": dur, "zoom": 1.02, "focus": [0.5, 0.5]}]}
+        elif mv == 2:
+            cam = {"keys": [{"t": 0, "zoom": 1.12, "focus": [0.42, 0.5]}, {"t": dur, "zoom": 1.14, "focus": [0.58, 0.48]}]}
+        else:
+            cam = {"keys": [{"t": 0, "zoom": 1.14, "focus": [0.58, 0.48]}, {"t": dur, "zoom": 1.12, "focus": [0.42, 0.52]}]}
     z0, z1 = cam.get("zoom", [1.0, 1.0])
     z = z0 + (z1 - z0) * ease_in_out(clamp(t / max(dur, 0.01)))
     if cam.get("keys"):                                  # camera moves: [{"t", "zoom", "focus": [x, y]}, ...]
@@ -487,7 +497,7 @@ def draw_scene(ctx, scene_idx, t):
         ox = math.sin(t * 73) * 14
         oy = math.cos(t * 59) * 14
     fx, fy = cam.get("focus", [0.5, 0.5])
-    drift = cam.get("drift", docst.get("drift", 0) if docst.get("enabled") else 0)
+    drift = cam.get("drift", docst.get("drift", 0) if docst.get("enabled") else (1.6 if st_auto_camera(ctx) else 0))
     if drift:
         from . import doc
         ddx, ddy = doc.camera_drift(scene_idx, t, drift)
@@ -605,11 +615,39 @@ def draw_overlays(ctx, canvas, scene_idx, t):
     return canvas
 
 
+def st_auto_camera(ctx):
+    """No frame of a Short may stand still (owner 2026-11-30): every shot without its own camera gets a slow push/pull."""
+    return ctx.style.get("camera", {}).get("auto", True)
+
+
+def style_family(scene):
+    """What kind of picture a scene is, so a change of style can get a moving transition instead of a hard cut."""
+    kinds = [L.get("type") for L in scene.get("layers", [])]
+    for k, fam in (("video", "3d"), ("blender", "3d"), ("scene3d", "3d"), ("look", "look"), ("motion", "motion"),
+                   ("phone", "device"), ("crowd", "data"), ("hud", "data"), ("card", "card"), ("panel", "card")):
+        if k in kinds:
+            return fam
+    return "world" if "character" in kinds else "other"
+
+
+AUTO_TRANS = ("morph", "zoomblur", "whip", "luma", "push")
+
+
+def pick_transition(ctx, scene_idx):
+    """'auto' (the Shorts default): a hard cut inside one style; a moving transition whenever the style changes."""
+    sc = ctx.job["scenes"]
+    if style_family(sc[scene_idx]) == style_family(sc[scene_idx - 1]):
+        return "cut"
+    return AUTO_TRANS[scene_idx % len(AUTO_TRANS)]
+
+
 def render_frame(ctx, scene_idx, t):
     scene = ctx.job["scenes"][scene_idx]
     W, H = ctx.W, ctx.H
     cur = draw_scene(ctx, scene_idx, t)
     tr = scene.get("transition", ctx.style["transition"]["type"] if scene_idx > 0 else "cut")
+    if tr == "auto" and scene_idx > 0:
+        tr = pick_transition(ctx, scene_idx)
     nfr = scene.get("transition_frames", ctx.style["transition"]["frames"])
     T = nfr / ctx.fps
     if scene_idx > 0 and tr != "cut" and t < T:
@@ -634,7 +672,7 @@ def render_frame(ctx, scene_idx, t):
             cw, ch = int(W / z), int(H / z)
             pz = prev.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.BILINEAR)
             cur = Image.blend(pz, cur, p)
-        elif tr in ("whip", "dip", "burn", "paper", "push"):
+        elif tr in ("whip", "dip", "burn", "paper", "push", "morph", "zoomblur", "luma"):
             from . import doc
             cur = doc.transition(tr, prev, cur, clamp(t / T), W, H)
         elif tr == "flash":

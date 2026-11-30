@@ -325,6 +325,7 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 ## 12. Change log
 | date | section | change | evidence |
 |---|---|---|---|
+| 2026-11-30 | 3, 5 | Smooth and fast: 3D/clips interpolated to 30 fps, every shot's camera moves, 'auto' moving transitions across styles, Ved voice 1.1x, ~2.8 words/s, a new picture every 1.5-2.5 s; gate checks judder, stills, pace, shot rate, hard style cuts | owner's comparison with two reference Shorts |
 | 2026-11-29 | 6 | weights: build-it 0.12 -> 0.10, myth-bust 0.19 -> 0.21 | review: build-it's first Short 476 views (12.6 likes/1k) vs channel median 1,023; myth-bust 13 Shorts median 1,084 |
 | 2026-11-29 | 7 | prefer US-calendar tie-ins when they fit the lane; myth-busts only for myths people believe; countdown carried over | review: turkey 1,079 and returns 825 vs off-calendar 221-476 |
 | 2026-11-29 | 10 | removed the superseded 11-22 midday times paragraph (replaced by the 11-27 heatmap times); audience share updated | owner's 11-27 heatmap |

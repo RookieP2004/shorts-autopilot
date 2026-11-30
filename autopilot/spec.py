@@ -48,7 +48,8 @@ LOOKS = {"town", "night", "moody"}
 MONEY_WORDS = ("\u20b9", "$", "rs", "crore", "lakh")
 SHAPES3D = {"box", "sphere", "cylinder", "cone", "plane", "terrain", "person", "tree", "building"}
 SHAPES = {"circle", "ring", "rect", "arrow", "line", "burst"}
-TRANSITIONS = {"cut", "fade", "slide_left", "slide_up", "zoom", "flash", "whip", "dip", "burn", "paper", "push"}
+TRANSITIONS = {"cut", "fade", "slide_left", "slide_up", "zoom", "flash", "whip", "dip", "burn", "paper", "push",
+               "morph", "zoomblur", "luma", "auto"}
 SFX = {"pop", "whoosh", "ding", "click", "boom", "riser", "scratch", "crickets", "wah", "none",
        "paper", "tape", "marker", "shutter", "type", "thud", "hit", "swoosh_soft", "projector",   # documentary
        "splash", "bubbles", "footsteps", "stomp", "heartbeat", "tick", "slide", "cash", "drone",  # foley kit

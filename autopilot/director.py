@@ -196,6 +196,22 @@ def dark_spans(path, min_s=1.2):
     return [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", r)]
 
 
+def smoothness(path):
+    """share of frames identical to the one before (judder) and still stretches over 0.5 s, measured on small grey frames"""
+    W, H = 135, 240
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-vf", f"scale={W}:{H},format=gray", "-f", "rawvideo", "-"],
+                       capture_output=True)
+    a = np.frombuffer(p.stdout, np.uint8).reshape(-1, H, W).astype(np.float32)
+    d = np.abs(np.diff(a, axis=0)).mean(axis=(1, 2))
+    held = d < 0.25
+    still, run = 0, 0
+    for h in held:
+        run = run + 1 if h else 0
+        if run == 15:
+            still += 1
+    return {"held": float(held.mean()), "still": still}
+
+
 def gate(ctx, log=print, final_mp4=None):
     """The showcase gate (owner, 2026-11-23: the bar is the 2026-11-22 Wi-Fi Short). Shorts only. Returns a list of misses;
     the run must fix them before posting (skill 3f/3g)."""
@@ -204,10 +220,10 @@ def gate(ctx, log=print, final_mp4=None):
         return []
     miss = []
     total = float(sum(ctx.dur))
-    want = int(total // 3.5)                                     # a new shot at least every 3.5 s
+    want = int(total // 2.5)                                     # a new shot at least every 2.5 s (owner 2026-11-30: too slow)
     shots = len(scenes)
     if shots < want:
-        miss.append(f"only {shots} shots in {total:.0f} s (need >= {want}: a new shot every 2-4 s)")
+        miss.append(f"only {shots} shots in {total:.0f} s (need >= {want}: a new shot every 1.5-2.5 s)")
     worst, where = 0, None                                       # on-screen text load, captions not counted
     for i, sc in enumerate(scenes):
         spans = []
@@ -260,7 +276,24 @@ def gate(ctx, log=print, final_mp4=None):
     cap = {**ctx.style.get("captions", {}), **(job.get("style_override", {}).get("captions", {}))}
     if int(cap.get("words_per_chunk", 3)) > 2:
         miss.append("captions show more than 2 words at a time")
+    words = sum(len(re.sub(r"[*]", "", sc.get("say", "")).split()) for sc in scenes)
+    if total > 0 and words / total < 2.6:                        # the references speak ~2.8-3 words a second
+        miss.append(f"pace {words / total:.2f} words/s (need >= 2.6: tighten the script, no slow lines)")
+    from .scene import style_family
+    hard = sum(1 for k in range(1, len(scenes)) if scenes[k].get("transition") == "cut"
+               and style_family(scenes[k]) != style_family(scenes[k - 1]))
+    if hard:
+        miss.append(f"{hard} style change(s) on a hard cut: use 'auto' or morph / zoomblur / whip / luma / push")
     if final_mp4:
+        try:
+            sm = smoothness(final_mp4)
+        except Exception:
+            sm = None
+        if sm and sm["held"] > 0.06:
+            miss.append(f"judder: {sm['held'] * 100:.0f}% of frames repeat the previous one (max 6%; render 3D at 30 fps or let"
+                        " smooth_to interpolate)")
+        if sm and sm["still"]:
+            miss.append(f"{sm['still']} stretch(es) over 0.5 s where nothing moves (keep the camera moving)")
         try:
             dk = [(a, b) for a, b in dark_spans(final_mp4) if b - a >= 1.2]
         except Exception:

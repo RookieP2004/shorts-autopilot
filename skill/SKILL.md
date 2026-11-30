@@ -338,6 +338,12 @@ dynamic voice-first sound and US-first humour. Never copy the Wi-Fi Short's look
 world): match its polish, change everything else. The 3D should be a lit place the camera travels through (a room, a street, inside a
 machine or a body), not just an object floating on a dark grid; and no stretch of mostly-black screen over 1.2 s (the
 gate checks it).
+**Smooth and fast (owner, 2026-11-30, after comparing with two reference Shorts):** no frame may repeat and no shot may stand
+still. The renderer motion-interpolates 3D shots and slowed clips to 30 fps, gives every shot a clear camera move, and the
+default scene transition is `auto` (a cut inside one style, a moving morph / zoomblur / whip / luma / push across styles;
+never set `"transition": "cut"` between two different styles). Write for ~2.8 words a second with no slow lines, and cut to
+a new picture every 1.5-2.5 s. The gate fails > 6% repeated frames, a still stretch over 0.5 s, fewer than one shot per
+2.5 s, under 2.6 words/s, or a style change on a hard cut.
 
 **a. Research (4–8 searches, send them in parallel).** Look at what is trending in the niche this week, news hooks, evergreen
 questions people ask, and what's working for similar Shorts. If the vidIQ connector is available, use its trending and
@@ -366,8 +372,8 @@ Versatility); write them into `meta.lane`, `meta.role`, `meta.explain`, `meta.st
 **c. Verify.** Check every factual claim with a search. Drop anything you can't confirm, and put the URLs in `meta.sources`.
 
 **d. Script.** The hook lands in the first 1.5 s and frame 0 must already show it (`enter: none`, or `at: 0` with a fast pop).
-One idea per scene, each with its own visual, about 2.6 spoken words per second (30 s ≈ 75 words); Shorts are 25-35 s
-(65-90 words), with the most surprising fact in the first 2 s and no warm-up lines. Frame money topics around the viewer's own
+One idea per scene, each with its own visual, about 2.8 spoken words per second (30 s ≈ 85 words); Shorts are 25-35 s
+(70-100 words), with the most surprising fact in the first 2 s and no warm-up lines. Frame money topics around the viewer's own
 wallet ("Why does the bank pay YOU..."), never as an abstract term. End on a payoff, or a line that
 loops back to the start. Write it in the channel's voice. Clickbait must still be true.
 Plan the visuals scene by scene (which 3D shot and which infographic text is on screen while each line is spoken; the analogy

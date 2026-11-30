@@ -810,6 +810,11 @@ def _tear_edge(H, seed=3):
     return _TEAR[(H, seed)]
 
 
+def _vblur(img, r):
+    """vertical motion blur (same trick as _hblur, on the other axis)"""
+    return _hblur(img.transpose(Image.ROTATE_90), r).transpose(Image.ROTATE_270)
+
+
 def transition(kind, prev, cur, p, W, H):
     if kind == "whip":                                       # fast pan with motion blur, direction left
         off = int(W * _ease(p))
@@ -827,6 +832,34 @@ def transition(kind, prev, cur, p, W, H):
         cw2, ch2 = W / z2, H / z2
         b = cur.transform((W, H), Image.AFFINE, (cw2 / W, 0, (W - cw2) / 2, 0, ch2 / H, (H - ch2) / 2), resample=Image.BILINEAR)
         return Image.blend(a, b, _ease(_clamp(p * 1.4 - 0.2)))
+    if kind == "morph":                                      # one style melts into the next: both drift, blur peaks mid-way
+        k = math.sin(p * math.pi)
+        za, zb = 1 + 0.12 * _ease(p), 1.12 - 0.12 * _ease(p)
+        def zz(img, z):
+            cw, ch = W / z, H / z
+            return img.transform((W, H), Image.AFFINE, (cw / W, 0, (W - cw) / 2, 0, ch / H, (H - ch) / 2), resample=Image.BILINEAR)
+        a = zz(prev, za).filter(ImageFilter.GaussianBlur(2 + 22 * k))
+        b = zz(cur, zb).filter(ImageFilter.GaussianBlur(2 + 22 * k))
+        return Image.blend(a, b, _ease(p))
+    if kind == "zoomblur":                                   # the camera rushes forward through the old shot into the new
+        z = 1 + 1.4 * _ease(p) ** 2
+        cw, ch = W / z, H / z
+        a = prev.transform((W, H), Image.AFFINE, (cw / W, 0, (W - cw) / 2, 0, ch / H, (H - ch) / 2), resample=Image.BILINEAR)
+        z2 = 1.5 - 0.5 * _eout(p)
+        cw2, ch2 = W / z2, H / z2
+        b = cur.transform((W, H), Image.AFFINE, (cw2 / W, 0, (W - cw2) / 2, 0, ch2 / H, (H - ch2) / 2), resample=Image.BILINEAR)
+        k = math.sin(p * math.pi)
+        a = _vblur(_hblur(a, 4 + 26 * k), 4 + 26 * k)
+        b = _vblur(_hblur(b, 4 + 26 * k), 4 + 26 * k)
+        return Image.blend(a, b, _ease(_clamp(p * 1.6 - 0.3)))
+    if kind == "luma":                                       # the new shot appears through the bright parts of the old
+        g = np.asarray(prev.convert("L")).astype(np.float32) / 255
+        thr = 1.15 - 1.3 * _ease(p)
+        m = np.clip((g - thr) / 0.18, 0, 1)
+        m = Image.fromarray((m * 255).astype(np.uint8), "L").filter(ImageFilter.GaussianBlur(6))
+        out = prev.copy()
+        out.paste(cur, (0, 0), m)
+        return out
     if kind == "dip":
         if p < 0.5:
             return Image.blend(prev, Image.new("RGBA", (W, H), (0, 0, 0, 255)), _ease(p * 2))

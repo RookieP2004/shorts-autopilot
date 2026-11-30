@@ -72,13 +72,22 @@ def render_shots(ctx, log=print):
                 w = int(round(ctx.W * L.get("w", 1.0) / 2)) * 2
                 h = int(round(ctx.H * L.get("h", 1.0) / 2)) * 2
                 out = os.path.join(ctx.shots_dir, f"v{i:02d}_l{j:02d}")
-                key = f"{src}|{os.path.getmtime(src)}|{w}x{h}|{fps}|{L.get('from', 0)}|{L.get('speed', 1)}"
+                key = f"{src}|{os.path.getmtime(src)}|{w}x{h}|{fps}|{L.get('from', 0)}|{L.get('speed', 1)}|mi"
                 done = os.path.join(out, ".done")
                 if not (os.path.exists(done) and open(done).read() == key):
                     shutil.rmtree(out, ignore_errors=True)
                     os.makedirs(out, exist_ok=True)
                     sp = float(L.get("speed", 1.0))
-                    vf = f"setpts=PTS/{sp},fps={fps},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}"
+                    try:                                  # the clip's own rate after the speed change
+                        rr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries",
+                                             "stream=r_frame_rate", "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip()
+                        a_, b_ = (rr.split("/") + ["1"])[:2]
+                        eff = float(a_) / float(b_) * sp
+                    except Exception:
+                        eff = fps
+                    rate = (f"minterpolate=fps={fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if eff < fps - 0.5
+                            else f"fps={fps}")
+                    vf = f"setpts=PTS/{sp},{rate},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}"
                     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(L.get("from", 0)), "-i", src, "-vf", vf,
                                     os.path.join(out, "f_%05d.png")], check=True)
                     open(done, "w").write(key)
@@ -97,7 +106,7 @@ def render_shots(ctx, log=print):
                 out = os.path.join(ctx.shots_dir, f"k{i:02d}_l{j:02d}")
                 log(f"  look scene {i} layer {j}: {L['look']} {w}x{h} {dur:.1f}s")
                 looks.render_clip(L["look"], L.get("props", {}), out, w, h, fps, dur, log)
-                L["_frames_dir"], L["_fps"] = out, fps
+                L["_frames_dir"], L["_fps"] = smooth_to(ctx, out, fps, log)
                 continue
             if L.get("type") == "motion":                 # Remotion / GSAP / three.js clip (autopilot/remotion.py)
                 from . import remotion
@@ -109,7 +118,7 @@ def render_shots(ctx, log=print):
                 out = os.path.join(ctx.shots_dir, f"m{i:02d}_l{j:02d}")
                 log(f"  motion clip scene {i} layer {j}: {L['comp']} {w}x{h} {dur:.1f}s")
                 remotion.render_clip(L["comp"], L.get("props", {}), out, w, h, fps, dur, log)
-                L["_frames_dir"], L["_fps"] = out, fps
+                L["_frames_dir"], L["_fps"] = smooth_to(ctx, out, fps, log)
                 continue
             if L.get("type") != "blender":
                 continue
@@ -128,6 +137,37 @@ def render_shots(ctx, log=print):
             if r.returncode != 0:
                 raise RuntimeError(f"blender shot failed ({script}):\n" + r.stdout[-1500:] + r.stderr[-3000:])
             log("   " + (r.stdout.strip().splitlines() or [""])[-1])
+            L["_frames_dir"], L["_fps"] = smooth_to(ctx, out, fps, log)
+
+
+def smooth_to(ctx, out, src_fps, log=print):
+    """Frames rendered slower than the video (3D shots at 15 fps, slowed clips) are filled in with motion-interpolated
+    in-between frames, so nothing is held twice (owner 2026-11-30: 'why is mine so laggy'). Returns (dir, fps)."""
+    if src_fps >= ctx.fps - 0.01:
+        return out, src_fps
+    sm = out + f"_s{ctx.fps}"
+    done = os.path.join(sm, ".done")
+    files = sorted(f for f in os.listdir(out) if f.endswith(".png")) if os.path.isdir(out) else []
+    if not files:
+        return out, src_fps
+    key = f"{len(files)}|{os.path.getmtime(os.path.join(out, files[-1]))}|{src_fps}"
+    if not (os.path.exists(done) and open(done).read() == key):
+        shutil.rmtree(sm, ignore_errors=True)
+        os.makedirs(sm, exist_ok=True)
+        pat = os.path.join(out, files[0][:files[0].rfind("_") + 1] + "%05d.png") if "_" in files[0] else None
+        lst = os.path.join(sm, "list.txt")
+        with open(lst, "w") as f:
+            for x in files:
+                f.write(f"file '{os.path.join(out, x)}'\nduration {1 / src_fps:.6f}\n")
+        vf = f"minterpolate=fps={ctx.fps}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1"
+        r = subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-r", str(src_fps), "-i", lst,
+                            "-vf", vf, "-pix_fmt", "rgba", os.path.join(sm, "f_%05d.png")], capture_output=True, text=True)
+        if r.returncode != 0 or not any(f.endswith(".png") for f in os.listdir(sm)):
+            log("   smooth: interpolation failed, keeping the original frames: " + r.stderr[-300:])
+            return out, src_fps
+        open(done, "w").write(key)
+    log(f"   smooth: {src_fps:g} -> {ctx.fps} fps (motion-interpolated)")
+    return sm, ctx.fps
 
 
 def voice_for(ctx, scene):

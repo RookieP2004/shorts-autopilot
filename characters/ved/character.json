@@ -4,7 +4,7 @@
   "default_h": 0.4,
   "voice": {
     "voice": "bm_lewis",
-    "speed": 1.0,
+    "speed": 1.1,
     "lang": "en-us"
   }
 }
