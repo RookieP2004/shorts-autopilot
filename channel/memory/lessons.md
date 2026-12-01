@@ -106,3 +106,15 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   (`POST_CALLS = 2`, plus any thumbnail still owed). Bonus Shorts are counted in whole posts. The thumbnail is never optional
   and never skipped quietly; postcheck fails without it. If the owner sets one by hand in Studio, record it with
   `budget --add thumb_owner --ref <id>` (costs no call). Never relax a check to make a run pass: fix what it caught.
+
+## 2026-12-01: the first Short under the live-style rule had no tool for a native-res 3D world (solved in the run)
+- **What:** the rule asks for a native 1080x1920, 30 fps 3D world with style shifts inside it, but the black-hole showcase's
+  code was never committed. Blender (Cycles) took 106 s a frame at 1080x1920 on 2 cores (EEVEE headless ~42 s): an 11 s
+  world would have been ~10 hours.
+- **Cause:** the showcase was built outside the repo (three.js / GLSL, hence "fwidth"), so the rule had no tool behind it.
+- **Rule:** build the native world in three.js in headless Chromium (SwiftShader): ~1.3 s a frame, 344 frames in 7 min.
+  Reference: `jobs/2026-12-01-a/world/` (world.html: one camera path, a shared morph shader on every set material
+  (real -> navy blueprint with fwidth grid + edge lines, a glowing seam sweeping through the room), Ved as a lit paper
+  standee whose mouth texture follows the scene visemes; render_world.py renders frames + plates with Stage camera json).
+  Order: build job -> time the voice (prepare) into world/timing.json -> render the world -> play it as `video` layers with
+  `from` offsets across several scenes (cuts inside one clip keep the shot count up while the camera never stops).
