@@ -28,6 +28,7 @@ DEFAULTS = {"plan_tasks": 100, "tasks_per_call": 2, "reserve_tasks": 4, "window_
             "keep_for_review": 3, "cycle_day": None, "bonus_days": 7, "max_per_day": 3,
             "trial_until": None, "trial_tasks": 1000}
 NEED = {"upload": 1, "stats": 1, "docs": 1, "thumb": 1, "other": 1}
+POST_CALLS = 2   # every post = upload + its thumbnail (owner 2026-11-26/12-01: a post without its thumbnail is not done)
 
 
 def settings(style=None):
@@ -98,7 +99,8 @@ def status(now=None, path=LEDGER, style=None):
         since, reset, days_left = now - dt.timedelta(days=s["window_days"]), None, None
     if trial_end and today >= trial_end:     # trial calls never count against the free plan
         since = max(since, dt.datetime.combine(trial_end, dt.time(), IST))
-    used = [e for e in load(path) if dt.datetime.fromisoformat(e["ts"]) > since]
+    seen = [e for e in load(path) if dt.datetime.fromisoformat(e["ts"]) > since]
+    used = [e for e in seen if e["kind"] != "thumb_owner"]   # thumb_owner: the owner set it in Studio, no Zapier call
     cap = (s["plan_tasks"] - s["reserve_tasks"]) // s["tasks_per_call"]
     if days_left == 1:
         # last day of the cycle: spend the safety margin too. If the ledger was off, the call that
@@ -119,7 +121,9 @@ def status(now=None, path=LEDGER, style=None):
     deep_dive_day = today.weekday() == DEEP_DIVE_WEEKDAY        # slot a now runs at midday, before the evening long video
     regular_done = any(e.get("ref", "").endswith("-a") for e in todays) or (
         (long_today or deep_dive_day) and s["cycle_day"] not in (None, "trial"))   # slot a = the daily regular Short
-    return {"calls_used": len(used), "tasks_used": len(used) * s["tasks_per_call"], "cap_calls": cap,
+    thumbed = {e.get("ref") for e in seen if e["kind"] in ("thumb", "thumb_owner")}
+    owed_thumbs = sum(1 for e in used if e["kind"] == "upload" and e.get("ref") not in thumbed and e.get("ref") not in tests)
+    return {"owed_thumbs": owed_thumbs, "calls_used": len(used), "tasks_used": len(used) * s["tasks_per_call"], "cap_calls": cap,
             "calls_left": cap - len(used), "plan_calls": s["plan_tasks"] // s["tasks_per_call"], "plan_tasks": s["plan_tasks"], "keep_for_review": s["keep_for_review"],
             "window_days": s["window_days"], "cycle_day": s["cycle_day"], "reset": reset, "days_left": days_left,
             "today": today, "today_uploads": today_uploads, "regular_done": regular_done, "long_today": long_today, "deep_dive_day": deep_dive_day, "reviews_left": reviews_left, "bonus_days": s["bonus_days"],
@@ -137,9 +141,11 @@ def replaced_by_long(ref, st):
 
 def allowed(kind, st):
     need = NEED.get(kind, 1)
-    if kind == "upload":   # leave room for the weekly review's calls (in cycle mode: only if one is still due)
+    if kind == "upload":   # the upload's own thumbnail, any thumbnail still owed, and the weekly review if one is due
         review_due = st["reviews_left"] is None or st["reviews_left"] > 0
-        need += st["keep_for_review"] if review_due else 0
+        need = POST_CALLS + st.get("owed_thumbs", 0) + (st["keep_for_review"] if review_due else 0)
+    if kind == "thumb":    # reserved when its upload was allowed: may use the last-day margin too
+        return st["plan_calls"] - st["calls_used"] >= 1
     return st["calls_left"] >= need
 
 
@@ -154,15 +160,15 @@ def bonus_today(st):
     # still owed before the reset: today's regular slot (if not posted yet), the regular slot on the
     # other remaining days, and a weekly review on any remaining Sunday
     owed_today = 0 if st["regular_done"] else 1
-    regular = owed_today + (d - 1)
+    regular = (owed_today + (d - 1)) * POST_CALLS + st.get("owed_thumbs", 0)
     total_left = st["plan_calls"] - st["calls_used"]
-    spare = total_left - regular - st["reviews_left"] * st["keep_for_review"]
+    spare = (total_left - regular - st["reviews_left"] * st["keep_for_review"]) // POST_CALLS   # in whole posts
     extra_per_day = st["max_per_day"] - 1
     if spare <= 0 or d > max(st["bonus_days"], math.ceil(spare / max(1, extra_per_day))):
         return 0
     per_day = math.ceil(spare / d)                   # spread the spare over the days left
     room = st["max_per_day"] - st["today_uploads"] - owed_today    # the daily cap includes the regular Short
-    safe = st["calls_left"] - regular - st["reviews_left"] * st["keep_for_review"]
+    safe = (st["calls_left"] - regular - st["reviews_left"] * st["keep_for_review"]) // POST_CALLS
     return max(0, min(per_day, room, spare, safe if d > 1 else spare))
 
 
@@ -171,7 +177,7 @@ def spare(st):
     weekly review before the reset. 0 when the reset date is unknown (rolling mode): defer extras then."""
     if not st["cycle_day"] or st["days_left"] is None:
         return 0
-    regular = (0 if st["regular_done"] else 1) + (st["days_left"] - 1)
+    regular = ((0 if st["regular_done"] else 1) + (st["days_left"] - 1)) * POST_CALLS + st.get("owed_thumbs", 0)
     return max(0, st["calls_left"] - regular - st["reviews_left"] * st["keep_for_review"])
 
 

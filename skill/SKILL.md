@@ -424,14 +424,14 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
    Never upload twice: before a retry, check `log.md`. Use *YouTube: Find Video* (2 tasks) only if the first call timed out with no clear result.
 4. **Thumbnail** (Shorts too: it shows in search, on the channel page and in suggestions, not in the swipe feed). Do this step
    **last**, after steps 5-6 and at least 10 minutes after the upload (`sleep 600` if needed): a thumbnail set while YouTube is
-   still processing the video gets replaced by its auto frame (seen 2026-11-13). During the trial,
-   or if `python -m autopilot budget --spare` shows SPARE >= 1: add a `thumbnail` to job.json in the house look (the long-video
+   still processing the video gets replaced by its auto frame (seen 2026-11-13). Every post gets one (the budget reserved
+   its call with the upload, lessons.md 12-01): add a `thumbnail` to job.json in the house look (the long-video
    rules in 3d step 7, vertical): `bg` = a clean plate of the set (no text, no Ved) with the key townspeople and props, `fg` = Ved
    big (about `h` 0.95, `y` 0.93, `x` 0.5, a strong face such as "surprised", `acting: "none"`, `talk: false`, `ground: false`)
    plus one key prop, and a 1-3 word title with one *accent* word. `python -m autopilot thumbnail jobs/<id>/job.json` writes a
    1080x1920 out/thumbnail.jpg; Read it, then `KEEP=8 scripts/push_media.sh jobs/<id>/out/thumbnail.jpg <id>-thumb` and Zapier
-   *YouTube: Update Video Thumbnail* (video_id, thumbnail = that URL), then `budget --add thumb --ref <slot id>`. Skip it quietly
-   when there's no spare budget.
+   *YouTube: Update Video Thumbnail* (video_id, thumbnail = that URL), then `budget --add thumb --ref <slot id>`. Never skip
+   it; if the call fails, send the owner the file to set in Studio and record `budget --add thumb_owner --ref <id>` once he has.
 5. Append `python -m autopilot logline jobs/<id>/job.json --youtube-id <video id>` to `channel/memory/log.md`. In `ideas.md`,
    remove the idea you used and add the 2–3 runners-up.
 6. `git add jobs/<id>/job.json channel/ && git commit -m "short <id>: <title>" && git push`.
@@ -523,10 +523,10 @@ Slot id `YYYY-MM-DD-L` (IST date). If `log.md` already has it, stop.
 8. **Publish.** `BRANCH=media-long KEEP=6 scripts/push_media.sh jobs/<id>/out/final.mp4 <id>` and the same for
    `out/thumbnail.jpg` as `<id>-thumb`. `python -m autopilot zapier jobs/<id>/job.json` (description includes the chapters),
    then upload exactly as 3h step 3 (pinned connection, check `channelId`) and `budget --add upload --ref <id>`.
-   Thumbnail: during the trial, or if `python -m autopilot budget --spare` shows SPARE >= 1, wait until YouTube has finished
+   Thumbnail (always; its call is reserved with the upload): wait until YouTube has finished
    processing (at least 20 minutes after the upload for a long video), then call Zapier *YouTube: Update Video
    Thumbnail* (video_id, thumbnail = the thumb URL) and `budget --add thumb --ref <id>`. If YouTube refuses because the channel
-   isn't phone-verified, or there's no budget, send the owner the thumbnail file to set in YouTube Studio.
+   isn't phone-verified, send the owner the thumbnail file to set in YouTube Studio.
 9. Log (`logline` marks it LONG), commit, push, and report as 3i with the link and the chapter list. When a long video goes
    public, name the 1-2 best-performing Shorts on the same theme (from the log and the last review) so the owner can set the
    long video as their **Related video** in YouTube Studio (the API can't set it).

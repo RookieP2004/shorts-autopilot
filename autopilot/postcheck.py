@@ -25,16 +25,8 @@ def check(sid):
     kinds = {c.get("kind") for c in calls if c.get("ref") == sid}
     if "upload" not in kinds:
         miss.append("no upload recorded in the Zapier ledger")
-    if "thumb" not in kinds:
-        try:                                  # skill 3h step 4: the thumbnail is skipped when the budget has no spare call
-            from . import budget
-            no_spare = budget.spare(budget.status()) < 1
-        except Exception:
-            no_spare = False
-        if no_spare:
-            print("note: thumbnail skipped (SPARE 0: no spare Zapier call this cycle); tell the owner it can be set in Studio")
-        else:
-            miss.append("no thumbnail set yet: set it 10-15 min after the upload (lessons.md, 11-13/11-26)")
+    if not kinds & {"thumb", "thumb_owner"}:
+        miss.append("no thumbnail set yet: set it 10-15 min after the upload; every post needs one (lessons.md, 12-01)")
     return miss
 
 

@@ -96,3 +96,13 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - Ved as a lit standee on a set (lip-synced frames from make.py, baked floor shadow removed), seen again at the end: he comes and goes.
 - Fine grids/lines in shaders need fwidth anti-aliasing, or the frame-diff check reads moire as 50 hard cuts.
 - Measured: 0.1% repeated frames, no still stretch, 5 whips, voice 17.6 dB over the bed, -14.2 LUFS.
+
+## 2026-12-01: the last two Shorts (11-29-c, 11-30-a) went up without thumbnails
+- **What:** the owner found two Shorts with YouTube's auto frame. Both uploads were fine; no thumbnail call was ever made.
+- **Cause (mine):** the budget priced a post as 1 Zapier call (the upload) and treated the thumbnail as an optional extra paid
+  from SPARE. The bonus planner then spent every "spare" call on extra uploads (3 posts on 11-29), so SPARE was 0 and the
+  skill skipped the thumbnail "quietly". On 11-29 I even changed postcheck to accept that, instead of fixing the cause.
+- **Rule:** a post costs 2 calls, upload + thumbnail, and the budget reserves both before it allows an upload
+  (`POST_CALLS = 2`, plus any thumbnail still owed). Bonus Shorts are counted in whole posts. The thumbnail is never optional
+  and never skipped quietly; postcheck fails without it. If the owner sets one by hand in Studio, record it with
+  `budget --add thumb_owner --ref <id>` (costs no call). Never relax a check to make a run pass: fix what it caught.
