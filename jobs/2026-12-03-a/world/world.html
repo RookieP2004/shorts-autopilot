@@ -1,0 +1,465 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/motion/node_modules/three/build/three.module.js",
+"three/addons/":"/motion/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// 2026-12-03-a native 3D world: Libet's 1983 brain lab, one moving camera, the style changes inside the picture:
+// warm real lab (A) -> navy blueprint (B) where the readiness-potential trace climbs as a glowing line in mid-air ->
+// real again with the glowing trace still hanging there and Ved's lit, lip-synced paper standee (C);
+// second stretch: real -> violet "noise" grid (D) where random traces drift until one crosses a red threshold.
+// Z is up (Blender convention). Built on the 2026-12-01-a world (morph shader with fwidth grid).
+import * as THREE from 'three';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+
+const P = new URLSearchParams(location.search);
+const W = +(P.get('w') || 1080), H = +(P.get('h') || 1920);
+const T = await (await fetch('timing.json')).json();
+const FPS = T.fps, D = T.dur;
+const SC = [1, 2, 3, 4, 5, 8, 9];
+const start = {}; {let a = 0; for (const i of SC) {start[i] = a; a += D[i];}}
+const TOTAL = SC.reduce((a, i) => a + D[i], 0);
+const s2 = start[2], s3 = start[3], s4 = start[4], s5 = start[5], s8 = start[8], s9 = start[9];
+
+const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+renderer.setPixelRatio(1); renderer.setSize(W, H);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+document.body.appendChild(renderer.domElement);
+THREE.Object3D.DEFAULT_UP.set(0, 0, 1);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#05070c');
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.25;
+
+const cam = new THREE.PerspectiveCamera(50, W / H, 0.05, 60); cam.up.set(0, 0, 1);
+const fovOf = (lens) => 2 * Math.atan(36 / 2 / lens) * 180 / Math.PI;
+
+// ---------------------------------------------------------------- the morph (shared by every set material)
+const U = {uMorph: {value: 0}, uLine: {value: new THREE.Vector3(0.62, 0.86, 1.0)}, uBase: {value: new THREE.Vector3(0.025, 0.07, 0.17)},
+           uSeamC: {value: new THREE.Vector3(0.5, 0.85, 1.0)}};
+function bp(mat, opts = {}) {
+  mat.onBeforeCompile = (sh) => {
+    sh.uniforms.uMorph = U.uMorph; sh.uniforms.uLine = U.uLine; sh.uniforms.uBase = U.uBase; sh.uniforms.uSeamC = U.uSeamC;
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWP;')
+      .replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\nvWP = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
+      uniform float uMorph; uniform vec3 uLine; uniform vec3 uBase; uniform vec3 uSeamC; varying vec3 vWP;
+      float gl2(float v){ float w = fwidth(v); float d = abs(fract(v) - 0.5); return smoothstep(0.5 - 1.2*w, 0.5, d); }`)
+      .replace('#include <dithering_fragment>', `
+      {
+        float front = uMorph * 4.2 - 0.9;
+        float k = clamp((front - (vWP.z * 0.75 + vWP.y * 0.12)) * 2.4, 0.0, 1.0);
+        float seam = (1.0 - abs(k * 2.0 - 1.0)) * step(0.001, k) * step(k, 0.999);
+        vec3 nrm = normalize(normal); vec3 vd = normalize(vViewPosition);
+        float facing = abs(dot(nrm, vd));
+        float edge = 1.0 - smoothstep(0.08, 0.32, facing);
+        float g = max(max(gl2(vWP.x * 2.0), gl2(vWP.y * 2.0)), gl2(vWP.z * 2.0));
+        float fine = max(max(gl2(vWP.x * 8.0), gl2(vWP.y * 8.0)), gl2(vWP.z * 8.0)) * 0.22;
+        vec3 bpc = uBase + uLine * clamp(max(g * 0.75, fine) + edge * 0.95, 0.0, 1.2);
+        gl_FragColor.rgb = mix(gl_FragColor.rgb, bpc, k);
+        gl_FragColor.rgb += uSeamC * seam * 1.6;
+      }
+      #include <dithering_fragment>`);
+  };
+  mat.customProgramCacheKey = () => 'bp' + (opts.key || '');
+  return mat;
+}
+const std = (o, key) => bp(new THREE.MeshStandardMaterial(o), {key});
+
+// ---------------------------------------------------------------- canvas textures
+function canvasTex(w, h, draw, rep = [1, 1]) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); t.anisotropy = 8; t.userData.canvas = c; return t;
+}
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const floorTex = canvasTex(1024, 1024, (g, w, h) => {          // 1980s vinyl tiles
+  const n = 8;
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const c = (i + j) % 2 ? [196, 182, 150] : [176, 160, 128];
+    const v = rnd() * 10; g.fillStyle = `rgb(${c[0] - v},${c[1] - v},${c[2] - v})`; g.fillRect(i * w / n, j * h / n, w / n, h / n);
+    for (let k = 0; k < 30; k++) { g.fillStyle = `rgba(90,70,40,${0.06 + rnd() * 0.08})`; g.fillRect(i * w / n + rnd() * w / n, j * h / n + rnd() * h / n, 2 + rnd() * 5, 2 + rnd() * 3); }
+    g.strokeStyle = 'rgba(70,55,35,0.35)'; g.lineWidth = 2; g.strokeRect(i * w / n, j * h / n, w / n, h / n);
+  }
+}, [5, 5]);
+const wallTex = canvasTex(512, 512, (g, w, h) => {              // painted cinder block
+  g.fillStyle = '#d9c9a3'; g.fillRect(0, 0, w, h);
+  g.strokeStyle = 'rgba(120,100,70,0.35)'; g.lineWidth = 3;
+  for (let y = 0; y < h; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke();
+    for (let x = ((y / 64) % 2) * 64; x < w; x += 128) { g.beginPath(); g.moveTo(x, y); g.lineTo(x, y + 64); g.stroke(); } }
+  for (let k = 0; k < 900; k++) { g.fillStyle = `rgba(110,90,60,${rnd() * 0.06})`; g.fillRect(rnd() * w, rnd() * h, 3, 3); }
+}, [6, 2.5]);
+const posterTex = canvasTex(512, 700, (g, w, h) => {            // a fictional brain poster
+  g.fillStyle = '#f2ead6'; g.fillRect(0, 0, w, h);
+  g.fillStyle = '#2b3a55'; g.font = 'bold 54px sans-serif'; g.textAlign = 'center'; g.fillText('THE HUMAN BRAIN', w / 2, 80);
+  g.strokeStyle = '#c0566a'; g.lineWidth = 10; g.fillStyle = '#f0b9c0';
+  g.beginPath(); g.ellipse(w / 2, 330, 190, 140, 0, 0, Math.PI * 2); g.fill(); g.stroke();
+  g.lineWidth = 5; for (let i = 0; i < 9; i++) { g.beginPath(); g.arc(w / 2 - 150 + i * 38, 330 + Math.sin(i) * 30, 40, 0.3, 2.6); g.stroke(); }
+  g.strokeStyle = '#2b3a55'; g.lineWidth = 3; g.beginPath(); g.moveTo(w / 2, 190); g.lineTo(w / 2, 470); g.stroke();
+  g.fillStyle = '#2b3a55'; g.font = '30px sans-serif'; g.fillText('MOTOR CORTEX', w / 2 - 90, 540); g.fillText('VERTEX (Cz)', w / 2 + 110, 590);
+  g.font = 'bold 34px sans-serif'; g.fillText('DEPT. OF PHYSIOLOGY', w / 2, 660);
+});
+const calTex = canvasTex(256, 320, (g, w, h) => {
+  g.fillStyle = '#fbf6ea'; g.fillRect(0, 0, w, h); g.fillStyle = '#b0302a'; g.fillRect(0, 0, w, 90);
+  g.fillStyle = '#fff'; g.font = 'bold 64px sans-serif'; g.textAlign = 'center'; g.fillText('1983', w / 2, 70);
+  g.fillStyle = '#333'; g.font = '20px sans-serif';
+  for (let r = 0; r < 5; r++) for (let c = 0; c < 7; c++) g.fillText(String(1 + r * 7 + c).padStart(2, ' '), 24 + c * 34, 130 + r * 40);
+});
+
+// ---------------------------------------------------------------- room (closed on every side)
+const room = new THREE.Group(); scene.add(room);
+const PANEL_M = new THREE.MeshBasicMaterial({color: new THREE.Color('#fff6e0').multiplyScalar(1.6)});
+function box(sx, sy, sz, x, y, z, mat, cast = true) {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), mat); m.position.set(x, y, z);
+  m.castShadow = cast; m.receiveShadow = true; room.add(m); return m;
+}
+const fl = new THREE.Mesh(new THREE.PlaneGeometry(9, 9), std({map: floorTex, roughness: 0.35})); fl.position.set(0, 0.5, 0); fl.receiveShadow = true; room.add(fl);
+const wallM = std({map: wallTex, roughness: 0.9}, 'wall');
+{ const b = new THREE.Mesh(new THREE.PlaneGeometry(9, 3.1), wallM); b.rotation.x = Math.PI / 2; b.position.set(0, 4.4, 1.55); b.receiveShadow = true; b.material.side = THREE.DoubleSide; room.add(b); }
+{ const l = new THREE.Mesh(new THREE.PlaneGeometry(9, 3.1), wallM); l.rotation.set(Math.PI / 2, Math.PI / 2, 0); l.position.set(-3.0, 0.5, 1.55); l.receiveShadow = true; room.add(l); }
+{ const r = new THREE.Mesh(new THREE.PlaneGeometry(9, 3.1), wallM); r.rotation.set(Math.PI / 2, -Math.PI / 2, 0); r.position.set(3.0, 0.5, 1.55); r.receiveShadow = true; room.add(r); }
+{ const f = new THREE.Mesh(new THREE.PlaneGeometry(9, 3.1), wallM); f.rotation.set(Math.PI / 2, Math.PI, 0); f.position.set(0, -3.6, 1.55); room.add(f); }
+{ const c = new THREE.Mesh(new THREE.PlaneGeometry(9, 9), std({color: '#e8e2d2', roughness: 0.9})); c.rotation.x = Math.PI; c.position.set(0, 0.5, 3.1); room.add(c);
+  for (const x of [-1.2, 1.2]) for (const y of [0.8, 3.0]) {         // fluorescent ceiling panels
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 0.5), PANEL_M);
+    p.rotation.x = Math.PI; p.position.set(x, y, 3.09); room.add(p); } }
+const trimM = std({color: '#6b5a44', roughness: 0.5}, 'trim');
+box(6.0, 0.05, 0.12, 0, 4.37, 0.06, trimM, false); box(0.05, 8.0, 0.12, -2.97, 0.5, 0.06, trimM, false); box(0.05, 8.0, 0.12, 2.97, 0.5, 0.06, trimM, false);
+// window (left of the back wall) with a 1983 campus afternoon
+const winTex = canvasTex(256, 384, (g, w, h) => {
+  const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#7fb2e8'); gr.addColorStop(1, '#f0d7a8'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  g.fillStyle = '#5c7a4a'; for (let i = 0; i < 7; i++) { g.beginPath(); g.arc(rnd() * w, h * 0.72 + rnd() * 30, 30 + rnd() * 30, 0, 7); g.fill(); }
+  g.fillStyle = '#b5866a'; g.fillRect(20, h * 0.6, 120, h * 0.4); g.fillStyle = '#e8d6b8'; for (let i = 0; i < 6; i++) g.fillRect(30 + (i % 3) * 36, h * 0.65 + Math.floor(i / 3) * 40, 22, 26);
+});
+const win = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 1.4), new THREE.MeshStandardMaterial({color: '#000', emissive: '#fff', emissiveMap: winTex, emissiveIntensity: 1.0}));
+bp(win.material, {key: 'win'}); win.rotation.x = Math.PI / 2; win.position.set(-2.1, 4.37, 1.75); room.add(win);
+const frameM = std({color: '#efe8d8', roughness: 0.5}, 'frame');
+for (const [sx, sz, x, z] of [[1.2, .06, -2.1, 2.48], [1.2, .06, -2.1, 1.02], [.06, 1.5, -2.7, 1.75], [.06, 1.5, -1.5, 1.75], [.04, 1.4, -2.1, 1.75]]) box(sx, 0.08, sz, x, 4.33, z, frameM, false);
+// posters
+{ const p = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 0.96), std({map: posterTex, roughness: 0.8}, 'poster')); p.rotation.x = Math.PI / 2; p.position.set(-0.75, 4.37, 1.95); room.add(p); }
+{ const p = new THREE.Mesh(new THREE.PlaneGeometry(0.34, 0.42), std({map: calTex, roughness: 0.8}, 'cal')); p.rotation.x = Math.PI / 2; p.position.set(2.15, 4.37, 1.7); room.add(p); }
+
+// ---------------------------------------------------------------- the lab furniture
+const metal = std({color: '#7d8a8f', roughness: 0.4, metalness: 0.6}, 'metal');
+const beige = std({color: '#d8cbb0', roughness: 0.55}, 'beige');
+const deskTop = std({color: '#8a6a44', roughness: 0.45}, 'desk');
+const DX = -0.55, DY = 3.55;
+box(2.5, 0.9, 0.05, DX, DY, 0.75, deskTop);
+for (const [x, y] of [[-1.15, -0.4], [1.15, -0.4], [-1.15, 0.4], [1.15, 0.4]]) box(0.05, 0.05, 0.73, DX + x, DY + y, 0.365, metal);
+box(0.5, 0.8, 0.68, DX - 0.9, DY, 0.37, beige);       // drawer block
+for (let i = 0; i < 3; i++) box(0.3, 0.02, 0.03, DX - 0.9, DY - 0.41, 0.2 + i * 0.22, metal, false);
+// filing cabinet (left wall)
+box(0.5, 0.65, 1.3, -2.65, 2.4, 0.65, std({color: '#6f8a7a', roughness: 0.5}, 'cab'));
+for (let i = 0; i < 4; i++) box(0.02, 0.25, 0.03, -2.39, 2.4, 0.22 + i * 0.31, metal, false);
+// CRT oscilloscope / EEG monitor (screen = live canvas)
+const crtTex = canvasTex(512, 400, () => {});
+const CRT = {x: -1.05, y: 3.6, z: 0.78};
+box(0.62, 0.6, 0.5, CRT.x, CRT.y, CRT.z + 0.25, beige);
+box(0.5, 0.25, 0.4, CRT.x, CRT.y + 0.35, CRT.z + 0.25, beige);
+const crtScreenM = new THREE.MeshStandardMaterial({color: '#000', emissive: '#ffffff', emissiveMap: crtTex, emissiveIntensity: 1.25, roughness: 0.15, metalness: 0.1});
+bp(crtScreenM, {key: 'crt'});
+const crtScreen = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.39), crtScreenM); crtScreen.rotation.x = Math.PI / 2; crtScreen.position.set(CRT.x, CRT.y - 0.302, CRT.z + 0.27); room.add(crtScreen);
+for (let i = 0; i < 4; i++) { const k = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.02, 16), std({color: '#2a2a2a'}, 'knob')); k.position.set(CRT.x - 0.2 + i * 0.13, CRT.y - 0.305, CRT.z + 0.04); room.add(k); }
+// polygraph with paper chart
+const POL = {x: 0.05, y: 3.55, z: 0.78};
+box(0.75, 0.48, 0.18, POL.x, POL.y, POL.z + 0.09, std({color: '#5a6470', roughness: 0.4, metalness: 0.3}, 'pol'));
+const chartTex = canvasTex(512, 256, () => {});
+const chartM = std({map: chartTex, roughness: 0.9}, 'chart');
+const chart = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.32), chartM); chart.position.set(POL.x, POL.y - 0.02, POL.z + 0.185); room.add(chart);
+for (let i = 0; i < 4; i++) { const n = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.16, 6), metal); n.rotation.z = 0.4; n.position.set(POL.x + 0.12, POL.y - 0.08 + i * 0.05, POL.z + 0.22); room.add(n); }
+// mannequin head wearing the EEG cap, wires to the polygraph
+const HEAD = new THREE.Vector3(-1.75, 3.35, 0.78);
+{ const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.07, 0.16, 20), std({color: '#e7c9a6', roughness: 0.45}, 'skin')); neck.rotation.x = Math.PI / 2; neck.position.set(HEAD.x, HEAD.y, HEAD.z + 0.08); room.add(neck);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.11, 40, 30), std({color: '#e7c9a6', roughness: 0.4}, 'skin')); head.scale.set(0.85, 1, 1.15); head.position.set(HEAD.x, HEAD.y, HEAD.z + 0.27); head.castShadow = true; room.add(head);
+  const cap = new THREE.Mesh(new THREE.SphereGeometry(0.117, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.55), std({color: '#2f4f8a', roughness: 0.7}, 'cap'));
+  cap.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(0, 0, 1)); cap.scale.set(0.85, 1.15, 1.0);
+  cap.position.set(HEAD.x, HEAD.y, HEAD.z + 0.29); room.add(cap);
+  const elM = std({color: '#d0d4d8', metalness: 0.8, roughness: 0.25}, 'el');
+  const wireCols = ['#d94141', '#f2b04a', '#3fa35f', '#e8e8e8', '#4a7ad9'];
+  for (let i = 0; i < 9; i++) {
+    const th = (i % 3 - 1) * 0.55, ph = 0.35 + Math.floor(i / 3) * 0.32;
+    const p = new THREE.Vector3(Math.sin(ph) * Math.sin(th) * 0.1, -Math.sin(ph) * Math.cos(th) * 0.06 + 0.0, Math.cos(ph) * 0.135).add(new THREE.Vector3(HEAD.x, HEAD.y, HEAD.z + 0.29));
+    const e = new THREE.Mesh(new THREE.SphereGeometry(0.011, 12, 8), elM); e.position.copy(p); room.add(e);
+    if (i % 2 === 0) {
+      const c = new THREE.CatmullRomCurve3([p, p.clone().add(new THREE.Vector3(0.1, -0.05, 0.05)), new THREE.Vector3(HEAD.x + 0.6, HEAD.y - 0.15, 0.82), new THREE.Vector3(POL.x - 0.3, POL.y - 0.1, POL.z + 0.08)]);
+      const w = new THREE.Mesh(new THREE.TubeGeometry(c, 60, 0.004, 6, false), std({color: wireCols[(i / 2) % 5], roughness: 0.5}, 'w' + i)); room.add(w);
+    }
+  } }
+// desk lamp
+{ const lm = std({color: '#b8442e', roughness: 0.4, metalness: 0.3}, 'lamp');
+  box(0.16, 0.16, 0.02, 0.75, 3.75, 0.785, lm); box(0.02, 0.02, 0.45, 0.75, 3.75, 1.0, lm);
+  const sh = new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.14, 24, 1, true), lm); sh.rotation.x = Math.PI / 2; sh.position.set(0.75, 3.68, 1.2); room.add(sh); }
+const lampL = new THREE.PointLight('#ffd9a0', 1.2, 3, 2); lampL.position.set(0.72, 3.55, 1.1); scene.add(lampL);
+// coffee mug + papers
+{ const pts = [[0, 0], [.04, 0], [.042, .1], [.038, .1], [.036, .01], [0, .01]].map(([r, z]) => new THREE.Vector2(r, z));
+  const mug = new THREE.Mesh(new THREE.LatheGeometry(pts, 32), std({color: '#f2f0ea', roughness: 0.3}, 'mug')); mug.rotation.x = Math.PI / 2; mug.position.set(-0.5, 3.3, 0.775); room.add(mug);
+  for (let i = 0; i < 3; i++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(0.21, 0.29), std({color: '#f7f3e8', roughness: 0.9}, 'paper')); p.position.set(-0.25 + i * 0.03, 3.25 + i * 0.02, 0.777 + i * 0.002); p.rotation.z = 0.2 - i * 0.15; room.add(p); } }
+// the volunteer's chair (office chair) facing the clock
+const CH = new THREE.Vector3(0.7, 2.45, 0);
+{ const cm = std({color: '#3b4a6b', roughness: 0.7}, 'chair');
+  box(0.48, 0.46, 0.08, CH.x, CH.y, 0.48, cm); box(0.46, 0.07, 0.5, CH.x, CH.y - 0.22, 0.8, cm);
+  box(0.04, 0.04, 0.4, CH.x, CH.y, 0.24, metal);
+  for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2; box(0.26, 0.03, 0.03, CH.x + Math.cos(a) * 0.13, CH.y + Math.sin(a) * 0.13, 0.04, metal).rotation.z = a; }
+  box(0.1, 0.3, 0.04, CH.x + 0.26, CH.y, 0.68, cm); }
+// the Libet clock on the back wall: a spot revolves once every 2.56 s
+const CLK = new THREE.Vector3(1.05, 4.36, 1.85), CR = 0.42;
+const clockTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#10161f'; g.beginPath(); g.arc(w / 2, h / 2, w / 2, 0, 7); g.fill();
+  g.strokeStyle = '#cfd8e6'; g.lineWidth = 4; g.beginPath(); g.arc(w / 2, h / 2, w / 2 - 22, 0, 7); g.stroke();
+  for (let i = 0; i < 60; i++) { const a = i / 60 * Math.PI * 2 - Math.PI / 2, r0 = i % 5 ? w / 2 - 50 : w / 2 - 70;
+    g.lineWidth = i % 5 ? 3 : 7; g.beginPath(); g.moveTo(w / 2 + Math.cos(a) * r0, h / 2 + Math.sin(a) * r0); g.lineTo(w / 2 + Math.cos(a) * (w / 2 - 34), h / 2 + Math.sin(a) * (w / 2 - 34)); g.stroke(); }
+  g.fillStyle = '#cfd8e6'; g.font = 'bold 34px sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2 - Math.PI / 2; g.fillText(String(i * 5), w / 2 + Math.cos(a) * (w / 2 - 110), h / 2 + Math.sin(a) * (w / 2 - 110)); }
+});
+{ const rim = new THREE.Mesh(new THREE.TorusGeometry(CR + 0.02, 0.028, 16, 80), std({color: '#c9cfd6', metalness: 0.85, roughness: 0.25}, 'rim')); rim.rotation.x = Math.PI / 2; rim.position.copy(CLK); room.add(rim);
+  const face = new THREE.Mesh(new THREE.CircleGeometry(CR, 80), new THREE.MeshStandardMaterial({color: '#000', emissive: '#fff', emissiveMap: clockTex, emissiveIntensity: 0.9, roughness: 0.3}));
+  bp(face.material, {key: 'clock'}); face.rotation.x = Math.PI / 2; face.position.set(CLK.x, CLK.y - 0.01, CLK.z); room.add(face); }
+const spot = new THREE.Mesh(new THREE.SphereGeometry(0.03, 20, 14), new THREE.MeshBasicMaterial({color: new THREE.Color('#ff3b3b').multiplyScalar(3)}));
+scene.add(spot);
+const spotL = new THREE.PointLight('#ff4040', 0.6, 1.2, 2); scene.add(spotL);
+// a frozen "decided here" marker on the clock (appears in scene 3)
+const markM = new THREE.MeshBasicMaterial({color: new THREE.Color('#3fe08a').multiplyScalar(2.2), transparent: true, opacity: 0});
+const mark = new THREE.Mesh(new THREE.TorusGeometry(0.05, 0.008, 8, 40), markM); mark.rotation.x = Math.PI / 2; scene.add(mark);
+
+// ---------------------------------------------------------------- the readiness potential in mid-air (phase B -> C)
+// time axis: x = -1.9 (-800 ms) ... 0.5 (0 ms, the movement); z rises (the RP is drawn going up)
+const PX = (ms) => -1.9 + (ms + 800) / 800 * 2.4, PY = 3.95, PZ0 = 1.45;
+const rpPts = [];
+for (let k = 0; k <= 240; k++) {
+  const ms = -800 + k * 800 / 240;
+  const ramp = ms < -550 ? 0 : Math.pow((ms + 550) / 550, 1.9) * 0.75;
+  const n = 0.022 * Math.sin(k * 1.7) + 0.015 * Math.sin(k * 3.1 + 1) + 0.01 * Math.sin(k * 7.3);
+  rpPts.push(new THREE.Vector3(PX(ms), PY, PZ0 + ramp + n));
+}
+const rpGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(rpPts), 600, 0.012, 8, false);
+const rpM = new THREE.MeshBasicMaterial({color: new THREE.Color('#8fe3ff').multiplyScalar(2.4)});
+const rp = new THREE.Mesh(rpGeo, rpM); scene.add(rp); const rpIdx = rpGeo.index.count;
+const axisM = new THREE.MeshBasicMaterial({color: new THREE.Color('#bfe9ff').multiplyScalar(1.1), transparent: true, opacity: 0});
+const axis = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.004, 0.004), axisM); axis.position.set((PX(-800) + PX(0)) / 2, PY, PZ0 - 0.06); scene.add(axis);
+function marker(ms, col, label) {
+  const g = new THREE.Group();
+  const m = new THREE.MeshBasicMaterial({color: new THREE.Color(col).multiplyScalar(2.0), transparent: true, opacity: 0});
+  const bar = new THREE.Mesh(new THREE.BoxGeometry(0.012, 0.012, 1.05), m); bar.position.set(PX(ms), PY - 0.01, PZ0 + 0.42); g.add(bar);
+  const lt = canvasTex(256, 64, (c, w, h) => { c.fillStyle = col; c.font = 'bold 40px sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(label, w / 2, h / 2); });
+  const lm = new THREE.MeshBasicMaterial({map: lt, transparent: true, opacity: 0, depthWrite: false});
+  const lab = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.1), lm); lab.rotation.x = Math.PI / 2; lab.position.set(PX(ms), PY - 0.02, PZ0 + 1.02); g.add(lab);
+  scene.add(g); return [m, lm];
+}
+const mkBrain = marker(-550, '#7fd8ff', 'BRAIN'), mkYou = marker(-200, '#3fe08a', 'YOU'), mkMove = marker(0, '#ffc24a', 'MOVE');
+const gapM = new THREE.MeshBasicMaterial({color: new THREE.Color('#7fd8ff').multiplyScalar(1.2), transparent: true, opacity: 0, depthWrite: false});
+const gap = new THREE.Mesh(new THREE.PlaneGeometry(PX(-200) - PX(-550), 1.0), gapM); gap.rotation.x = Math.PI / 2; gap.position.set((PX(-550) + PX(-200)) / 2, PY + 0.01, PZ0 + 0.42); scene.add(gap);
+
+// ---------------------------------------------------------------- phase D: random traces drifting to a threshold
+const NZ = [];
+const THR = PZ0 + 0.62;
+{ let s = 5; const r = () => (s = (s * 48271) % 2147483647) / 2147483647 - 0.5;
+  for (let j = 0; j < 9; j++) {
+    const pts = []; let z = 0;
+    const yj = 3.7 + j * 0.06;
+    for (let k = 0; k <= 160; k++) {
+      z += r() * 0.05 + (j === 0 ? 0.0 : -0.0004);
+      z *= 0.985;
+      if (j === 0 && k > 110) z += 0.009 * (k - 110) / 50 * 2.2;    // trace 0 drifts up and crosses the line late
+      const zz = Math.min(j === 0 ? 9 : THR - PZ0 - 0.08, z);
+      pts.push(new THREE.Vector3(-1.9 + k / 160 * 2.6, yj, PZ0 + 0.05 + zz + (j - 4) * 0.035));
+    }
+    const geo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 400, j === 0 ? 0.011 : 0.007, 6, false);
+    const col = j === 0 ? '#ffe9a8' : ['#ff7ae6', '#b07aff', '#7ab8ff', '#ff9ad1'][j % 4];
+    const m = new THREE.MeshBasicMaterial({color: new THREE.Color(col).multiplyScalar(j === 0 ? 2.4 : 1.6)});
+    const t = new THREE.Mesh(geo, m); t.visible = false; scene.add(t);
+    NZ.push({mesh: t, geo, n: geo.index.count, m, base: new THREE.Color(col).multiplyScalar(j === 0 ? 2.4 : 1.6), last: pts[pts.length - 1]});
+  } }
+const thrM = new THREE.MeshBasicMaterial({color: new THREE.Color('#ff3b3b').multiplyScalar(2.2), transparent: true, opacity: 0});
+const thr = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.02, 0.022), thrM); thr.position.set(-0.6, 3.95, THR); scene.add(thr);
+const thrLab = canvasTex(512, 64, (c, w, h) => { c.fillStyle = '#ff5a5a'; c.font = 'bold 40px sans-serif'; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('THRESHOLD', 8, h / 2); });
+const thrLM = new THREE.MeshBasicMaterial({map: thrLab, transparent: true, opacity: 0, depthWrite: false});
+const thrL = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.1), thrLM); thrL.rotation.x = Math.PI / 2; thrL.position.set(-0.3, 3.93, THR + 0.08); scene.add(thrL);
+const flashM = new THREE.MeshBasicMaterial({color: new THREE.Color('#fff2c0').multiplyScalar(3), transparent: true, opacity: 0, depthWrite: false});
+const flash = new THREE.Mesh(new THREE.SphereGeometry(0.06, 20, 14), flashM); scene.add(flash);
+
+// ---------------------------------------------------------------- Ved: lit paper standee, lip-synced
+const VED_H = 1.75 * 1500 / (1456 - 20);
+const loader = new THREE.TextureLoader();
+const vedTex = {};
+for (const pose of ['explain', 'point']) for (const m of ['closed', 'm1', 'talk', 'm3', 'oo', 'ee', 'blink']) {
+  const t = await loader.loadAsync(`ved/${pose}_${m}.png`); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; vedTex[`${pose}_${m}`] = t;
+}
+const vedM = new THREE.MeshStandardMaterial({map: vedTex.explain_closed, alphaTest: 0.5, roughness: 0.7, side: THREE.DoubleSide,
+  emissive: '#ffffff', emissiveMap: vedTex.explain_closed, emissiveIntensity: 0.16});
+const vedGeo = new THREE.PlaneGeometry(VED_H * 600 / 1500, VED_H);
+const ved = new THREE.Group(); scene.add(ved);
+const vedCard = new THREE.Mesh(vedGeo, vedM); vedCard.rotation.x = Math.PI / 2; vedCard.position.z = VED_H / 2 - 0.02 * VED_H + 0.03;
+vedCard.castShadow = true;
+vedCard.customDepthMaterial = new THREE.MeshDepthMaterial({depthPacking: THREE.RGBADepthPacking, map: vedTex.explain_closed, alphaTest: 0.5});
+ved.add(vedCard);
+const edgeM = new THREE.MeshStandardMaterial({color: '#efe3c8', alphaMap: vedTex.explain_closed, alphaTest: 0.5, roughness: 0.85, side: THREE.DoubleSide});
+const vedEdge = new THREE.Mesh(vedGeo, edgeM); vedEdge.rotation.x = Math.PI / 2; vedEdge.scale.set(1.012, 1.006, 1); vedEdge.position.set(0, 0.008, vedCard.position.z); ved.add(vedEdge);
+const base = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.03, 48), new THREE.MeshStandardMaterial({color: '#1d2a33', roughness: 0.4})); base.rotation.x = Math.PI / 2; base.position.z = 0.015; base.receiveShadow = true; ved.add(base);
+const ring = new THREE.Mesh(new THREE.TorusGeometry(0.34, 0.012, 10, 64), new THREE.MeshStandardMaterial({color: '#d4a64a', metalness: 1, roughness: 0.3})); ring.position.z = 0.03; ved.add(ring);
+const vedKey = new THREE.SpotLight('#ffe6c8', 0, 6, 0.5, 0.6, 1.5); scene.add(vedKey); scene.add(vedKey.target);
+const VED_POS = new THREE.Vector3(0.6, 2.05, 0);
+
+// ---------------------------------------------------------------- room light (fluorescent 1983 lab + window sun)
+const hemi = new THREE.HemisphereLight('#fff4e0', '#5a4a30', 0.55); hemi.position.set(0, 0, 3); scene.add(hemi);
+const sun = new THREE.SpotLight('#ffd9a0', 10, 12, 0.6, 0.8, 1.2); sun.position.set(-2.4, 4.0, 2.4); sun.target.position.set(-0.3, 2.6, 0.5);
+sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); sun.shadow.bias = -0.0008; scene.add(sun); scene.add(sun.target);
+const key = new THREE.SpotLight('#fff0dc', 16, 12, 0.6, 0.9, 1.3); key.position.set(-1.2, -1.2, 2.9); key.target.position.set(0, 3.0, 0.9);
+key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0005; key.shadow.radius = 4; scene.add(key); scene.add(key.target);
+const fill = new THREE.PointLight('#cfe0ff', 1.5, 8, 2); fill.position.set(1.8, 0.5, 2.4); scene.add(fill);
+
+// ---------------------------------------------------------------- post
+const composer = new EffectComposer(renderer);
+composer.setPixelRatio(1); composer.setSize(W, H);
+composer.addPass(new RenderPass(scene, cam));
+const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.5, 0.45, 0.9); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+
+// ---------------------------------------------------------------- live screens (redrawn per frame)
+function drawCRT(t, glow) {
+  const c = crtTex.userData.canvas, g = c.getContext('2d'), w = c.width, h = c.height;
+  g.fillStyle = '#031208'; g.fillRect(0, 0, w, h);
+  g.strokeStyle = 'rgba(80,255,140,0.12)'; g.lineWidth = 1;
+  for (let x = 0; x < w; x += 32) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); }
+  for (let y = 0; y < h; y += 32) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
+  g.lineWidth = 3;
+  for (let ch = 0; ch < 4; ch++) {
+    g.strokeStyle = ch === 1 ? '#ffe36b' : '#5dff9a'; g.beginPath();
+    for (let x = 0; x < w; x += 3) {
+      const tt = t * 2.2 + x / w * 1.6;
+      let y = 60 + ch * 90 + 14 * Math.sin(tt * 23 + ch) + 8 * Math.sin(tt * 51 + ch * 2) + 5 * Math.sin(tt * 97);
+      if (ch === 1) { const ph = ((tt * 0.6) % 1); y -= ph > 0.45 ? Math.pow((ph - 0.45) / 0.55, 2) * 55 : 0; }
+      x ? g.lineTo(x, y) : g.moveTo(x, y);
+    }
+    g.stroke();
+  }
+  g.fillStyle = '#5dff9a'; g.font = 'bold 22px monospace'; g.fillText('Cz   EEG   CH 2', 12, 24);
+  g.fillStyle = 'rgba(0,0,0,0.18)'; for (let y = 0; y < h; y += 4) g.fillRect(0, y, w, 2);
+  crtTex.needsUpdate = true;
+}
+function drawChart(t) {
+  const c = chartTex.userData.canvas, g = c.getContext('2d'), w = c.width, h = c.height;
+  g.fillStyle = '#f6f1e4'; g.fillRect(0, 0, w, h);
+  g.strokeStyle = 'rgba(200,80,80,0.25)'; g.lineWidth = 1; for (let x = (-t * 60) % 24; x < w; x += 24) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); }
+  g.strokeStyle = '#1b2a6b'; g.lineWidth = 2;
+  for (let ch = 0; ch < 4; ch++) { g.beginPath();
+    for (let x = 0; x < w; x += 2) { const tt = t * 1.2 + x / w; const y = 34 + ch * 60 + 10 * Math.sin(tt * 40 + ch * 3) + 6 * Math.sin(tt * 87 + ch); x ? g.lineTo(x, y) : g.moveTo(x, y); }
+    g.stroke(); }
+  chartTex.needsUpdate = true;
+}
+
+// ---------------------------------------------------------------- timeline helpers
+const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+const lerp = (a, b, t) => a + (b - a) * t;
+function path(keys, t) {
+  if (t <= keys[0][0]) return new THREE.Vector3(...keys[0].slice(1));
+  if (t >= keys[keys.length - 1][0]) return new THREE.Vector3(...keys[keys.length - 1].slice(1));
+  const pts = keys.map((k) => new THREE.Vector3(...k.slice(1)));
+  const c = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+  let i = 0; while (keys[i + 1][0] < t) i++;
+  const u = (t - keys[i][0]) / (keys[i + 1][0] - keys[i][0]);
+  const ue = u * u * (3 - 2 * u) * 0.5 + u * 0.5;
+  return c.getPoint((i + ue) / (keys.length - 1));
+}
+const E1 = s8 - 0.0001;
+const CAM1 = [[0, -0.1, -0.9, 1.7], [s2 - 0.5, -1.0, 1.5, 1.3], [s2 + 0.55, 0.15, 1.75, 1.5], [s3 + 0.4, 0.8, 2.75, 1.75], [s4 - 0.1, 0.95, 3.15, 1.82],
+  [s4 + 0.9, 0.3, 1.5, 1.6], [s5 + 0.2, -0.3, 0.75, 1.55], [s5 + 1.3, 0.1, 0.45, 1.45], [E1, 0.3, 0.5, 1.4]];
+const TGT1 = [[0, -0.5, 3.6, 1.05], [s2 - 0.5, -1.55, 3.35, 0.98], [s2 + 0.55, 0.95, 4.36, 1.75], [s3 + 0.4, 1.05, 4.36, 1.84], [s4 - 0.1, 1.05, 4.36, 1.85],
+  [s4 + 0.9, -0.3, 3.9, 1.65], [s5 + 0.2, -0.55, 3.9, 1.6], [s5 + 1.3, 0.2, 3.2, 1.4], [E1, 0.45, 3.0, 1.3]];
+const LENS1 = [[0, 26], [s2, 30], [s3, 34], [s4 + 0.5, 24], [E1, 26]];
+const CAM2 = [[s8, -1.9, 1.0, 1.65], [s8 + 1.8, -1.3, 1.35, 1.6], [s9, -0.8, 1.7, 1.62], [TOTAL, -0.45, 2.15, 1.72]];
+const TGT2 = [[s8, -0.7, 3.9, 1.55], [s8 + 1.8, -0.55, 3.9, 1.65], [s9, -0.25, 3.9, 1.85], [TOTAL, 0.25, 3.9, 2.0]];
+const LENS2 = [[s8, 24], [TOTAL, 28]];
+function lensAt(L, t) { let i = 0; while (i < L.length - 2 && L[i + 1][0] < t) i++; return lerp(L[i][1], L[i + 1][1], ss(L[i][0], L[i + 1][0], t)); }
+
+function visAt(T_) {
+  for (const i of [9, 8, 5, 4, 3, 2, 1]) if (T_ >= start[i]) {
+    const v = (T.vis[i] || [])[Math.floor((T_ - start[i] - (T.lead[i] || 0)) * FPS)];
+    return v || 'closed';
+  }
+  return 'closed';
+}
+
+const BLUE = [new THREE.Vector3(0.62, 0.86, 1.0), new THREE.Vector3(0.025, 0.07, 0.17), new THREE.Vector3(0.5, 0.85, 1.0)];
+const VIOLET = [new THREE.Vector3(1.0, 0.45, 0.95), new THREE.Vector3(0.07, 0.02, 0.12), new THREE.Vector3(1.0, 0.5, 0.9)];
+const clockA = (T_) => (T_ / 2.56) * Math.PI * 2;     // Libet clock: one turn per 2.56 s
+const DECIDE_T = s3 + 1.25;
+
+function setState(T_, still = null) {
+  const second = !still && T_ >= s8;
+  let mB = 0, pal = BLUE;
+  if (!still) {
+    if (!second) mB = ss(s4 - 0.35, s4 + 0.85, T_) * (1 - ss(s5 + 0.35, s5 + 1.35, T_));
+    else { mB = ss(s8 + 0.1, s8 + 1.2, T_); pal = VIOLET; }
+  }
+  U.uMorph.value = mB; U.uLine.value.copy(pal[0]); U.uBase.value.copy(pal[1]); U.uSeamC.value.copy(pal[2]);
+  drawCRT(T_, mB); drawChart(T_);
+  // clock spot; in scene 3 a green ring freezes where "you decided"
+  const a = clockA(T_);
+  spot.position.set(CLK.x + Math.sin(a) * CR * 0.8, CLK.y - 0.03, CLK.z + Math.cos(a) * CR * 0.8);
+  spotL.position.copy(spot.position).add(new THREE.Vector3(0, -0.1, 0)); spotL.intensity = 0.6 * (1 - mB);
+  const ad = clockA(DECIDE_T);
+  mark.position.set(CLK.x + Math.sin(ad) * CR * 0.8, CLK.y - 0.035, CLK.z + Math.cos(ad) * CR * 0.8);
+  markM.opacity = still ? 0 : ss(DECIDE_T, DECIDE_T + 0.2, T_) * (1 - ss(s5, s5 + 0.6, T_)) * (second ? 0 : 1);
+  // B: the RP climbs in mid-air (draws in scene 4), markers in 4-5; it stays glowing in C
+  const draw = still ? 0 : (second ? 0 : ss(s4 + 0.15, s4 + 2.0, T_));
+  rp.visible = draw > 0.003; rpGeo.setDrawRange(0, Math.floor(rpIdx * draw / 3) * 3);
+  axisM.opacity = second ? 0 : ss(s4 + 0.05, s4 + 0.5, T_) * (still ? 0 : 1);
+  const mo = (m, a0) => { const o = (still || second) ? 0 : ss(a0, a0 + 0.3, T_); m[0].opacity = o; m[1].opacity = o; };
+  mo(mkBrain, s4 + 0.55); mo(mkMove, s4 + 1.95); mo(mkYou, s5 + 0.05);
+  gapM.opacity = (still || second) ? 0 : 0.22 * ss(s5 + 0.35, s5 + 0.9, T_);
+  // D: noise traces draw, the threshold appears, trace 0 crosses and flashes
+  const nd = second ? ss(s8 + 0.4, s9 + 0.9, T_) : 0;
+  NZ.forEach((z, j) => { z.mesh.visible = second && nd > 0.005; z.geo.setDrawRange(0, Math.floor(z.n * Math.min(1, nd * (j === 0 ? 1 : 1.02)) / 3) * 3); });
+  thrM.opacity = second ? ss(s8 + 1.4, s8 + 1.9, T_) : 0; thrLM.opacity = thrM.opacity;
+  const cross = second ? ss(s9 + 0.75, s9 + 0.95, T_) : 0;
+  NZ[0].m.color.copy(NZ[0].base).multiplyScalar(1 + 1.2 * cross);
+  NZ.slice(1).forEach((z) => z.m.color.copy(z.base).multiplyScalar(1 - 0.55 * cross));
+  flash.position.copy(NZ[0].last); flashM.opacity = 0.7 * cross * (1 - ss(s9 + 1.1, s9 + 1.7, T_) * 0.7); flash.scale.setScalar(0.6 + cross * 0.5);
+  // light: bright lab -> dim under the grid
+  key.intensity = 16 * (0.3 + 0.7 * (1 - mB)); sun.intensity = 10 * (1 - mB * 0.8);
+  hemi.intensity = 0.55 * (1 - mB * 0.6); lampL.intensity = 1.2 * (1 - mB); fill.intensity = 1.5 * (1 - mB * 0.5);
+  bloom.strength = 0.4 + 0.35 * mB;
+  PANEL_M.color.set('#fff6e0').multiplyScalar(1.6 * (1 - mB) + 0.05);
+  // Ved: rises in as a standee at the start of scene 5, talks there, then leaves the world (not in part 2)
+  const vin = still === 'ved' ? 1 : (second ? 0 : ss(s5 - 0.15, s5 + 0.4, T_));
+  ved.visible = vin > 0.01 && still !== true;
+  ved.position.copy(VED_POS); ved.scale.set(1, 1, Math.max(0.001, vin)); ved.rotation.z = 0.25 + 0.04 * Math.sin(T_ * 0.7);
+  const pose = T_ > s5 + 0.9 ? 'point' : 'explain';
+  let mouth = visAt(T_); if (T_ < s5) mouth = 'closed';
+  const blink = (Math.floor(T_ * FPS) % 97) < 4 && mouth === 'closed';
+  const tx = vedTex[`${pose}_${blink ? 'blink' : mouth}`] || vedTex[`${pose}_closed`];
+  vedM.map = tx; vedM.emissiveMap = tx; vedCard.customDepthMaterial.map = tx; edgeM.alphaMap = vedTex[`${pose}_closed`];
+  vedM.needsUpdate = true;
+  vedKey.position.set(VED_POS.x - 1.2, VED_POS.y - 1.8, 2.6); vedKey.target.position.set(VED_POS.x, VED_POS.y, 1.0);
+  vedKey.intensity = 3.2 * vin;
+}
+
+window.renderAt = (T_) => {
+  setState(T_);
+  const second = T_ >= s8;
+  const p = path(second ? CAM2 : CAM1, T_), q = path(second ? TGT2 : TGT1, T_);
+  cam.position.copy(p); cam.lookAt(q); cam.fov = fovOf(lensAt(second ? LENS2 : LENS1, T_)); cam.updateProjectionMatrix();
+  composer.render();
+  return true;
+};
+window.renderStill = (pos, tgt, lens, withVed = false) => {
+  setState(1.3, withVed ? 'ved' : true);
+  if (withVed) { ved.visible = true; ved.scale.set(1, 1, 1); }
+  cam.position.set(...pos); cam.lookAt(new THREE.Vector3(...tgt)); cam.fov = fovOf(lens); cam.updateProjectionMatrix(); cam.updateMatrixWorld(true);
+  composer.render();
+  const M = cam.matrixWorld.elements;
+  return {matrix_world: [[M[0], M[4], M[8], M[12]], [M[1], M[5], M[9], M[13]], [M[2], M[6], M[10], M[14]], [0, 0, 0, 1]],
+          lens, sensor: 36, fit: 'AUTO', w: W, h: H};
+};
+window.TOTAL = TOTAL;
+window.READY = true;
+</script></body></html>

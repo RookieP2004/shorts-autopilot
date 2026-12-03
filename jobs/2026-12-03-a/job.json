@@ -1,0 +1,941 @@
+{
+ "id": "2026-12-03-a",
+ "title": "Does your brain decide before you do? 🧠",
+ "description": "In 1983 Benjamin Libet had volunteers flick their wrist whenever they liked while watching a fast clock, and report when they felt the urge. A brain signal, the readiness potential, started climbing about 350 milliseconds before that moment, and headlines declared free will dead. But in 2012 Schurger, Sitt and Dehaene showed the climb can come from random neural noise drifting until it crosses a threshold, and in 2019 Maoz and colleagues found the early signal was absent when people made a real choice (which charity gets $1,000). Free will isn't proven, but Libet didn't disprove it.\n\nSources: Libet et al. 1983, Brain 106:623; Schurger, Sitt & Dehaene 2012, PNAS; Maoz et al. 2019, eLife; BBC Science Focus; MIT Technology Review (2026).",
+ "tags": [
+  "free will",
+  "Libet experiment",
+  "neuroscience",
+  "philosophy",
+  "readiness potential",
+  "brain",
+  "psychology",
+  "consciousness",
+  "explained",
+  "science"
+ ],
+ "hashtags": [
+  "#philosophy",
+  "#neuroscience"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#philosophy",
+   "#freewill",
+   "#neuroscience",
+   "#psychologyfacts",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "deep-question",
+  "topic": "does your brain decide before you do: Libet 1983 (wrist flick + fast clock; readiness potential ~350 ms before the felt urge; 'free will is dead' headlines); twist: Schurger 2012 (the climb can be random noise crossing a threshold); Maoz 2019 (the signal is absent for deliberate $1,000 charity choices); verdict: not disproven, the viewer decides",
+  "hook": "question",
+  "idea_source": "viral-shaped (a famous 'impossible' question made simple with one experiment) + unique (the twist that reverses the famous result, rarely in Shorts) + trending (free-will research in the news in 2026, MIT Technology Review); lane philosophy and God; first deep-question Short",
+  "lane": "philosophy and God",
+  "role": "project planner",
+  "explain": "story (one experiment with a twist)",
+  "role_visual": "Ved as a project planner: clipboard in hand at the hook, then a cream Gantt board 'PROJECT: ONE DECISION' with the timeline in milliseconds (brain signal -550, you decide -200, wrist moves 0)",
+  "styles": [
+   "native-3d-world",
+   "style-morph (1983 lab -> blueprint signal -> real -> violet noise grid)",
+   "ved-standee",
+   "lab-plates",
+   "gantt-card",
+   "RS-03",
+   "hud",
+   "stamp",
+   "tag",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://academic.oup.com/brain/article-abstract/106/3/623/271932",
+   "https://ui.adsabs.harvard.edu/abs/2012PNAS..109E2904S",
+   "https://doaj.org/article/3e3f2d210064457c9629b83612df1bd5",
+   "https://www.sciencefocus.com/wellbeing/free-will-neuroscience",
+   "https://www.technologyreview.com/2026/04/13/1135162/uri-maoz-does-free-will-exist/amp/"
+  ],
+  "humour": {
+   "trend": "'huss huss huss' (Dec 2026 lip-sync trend: grinding away while nobody sees), as a text card only: Ved's neurons working before he 'chooses'",
+   "beat": "side_eye",
+   "scene": 7
+  },
+  "claims": [
+   {
+    "claim": "Libet 1983: readiness potential onset preceded the reported urge by ~350 ms on average",
+    "tag": "PROVEN",
+    "source": "https://academic.oup.com/brain/article-abstract/106/3/623/271932"
+   },
+   {
+    "claim": "volunteers flexed the wrist at will and reported a revolving clock spot's position at the urge",
+    "tag": "PROVEN",
+    "source": "https://academic.oup.com/brain/article-abstract/106/3/623/271932"
+   },
+   {
+    "claim": "the build-up can be spontaneous noise crossing a threshold (accumulator model)",
+    "tag": "THEORY",
+    "source": "https://ui.adsabs.harvard.edu/abs/2012PNAS..109E2904S"
+   },
+   {
+    "claim": "RPs were absent for deliberate $1000 donation choices, present for arbitrary ones",
+    "tag": "PROVEN",
+    "source": "https://doaj.org/article/3e3f2d210064457c9629b83612df1bd5"
+   },
+   {
+    "claim": "free will is not disproven by Libet-type data; the question stays open",
+    "tag": "THEORY",
+    "source": "https://www.sciencefocus.com/wellbeing/free-will-neuroscience"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "BRAIN DECIDES *FIRST?*",
+  "title_y": 0.2,
+  "title_size": 140,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#7fd0ff",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#0b1a3a",
+   "#4a1a5a"
+  ],
+  "tint_amount": 0.22,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-03-a/assets/plate_lab_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.62,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   },
+   {
+    "type": "image",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 320'><rect x='10' y='24' width='220' height='290' rx='16' fill='#8a5a2b'/><rect x='28' y='48' width='184' height='250' rx='6' fill='#fbf6ea'/><rect x='82' y='10' width='76' height='40' rx='10' fill='#9aa3ad'/><rect x='44' y='78' width='120' height='12' rx='5' fill='#3b82c4'/><rect x='44' y='112' width='150' height='12' rx='5' fill='#3b82c4'/><rect x='44' y='146' width='90' height='12' rx='5' fill='#2e9e5b'/><rect x='44' y='180' width='140' height='12' rx='5' fill='#e0a325'/><rect x='44' y='214' width='110' height='12' rx='5' fill='#cbbd9c'/><rect x='44' y='248' width='130' height='12' rx='5' fill='#cbbd9c'/><path d='M150 230 l18 18 l34 -40' stroke='#2e9e5b' stroke-width='10' fill='none' stroke-linecap='round'/></svg>",
+    "x": 0.22,
+    "y": 0.62,
+    "w": 0.24,
+    "enter": "none",
+    "rotate": -8
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "style_override": {
+  "scene_pad": 0.0,
+  "scene_lead": 0.0
+ },
+ "scenes": [
+  {
+   "say": "Your brain picks *before* you do.",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_close.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.08
+      },
+      {
+       "t": 2.6,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "surprised",
+     "x": 0.6,
+     "y": 0.95,
+     "h": 0.9,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "explain",
+       1.0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 320'><rect x='10' y='24' width='220' height='290' rx='16' fill='#8a5a2b'/><rect x='28' y='48' width='184' height='250' rx='6' fill='#fbf6ea'/><rect x='82' y='10' width='76' height='40' rx='10' fill='#9aa3ad'/><rect x='44' y='78' width='120' height='12' rx='5' fill='#3b82c4'/><rect x='44' y='112' width='150' height='12' rx='5' fill='#3b82c4'/><rect x='44' y='146' width='90' height='12' rx='5' fill='#2e9e5b'/><rect x='44' y='180' width='140' height='12' rx='5' fill='#e0a325'/><rect x='44' y='214' width='110' height='12' rx='5' fill='#cbbd9c'/><rect x='44' y='248' width='130' height='12' rx='5' fill='#cbbd9c'/><path d='M150 230 l18 18 l34 -40' stroke='#2e9e5b' stroke-width='10' fill='none' stroke-linecap='round'/></svg>",
+     "x": 0.24,
+     "y": 0.6,
+     "w": 0.2,
+     "enter": "none",
+     "keys": [
+      {
+       "t": 0,
+       "rot": -10,
+       "y": 0.6
+      },
+      {
+       "t": 2.4,
+       "rot": -4,
+       "y": 0.58
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "YOUR BRAIN DECIDES *FIRST?*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 120,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "say": "Nineteen eighty-three. Benjamin Libet wires up volunteers.",
+   "caption": "1983. Benjamin Libet wires up volunteers.",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 0.0,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "tag",
+     "text": "PROVEN: LIBET ET AL., 1983",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.4,
+     "size": 50,
+     "sfx": "type",
+     "sfx_gain": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Flick your wrist anytime. Watch the fast *clock*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 3.9,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "sfx": "whoosh",
+     "sfx_gain": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Note where the dot was when you *decided*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 6.8,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "say": "But a brain signal was already *climbing*,",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 8.9667,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "sfx": "sweep",
+     "sfx_gain": 0.8
+    },
+    {
+     "type": "tag",
+     "text": "EEG: READINESS POTENTIAL",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.3,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "about *three hundred fifty* milliseconds earlier.",
+   "caption": "about *350 milliseconds* earlier.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 11.2667,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "brain's head start",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "suffix": " ms",
+     "steps": [
+      [
+       0.3,
+       0
+      ],
+      [
+       1.6,
+       350
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Brain first, *you* second. Headlines: free will is *dead*.",
+   "caption_y": 0.78,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.04
+      },
+      {
+       "t": 3.8,
+       "scale": 1.1
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2756,
+     "y": 0.5853,
+     "h": 0.4283,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       2.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#d9a37e",
+       "hair": [
+        "#3a2418",
+        "short"
+       ],
+       "top": [
+        "#c46a2a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3b4a6b",
+        "trousers"
+       ],
+       "shoes": "#2a1a12"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.8098,
+     "y": 0.6251,
+     "h": 0.5743,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.5
+      ],
+      [
+       "serious",
+       2.4
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 430'><rect x='6' y='6' width='588' height='418' rx='22' fill='#f6eedb' stroke='#d6c29a' stroke-width='5'/><text x='300' y='58' font-family='Anton, sans-serif' font-size='40' text-anchor='middle' fill='#2b2118'>PROJECT: ONE DECISION</text><text x='300' y='92' font-family='DM Sans, sans-serif' font-size='22' text-anchor='middle' fill='#6b5a44'>TIME BEFORE THE MOVE (MILLISECONDS)</text><line x1='170' y1='112' x2='170' y2='372' stroke='#d9cbb0' stroke-width='2'/><line x1='230' y1='112' x2='230' y2='372' stroke='#d9cbb0' stroke-width='2'/><line x1='290' y1='112' x2='290' y2='372' stroke='#d9cbb0' stroke-width='2'/><line x1='350' y1='112' x2='350' y2='372' stroke='#d9cbb0' stroke-width='2'/><line x1='410' y1='112' x2='410' y2='372' stroke='#d9cbb0' stroke-width='2'/><line x1='470' y1='112' x2='470' y2='372' stroke='#d9cbb0' stroke-width='2'/><line x1='530' y1='112' x2='530' y2='372' stroke='#d9cbb0' stroke-width='2'/><text x='24' y='170' font-family='Anton, sans-serif' font-size='26' fill='#2b2118'>BRAIN SIGNAL</text><rect x='200' y='140' width='354' height='44' rx='10' fill='#3b82c4'/><text x='210' y='172' font-family='Anton, sans-serif' font-size='26' fill='#ffffff'>-550</text><text x='24' y='250' font-family='Anton, sans-serif' font-size='26' fill='#2b2118'>YOU DECIDE</text><rect x='410' y='220' width='144' height='44' rx='10' fill='#2e9e5b'/><text x='420' y='252' font-family='Anton, sans-serif' font-size='26' fill='#ffffff'>-200</text><text x='24' y='330' font-family='Anton, sans-serif' font-size='26' fill='#2b2118'>WRIST MOVES</text><rect x='530' y='300' width='24' height='44' rx='10' fill='#e0a325'/><text x='540' y='332' font-family='Anton, sans-serif' font-size='26' fill='#ffffff'>0</text><line x1='530' y1='112' x2='530' y2='380' stroke='#c0392b' stroke-width='5'/><text x='200' y='404' font-family='DM Sans, sans-serif' font-size='22' fill='#3b82c4'>350 MS HEAD START</text></svg>",
+     "x": 0.5,
+     "y": 0.2,
+     "w": 0.7,
+     "enter": "none",
+     "sfx": "paper",
+     "keys": [
+      {
+       "t": 0,
+       "y": 0.5,
+       "rot": -8,
+       "opacity": 0
+      },
+      {
+       "t": 0.4,
+       "y": 0.2,
+       "rot": -1.5,
+       "opacity": 1,
+       "ease": "back"
+      },
+      {
+       "t": 3.8,
+       "y": 0.195,
+       "rot": -0.5
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "FREE WILL: DEAD?",
+     "tone": "red",
+     "angle": -8,
+     "size": 64,
+     "x": 0.5,
+     "y": 0.36,
+     "at": 2.5,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "dur": 1.3,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_close.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.3,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.05,
+    "dur": 1.0,
+    "who": "ved",
+    "text": "my neurons before I 'choose': *huss huss huss*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "say": "Twist: in twenty twelve, that climb looked like random *noise*,",
+   "caption": "Twist: in 2012, that climb looked like random *noise*,",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 13.7667,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "sfx": "glitch",
+     "sfx_gain": 0.6
+    },
+    {
+     "type": "tag",
+     "text": "THEORY: SCHURGER ET AL., 2012",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.5,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "drifting until it crosses a *line*.",
+   "transition": "cut",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-03-a/assets/world.mp4",
+     "from": 17.4667,
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "tag",
+     "text": "NOISE CROSSES THE LINE",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.75,
+     "size": 50,
+     "sfx": "hit",
+     "sfx_gain": 0.8
+    }
+   ]
+  },
+  {
+   "say": "In twenty nineteen, choosing which charity gets *a thousand dollars*,",
+   "caption": "In 2019, choosing which charity gets *$1,000*,",
+   "transition": "zoom",
+   "caption_y": 0.8,
+   "pad": 0.2,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 14,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.18
+      },
+      {
+       "t": 4.0,
+       "scale": 1.24
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-03",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.94,
+     "h": 0.66,
+     "at": 0.0,
+     "props": {
+      "title": "BRAIN'S HEAD START",
+      "backdrop": "dim",
+      "left": {
+       "label": "RANDOM PICK",
+       "value": 350,
+       "unit": "ms"
+      },
+      "right": {
+       "label": "$1,000 CHOICE",
+       "value": 0,
+       "unit": "ms"
+      },
+      "verdict": "SIGNAL GONE"
+     }
+    }
+   ]
+  },
+  {
+   "say": "that early signal *vanished*.",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_screen.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.2,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "surprised",
+     "x": 0.62,
+     "y": 0.95,
+     "h": 0.9,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "tag",
+     "text": "PROVEN: MAOZ ET AL., 2019",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.3,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "So free will? *Not* disproven.",
+   "caption_y": 0.78,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 2.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3087,
+     "y": 0.5376,
+     "h": 0.287,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "happy",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#d9a37e",
+       "hair": [
+        "#3a2418",
+        "short"
+       ],
+       "top": [
+        "#c46a2a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3b4a6b",
+        "trousers"
+       ],
+       "shoes": "#2a1a12"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.8045,
+     "y": 0.561,
+     "h": 0.3716,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "NOT DISPROVEN",
+     "tone": "green",
+     "angle": -6,
+     "size": 84,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.6,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "say": "You decided to watch this... *right?*",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.2,
+      "zoom": 1.12,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-03-a/assets/plate_lab_close.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.4,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "smirk",
+     "x": 0.58,
+     "y": 0.95,
+     "h": 0.9,
+     "enter": "none",
+     "acting": [
+      [
+       "smirk",
+       0
+      ],
+      [
+       "side_eye",
+       1.3
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "YOU *DECIDED*... RIGHT?",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 110,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.2
+    }
+   ]
+  }
+ ]
+}

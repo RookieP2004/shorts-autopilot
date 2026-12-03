@@ -156,7 +156,8 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [fiction-made-real | fiction made real] Could the Earth be hollow? · gravity maths says no, and seismic waves prove the core · verify
 - [fiction-made-real | fiction made real] Could a giant like in fairy tales stand up? · square-cube law: bones snap above ~3 m · verify
 - [deep-question | philosophy and God] Is God real? What science can and can't test · the strongest arguments on each side, no verdict, respectful · even-handed
-- [deep-question | philosophy and God] Do you have free will? · Libet experiment, what it does and doesn't show · verify
+- [deep-question | philosophy and God] Are you still you after your cells are replaced? · Ship of Theseus + real turnover numbers (Sender & Milo 2021: ~330 billion cells a day; neurons and lens cells last a lifetime, the '7 years' myth) · verify
+- [deep-question | mind and psychology] Red button or blue button? · the viral survival poll as a game-theory lesson (trust, coordination) · even-handed
 - [deep-question | philosophy and God] Are we living in a simulation? · Bostrom's trilemma, why it can't be tested yet · verify
 - [deep-question | philosophy and God] What happens to "you" if you're copied atom by atom? · the teleporter paradox · thought experiment
 - [deep-question | philosophy and God] Why is there something rather than nothing? · physics' "nothing" vs philosophy's nothing · even-handed
