@@ -125,3 +125,13 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Cause:** the cycle's calls went on 3-a-day bonus Shorts on 11-29 without their thumbnails (lesson 12-01).
 - **Rule (owner's choice):** when Zapier is used up, slot a still makes the Short, posts the Reel, and sends the owner a
   ready "upload this yourself" pack (video, thumbnail, title, description, tags) with a push notification; log `YT manual (owner)`.
+
+## 2026-12-03: Instagram API refused the Reel ("API access blocked")
+- **What:** the 12-03-a Reel couldn't be posted: the first Graph API call (`<ig user>/media`) returned 400, code 200,
+  subcode 5258005, "API access blocked." The YouTube side was already a manual upload (Zapier used up).
+- **Cause:** on Meta's side (the "Explainer Poster" app or its system-user token was blocked/restricted); not something a
+  run can fix. The run also didn't send the owner's 30-minute "post it yourself" notice before starting the window.
+- **Rule:** send the Reel notice (push + message with video, cover and caption) before starting the IG window, always. If
+  the API answers "API access blocked", don't retry in a loop: tell the owner in the run's message that the Reel must be
+  posted by hand and that the app needs checking in Meta's App Dashboard / Business Settings; postcheck stays MISSING until
+  a real Reel link is logged.
