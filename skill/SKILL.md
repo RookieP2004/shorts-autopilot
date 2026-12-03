@@ -320,8 +320,15 @@ views as US mornings start); `a` = the regular daily Short, `b` (~18:00-20:30) a
 (only near the end of the Zapier billing cycle, section 3c). YouTube says publish time doesn't directly change a video's
 long-term performance, so never delay a ready video to hit a time. The slot id is `YYYY-MM-DD-<slot>`, using the IST date. Never post the same format three
 days in a row, nor the same format twice on one day. If `log.md` already has that id, or `jobs/<id>/` exists in the repo, the slot is done. Stop.
-**Budget first:** run `python -m autopilot budget --need upload` before researching. If it exits 3, don't make the video;
-send the owner one SendUserMessage saying today's Short was skipped because the Zapier budget is used up, and stop.
+**Budget first:** run `python -m autopilot budget --need upload` before researching. If it exits 3 (Zapier used up until the
+reset), still make the Short in full for slot `a` (same bar, same gate; bonus slots stop quietly as before) - owner's choice
+2026-12-03: "make them, I upload". Post its Reel on Instagram as usual (no Zapier). Instead of the Zapier upload: push the
+video and thumbnail with `scripts/push_media.sh` (as `<id>` and `<id>-thumb`), print the title, description and tags with
+`python -m autopilot zapier jobs/<id>/job.json`, and send the owner one PushNotification plus one SendUserMessage headed
+"Please upload this one yourself (Zapier is used up until <reset date>)" with: the video link, the thumbnail link, the title,
+description and tags ready to copy, and "set the thumbnail in YouTube Studio". Log the line with `| YT manual (owner)` instead
+of a YouTube id (postcheck accepts that). When he sends the YouTube link, put it in the log line and record
+`budget --add thumb_owner --ref <id>`.
 For slot `a`, pass `--ref <slot id>`: exit code 4 means today is the long video's day (Saturday, free plan). Stop quietly.
 
 **The bar (owner, 2026-11-23: "compare this with what we created yesterday... is it really the improved version?").** Every

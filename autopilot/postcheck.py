@@ -16,16 +16,18 @@ def check(sid):
     if not line:
         miss.append(f"no log.md line for {sid}")
     else:
-        if not re.search(r"youtube\.com/shorts/[\w-]{11}|youtu\.be/[\w-]{11}|watch\?v=[\w-]{11}", line):
+        manual = "YT manual (owner)" in line   # Zapier used up: the owner uploads it himself (2026-12-03)
+        if not manual and not re.search(r"youtube\.com/shorts/[\w-]{11}|youtu\.be/[\w-]{11}|watch\?v=[\w-]{11}", line):
             miss.append("no YouTube link in the log line: the video is not posted (see lessons.md, 11-24/11-26)")
         if not sid.endswith("-L") and " | IG " not in line:
             miss.append("no Instagram Reel in the log line")
     led = json.load(open(os.path.join(ROOT, "channel", "zapier_ledger.json")))
     calls = led["calls"] if isinstance(led, dict) and "calls" in led else led
     kinds = {c.get("kind") for c in calls if c.get("ref") == sid}
-    if "upload" not in kinds:
+    manual = bool(line) and "YT manual (owner)" in line
+    if "upload" not in kinds and not manual:
         miss.append("no upload recorded in the Zapier ledger")
-    if not kinds & {"thumb", "thumb_owner"}:
+    if not manual and not kinds & {"thumb", "thumb_owner"}:
         miss.append("no thumbnail set yet: set it 10-15 min after the upload; every post needs one (lessons.md, 12-01)")
     return miss
 

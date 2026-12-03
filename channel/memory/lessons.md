@@ -118,3 +118,10 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   standee whose mouth texture follows the scene visemes; render_world.py renders frames + plates with Stage camera json).
   Order: build job -> time the voice (prepare) into world/timing.json -> render the world -> play it as `video` layers with
   `from` offsets across several scenes (cuts inside one clip keep the shot count up while the camera never stops).
+
+## 2026-12-03: no Short on 12-02 (Zapier used up)
+- **What:** the 12-02 slot-a run stopped at the budget check: 3 calls left, and a post now needs 2 plus the 2 thumbnails still
+  owed for 11-29-c and 11-30-a. The owner only noticed the next morning.
+- **Cause:** the cycle's calls went on 3-a-day bonus Shorts on 11-29 without their thumbnails (lesson 12-01).
+- **Rule (owner's choice):** when Zapier is used up, slot a still makes the Short, posts the Reel, and sends the owner a
+  ready "upload this yourself" pack (video, thumbnail, title, description, tags) with a push notification; log `YT manual (owner)`.
