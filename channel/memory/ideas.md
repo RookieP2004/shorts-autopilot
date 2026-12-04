@@ -15,7 +15,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 (no "drug lord" / "cartel" in it). Try the countdown hook on 2 Shorts; keep every Short at 25-35 s.)
 (Previous steer 2026-11-15: myth-busts and picturable physics/body questions; "you've been told X" on 2 Shorts — done.)
 
-- [big-question | animals and nature] Why do reindeer eyes turn blue in winter? · Arctic reindeer eyes shift gold to deep blue for the dark months; Christmas week · verify (Stokkan et al., Proc. R. Soc. B 2013)
+- [big-question | the body] Why can't you see colours in the dark? · rods vs cones, the Purkinje shift at dusk; follow-up angle on reindeer eyes; runner-up 2026-12-04 · verify
+- [myth-bust | cosmos and physics] "Snow is white" · each crystal is clear ice; white comes from light scattering off countless faces; runner-up 2026-12-04 · verify
 - [scale-shock | everyday mechanisms] How fast would Santa have to fly? · a classic number shock over one night of homes, US calendar · verify with fresh sources
 - [big-question | cosmos and physics] Why is Dec 21 the shortest day? · axial tilt shown with a lamp and an orange; solstice tie-in · verify (NASA)
 - [myth-bust | the body] "You lose most heat through your head" · roughly its share of skin; winter tie-in · verify (BMJ "Medical myths", 2008)

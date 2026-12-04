@@ -135,3 +135,12 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   the API answers "API access blocked", don't retry in a loop: tell the owner in the run's message that the Reel must be
   posted by hand and that the app needs checking in Meta's App Dashboard / Business Settings; postcheck stays MISSING until
   a real Reel link is logged.
+
+## 2026-12-04: a fresh workspace had no three.js, and a Short failed the gate on shot count after the world was built
+- **What:** (1) the native-world page loaded nothing (404s) because `motion/node_modules` didn't exist in the new
+  container; (2) the first render failed the gate with 11 scenes in 35 s (it counts scenes as shots, >= 1 per 2.5 s).
+- **Cause:** (1) section 0 setup installs Python deps and models but never `npm install` in `motion/` (the three.js the
+  world pages import lives there); (2) the script was split into scenes by line, not by picture, before timing the world.
+- **Rule:** before rendering a native world, run `npm install` in `motion/` (~30 s). Plan at least one scene per 2.3 s
+  of voice BEFORE timing the world: split the non-world lines (hook, cards, payoff) into separate shots so the world's
+  scenes and their timing never have to change (world.html's SC indices must match the job's scene indices).
