@@ -1,0 +1,6038 @@
+{
+ "id": "2026-12-07-a",
+ "title": "Your card tap visits 3 companies before the beep 💳",
+ "description": "When you tap a card, the request goes from the shop to the shop's bank (the acquirer), through the card network (Visa, Mastercard) to your bank (the issuer), which checks the card and your money or credit and sends back yes or no, usually in a few seconds. Visa says its network handles up to 83,000 transaction messages a second. But the approval moves no money: your bank only places a hold, and the money settles later. And a tap sends a one-time code, so the shop never sees your real card number.\n\nSources: Stripe (card authorization explained); Visa (inside VisaNet); Mastercard (what is tokenization).",
+ "tags": [
+  "how card payments work",
+  "contactless payment",
+  "tap to pay",
+  "credit card",
+  "Visa",
+  "authorization",
+  "pending transaction",
+  "tokenization",
+  "explained",
+  "technology"
+ ],
+ "hashtags": [
+  "#tech",
+  "#tapToPay"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#money",
+   "#contactlesspayment",
+   "#creditcard",
+   "#fintech",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "what happens when you tap a card: shop -> acquirer -> card network (Visa, up to 83,000 messages/s) -> your bank checks card + funds -> approval back in a few seconds; twist: no money moves, only a hold, settlement later; the shop gets a one-time code, never your card number",
+  "hook": "number-shock",
+  "idea_source": "ideas.md runner-up (card tap) reshaped; viral-shaped (everyday magic made simple) + trending (holiday shopping season, US); lane tech and the internet",
+  "lane": "tech and the internet",
+  "role": "shopkeeper",
+  "explain": "experiment",
+  "role_visual": "Ved behind his market-stall counter with a card terminal and a name badge; a customer taps",
+  "styles": [
+   "scene3d market stall",
+   "scene3d night route city",
+   "hud",
+   "optcard",
+   "stamp",
+   "RS-01",
+   "cream card",
+   "tag",
+   "comic"
+  ],
+  "characters": [
+   "ved"
+  ],
+  "sources": [
+   "https://stripe.com/resources/more/card-authorization-explained",
+   "https://corporate.visa.com/en/sites/visa-perspectives/security-trust/inside-visa-global-commerce-engine.html",
+   "https://www.mastercard.com/global/en/news-and-trends/stories/2025/what-is-tokenization.html"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "humour": {
+   "trend": "timeless dry reaction ('pending' for three days); no current US meme fit",
+   "beat": "side_eye",
+   "scene": 9
+  },
+  "claims": [
+   {
+    "claim": "tap -> acquirer -> card network -> issuer checks card and funds -> approve/decline, a few seconds",
+    "tag": "PROVEN",
+    "source": "https://stripe.com/resources/more/card-authorization-explained"
+   },
+   {
+    "claim": "VisaNet processes up to 83,000 transaction messages per second",
+    "tag": "PROVEN",
+    "source": "https://corporate.visa.com/en/sites/visa-perspectives/security-trust/inside-visa-global-commerce-engine.html"
+   },
+   {
+    "claim": "authorization moves no money; it places a hold; money settles later",
+    "tag": "PROVEN",
+    "source": "https://stripe.com/resources/more/card-authorization-explained"
+   },
+   {
+    "claim": "a tap sends a one-time code; the merchant never sees the real card number",
+    "tag": "PROVEN",
+    "source": "https://www.mastercard.com/global/en/news-and-trends/stories/2025/what-is-tokenization.html"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "WHERE YOUR *TAP* GOES",
+  "title_y": 0.16,
+  "title_size": 140,
+  "max_w": 0.95,
+  "blur": 3,
+  "glow": "#f2b04a",
+  "glow_x": 0.5,
+  "glow_y": 0.6,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1f2a3d",
+   "#2e9e5b"
+  ],
+  "tint_amount": 0.3,
+  "bg": [
+   {
+    "type": "scene3d",
+    "enter": "none",
+    "sky": [
+     "#0e1a33",
+     "#283a66",
+     "#4a4a78"
+    ],
+    "fog": {
+     "color": "#283a66",
+     "near": 25,
+     "far": 90,
+     "max": 0.5
+    },
+    "light": [
+     0.3,
+     -0.7,
+     0.65
+    ],
+    "camera": {
+     "pos": [
+      18,
+      14,
+      -24
+     ],
+     "target": [
+      -2,
+      2,
+      4
+     ],
+     "fov": 60
+    },
+    "objects": [
+     {
+      "shape": "plane",
+      "w": 90,
+      "d": 90,
+      "color": "#1f2a3d",
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "shape": "building",
+      "w": 4,
+      "d": 4,
+      "h": 3,
+      "pos": [
+       -12,
+       0,
+       3
+      ],
+      "color": "#e3a07a",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "cylinder",
+      "r": 1.6,
+      "h": 0.06,
+      "pos": [
+       -12,
+       0.03,
+       0
+      ],
+      "color": "#f2b04a"
+     },
+     {
+      "shape": "building",
+      "w": 4,
+      "d": 4,
+      "h": 7,
+      "pos": [
+       -4,
+       0,
+       9
+      ],
+      "color": "#7fa8c9",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "cylinder",
+      "r": 1.6,
+      "h": 0.06,
+      "pos": [
+       -4,
+       0.03,
+       6
+      ],
+      "color": "#f2b04a"
+     },
+     {
+      "shape": "building",
+      "w": 4,
+      "d": 4,
+      "h": 14,
+      "pos": [
+       4,
+       0,
+       3
+      ],
+      "color": "#4a6fa5",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "cylinder",
+      "r": 1.6,
+      "h": 0.06,
+      "pos": [
+       4,
+       0.03,
+       0
+      ],
+      "color": "#f2b04a"
+     },
+     {
+      "shape": "building",
+      "w": 4,
+      "d": 4,
+      "h": 9,
+      "pos": [
+       12,
+       0,
+       10
+      ],
+      "color": "#7fa8c9",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "cylinder",
+      "r": 1.6,
+      "h": 0.06,
+      "pos": [
+       12,
+       0.03,
+       7
+      ],
+      "color": "#f2b04a"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 4,
+      "pos": [
+       -26,
+       0,
+       22
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 11,
+      "pos": [
+       -22,
+       0,
+       25
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 9,
+      "pos": [
+       -18,
+       0,
+       28
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 7,
+      "pos": [
+       -14,
+       0,
+       22
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 5,
+      "pos": [
+       -10,
+       0,
+       25
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 12,
+      "pos": [
+       -6,
+       0,
+       28
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 10,
+      "pos": [
+       -2,
+       0,
+       22
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 8,
+      "pos": [
+       2,
+       0,
+       25
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 6,
+      "pos": [
+       6,
+       0,
+       28
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 4,
+      "pos": [
+       10,
+       0,
+       22
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 11,
+      "pos": [
+       14,
+       0,
+       25
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 9,
+      "pos": [
+       18,
+       0,
+       28
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 7,
+      "pos": [
+       22,
+       0,
+       22
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "building",
+      "w": 3,
+      "d": 3,
+      "h": 5,
+      "pos": [
+       26,
+       0,
+       25
+      ],
+      "color": "#2c3a55",
+      "windows": "#ffd98f"
+     },
+     {
+      "shape": "sphere",
+      "r": 0.7,
+      "pos": [
+       12,
+       2.5,
+       7
+      ],
+      "color": "#7dff9a",
+      "move": {
+       "to": [
+        -12,
+        2.5,
+        0
+       ],
+       "dur": 0.1,
+       "at": 0.0
+      }
+     }
+    ]
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.5,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "allow_outside_safe": true,
+    "ground": false,
+    "talk": false
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "style_override": {
+  "scene_pad": 0.0,
+  "scene_lead": 0.0
+ },
+ "scenes": [
+  {
+   "say": "Your card tap visits three companies before the beep.",
+   "lead": 0.1,
+   "caption_y": 0.74,
+   "caption": "Your card tap visits *three companies* before the beep.",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       2.6,
+       2.0,
+       -4.5
+      ],
+      "target": [
+       0.3,
+       1.3,
+       2.0
+      ],
+      "fov": 48,
+      "move": {
+       "to": [
+        1.6,
+        1.8,
+        -3.2
+       ],
+       "dur": 3.2
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      },
+      {
+       "shape": "person",
+       "pos": [
+        1.2,
+        0,
+        1.0
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#2f5f8f",
+       "legs": "#3a3e48",
+       "action": "point"
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.72,
+     "y": 0.74,
+     "h": 0.48,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "text",
+     "text": "3 COMPANIES. *1 BEEP.*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.16,
+     "size": 100,
+     "max_w": 0.88,
+     "stroke": "#1a1410",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Let's time one tap.",
+   "min_dur": 1.8,
+   "caption_y": 0.74,
+   "transition": "whip",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       0.6,
+       1.55,
+       0.6
+      ],
+      "target": [
+       0.6,
+       1.15,
+       1.8
+      ],
+      "fov": 40,
+      "move": {
+       "to": [
+        0.6,
+        1.4,
+        1.0
+       ],
+       "dur": 1.8
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "EXPERIMENT: 1 TAP",
+     "x": 0.08,
+     "y": 0.16,
+     "at": 0.2,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "First stop: the store's bank.",
+   "caption": "First stop: the *store's bank*.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#0e1a33",
+      "#283a66",
+      "#4a4a78"
+     ],
+     "fog": {
+      "color": "#283a66",
+      "near": 25,
+      "far": 90,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       -22,
+       9,
+       -16
+      ],
+      "target": [
+       -8,
+       2,
+       3
+      ],
+      "fov": 52,
+      "move": {
+       "to": [
+        -17,
+        9,
+        -17
+       ],
+       "dur": 2.4
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 90,
+       "d": 90,
+       "color": "#1f2a3d",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 3,
+       "pos": [
+        -12,
+        0,
+        3
+       ],
+       "color": "#e3a07a",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -12,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        -4,
+        0,
+        9
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -4,
+        0.03,
+        6
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 14,
+       "pos": [
+        4,
+        0,
+        3
+       ],
+       "color": "#4a6fa5",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        4,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        12,
+        0,
+        10
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        12,
+        0.03,
+        7
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        -26,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        -22,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        -18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        -14,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        -10,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 12,
+       "pos": [
+        -6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 10,
+       "pos": [
+        -2,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 8,
+       "pos": [
+        2,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 6,
+       "pos": [
+        6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        10,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        14,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        22,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        26,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.55,
+       "pos": [
+        -12,
+        2.5,
+        0
+       ],
+       "color": "#5fd3a0",
+       "move": {
+        "to": [
+         -4,
+         2.5,
+         6
+        ],
+        "dur": 1.6,
+        "at": 0.2
+       }
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "1. STORE'S BANK",
+     "x": 0.08,
+     "y": 0.16,
+     "at": 0.5,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.05,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "It hands the request to the card network, like Visa.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "caption": "It hands the request to the *card network*, like Visa.",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#0e1a33",
+      "#283a66",
+      "#4a4a78"
+     ],
+     "fog": {
+      "color": "#283a66",
+      "near": 25,
+      "far": 90,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       -10,
+       12,
+       -22
+      ],
+      "target": [
+       0,
+       3,
+       3
+      ],
+      "fov": 52,
+      "move": {
+       "to": [
+        -2,
+        13,
+        -22
+       ],
+       "dur": 3.0
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 90,
+       "d": 90,
+       "color": "#1f2a3d",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 3,
+       "pos": [
+        -12,
+        0,
+        3
+       ],
+       "color": "#e3a07a",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -12,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        -4,
+        0,
+        9
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -4,
+        0.03,
+        6
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 14,
+       "pos": [
+        4,
+        0,
+        3
+       ],
+       "color": "#4a6fa5",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        4,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        12,
+        0,
+        10
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        12,
+        0.03,
+        7
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        -26,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        -22,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        -18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        -14,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        -10,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 12,
+       "pos": [
+        -6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 10,
+       "pos": [
+        -2,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 8,
+       "pos": [
+        2,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 6,
+       "pos": [
+        6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        10,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        14,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        22,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        26,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.55,
+       "pos": [
+        -4,
+        2.5,
+        6
+       ],
+       "color": "#5fd3a0",
+       "move": {
+        "to": [
+         4,
+         2.5,
+         0
+        ],
+        "dur": 1.8,
+        "at": 0.2
+       }
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "2. CARD NETWORK",
+     "x": 0.08,
+     "y": 0.16,
+     "at": 0.6,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Visa can juggle eighty-three thousand of these a second.",
+   "caption": "Visa can juggle *83,000* of these a second.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#0e1a33",
+      "#283a66",
+      "#4a4a78"
+     ],
+     "fog": {
+      "color": "#283a66",
+      "near": 25,
+      "far": 90,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       4,
+       6,
+       -18
+      ],
+      "target": [
+       4,
+       8,
+       3
+      ],
+      "fov": 56,
+      "orbit": 14
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 90,
+       "d": 90,
+       "color": "#1f2a3d",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 3,
+       "pos": [
+        -12,
+        0,
+        3
+       ],
+       "color": "#e3a07a",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -12,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        -4,
+        0,
+        9
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -4,
+        0.03,
+        6
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 14,
+       "pos": [
+        4,
+        0,
+        3
+       ],
+       "color": "#4a6fa5",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        4,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        12,
+        0,
+        10
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        12,
+        0.03,
+        7
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        -26,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        -22,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        -18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        -14,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        -10,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 12,
+       "pos": [
+        -6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 10,
+       "pos": [
+        -2,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 8,
+       "pos": [
+        2,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 6,
+       "pos": [
+        6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        10,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        14,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        22,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        26,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.3,
+       "pos": [
+        4,
+        4.0,
+        0
+       ],
+       "color": "#5fd3a0",
+       "move": {
+        "to": [
+         -2,
+         4.0,
+         -6
+        ],
+        "dur": 1.6,
+        "at": 0.0
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.3,
+       "pos": [
+        4,
+        4.6,
+        0
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         9,
+         4.6,
+         -6
+        ],
+        "dur": 1.6,
+        "at": 0.1
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.3,
+       "pos": [
+        4,
+        5.2,
+        0
+       ],
+       "color": "#7fc8ff",
+       "move": {
+        "to": [
+         1,
+         5.2,
+         -6
+        ],
+        "dur": 1.6,
+        "at": 0.2
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.3,
+       "pos": [
+        4,
+        5.8,
+        0
+       ],
+       "color": "#5fd3a0",
+       "move": {
+        "to": [
+         11,
+         5.8,
+         -6
+        ],
+        "dur": 1.6,
+        "at": 0.30000000000000004
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.3,
+       "pos": [
+        4,
+        6.4,
+        0
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         6,
+         6.4,
+         -6
+        ],
+        "dur": 1.6,
+        "at": 0.4
+       }
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "MESSAGES PER SECOND",
+     "to": 83000,
+     "suffix": "",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.2,
+     "count_dur": 1.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "sub": "UP TO, WORLDWIDE (VISA)"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then your bank checks: real card? Enough money?",
+   "transition": "whip",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#0e1a33",
+      "#283a66",
+      "#4a4a78"
+     ],
+     "fog": {
+      "color": "#283a66",
+      "near": 25,
+      "far": 90,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       6,
+       8,
+       -14
+      ],
+      "target": [
+       12,
+       3,
+       8
+      ],
+      "fov": 50,
+      "move": {
+       "to": [
+        8,
+        7,
+        -10
+       ],
+       "dur": 3.0
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 90,
+       "d": 90,
+       "color": "#1f2a3d",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 3,
+       "pos": [
+        -12,
+        0,
+        3
+       ],
+       "color": "#e3a07a",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -12,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        -4,
+        0,
+        9
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -4,
+        0.03,
+        6
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 14,
+       "pos": [
+        4,
+        0,
+        3
+       ],
+       "color": "#4a6fa5",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        4,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        12,
+        0,
+        10
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        12,
+        0.03,
+        7
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        -26,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        -22,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        -18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        -14,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        -10,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 12,
+       "pos": [
+        -6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 10,
+       "pos": [
+        -2,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 8,
+       "pos": [
+        2,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 6,
+       "pos": [
+        6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        10,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        14,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        22,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        26,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.55,
+       "pos": [
+        4,
+        2.5,
+        0
+       ],
+       "color": "#5fd3a0",
+       "move": {
+        "to": [
+         12,
+         2.5,
+         7
+        ],
+        "dur": 1.0,
+        "at": 0.0
+       }
+      }
+     ]
+    },
+    {
+     "type": "optcard",
+     "label": "check 1",
+     "text": "REAL CARD?",
+     "tone": "blue",
+     "x": 0.28,
+     "y": 0.18,
+     "w": 0.4,
+     "at": 0.4,
+     "verdict": "tick",
+     "verdict_at": 1.0,
+     "sfx": "pop"
+    },
+    {
+     "type": "optcard",
+     "label": "check 2",
+     "text": "ENOUGH MONEY?",
+     "tone": "gold",
+     "x": 0.72,
+     "y": 0.18,
+     "w": 0.4,
+     "at": 1.2,
+     "verdict": "tick",
+     "verdict_at": 1.9,
+     "sfx": "pop"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The yes races all the way back. Beep.",
+   "caption": "The yes races all the way back. *Beep.*",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#0e1a33",
+      "#283a66",
+      "#4a4a78"
+     ],
+     "fog": {
+      "color": "#283a66",
+      "near": 25,
+      "far": 90,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       18,
+       14,
+       -24
+      ],
+      "target": [
+       -2,
+       2,
+       4
+      ],
+      "fov": 60,
+      "move": {
+       "to": [
+        6,
+        14,
+        -26
+       ],
+       "dur": 2.6
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 90,
+       "d": 90,
+       "color": "#1f2a3d",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 3,
+       "pos": [
+        -12,
+        0,
+        3
+       ],
+       "color": "#e3a07a",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -12,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        -4,
+        0,
+        9
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -4,
+        0.03,
+        6
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 14,
+       "pos": [
+        4,
+        0,
+        3
+       ],
+       "color": "#4a6fa5",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        4,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        12,
+        0,
+        10
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        12,
+        0.03,
+        7
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        -26,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        -22,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        -18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        -14,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        -10,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 12,
+       "pos": [
+        -6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 10,
+       "pos": [
+        -2,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 8,
+       "pos": [
+        2,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 6,
+       "pos": [
+        6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        10,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        14,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        22,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        26,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.7,
+       "pos": [
+        12,
+        2.5,
+        7
+       ],
+       "color": "#7dff9a",
+       "move": {
+        "to": [
+         -12,
+         2.5,
+         0
+        ],
+        "dur": 1.6,
+        "at": 0.1
+       }
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "APPROVED",
+     "tone": "green",
+     "angle": -6,
+     "size": 96,
+     "x": 0.5,
+     "y": 0.17,
+     "at": 1.8,
+     "sfx": "thud"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.05,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Plot twist: no money moved.",
+   "caption": "Plot twist: *no money moved*.",
+   "min_dur": 2.0,
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       -2.2,
+       1.9,
+       -3.5
+      ],
+      "target": [
+       0.0,
+       1.4,
+       2.0
+      ],
+      "fov": 46,
+      "move": {
+       "to": [
+        -1.4,
+        1.8,
+        -2.6
+       ],
+       "dur": 2.2
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      },
+      {
+       "shape": "person",
+       "pos": [
+        1.2,
+        0,
+        1.0
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#2f5f8f",
+       "legs": "#3a3e48",
+       "action": "point"
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "surprised",
+     "x": 0.62,
+     "y": 0.74,
+     "h": 0.48,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "explain",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "*$0* MOVED",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.16,
+     "size": 110,
+     "max_w": 0.88,
+     "stroke": "#1a1410",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.6,
+     "sfx": "pop"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your bank just put a hold on it.",
+   "caption": "Your bank just put a *hold* on it.",
+   "min_dur": 2.4,
+   "caption_y": 0.8,
+   "transition": "push",
+   "pad": 0.6,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       0,
+       2.2,
+       -3.0
+      ],
+      "target": [
+       0,
+       1.3,
+       2.0
+      ],
+      "fov": 50,
+      "orbit": 10
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-01",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.9,
+     "h": 0.6,
+     "at": 0.0,
+     "props": {
+      "title": "CARD SLIP",
+      "subtitle": "authorized, not paid",
+      "items": [
+       [
+        "Apples",
+        6
+       ],
+       [
+        "Oranges",
+        4
+       ]
+      ],
+      "currency": "$",
+      "total_label": "ON HOLD",
+      "note": "PAID LATER",
+      "backdrop": "dim"
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "",
+   "dur": 0.1,
+   "captions": false,
+   "transition": "cut",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       0,
+       1.8,
+       -2.4
+      ],
+      "target": [
+       0,
+       1.4,
+       2.0
+      ],
+      "fov": 48,
+      "move": {
+       "to": [
+        0,
+        1.8,
+        -3.2
+       ],
+       "dur": 1.6
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": false
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.05,
+    "text": "me watching 'pending' for three days:",
+    "text_y": 0.22
+   },
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The real money moves later, in one big batch.",
+   "caption": "The real money moves *later*, in one big batch.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#0b1226",
+      "#1b2747"
+     ],
+     "fog": {
+      "color": "#283a66",
+      "near": 25,
+      "far": 90,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       0,
+       26,
+       -34
+      ],
+      "target": [
+       0,
+       0,
+       4
+      ],
+      "fov": 55,
+      "orbit": -10,
+      "dolly": [
+       1.0,
+       0.85
+      ]
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 90,
+       "d": 90,
+       "color": "#1f2a3d",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 3,
+       "pos": [
+        -12,
+        0,
+        3
+       ],
+       "color": "#e3a07a",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -12,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        -4,
+        0,
+        9
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        -4,
+        0.03,
+        6
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 14,
+       "pos": [
+        4,
+        0,
+        3
+       ],
+       "color": "#4a6fa5",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        4,
+        0.03,
+        0
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 4,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        12,
+        0,
+        10
+       ],
+       "color": "#7fa8c9",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "cylinder",
+       "r": 1.6,
+       "h": 0.06,
+       "pos": [
+        12,
+        0.03,
+        7
+       ],
+       "color": "#f2b04a"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        -26,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        -22,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        -18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        -14,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        -10,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 12,
+       "pos": [
+        -6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 10,
+       "pos": [
+        -2,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 8,
+       "pos": [
+        2,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 6,
+       "pos": [
+        6,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 4,
+       "pos": [
+        10,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 11,
+       "pos": [
+        14,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 9,
+       "pos": [
+        18,
+        0,
+        28
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 7,
+       "pos": [
+        22,
+        0,
+        22
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "building",
+       "w": 3,
+       "d": 3,
+       "h": 5,
+       "pos": [
+        26,
+        0,
+        25
+       ],
+       "color": "#2c3a55",
+       "windows": "#ffd98f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        12.0,
+        2.0,
+        7
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         -4.0,
+         2.0,
+         6
+        ],
+        "dur": 2.4,
+        "at": 0.2
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        12.8,
+        2.4,
+        6
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         -3.2,
+         2.4,
+         5
+        ],
+        "dur": 2.4,
+        "at": 0.32
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        13.6,
+        2.8,
+        5
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         -2.4,
+         2.8,
+         4
+        ],
+        "dur": 2.4,
+        "at": 0.44
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        14.4,
+        3.2,
+        4
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         -1.5999999999999996,
+         3.2,
+         3
+        ],
+        "dur": 2.4,
+        "at": 0.56
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        15.2,
+        3.6,
+        3
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         -0.7999999999999998,
+         3.6,
+         2
+        ],
+        "dur": 2.4,
+        "at": 0.6799999999999999
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        16.0,
+        4.0,
+        2
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         0.0,
+         4.0,
+         1
+        ],
+        "dur": 2.4,
+        "at": 0.8
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        16.8,
+        4.4,
+        1
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         0.8000000000000007,
+         4.4,
+         0
+        ],
+        "dur": 2.4,
+        "at": 0.9199999999999999
+       }
+      },
+      {
+       "shape": "sphere",
+       "r": 0.35,
+       "pos": [
+        17.6,
+        4.800000000000001,
+        0
+       ],
+       "color": "#f2b04a",
+       "move": {
+        "to": [
+         1.6000000000000005,
+         4.800000000000001,
+         -1
+        ],
+        "dur": 2.4,
+        "at": 1.04
+       }
+      }
+     ]
+    },
+    {
+     "type": "tag",
+     "text": "LATER: SETTLEMENT",
+     "x": 0.08,
+     "y": 0.16,
+     "at": 0.3,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.05,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the shop never sees your card number. Just a one-time code.",
+   "caption": "The shop never sees your card number. Just a *one-time code*.",
+   "caption_y": 0.76,
+   "transition": "push",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       -3.2,
+       2.2,
+       -3.6
+      ],
+      "target": [
+       0.4,
+       1.2,
+       2.0
+      ],
+      "fov": 48,
+      "move": {
+       "to": [
+        -2.2,
+        2.0,
+        -2.6
+       ],
+       "dur": 3.6
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      },
+      {
+       "shape": "person",
+       "pos": [
+        1.2,
+        0,
+        1.0
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#2f5f8f",
+       "legs": "#3a3e48",
+       "action": "point"
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 360'><rect x='6' y='6' width='588' height='348' rx='24' fill='#f6eedb' stroke='#d6c29a' stroke-width='5'/><text x='300' y='80' font-family='Anton, sans-serif' font-size='40' text-anchor='middle' fill='#6b5a44'>WHAT THE SHOP GETS</text><text x='300' y='170' font-family='Anton, sans-serif' font-size='54' text-anchor='middle' fill='#9a9a9a'>4921 8830 1157 0642</text><line x1='70' y1='152' x2='530' y2='152' stroke='#c0392b' stroke-width='9' stroke-linecap='round'/><rect x='150' y='215' width='300' height='92' rx='18' fill='#2e9e5b'/><text x='300' y='280' font-family='Anton, sans-serif' font-size='54' text-anchor='middle' fill='#ffffff'>CODE: 7QX-19K</text></svg>",
+     "x": 0.5,
+     "y": 0.27,
+     "w": 0.88,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "pop"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.76,
+     "y": 0.97,
+     "h": 0.5,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "So that beep isn't payment. It's a promise.",
+   "caption": "So that beep isn't payment. It's a *promise*.",
+   "caption_y": 0.78,
+   "transition": "whip",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 18,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       0,
+       1.8,
+       -2.0
+      ],
+      "target": [
+       0,
+       1.5,
+       2.0
+      ],
+      "fov": 50,
+      "move": {
+       "to": [
+        0,
+        1.8,
+        -3.0
+       ],
+       "dur": 3.0
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 60,
+       "color": "#c9a877",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.2,
+        1.05,
+        1.0
+       ],
+       "pos": [
+        0,
+        0.52,
+        2.0
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        4.4,
+        0.08,
+        1.15
+       ],
+       "pos": [
+        0,
+        1.07,
+        2.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.26,
+        0.08,
+        0.38
+       ],
+       "pos": [
+        0.6,
+        1.15,
+        1.8
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#24282f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        0.02,
+        0.16
+       ],
+       "pos": [
+        0.6,
+        1.2,
+        1.72
+       ],
+       "rot": [
+        -15,
+        0,
+        0
+       ],
+       "color": "#5fd3a0"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.8,
+        0.35,
+        0.6
+       ],
+       "pos": [
+        -1.4,
+        1.28,
+        2.1
+       ],
+       "color": "#a8743f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.6,
+        1.52,
+        2.0
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.35,
+        1.52,
+        2.1
+       ],
+       "color": "#d6452f"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.13,
+       "pos": [
+        -1.15,
+        1.52,
+        1.95
+       ],
+       "color": "#e3a62b"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        -2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.0,
+       "pos": [
+        2.1,
+        1.5,
+        2.6
+       ],
+       "color": "#6b4a2e"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.87,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -1.12,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        -0.3700000000000001,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        0.3799999999999999,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.13,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#c0392b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.75,
+        0.08,
+        1.6
+       ],
+       "pos": [
+        1.88,
+        3.0,
+        2.3
+       ],
+       "rot": [
+        12,
+        0,
+        0
+       ],
+       "color": "#f6eedb"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 6,
+       "pos": [
+        -9,
+        0,
+        14
+       ],
+       "color": "#e8c78f",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 8,
+       "pos": [
+        -4,
+        0,
+        14
+       ],
+       "color": "#9fc3c9",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 7,
+       "pos": [
+        2,
+        0,
+        14
+       ],
+       "color": "#e3a07a",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "building",
+       "w": 4.5,
+       "d": 4,
+       "h": 9,
+       "pos": [
+        8,
+        0,
+        14
+       ],
+       "color": "#c9b8e0",
+       "roof": "#7c2533"
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        -6,
+        0,
+        8
+       ],
+       "seed": 2
+      },
+      {
+       "shape": "tree",
+       "pos": [
+        6.5,
+        0,
+        9
+       ],
+       "seed": 5
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "smirk",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": [
+      [
+       "smirk",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": false,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "A PROMISE",
+     "tone": "gold",
+     "angle": -6,
+     "size": 90,
+     "x": 0.5,
+     "y": 0.16,
+     "at": 1.4,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}

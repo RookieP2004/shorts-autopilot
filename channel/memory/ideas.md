@@ -194,10 +194,11 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | animals and nature] Do trees talk to each other? · fungal networks, what is proven and what is hype · verify
 - [big-question | animals and nature] Why can't you outrun a volcano's ash cloud? · pyroclastic flows at 100+ km/h · verify
 - [myth-bust | tech and the internet] "Closing apps saves your battery" · iOS/Android freeze background apps; relaunching costs more; runner-up 2026-11-29 · verify
-- [big-question | tech and the internet] How does your Cyber Monday card tap clear in 2 seconds? · card network, issuer, authorisation vs settlement; wallet-first; runner-up 2026-11-29 · verify
 - [dark-files | tech and the internet] Who cuts undersea cables? · anchors drag (Baltic 2024-25, Red Sea 2024 = ~25% of Europe-Asia traffic), repair ships, documentary view; runner-up 2026-11-29 · https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our
 - [big-question | tech and the internet] How does GPS know where you are? · four satellites, timing to a billionth of a second · verify
 - [big-question | tech and the internet] How does an AI "learn" a cat? · weights nudged millions of times, shown with dials · verify
+- [myth-bust | tech and the internet] "Contactless is less safe than swiping" · tap sends a one-time code (cryptogram), the shop never sees the real number; runner-up 2026-12-07 · https://www.mastercard.com/global/en/news-and-trends/stories/2025/what-is-tokenization.html
+- [scale-shock | tech and the internet] Inside the building that says yes to your card: VisaNet, up to 83,000 messages a second, 7 data centres, 99.9999% uptime; runner-up 2026-12-07 · https://corporate.visa.com/en/sites/visa-perspectives/security-trust/inside-visa-global-commerce-engine.html
 - [myth-bust | animals and nature] "Dogs only see in black and white" · dichromats (blue-yellow); runner-up 2026-11-26 · verify
 - [big-question | animals and nature] Why do cats' eyes glow in the dark? · tapetum lucidum mirror; runner-up 2026-11-26 · https://www.allaboutvision.com/eye-care/pets-animals/cat-vision/
 - [scale-shock | animals and nature] Farm turkeys doubled in weight since 1929 (13 lb -> 30 lb) · breeding made visible; runner-up 2026-11-26 · https://www.popsci.com/science/why-are-turkeys-so-big/
