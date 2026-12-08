@@ -148,7 +148,8 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [build-it | bio-engineering what-ifs] How to add a second pair of arms to a human · Hox genes, where the shoulder goes, the brain's body map, extra heart load · SPECULATION tags
 - [build-it | bio-engineering what-ifs] Could a human breathe underwater with gills? · oxygen in water vs air, gill surface you'd need (a body-sized cape) · verify
 - [build-it | bio-engineering what-ifs] Giving humans night vision like a cat · tapetum lucidum, rods vs cones, the price in daylight sharpness · verify
-- [build-it | bio-engineering what-ifs] Could humans photosynthesise? · skin area vs calories needed: you'd need a tennis court of skin · verify
+- [scale-shock | animals and nature] The spotted salamander: algae live inside its embryo's cells (the only known vertebrate case) · runner-up 2026-12-08 · https://www.nationalgeographic.com/science/article/will-we-ever-photosynthesise-like-plants
+- [what-if | bio-engineering what-ifs] What if humans had photosynthetic skin from birth (Scalzi's 3-5% advantage idea vs Turnbull's 1%) · runner-up 2026-12-08 · https://www.livescience.com/what-if-humans-had-green-skin-photosynthesis.html
 - [build-it | bio-engineering what-ifs] Building a human with a tail · why we lost ours (TBXT gene), what a tail would actually do for balance · verify
 - [fiction-made-real | fiction made real] Could a wardrobe portal to another world (Narnia-style) exist? · wormholes, negative energy, why time runs differently there · original art only
 - [fiction-made-real | fiction made real] Could a dragon actually fly and breathe fire? · square-cube law, wing loading, bombardier beetle chemistry · verify
