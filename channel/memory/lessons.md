@@ -144,3 +144,11 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** before rendering a native world, run `npm install` in `motion/` (~30 s). Plan at least one scene per 2.3 s
   of voice BEFORE timing the world: split the non-world lines (hook, cards, payoff) into separate shots so the world's
   scenes and their timing never have to change (world.html's SC indices must match the job's scene indices).
+
+## 2026-12-08: first render failed the gate on judder, and scene3d floors flickered in stripes (both caught before posting)
+- **What:** (1) 9% repeated frames and a still stretch: the Reelsmith look scenes (RS-05, RS-07) held still once drawn;
+  (2) a court plane laid on top of a grass plane (and water on sand) drew as torn blue/green stripes in `scene3d`.
+- **Cause:** (1) the job builders' default camera keys (`KINDS`) end at t=2.5 s, so in longer scenes the frame stops
+  moving as soon as a full-frame look finishes; (2) `scene3d` sorts whole polygons by depth, so overlapping coplanar planes fight.
+- **Rule:** default camera keys in a job builder run to t=5 s with a real zoom change (reference `jobs/2026-12-08-a/build_job.py`);
+  in `scene3d`, never stack one ground plane on another: tile the ground around the feature instead (court, pool, road).
