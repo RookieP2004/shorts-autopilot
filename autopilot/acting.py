@@ -132,3 +132,155 @@ def arms_at(r, tr, t):
         prev = r.ARMS[r.BASES[tr[idx - 1][1]][0]]
         return blend_arms(prev, tgt, ease((t - tr[idx][0]) / TRANSITION)), g
     return tgt, g
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# A living body (owner, 2026-12-09: "make it fluid, versatile, from different angles, different moments, like he is a
+# REAL person, not a 2D folded paper"). Everything is a smooth function of time, seeded per character and scene, so
+# renders are repeatable. Real-person habits built in:
+#  - breathing (chest and shoulders rise, ~3.6 s), weight moving from leg to leg every few seconds;
+#  - the head turns to look around while he talks, the eyes move first and the head follows, the chest follows the head
+#    a beat later (overlapping action), and he blinks when the head turns;
+#  - small nods land on stressed words (from the voice), the head tilts on thinking/smirking, he leans in when he
+#    speaks hard and leans back when surprised;
+#  - gestures anticipate (a small dip before a move), overshoot a touch and settle, and the hands arrive after the elbows.
+# A layer can steer it: "turn": [[t, yaw], ...] (deg, + = his face to the viewer's right), "look_at": x (0..1 screen),
+# "alive": false (old stiff behaviour), "calm": 0.5 (less motion).
+# ---------------------------------------------------------------------------------------------------------------
+import math as _m
+
+
+def _smooth(p):
+    p = max(0.0, min(1.0, p))
+    return p * p * (3 - 2 * p)
+
+
+def _hold_track(rng, dur, lo, hi, values, weights, first=0.0):
+    """[(t, value)] holds: a new value every lo..hi s."""
+    out, t, cur = [(0.0, first)], 0.0, first
+    while t < dur + 3:
+        t += rng.uniform(lo, hi)
+        choices = [v for v in values if v != cur] or values
+        w = [weights[values.index(v)] for v in choices]
+        cur = rng.choices(choices, weights=w)[0]
+        out.append((t, cur))
+    return out
+
+
+def _track_value(tr, t, ease_s):
+    """Value of a hold track at t, easing ease_s seconds into each new value."""
+    v = tr[0][1]
+    for i in range(1, len(tr)):
+        t0, val = tr[i]
+        if t < t0:
+            break
+        prev = tr[i - 1][1]
+        v = prev + (val - prev) * _smooth((t - t0) / ease_s)
+    return v
+
+
+GESTURE_HEAD = {   # gesture -> (yaw bias, pitch, roll, lean)  (look side follows the rig's eye direction)
+    "point": (-16, -3, -2, 0.2), "think": (12, -7, 6, -0.1), "surprised": (0, -5, 0, -0.5), "smirk": (6, 2, 4, 0.0),
+    "side_eye": (10, 0, 3, 0.0), "deadpan": (0, 1, 0, 0.0), "welcome": (0, -2, 0, 0.3), "explain": (0, 0, 0, 0.35),
+    "crossed": (-4, 2, -2, -0.2), "shrug": (0, -2, 7, 0.0), "warm": (0, 1, 2, 0.15), "serious": (0, 3, 0, 0.25),
+}
+
+
+def life(ctx, scene_idx, L, t, gesture, speaking):
+    """Head / body motion for this frame: dict(yaw, pitch, roll, body_yaw, breath, weight, lean, look, blink)."""
+    key = (scene_idx, id(L))
+    cache = ctx.__dict__.setdefault("_life", {})
+    st = cache.get(key)
+    dur = ctx.dur[scene_idx]
+    if st is None:
+        rng = random.Random(zlib.crc32(f"{ctx.job.get('id')}/{scene_idx}/{L.get('id')}/life".encode()))
+        st = {"phase": rng.uniform(0, 6.28), "yaw": _hold_track(rng, dur, 1.6, 3.4, [0, -8, 8, -15, 15, -22, 22],
+                                                                [5, 3, 3, 2, 2, 1, 1]),
+              "weight": _hold_track(rng, dur, 3.0, 6.0, [-0.85, -0.45, 0.45, 0.85], [1, 1, 1, 1], first=rng.choice([-0.6, 0.6])),
+              "blinks": [], "nods": []}
+        b = rng.uniform(0.4, 2.0)                               # blinks: 2.2-5.5 s apart, sometimes double
+        while b < dur + 1:
+            st["blinks"].append(b)
+            if rng.random() < 0.15:
+                st["blinks"].append(b + 0.28)
+            b += rng.uniform(2.2, 5.5)
+        env = ctx.env[scene_idx] if speaking else []
+        lead, fps = ctx.lead_of(scene_idx), ctx.fps
+        if len(env):                                            # nods on stressed words: strong local peaks of the voice
+            srt = sorted(env)
+            thr = srt[int(len(srt) * 0.82)] if srt else 1
+            last = -9.0
+            for k in range(2, len(env) - 2):
+                if env[k] >= thr and env[k] == max(env[k - 2:k + 3]) and (k / fps) - last > 0.75:
+                    last = k / fps
+                    st["nods"].append(lead + last)
+        for tt, _ in st["yaw"][1:]:                             # people blink when they turn their head
+            if rng.random() < 0.55:
+                st["blinks"].append(tt + 0.02)
+        cache[key] = st
+    calm = float(L.get("calm", 1.0))
+    if L.get("turn"):                                           # directed head turns
+        tr = [(float(a), float(b)) for a, b in L["turn"]]
+        yaw = _track_value([(0.0, tr[0][1])] + tr, t, 0.35)
+    elif L.get("look_at") is not None:
+        yaw = max(-32, min(32, (float(L["look_at"]) - float(L.get("x", 0.5))) * 90))
+    else:
+        yaw = _track_value(st["yaw"], t, 0.32) * calm
+    gy, gp, gr, gl = GESTURE_HEAD.get(gesture, (0, 0, 0, 0))
+    yaw += gy
+    # the eyes get there first: they look toward where the head is going 0.12 s ahead
+    yaw_ahead = (_track_value(st["yaw"], t + 0.14, 0.32) * calm + gy) if not L.get("turn") else yaw
+    look = (max(-8, min(8, (yaw_ahead - yaw) * 0.55)), 0)
+    nod = sum(4.5 * _m.sin(_m.pi * min(1, max(0, (t - n) / 0.32))) for n in st["nods"] if 0 <= t - n < 0.32)
+    breath = _m.sin(2 * _m.pi * t / 3.6 + st["phase"])
+    pitch = gp + nod * calm + 0.8 * breath
+    roll = gr + 1.6 * _m.sin(t * 0.9 + st["phase"]) * calm
+    weight = _track_value(st["weight"], t, 0.9)
+    body_yaw = 0.35 * (_track_value(st["yaw"], t - 0.18, 0.4) * calm + gy) if not L.get("turn") else 0.35 * yaw
+    lean = gl * (1.0 if speaking else 0.5) + (0.12 * nod / 4.5)
+    blink = any(0 <= t - b < 0.11 for b in st["blinks"])
+    return dict(yaw=yaw, pitch=pitch, roll=roll, body_yaw=body_yaw, breath=breath * calm, weight=weight * calm,
+                lean=max(-0.6, min(1.0, lean)), look=look, blink=blink)
+
+
+def ease_gesture(p):
+    """Anticipation dip, quick move, a small overshoot and settle."""
+    p = max(0.0, min(1.0, p))
+    if p < 0.16:
+        return -0.05 * _m.sin(_m.pi * p / 0.16)
+    q = (p - 0.16) / 0.84
+    s = 1.25
+    q -= 1
+    return 1 + q * q * ((s + 1) * q + s)
+
+
+def blend_arms_alive(a_arms, b_arms, p):
+    """Like blend_arms, but the hands land after the elbows (overlapping action) on a human ease."""
+    ea = sorted(a_arms, key=lambda x: x[0][0])
+    eb = sorted(b_arms, key=lambda x: x[0][0])
+    pe, pw = ease_gesture(p), ease_gesture(max(0.0, (p - 0.1) / 0.9))
+    out = []
+    for (s1, e1, w1, k1, f1), (s2, e2, w2, k2, f2) in zip(ea, eb):
+        out.append((_lerp(s1, s2, ease(p)), _lerp(e1, e2, pe), _lerp(w1, w2, pw), k1 if p < 0.5 else k2, f1 if p < 0.5 else f2))
+    order = a_arms if p < 0.5 else b_arms
+    side = {round(x[0][0]) > 300: x for x in out}
+    return [side[round(o[0][0]) > 300] for o in order]
+
+
+def arms_alive(r, tr, t, breath=0.0):
+    """(arms, gesture) with the living ease, plus a breath of drift in the hands so they are never frozen."""
+    idx = 0
+    for i, (ts, _) in enumerate(tr):
+        if t >= ts:
+            idx = i
+    g = tr[idx][1]
+    tgt = r.ARMS[r.BASES[g][0]]
+    T = TRANSITION * 1.25
+    if idx > 0 and t - tr[idx][0] < T:
+        prev = r.ARMS[r.BASES[tr[idx - 1][1]][0]]
+        arms = blend_arms_alive(prev, tgt, (t - tr[idx][0]) / T)
+    else:
+        arms = tgt
+    d = 2.2 * breath
+    arms = [(sh, (el[0], el[1] - d * 0.5), (wr[0] + 0.6 * _m.sin(t * 1.3 + sh[0]), wr[1] - d), k, f) for sh, el, wr, k, f in arms]
+    return arms, g

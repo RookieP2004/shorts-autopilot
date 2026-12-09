@@ -1,0 +1,259 @@
+{
+ "id": "2026-12-09-ved-moves",
+ "title": "Ved moves (demo)",
+ "description": "demo",
+ "tags": [
+  "demo"
+ ],
+ "speaker": "ved",
+ "meta": {
+  "lane": "demo",
+  "role": "guide",
+  "role_visual": "set",
+  "explain": "demo",
+  "styles": [
+   "town"
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Hi. I'm Ved, and I'm not a paper cut-out anymore.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.5,
+     "y": 0.76,
+     "h": 0.56,
+     "enter": "none",
+     "allow_outside_safe": true
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "transition": "cut",
+   "caption_y": 0.8
+  },
+  {
+   "say": "I walk in, I turn, and I look right at you.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 1.15,
+     "y": 0.76,
+     "h": 0.56,
+     "enter": "none",
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 1.15
+      },
+      {
+       "t": 1.6,
+       "x": 0.5,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "transition": "morph",
+   "caption_y": 0.8
+  },
+  {
+   "say": "From down here, I look like a hero.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5,
+     "y": 0.74,
+     "h": 0.62,
+     "enter": "none",
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.18
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   },
+   "transition": "morph",
+   "caption_y": 0.8
+  },
+  {
+   "say": "From behind, I study the board with you.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.42,
+     "y": 0.86,
+     "h": 0.7,
+     "enter": "none",
+     "allow_outside_safe": true,
+     "view": "back"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     }
+    ]
+   },
+   "transition": "morph",
+   "caption_y": 0.8
+  },
+  {
+   "say": "And up close, I think, I nod, and I turn my head.",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-30-a/assets/plate_pw_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.5,
+     "y": 1.02,
+     "h": 1.35,
+     "enter": "none",
+     "allow_outside_safe": true
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.35
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.35
+      ]
+     }
+    ]
+   },
+   "transition": "morph",
+   "caption_y": 0.86
+  }
+ ]
+}

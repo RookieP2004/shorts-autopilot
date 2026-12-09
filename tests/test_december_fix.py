@@ -82,3 +82,38 @@ def test_gate_needs_a_treated_scene_with_ved():
     assert director.style_mix_misses(types.SimpleNamespace(job=j))
     j["scenes"][0]["treat"] = "pixel"
     assert director.style_mix_misses(types.SimpleNamespace(job=j)) == []
+
+
+def _ved():
+    import importlib.util
+    sp = importlib.util.spec_from_file_location("ved_rig", "characters/ved/make.py")
+    m = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(m)
+    return m
+
+
+def test_ved_turns_breathes_walks_and_turns_his_back():
+    v = _ved()
+    flat = v.figure(pose="down")
+    turned = v.figure(pose="down", yaw=25, body_yaw=10, pitch=5, roll=3, breath=1, weight=0.8, lean=0.5)
+    assert flat != turned and "nan" not in turned.lower()
+    walk = [v.side_figure(phase=k / 4, walk=1) for k in range(4)]
+    assert len(set(walk)) == 4
+    assert v.back_figure(yaw=15) != v.back_figure()
+
+
+def test_warp_keeps_relative_strands_and_maps_absolute_points():
+    v = _ved()
+    out = v.warp_svg('<path d="M10,20 l3,9 C1,2 3,4 5,6"/><circle cx="7" cy="8" r="2"/>', lambda x, y: (x + 1, y))
+    assert "M 11.0,20.0" in out and "l 3 9" in out.replace(",", " ") and 'cx="8.0"' in out
+
+
+def test_gate_wants_ved_from_several_angles():
+    import types
+    from autopilot import director
+    one = {"scenes": [{"layers": [{"type": "character", "id": "ved", "h": 0.4}]}] * 4}
+    assert director.ved_angle_misses(types.SimpleNamespace(job=one))
+    many = {"scenes": [{"layers": [{"type": "character", "id": "ved", "h": 0.4}]},
+                       {"layers": [{"type": "character", "id": "ved", "h": 1.2}]},
+                       {"layers": [{"type": "character", "id": "ved", "h": 0.7, "view": "back"}]}]}
+    assert director.ved_angle_misses(types.SimpleNamespace(job=many)) == []

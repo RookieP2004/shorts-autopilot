@@ -185,6 +185,129 @@ def mirror(d):
 
 
 # =====================================================================================
+#  2.5D: turning the flat drawing (owner, 2026-12-09: "fluid, versatile, from different angles... like a REAL person,
+#  not a 2D folded paper"). The drawing is mapped onto rounded volumes: features slide across the head and chest as they
+#  turn, the silhouette stays round, the far ear tucks behind the face. Relative path commands (small strands) ride along
+#  with their mapped start point.
+# =====================================================================================
+_NUM = r"-?(?:\d+\.?\d*|\.\d+)(?:e-?\d+)?"
+_ARGS = {"M": 2, "L": 2, "T": 2, "C": 6, "S": 4, "Q": 4, "A": 7, "H": 1, "V": 1, "Z": 0}
+
+
+def _warp_d(d, fn):
+    toks = re.findall(r"[A-Za-z]|" + _NUM, d)
+    out, i, cmd, cx, cy = [], 0, None, 0.0, 0.0
+    while i < len(toks):
+        t = toks[i]
+        if t.isalpha():
+            cmd = t; out.append(t); i += 1
+            if t in "Zz":
+                continue
+        if cmd is None:
+            i += 1; continue
+        up = cmd.upper()
+        n = _ARGS.get(up, 2)
+        vals = toks[i:i + n]
+        if len(vals) < n or any(v.isalpha() for v in vals):
+            i += 1; continue
+        v = [float(x) for x in vals]
+        if cmd.isupper():
+            if up in "MLT":
+                cx, cy = v; x, y = fn(*v); out.append(f"{x:.1f},{y:.1f}")
+            elif up in "CSQ":
+                pts = [fn(v[k], v[k + 1]) for k in range(0, n, 2)]; cx, cy = v[-2], v[-1]
+                out.append(" ".join(f"{x:.1f},{y:.1f}" for x, y in pts))
+            elif up == "A":
+                cx, cy = v[5], v[6]; x, y = fn(v[5], v[6])
+                out.append(" ".join(vals[:5]) + f" {x:.1f},{y:.1f}")
+            elif up == "H":
+                x, y = fn(v[0], cy); cx = v[0]; out[-1] = "L" if out[-1] == "H" else out[-1]; out.append(f"{x:.1f},{y:.1f}")
+            elif up == "V":
+                x, y = fn(cx, v[0]); cy = v[0]; out[-1] = "L" if out[-1] == "V" else out[-1]; out.append(f"{x:.1f},{y:.1f}")
+        else:
+            out.append(" ".join(vals))
+        i += n
+        if up == "M":
+            cmd = "L" if cmd == "M" else "l"
+    return " ".join(out)
+
+
+def warp_svg(frag, fn):
+    """Map every absolute coordinate in an SVG fragment through fn(x, y) -> (x, y)."""
+    frag = re.sub(r'\sd="([^"]*)"', lambda m: f' d="{_warp_d(m.group(1), fn)}"', frag)
+
+    def pair(m, a, b):
+        x, y = fn(float(m.group(2)), float(m.group(4)))
+        return f'{m.group(1)}{x:.1f}{m.group(3)}{y:.1f}"'
+    frag = re.sub(r'(\scx=")(' + _NUM + r')("\s+cy=")(' + _NUM + r')"', lambda m: pair(m, 0, 0), frag)
+    frag = re.sub(r'(\sx=")(' + _NUM + r')("\s+y=")(' + _NUM + r')"', lambda m: pair(m, 0, 0), frag)
+    frag = re.sub(r'(\sx1=")(' + _NUM + r')("\s+y1=")(' + _NUM + r')"', lambda m: pair(m, 0, 0), frag)
+    frag = re.sub(r'(\sx2=")(' + _NUM + r')("\s+y2=")(' + _NUM + r')"', lambda m: pair(m, 0, 0), frag)
+    frag = re.sub(r"rotate\((" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\)",
+                  lambda m: "rotate({} {:.1f} {:.1f})".format(m.group(1), *fn(float(m.group(2)), float(m.group(3)))), frag)
+    return frag
+
+
+def head_turn(yaw=0.0, pitch=0.0):
+    """Map for the head: yaw (deg, + = face turns to the viewer's right), pitch (deg, + = chin down)."""
+    sy, cy_, sp = math.sin(math.radians(yaw)), math.cos(math.radians(yaw)), math.sin(math.radians(pitch))
+    if abs(yaw) < 0.05 and abs(pitch) < 0.05:
+        return None
+
+    def f(x, y):
+        nx, ny = (x - 300) / 74.0, (y - 150) / 118.0
+        if (x < 238 or x > 362) and 116 < y < 184:             # ears: the far one tucks behind the face
+            side = -1 if x < 300 else 1
+            return x + sy * (44 if side * yaw > 0 else 10), y + sp * 8
+        q = 1 - nx * nx - 0.55 * ny * ny
+        z = 48 * math.sqrt(q) if q > 0 else 0.0
+        if y < 140:                                            # skull and quiff turn too
+            qh = 1 - ((x - 300) / 84.0) ** 2
+            z = max(z, 34 * math.sqrt(qh) if qh > 0 else 0.0)
+        if 280 < x < 322 and 140 < y < 205:                    # the nose stands out
+            z += 15 * (1 - abs(x - 301) / 21.0) * min(1.0, (y - 140) / 30.0)
+        if y > 236:                                            # the neck stays on the shoulders
+            z *= max(0.0, 1 - (y - 236) / 34.0)
+        return x + sy * z + (x - 300) * (cy_ - 1) * (z / 48.0), y + sp * z * 0.9
+    return f
+
+
+def body_turn(yaw=0.0):
+    """Map for the chest: the placket, buttons and collar slide round as the torso turns (yaw deg, + = to the right)."""
+    if abs(yaw) < 0.05:
+        return None
+    sy, cy_ = math.sin(math.radians(yaw)), math.cos(math.radians(yaw))
+
+    def f(x, y):
+        nx = (x - 300) / 165.0
+        q = 1 - nx * nx
+        z = 58 * math.sqrt(q) if q > 0 else 0.0
+        if y > 780:
+            z *= 0.5                                           # hips turn less than the chest
+        return x + sy * z + (x - 300) * (cy_ - 1) * (z / 58.0), y
+    return f
+
+
+class _Warp:
+    """Context manager: everything drawn inside is mapped through fn and optionally wrapped in a transform."""
+    def __init__(self, s, fn, transform=None):
+        self.s, self.fn, self.tf = s, fn, transform
+
+    def __enter__(self):
+        self.b, self.d = len(self.s.body), len(self.s.defs)
+        if self.tf:
+            self.s.add(f'<g transform="{self.tf}">')
+        return self
+
+    def __exit__(self, *a):
+        if self.fn:
+            self.s.body[self.b:] = [warp_svg(x, self.fn) for x in self.s.body[self.b:]]
+            self.s.defs[self.d:] = [warp_svg(x, self.fn) for x in self.s.defs[self.d:]]
+        if self.tf:
+            self.s.add('</g>')
+
+
+# =====================================================================================
 #  HEAD (front)
 # =====================================================================================
 FACE = ("M300,64 C341,64 369,88 370,126 C372,152 368,176 360,196 L351,214 C340,232 322,244 300,246 "
@@ -627,12 +750,22 @@ def wear_head(s, wear):
 
 
 def figure(pose="down", expr="neutral", blink=False, look=(0, 0), mouth=None, arms=None, lift=(0.0, 0.0), shadow=True, sig=None,
-           layer="all", wear=""):
+           layer="all", wear="", yaw=0.0, pitch=0.0, roll=0.0, body_yaw=0.0, breath=0.0, weight=0.0, lean=0.0):
     """layer: "all", or one depth layer for the 3D standee - "body" (legs, back arms, torso), "head", "front" (forearms
     in front of the body).  arms: optional list of (shoulder, elbow, wrist, hand_kind, forearm_in_front) - used by the renderer
     to interpolate smoothly between poses. lift: leg lifts for walking/jumping. shadow: draw the floor shadow
-    (the renderer draws its own when the character moves)."""
+    (the renderer draws its own when the character moves).
+    Living body (2026-12-09): yaw / pitch / roll turn and tilt the head (deg), body_yaw turns the chest, breath (-1..1)
+    lifts the chest and shoulders, weight (-1..1) shifts his weight onto one leg (hips over it, the other knee eases),
+    lean (0..1) brings the upper body toward the camera."""
     s = Svg()
+    bt = body_turn(body_yaw)
+    if weight:                                                # the relaxed leg softens
+        k = abs(weight) * 9
+        lift = (lift[0] + (k if weight > 0 else 0), lift[1] + (k if weight < 0 else 0))
+    up_tf = (f"translate({weight * -7:.2f},{-2.6 * breath:.2f}) rotate({weight * 1.3:.2f} 300 800) "
+             f"translate(300,800) scale({1 + 0.03 * lean:.4f}) translate(-300,-800)")
+    neck_dx = (bt(300, 300)[0] - 300) if bt else 0.0
     want = (lambda part: layer in ("all", part))
     if shadow and layer == "all":
         s.add('<ellipse cx="300" cy="1456" rx="190" ry="20" fill="#000" opacity="0.22"/>')
@@ -642,26 +775,34 @@ def figure(pose="down", expr="neutral", blink=False, look=(0, 0), mouth=None, ar
     coat = next((c for c in COATS if c in wear), None)
     if coat:
         sig = sig.replace("pen", "")                          # the pocket is under the coat; the pin goes on the lapel
+    if bt:                                                    # arms ride with the turning shoulders
+        arms = [(bt(*sh), (el[0] + bt(*sh)[0] - sh[0], el[1]), (wr[0] + bt(*sh)[0] - sh[0], wr[1]), kd, fr)
+                for sh, el, wr, kd, fr in arms]
     if want("body"):
         legs(s, lift)
+    s.add(f'<g transform="{up_tf}">')
+    if want("body"):
         with _Sleeves(coat):
             for shoulder, elbow, wrist, kind, front in arms:  # sleeves sit behind the torso's shoulder line
                 if not front:
                     arm(s, shoulder, elbow, wrist, kind, shoulder[0] > 300, watch=shoulder[0] > 300)
-        torso(s)
-        if wear:
-            wear_torso(s, wear)
+        with _Warp(s, bt):
+            torso(s)
+            if wear:
+                wear_torso(s, wear)
         with _Sleeves(coat):
             for right in (False, True):                       # shoulder caps over the sleeve tops
                 d = "M170,304 C146,312 136,330 136,356 L140,404 C152,410 174,406 190,392 C200,370 202,332 198,306 Z"
                 d = mirror(d) if right else d
                 s.part(d, SHIRT, shadow="M408,290 L470,290 L470,420 L408,420 Z" if right else None, shadow_col=SHIRT_SH)
-        signature_torso(s, sig)
+        with _Warp(s, bt):
+            signature_torso(s, sig)
     if want("head"):
-        head(s, expr, blink, look, mouth)
-        signature_head(s, sig)
-        if wear:
-            wear_head(s, wear)
+        with _Warp(s, head_turn(yaw, pitch), f"translate({neck_dx:.2f},{abs(pitch) * 0.25:.2f}) rotate({roll:.2f} 300 290)"):
+            head(s, expr, blink, look, mouth)
+            signature_head(s, sig)
+            if wear:
+                wear_head(s, wear)
     if want("front"):
       with _Sleeves(coat):
         for shoulder, elbow, wrist, kind, front in arms:      # forearms in front of the body (think, crossed)
@@ -674,6 +815,7 @@ def figure(pose="down", expr="neutral", blink=False, look=(0, 0), mouth=None, ar
                 s.part(mirror(d) if right else d, SHIRT,
                        shadow="M408,290 L470,290 L470,420 L408,420 Z" if right else None, shadow_col=SHIRT_SH)
                 arm(s, shoulder, elbow, wrist, kind, right, upper=False, watch=right)
+    s.add('</g>')
     return s.svg()
 
 
@@ -681,15 +823,57 @@ def figure(pose="down", expr="neutral", blink=False, look=(0, 0), mouth=None, ar
 #  TURNAROUND: side (facing left) and back
 # =====================================================================================
 def side_view():
+    return side_figure()
+
+
+def side_figure(phase=0.0, walk=0.0, expr="neutral", blink=False, mouth=None, breath=0.0, shadow=True, pitch=0.0):
+    """Ved in profile, facing the viewer's left (flip the image for right). walk 0..1 blends a real walk cycle in:
+    legs swing from the hip with a knee lift on the passing leg, the arms swing opposite, the body rises on the passing
+    position; phase 0..1 is the step cycle (two steps)."""
     s = Svg()
-    s.add('<ellipse cx="300" cy="1456" rx="140" ry="18" fill="#000" opacity="0.22"/>')
-    s.part("M282,800 L356,800 L350,1404 L294,1404 Z", TROUSER_SH)
+    if shadow:
+        s.add('<ellipse cx="300" cy="1456" rx="140" ry="18" fill="#000" opacity="0.22"/>')
+    w = max(0.0, min(1.0, walk))
+    a = 2 * math.pi * phase
+    th_f = 24 * w * math.sin(a)                                # front (near) leg angle, + = forward (to the left)
+    th_b = -th_f
+    bob = w * (7 * abs(math.cos(a)) - 5) - 2.4 * breath        # rises at the passing position
+    lift_f = w * max(0.0, math.cos(a)) * 0.06                  # the leg passing forward bends at the knee
+    lift_b = w * max(0.0, -math.cos(a)) * 0.06
     shoe = ("M256,1396 L344,1396 L346,1430 C346,1446 338,1454 324,1454 L232,1454 C216,1454 212,1440 224,1432 "
             "C238,1424 248,1412 256,1396 Z")
-    s.part(shoe.replace("256,", "268,").replace("224,1432", "238,1432"), "#0e0e10")
-    s.part("M258,800 L346,800 L338,1404 L272,1404 Z", TROUSER, shadow="M316,790 L360,790 L350,1412 L310,1412 Z",
-           shadow_col=TROUSER_SH, hl="M266,840 L274,840 L282,1390 L276,1390 Z", hl_col=TROUSER_HL)
-    s.part(shoe, SHOE, hl="M226,1432 C236,1424 250,1422 262,1424 L258,1430 Z", hl_col="#4a4d58")
+
+    def leg(a_ph, far):
+        """Hip -> knee -> ankle with a real knee: the swinging leg folds, the standing leg stays long."""
+        th = 22 * w * math.sin(a_ph)                           # thigh angle, + = forward (viewer's left)
+        bend = w * (34 * max(0.0, math.cos(a_ph)) ** 1.5) + 4 * (1 - w)
+        hip = (305, 800 + bob * 0.6)
+        tr_, sh_ = math.radians(th), math.radians(th - bend)
+        knee = (hip[0] - 300 * math.sin(tr_), hip[1] + 300 * math.cos(tr_))
+        ank = (knee[0] - 296 * math.sin(sh_), knee[1] + 296 * math.cos(sh_))
+        col, shc = (TROUSER_SH, "#101216") if far else (TROUSER, TROUSER_SH)
+        s.limb([hip, knee, ank], [94, 78, 62], col, shc)
+        foot = -0.5 * bend * (1 if math.cos(a_ph) > 0 else 0.2)
+        s.add(f'<g transform="translate({ank[0] - 300:.1f},{ank[1] - 1404:.1f}) rotate({-foot:.1f} 300 1404)">')
+        if far:
+            s.part(shoe.replace("256,", "268,").replace("224,1432", "238,1432"), "#0e0e10")
+        else:
+            s.part(shoe, SHOE, hl="M226,1432 C236,1424 250,1422 262,1424 L258,1430 Z", hl_col="#4a4d58")
+        s.add('</g>')
+    # far leg + far arm (behind the body)
+    leg(a + math.pi, True)
+    s.add(f'<g transform="translate(0,{bob:.1f})">')
+    ga = math.radians(0.8 * th_f * (1 if w else 0))
+    el = (318 + 236 * math.sin(ga), 336 + 236 * math.cos(ga))
+    wr = (el[0] + 200 * math.sin(ga * 1.4), el[1] + 200 * math.cos(ga * 1.4))
+    if w > 0.05:
+        s.add('<g opacity="0.92">')
+        arm(s, (318, 336), el, wr, "relaxed", True, watch=False)
+        s.add('</g>')
+    s.add('</g>')
+    # near leg
+    leg(a, False)
+    s.add(f'<g transform="translate(0,{bob:.1f})">')
     s.part("M300,224 L350,220 L356,306 L298,306 Z", SKIN, shadow="M330,210 L370,210 L370,310 L330,310 Z", shadow_col=SKIN_SH)
     torso_d = ("M296,288 C266,290 244,308 236,340 C230,386 238,446 246,500 C250,560 252,640 252,700 "
                "C252,740 252,770 252,796 L366,796 C368,770 366,740 362,700 C358,620 366,500 372,420 "
@@ -700,7 +884,10 @@ def side_view():
     s.part("M262,290 L290,290 L270,344 L250,320 Z", SKIN, shadow_col=SKIN_SH)
     s.part("M262,284 C256,296 252,314 256,332 L272,328 L268,298 Z", SHIRT, shadow="M250,310 L275,310 L275,335 L250,335 Z", shadow_col=SHIRT_SH)
     s.part("M250,786 L368,786 L370,814 L252,814 Z", BELT)
-    arm(s, (312, 336), (306, 572), (298, 772), "relaxed", True, watch=True)
+    gb = math.radians(-0.8 * th_f)
+    el = (312 + 236 * math.sin(gb) - 6 * (1 - w), 336 + 236 * math.cos(gb))
+    wr = (el[0] + 200 * math.sin(gb * 1.5) - 8 * (1 - w), el[1] + 200 * math.cos(gb * 1.5))
+    s.add(f'<g transform="rotate({pitch * 0.5:.2f} 300 250)">')
     face = ("M318,62 C350,62 378,82 386,114 C392,144 386,172 368,196 L344,230 C330,244 312,250 296,250 "
             "C284,250 272,244 266,234 C262,226 262,216 262,210 C258,206 256,202 258,198 C254,194 252,192 248,190 "
             "C242,188 238,184 242,178 L256,150 C260,142 260,136 258,128 C256,118 258,106 264,96 C274,74 294,62 318,62 Z")
@@ -708,13 +895,20 @@ def side_view():
            hl="M264,104 C268,90 276,80 288,72 C278,84 272,96 270,108 Z", hl_col=SKIN_HL)
     s.part("M334,130 C346,122 358,132 356,150 C354,168 344,178 334,174 Z", SKIN, shadow="M346,120 L370,120 L370,180 L346,180 Z", shadow_col=SKIN_SH)
     s.add(f'<path d="M248,118 C258,110 274,110 286,116 C276,120 264,122 252,126 Z" fill="{BROW}"/>')
-    s.add(f'<path d="M256,140 C262,134 272,134 278,140 C272,144 262,144 256,140 Z" fill="#f6f1ea"/>'
-          f'<circle cx="262" cy="140" r="4" fill="{IRIS}"/><path d="M254,139 C262,131 274,131 280,138 L280,136 C274,129 262,129 254,137 Z" fill="{BROW}"/>')
+    if blink:
+        s.line("M255,141 C262,144 272,144 279,140", 2.6, color=BROW)
+    else:
+        s.add(f'<path d="M256,140 C262,134 272,134 278,140 C272,144 262,144 256,140 Z" fill="#f6f1ea"/>'
+              f'<circle cx="262" cy="140" r="4" fill="{IRIS}"/><path d="M254,139 C262,131 274,131 280,138 L280,136 C274,129 262,129 254,137 Z" fill="{BROW}"/>')
     s.part("M342,132 C350,170 348,208 332,234 C318,254 296,266 272,266 C258,264 252,254 255,244 "
            "C264,244 270,242 274,236 C276,226 276,218 280,210 C288,196 298,180 308,164 C316,152 322,144 326,136 Z", BEARD,
            shadow="M310,170 L360,170 L360,270 L310,270 Z", shadow_col="#0f0d0e")
     s.add(f'<path d="M250,194 C260,188 274,190 284,198 C278,206 264,208 252,204 Z" fill="{BEARD}"/>')
-    s.add(f'<path d="M258,214 Q264,216 270,214" fill="none" stroke="#5a2c22" stroke-width="2.4"/>')
+    op = {"m1": 2, "talk": 5, "m3": 7, "oo": 5, "ee": 4}.get(mouth or "", 0)
+    if op:
+        s.add(f'<path d="M256,213 Q264,{213 + op} 271,213 Q264,{215 + op * 0.4:.1f} 256,213 Z" fill="#3a1612"/>')
+    else:
+        s.add(f'<path d="M258,214 Q264,216 270,214" fill="none" stroke="#5a2c22" stroke-width="2.4"/>')
     s.add(f'<path d="M336,116 C348,104 366,108 378,124 L384,176 L338,176 Z" fill="url(#fade)"/>')
     hair = ("M258,100 C254,72 266,44 290,30 C310,18 340,16 362,24 C388,34 402,58 402,88 C402,112 396,132 388,150 "
             "L378,152 C376,136 370,124 360,118 L344,116 C338,128 336,140 334,152 L326,152 C322,134 312,118 296,108 "
@@ -726,13 +920,24 @@ def side_view():
     s.part("M334,130 C346,122 358,132 356,150 C354,168 344,178 334,174 Z", SKIN,
            shadow="M346,120 L370,120 L370,180 L346,180 Z", shadow_col=SKIN_SH)          # ear in front of the fade
     s.add(f'<path d="M340,140 C346,146 346,158 340,164" fill="none" stroke="{SKIN_DEEP}" stroke-width="2" opacity="0.7"/>')
+    s.add('</g>')                                              # head tilt
+    arm(s, (312, 336), el, wr, "relaxed", True, watch=True)    # near arm, in front of the body
+    s.add('</g>')                                              # body bob
     return s.svg()
 
 
 def back_view():
+    return back_figure()
+
+
+def back_figure(breath=0.0, weight=0.0, yaw=0.0, shadow=True):
+    """Ved from behind (over-the-shoulder shots): breathing, weight on one leg, the head turning a little."""
     s = Svg()
-    s.add('<ellipse cx="300" cy="1456" rx="190" ry="20" fill="#000" opacity="0.22"/>')
-    legs(s)
+    if shadow:
+        s.add('<ellipse cx="300" cy="1456" rx="190" ry="20" fill="#000" opacity="0.22"/>')
+    k = abs(weight) * 9
+    legs(s, (k if weight < 0 else 0, k if weight > 0 else 0))
+    s.add(f'<g transform="translate({weight * 7:.2f},{-2.6 * breath:.2f}) rotate({-weight * 1.3:.2f} 300 800)">')
     for shoulder, elbow, wrist, kind, front in ARMS["down"]:
         arm(s, shoulder, elbow, wrist, kind, shoulder[0] < 300, watch=shoulder[0] < 300)
     s.part("M272,210 L272,304 L328,304 L328,210 Z", SKIN, shadow="M308,200 L340,200 L340,310 L308,310 Z", shadow_col=SKIN_SH)
@@ -742,6 +947,7 @@ def back_view():
     s.add(f'<path d="M298,360 L302,360 L302,780 L298,780 Z" fill="{SHIRT_SH}" opacity="0.6"/>')
     s.part("M266,284 Q300,272 334,284 L330,302 Q300,294 270,302 Z", SHIRT, shadow="M300,270 L340,270 L340,306 L300,306 Z", shadow_col=SHIRT_SH)
     s.part("M188,786 L412,786 L414,814 L186,814 Z", BELT)
+    s.add(f'<g transform="translate({-0.9 * yaw:.1f},0)">')     # the head (ears included) turns toward one shoulder
     ear = "M233,134 C222,128 215,136 216,152 C217,166 224,176 236,174 Z"
     s.part(ear, SKIN, shadow_col=SKIN_SH)
     s.part(mirror(ear), SKIN, shadow=mirror(ear), shadow_col=SKIN_SH)
@@ -755,6 +961,12 @@ def back_view():
            hl="M256,60 C266,46 282,38 298,36 C284,44 272,54 264,66 Z", hl_col=SHEEN)
     for d in ("M262,60 C276,80 284,100 288,118", "M300,40 C304,64 304,92 302,118", "M336,56 C328,78 322,100 318,118"):
         s.line(d, 2, color="#3a3e4c", op=0.7)
+    if abs(yaw) > 6:                                           # a sliver of beard and cheek as he turns
+        side = 1 if yaw > 0 else -1
+        x0 = 300 + side * 66
+        s.add(f'<path d="M{x0},150 C{x0 + side * 8},180 {x0 + side * 4},212 {x0 - side * 14},236 L{x0 - side * 22},226 '
+              f'C{x0 - side * 6},206 {x0},180 {x0 - side * 4},150 Z" fill="{BEARD}" opacity="{min(1, (abs(yaw) - 6) / 14):.2f}"/>')
+    s.add('</g></g>')
     return s.svg()
 
 

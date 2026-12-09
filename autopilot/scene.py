@@ -115,6 +115,8 @@ def anim_state(L, t, W, H):
         sx = kv.get("sx", 1.0)
     if L.get("type") == "character" and (L.get("keys") or L.get("hops")):
         _, bob, _ = motion.legs_and_bob(L, lt)
+        if L.get("id") in SIDE_WALKERS and L.get("view", "auto") != "front":
+            bob = 0.0                                     # the profile walk cycle carries its own bob
         hh, _ = motion.hop(L, lt)
         dy -= (bob + hh) * H
     return dx, dy, sc, rot, alpha, reveal, sx
@@ -194,12 +196,55 @@ def character_image(ctx, L, scene_idx, t, scene):
     return sprites.svg_image(svg, width_px)
 
 
+SIDE_WALKERS = set()          # rigs that walk in profile (their own bob)
+
+
+def _persp(img, kind, k=0.14):
+    """Camera angle on the character: 'low' (camera below him: head smaller, legs bigger, a heroic look) or 'high'."""
+    import numpy as np
+    w, h = img.size
+    if kind == "low":
+        H2 = int(h * (1 + k * 0.45))
+        dst = [(w * k / 2, 0), (w * (1 - k / 2), 0), (w, H2), (0, H2)]
+    else:
+        H2 = int(h * (1 - k * 0.35))
+        dst = [(0, 0), (w, 0), (w * (1 - k / 2), H2), (w * k / 2, H2)]
+    src = [(0, 0), (w, 0), (w, h), (0, h)]
+    A, B = [], []
+    for (x, y), (u, v) in zip(dst, src):
+        A += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]
+        B += [u, v]
+    coef = np.linalg.solve(np.array(A, float), np.array(B, float))
+    return img.transform((w, H2), Image.PERSPECTIVE, tuple(coef), Image.BICUBIC)
+
+
+def _dir_x(L, lt):
+    a, b = motion.keyed(L, lt - 0.06).get("x"), motion.keyed(L, lt + 0.06).get("x")
+    if a is None or b is None or abs(b - a) < 1e-4:
+        return 0
+    return 1 if b > a else -1
+
+
 def rig_image(ctx, L, scene_idx, t, scene, ch, r):
+    img = _rig_image(ctx, L, scene_idx, t, scene, ch, r)
+    if img is not None and L.get("angle") in ("low", "high"):
+        img = _persp(img, L["angle"], float(L.get("angle_amount", 0.14)))
+    return img
+
+
+def _rig_image(ctx, L, scene_idx, t, scene, ch, r):
     """Draw a rigged character fresh for this frame: acting gesture, lip-sync mouth, blinks."""
     from . import acting
     tr = acting.track(ctx, scene_idx, L, r)
-    arms, g = acting.arms_at(r, tr, t)
-    _, expr, look = r.BASES[g]
+    _, expr, look = r.BASES[acting.arms_at(r, tr, t)[1]]
+    speaking0 = scene.get("speaker", ctx.default_speaker) == L["id"] and L.get("talk", True)
+    alive = L.get("alive", ctx.style.get("characters", {}).get("alive", True)) and "yaw" in getattr(r.figure, "__code__").co_varnames
+    lf = acting.life(ctx, scene_idx, L, t - L.get("at", 0.0), acting.arms_at(r, tr, t)[1], speaking0) if alive else None
+    if lf:
+        arms, g = acting.arms_alive(r, tr, t, lf["breath"])
+        look = (look[0] + lf["look"][0], look[1] + lf["look"][1])
+    else:
+        arms, g = acting.arms_at(r, tr, t)
     lt = t - L.get("at", 0.0)
     moving = bool(L.get("keys") or L.get("hops"))
     lift, _, _ = motion.legs_and_bob(L, lt) if moving else ((0.0, 0.0), 0, False)
@@ -210,8 +255,43 @@ def rig_image(ctx, L, scene_idx, t, scene, ch, r):
     speaking = scene.get("speaker", ctx.default_speaker) == L["id"] and L.get("talk", True)
     mouth = ctx.viseme(scene_idx, t) if speaking else None
     blink = ((t + (zlib_seed(L["id"]) % 7) * 0.37) % 3.4) < 0.12
+    live = {}
+    if lf:
+        blink = lf["blink"]
+        live = {k: round(lf[k], 1 if k in ("yaw", "pitch", "roll", "body_yaw") else 2)
+                for k in ("yaw", "pitch", "roll", "body_yaw", "breath", "weight", "lean")}
+        if moving:                                            # walking: no weight sway, the walk carries him
+            live["weight"] = 0.0
+    view = L.get("view", "auto")
+    walk_now, steps = motion.walking(L, lt) if moving else (False, 0.0)
+    if lf and hasattr(r, "side_figure"):
+        SIDE_WALKERS.add(L.get("id"))
+        height_px = L.get("h", ch["meta"].get("default_h", 0.42)) * ctx.H
+        if view == "back" and hasattr(r, "back_figure"):
+            svg = r.back_figure(breath=lf["breath"], weight=lf["weight"], yaw=lf["yaw"] * 0.6, shadow=not moving)
+            return sprites.svg_image(svg, height_px * r.W / r.H)
+        d = _dir_x(L, lt)
+        if view == "side" or (view == "auto" and walk_now and d):
+            facing = d or (1 if L.get("flip") else -1)
+            svg = r.side_figure(phase=(steps / 2.0) % 1.0, walk=1.0 if walk_now else 0.0, expr=expr, blink=blink,
+                                mouth=mouth, breath=lf["breath"], shadow=False, pitch=lf["pitch"] * 0.5)
+            img = sprites.svg_image(svg, height_px * r.W / r.H)
+            return img.transpose(Image.FLIP_LEFT_RIGHT) if facing > 0 else img
+        if view == "auto" and moving:                        # turning into / out of a walk: a three-quarter turn
+            for dt, k in ((0.12, 0.7), (0.24, 0.4), (0.36, 0.15)):
+                if motion.walking(L, lt - dt)[0] and not walk_now:
+                    dd = _dir_x(L, lt - dt)
+                    live["yaw"], live["body_yaw"] = 34 * k * dd, 14 * k * dd
+                    break
+                if motion.walking(L, lt + dt)[0] and not walk_now:
+                    dd = _dir_x(L, lt + dt)
+                    live["yaw"], live["body_yaw"] = 34 * (k + 0.2) * dd, 14 * (k + 0.2) * dd
+                    break
+        if walk_now:                                         # front walk (view "front"): keep the old swing
+            pass
     key = (tuple((tuple(round(v) for v in a[0]), tuple(round(v) for v in a[1]), tuple(round(v) for v in a[2]), a[3], a[4])
-                 for a in arms), expr, look, mouth, blink, lift, moving, json.dumps(L.get("rig_args", {}), sort_keys=True))
+                 for a in arms), expr, look, mouth, blink, lift, moving, json.dumps(L.get("rig_args", {}), sort_keys=True),
+           tuple(sorted(live.items())))
     cache = ctx.__dict__.setdefault("_rigsvg", {})
     svg = cache.get(key)
     if svg is None:
@@ -219,7 +299,7 @@ def rig_image(ctx, L, scene_idx, t, scene, ch, r):
             cache.clear()
         try:
             svg = r.figure(arms=[(a[0], a[1], a[2], a[3], a[4]) for a in arms], expr=expr, blink=blink, look=look,
-                           mouth=mouth, lift=lift, shadow=not moving, **L.get("rig_args", {}))
+                           mouth=mouth, lift=lift, shadow=not moving, **live, **L.get("rig_args", {}))
         except TypeError:                                 # older rigs without walking support
             svg = r.figure(arms=[(a[0], a[1], a[2], a[3], a[4]) for a in arms], expr=expr, blink=blink, look=look, mouth=mouth)
         cache[key] = svg

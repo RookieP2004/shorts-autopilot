@@ -260,6 +260,28 @@ def style_mix_misses(ctx):
     return [] if ved else [f"Ved is in none of the treated scenes {tr}: he changes style with the world"]
 
 
+def ved_angle_misses(ctx):
+    """Owner, 2026-12-09: Ved moves like a real person, seen from different angles and in different moments. Count the
+    kinds of shot he appears in: wide / medium / close-up (by size), back view, profile walk, low or high camera angle."""
+    kinds = set()
+    for sc in ctx.job["scenes"]:
+        for L in sc.get("layers", []):
+            if L.get("type") != "character" or L.get("id", "ved") != "ved":
+                continue
+            h = float(L.get("h", 0.42))
+            kinds.add("close" if h >= 1.0 else "medium" if h >= 0.62 else "wide")
+            if L.get("view") in ("back", "side"):
+                kinds.add(L["view"])
+            if any(k.get("walk") for k in L.get("keys", [])):
+                kinds.add("walk")
+            if L.get("angle") in ("low", "high"):
+                kinds.add(L["angle"])
+    if kinds and len(kinds) < 3:
+        return [f"Ved is seen in only {len(kinds)} kind(s) of shot ({', '.join(sorted(kinds))}): use at least 3 of wide, medium,"
+                " close-up, walk, back view, low or high angle"]
+    return []
+
+
 def gate(ctx, log=print, final_mp4=None):
     """The showcase gate (owner, 2026-11-23: the bar is the 2026-11-22 Wi-Fi Short). Shorts only. Returns a list of misses;
     the run must fix them before posting (skill 3f/3g)."""
@@ -295,6 +317,7 @@ def gate(ctx, log=print, final_mp4=None):
                     " scene3d blocks do not count)")
     miss += world_misses(ctx)
     miss += style_mix_misses(ctx)
+    miss += ved_angle_misses(ctx)
     m = job.get("meta", {})
     if m.get("role") and not (m.get("role_visual") or "").strip():
         miss.append(f"role '{m['role']}' is not shown: set meta.role_visual to the set, prop or wear piece that shows it")
