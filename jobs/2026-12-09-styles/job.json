@@ -1,0 +1,696 @@
+{
+ "speaker": "ved",
+ "id": "2026-12-09-styles",
+ "title": "One world, every style (demo)",
+ "description": "demo",
+ "tags": [
+  "demo"
+ ],
+ "meta": {
+  "lane": "demo",
+  "role": "guide",
+  "role_visual": "library set",
+  "explain": "demo",
+  "styles": [
+   "town",
+   "treat:newsreel",
+   "treat:pixel",
+   "treat:watercolor",
+   "treat:thermal",
+   "treat:woodcut"
+  ]
+ },
+ "scenes": [
+  {
+   "say": "Same world, same me.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.06,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-b/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6496,
+     "y": 0.5277,
+     "h": 0.1194,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.4266,
+     "y": 0.5757,
+     "h": 0.2563,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5174,
+       "y": 0.549,
+       "scale": 0.7113
+      },
+      {
+       "t": 1.2,
+       "x": 0.4266,
+       "y": 0.5757,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Back in 1923, it looked like this.",
+   "transition": "morph",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-b/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6496,
+     "y": 0.5277,
+     "h": 0.1194,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.4266,
+     "y": 0.5757,
+     "h": 0.2563,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5174,
+       "y": 0.549,
+       "scale": 0.7113
+      },
+      {
+       "t": 1.2,
+       "x": 0.4266,
+       "y": 0.5757,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "treat": "newsreel"
+  },
+  {
+   "say": "If it were a game, like this.",
+   "transition": "luma",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-b/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6496,
+     "y": 0.5277,
+     "h": 0.1194,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.4266,
+     "y": 0.5757,
+     "h": 0.2563,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5174,
+       "y": 0.549,
+       "scale": 0.7113
+      },
+      {
+       "t": 1.2,
+       "x": 0.4266,
+       "y": 0.5757,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "treat": "pixel"
+  },
+  {
+   "say": "On a lazy Sunday, like this.",
+   "transition": "morph",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.06,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.12,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-b/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6496,
+     "y": 0.5277,
+     "h": 0.1194,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.4266,
+     "y": 0.5757,
+     "h": 0.2563,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5174,
+       "y": 0.549,
+       "scale": 0.7113
+      },
+      {
+       "t": 1.2,
+       "x": 0.4266,
+       "y": 0.5757,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "treat": "watercolor"
+  },
+  {
+   "say": "And under a heat camera, like this.",
+   "transition": "zoomblur",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.1400000000000001,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-b/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6496,
+     "y": 0.5277,
+     "h": 0.1194,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.4266,
+     "y": 0.5757,
+     "h": 0.2563,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5174,
+       "y": 0.549,
+       "scale": 0.7113
+      },
+      {
+       "t": 1.2,
+       "x": 0.4266,
+       "y": 0.5757,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "treat": "thermal"
+  },
+  {
+   "say": "One world. Every style.",
+   "transition": "morph",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.1600000000000001,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-11-28-b/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6496,
+     "y": 0.5277,
+     "h": 0.1194,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "idle",
+     "x": 0.4266,
+     "y": 0.5757,
+     "h": 0.2563,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5174,
+       "y": 0.549,
+       "scale": 0.7113
+      },
+      {
+       "t": 1.2,
+       "x": 0.4266,
+       "y": 0.5757,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "treat": "woodcut"
+  }
+ ]
+}

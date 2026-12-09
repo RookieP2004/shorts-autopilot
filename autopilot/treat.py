@@ -162,11 +162,18 @@ def riso(a, f, o):
     return out
 
 
+def _boost(a, k):
+    """Saturate colourful areas only: near-grey walls and skies stay clean (no rainbow bands after posterizing)."""
+    m = a.mean(-1, keepdims=True)
+    c = (a.max(-1, keepdims=True) - a.min(-1, keepdims=True))
+    gain = 1 + (k - 1) * np.clip((c - 0.06) * 6, 0, 1)
+    out = np.clip(m + (a - m) * gain, 0, 1)
+    return np.where(c < 0.06, m, out)
+
+
 def halftone(a, f, o):
     h, w, _ = a.shape
-    sat = a.copy()
-    m = sat.mean(-1, keepdims=True)
-    sat = np.clip(m + (sat - m) * 1.8, 0, 1)
+    sat = _boost(a, 1.8)
     q = np.round(sat * 3) / 3
     dots = _halftone_layer(1 - _lum(a), 9.0, 0.785, h, w)
     out = q * (1 - 0.35 * dots[..., None])
@@ -250,7 +257,7 @@ def woodcut(a, f, o):
 
 def pixel(a, f, o):
     h, w, _ = a.shape
-    s = int(o.get("block", 8))
+    s = int(o.get("block", max(6, w // 90)))
     small = _img(a).convert("RGB").resize((w // s, h // s), Image.BILINEAR)
     small = small.quantize(colors=int(o.get("colors", 28)), method=Image.Quantize.MEDIANCUT).convert("RGB")
     return np.asarray(small.resize((w, h), Image.NEAREST), np.float32) / 255
@@ -258,7 +265,9 @@ def pixel(a, f, o):
 
 def watercolor(a, f, o):
     h, w, _ = a.shape
-    sm = _img(a).convert("RGB").filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(2))
+    k = max(2, w // 360)                                   # paint at a lower resolution so strokes read at any size
+    sm = _img(a).convert("RGB").resize((w // k, h // k), Image.BILINEAR).filter(ImageFilter.MedianFilter(7))
+    sm = sm.filter(ImageFilter.ModeFilter(5)).resize((w, h), Image.BICUBIC).filter(ImageFilter.GaussianBlur(1.5))
     s = np.asarray(sm, np.float32) / 255
     m = s.mean(-1, keepdims=True)
     s = np.clip(m + (s - m) * 1.5, 0, 1)
@@ -290,8 +299,7 @@ def nightvision(a, f, o):
 
 def toon(a, f, o):
     s = np.asarray(_img(a).convert("RGB").filter(ImageFilter.MedianFilter(5)), np.float32) / 255
-    m = s.mean(-1, keepdims=True)
-    q = np.round(np.clip(m + (s - m) * 1.35, 0, 1) * 4) / 4
+    q = np.round(_boost(s, 1.35) * 4) / 4
     e = (_edges(s, 1.5) > 0.3).astype(np.float32)[..., None]
     return q * (1 - e) + np.array([0.08, 0.07, 0.1], np.float32) * e
 
