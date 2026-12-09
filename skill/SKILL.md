@@ -351,6 +351,11 @@ For slot `a`, pass `--ref <slot id>`: exit code 4 means today is the long video'
 **Back to the November standard (owner, 2026-12-09: "look back to your old work... your graphics are mismatching,
 merging and overlapping").** From 6 to 9 Dec every Short was built from `scene3d` boxes and bald mannequins (no Blender, no
 townspeople) because each run copied the previous job. Never again:
+- **Owner-approved standard (2026-12-10: "this looks good, from now on keep all these settings... make video and upload
+  according to that"):** every Short (every slot, bonus slots too) = the November build below + **"Art styles chosen by the
+  moment"** (plan with `python -m autopilot styles --beats ...`, at least one treated scene with Ved) + **"Ved moves like a
+  real person"** (at least 3 kinds of Ved shot: wide / medium / close-up / walk / back / low / high; eyes steered at what he
+  explains) + upload at the day's heatmap time via `autopilot schedule`. Read those two sections before planning.
 - **Start every Short from a reference build, never from the latest job:** `jobs/2026-11-28-b`, `jobs/2026-11-29-a`,
   `jobs/2026-11-30-a` (their `assets.py` + `build_job.py`): 2-3 dressed Blender sets with wide / medium / close plates,
   Blender prop cut-outs, the 2D townspeople (`character` id "extra") acting the story, Ved in the set, clean cards and HUD

@@ -165,3 +165,9 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   scenes; start from the reference builds 11-28-b / 11-29-a / 11-30-a; a visual check by eye (`autopilot qa`) must pass
   before `autopilot zapier` gives upload fields; YouTube publishes at the day's heatmap slot via publish_at. A check must
   never reward the cheap path: when I add a rule, ask what the laziest passing video looks like.
+
+## 2026-12-10: the owner approved the full 12-09 standard ("from now on keep all these settings")
+- **Every Short, every slot:** start from a November reference build (Blender sets, townspeople, cards), mix art styles by
+  the moment (`autopilot styles --beats`, a treated scene with Ved), show Ved alive in at least 3 kinds of shot (wide,
+  close-up, walk, back view, low/high angle; `turn`/`look_at` toward what he explains), pass the gate and `autopilot qa`,
+  upload at the heatmap time from `autopilot schedule`. The gate enforces the sets, extras, style mix and Ved's shots.

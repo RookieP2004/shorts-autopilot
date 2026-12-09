@@ -140,10 +140,10 @@ every week, and edits the owner makes in the Google Doc are pulled back in by th
   sets (wide/medium/close plates), Blender prop cut-outs, the 2D townspeople acting, Ved in the set, clean cards. scene3d is
   never a set. The gate fails block-built Shorts; a visual check by eye (`autopilot qa`, frames every 0.5 s against
   channel/reference/november_bar.jpg) must pass before upload.
-- **🔒 Ved moves like a real person (owner, 2026-12-09).** Alive by default (breath, weight, head turns, nods, human
+- **🔒 Ved moves like a real person (owner, 2026-12-09; approved 2026-12-10: "keep all these settings").** Alive by default (breath, weight, head turns, nods, human
   gestures), real three-quarter turns, a profile walk with knees, a back view, low/high camera angles, close-ups; at least
   3 kinds of Ved shot per Short.
-- **🔒 Art styles chosen by the moment (owner, 2026-12-09).** Our own 3D world is the base, Ved the only constant; each
+- **🔒 Art styles chosen by the moment (owner, 2026-12-09; approved 2026-12-10: "keep all these settings").** Our own 3D world is the base, Ved the only constant; each
   Short mixes several art styles picked per beat (`autopilot styles --beats ...`): whole-scene treatments that turn the
   place, the people and Ved into newsreel, woodcut, pixel, watercolor, thermal, VHS and 10 more, plus purpose graphics
   (maps, timelines, trends, people counts, scale, suspense, profiles, games, places). At least one treated scene with Ved.
@@ -404,3 +404,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-09 | 10 | weekly long video paused, review cut to 1 call, Saturday gets a Short (free plan carries ~18 auto Shorts to 27 Dec, then owner-upload packs until the 6 Jan reset) | owner's choice |
 | 2026-12-09 | 3 | 🔒 art styles chosen per beat: 16 whole-scene treatments (Ved and the town change style too) + 10 new looks RS-16..RS-25; gate needs a treated scene with Ved; 99 Lemo styles mapped | owner: "use your hive brain... specific styles for specific things... the 3D base converted into multiple styles" |
 | 2026-12-09 | 3 | 🔒 Ved alive: breathing, weight shifts, head and chest turns (3/4 views), nods on stressed words, human gestures, profile walk with knees, back view, low/high angles; gate needs 3 kinds of Ved shot | owner: "fluid, versatile, different angles... like a REAL person, not a 2D folded paper" |
+| 2026-12-10 | 3 | owner approved the Ved movement demo and told me to keep all the 12-09 settings for every video: November build + art styles by moment + Ved alive from several angles + heatmap upload times | owner: "yess this looks good, from now on keep all these settings" |
