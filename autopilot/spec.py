@@ -176,6 +176,11 @@ def validate_job(job, style, chars, root=ROOT):
         bg = s.get("bg") or {}
         if bg.get("type") == "image" and not os.path.exists(os.path.join(root, bg.get("path", ""))):
             errs.append(f"{where}: background {bg.get('path')} not found")
+        if s.get("treat"):
+            from .treat import FN as _TREATS, spec as _tspec
+            tt = _tspec(s)["type"]
+            if tt not in _TREATS:
+                errs.append(f"{where}: treat '{tt}' not in {sorted(_TREATS)}")
         tr = s.get("transition")
         if tr and tr not in TRANSITIONS:
             errs.append(f"{where}: transition '{tr}' not in {sorted(TRANSITIONS)}")

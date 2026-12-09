@@ -140,6 +140,10 @@ every week, and edits the owner makes in the Google Doc are pulled back in by th
   sets (wide/medium/close plates), Blender prop cut-outs, the 2D townspeople acting, Ved in the set, clean cards. scene3d is
   never a set. The gate fails block-built Shorts; a visual check by eye (`autopilot qa`, frames every 0.5 s against
   channel/reference/november_bar.jpg) must pass before upload.
+- **🔒 Art styles chosen by the moment (owner, 2026-12-09).** Our own 3D world is the base, Ved the only constant; each
+  Short mixes several art styles picked per beat (`autopilot styles --beats ...`): whole-scene treatments that turn the
+  place, the people and Ved into newsreel, woodcut, pixel, watercolor, thermal, VHS and 10 more, plus purpose graphics
+  (maps, timelines, trends, people counts, scale, suspense, profiles, games, places). At least one treated scene with Ved.
 - **🔒 Live style changes (owner, 2026-12-01: "this one is nice... remember the style change")**: reference is the
   black-hole showcase (lessons.md, 11-30). In every Short the style changes happen smoothly inside the picture, never as a hard
   cut from one style to another: the world itself morphs (real space -> blueprint grid -> real -> glowing grid -> clock HUD),
@@ -395,3 +399,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-01 | 3 | 🔒 Live style changes: style shifts happen inside one native-res 3D world or through fast whips, never as a hard cut | owner: "this one is nice and also remember the style change" |
 | 2026-12-09 | 3, 10 | 🔒 back to the November standard (Blender sets + townspeople, no scene3d sets, visual check before upload); posting at a different heatmap peak time each day via publish_at | owner: "look back to your old work... uploads used to be at different times" |
 | 2026-12-09 | 10 | weekly long video paused, review cut to 1 call, Saturday gets a Short (free plan carries ~18 auto Shorts to 27 Dec, then owner-upload packs until the 6 Jan reset) | owner's choice |
+| 2026-12-09 | 3 | 🔒 art styles chosen per beat: 16 whole-scene treatments (Ved and the town change style too) + 10 new looks RS-16..RS-25; gate needs a treated scene with Ved; 99 Lemo styles mapped | owner: "use your hive brain... specific styles for specific things... the 3D base converted into multiple styles" |

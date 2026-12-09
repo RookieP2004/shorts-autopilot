@@ -36,6 +36,7 @@ def main(argv=None):
     qa = sub.add_parser("qa"); qa.add_argument("job"); qa.add_argument("video")
     sc = sub.add_parser("schedule"); sc.add_argument("--date", default=None); sc.add_argument("--slot", default="a")
     vr = sub.add_parser("variety"); vr.add_argument("--seed", type=int, default=None)
+    sy = sub.add_parser("styles"); sy.add_argument("--beats", required=True); sy.add_argument("--seed", type=int, default=None)
     lg = sub.add_parser("logline"); lg.add_argument("job"); lg.add_argument("--youtube-id", default="")
     th = sub.add_parser("thumbnail"); th.add_argument("job"); th.add_argument("--out")
     ig = sub.add_parser("instagram"); ig.add_argument("job"); ig.add_argument("--video-url"); ig.add_argument("--cover-url")
@@ -86,6 +87,9 @@ def main(argv=None):
     elif args.cmd == "postcheck":
         from .postcheck import main as pcm
         raise SystemExit(pcm([args.id]))
+    elif args.cmd == "styles":
+        from .stylemap import report as sreport
+        print(sreport([b.strip() for b in args.beats.split(",") if b.strip()], args.seed))
     elif args.cmd == "variety":
         from .variety import report
         print(report(args.seed))

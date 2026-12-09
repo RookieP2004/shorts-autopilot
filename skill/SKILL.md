@@ -130,6 +130,15 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 - **Mix, never replace (owner rule)**: every new style reference or toolkit is added to the existing house style and adapted
   to fit it, never swapped in for it. Ved, the townspeople, the bright town, cream cards, house captions, his voice and the comic
   beat always stay; each video mixes old and new pieces to suit its topic.
+- **Art styles chosen by the moment (owner, permanent, 2026-12-09: "something is suitable for some style... storytelling,
+  history, mapping... make smart decisions... uniqueness and variety, feel new and active").** Our 3D world (island, city,
+  town, townspeople) is the home base and Ved is the only constant (roles, occasional wardrobe). Every Short mixes several
+  art styles picked per beat: run `python -m autopilot styles --beats <the script's beats>` after the script, then build it.
+  At least one whole-scene `treat` (newsreel, woodcut, pixel, watercolor, thermal, vhs...) with Ved in it, so the place, the
+  people and Ved change style together; purpose graphics from RS-01..RS-25 (maps RS-16, history RS-17, trends RS-18, people
+  RS-19/RS-24, scale RS-20, suspense RS-21, profiles RS-22, games RS-23, places RS-25); morph/luma transitions between styles;
+  never the same style set as the last Short. The gate enforces the treated scene. Details: docs/job-spec.md "Art styles by
+  moment"; the 99-style donor map is autopilot/stylemap.py LEMO.
 - **Live style changes (owner, permanent, 2026-12-01: "this one is nice... remember the style change")**: reference is the
   black-hole showcase (lessons.md, 11-30). In every Short the style changes happen smoothly inside the picture, never as a hard
   cut from one style to another: the world itself morphs (real space -> blueprint grid -> real -> glowing grid -> clock HUD),

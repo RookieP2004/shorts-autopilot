@@ -48,3 +48,37 @@ def test_qa_blocks_until_answered(tmp_path):
     q["pass"] = True
     (tmp_path / "qa.json").write_text(json.dumps(q))
     assert qa.passed(str(jp))[0]
+
+
+def test_style_map_covers_all_99_and_points_at_real_pieces():
+    import os
+    from autopilot import stylemap, treat
+    assert len(stylemap.LEMO) == 99
+    looks = set(os.listdir("reelsmith/looks"))
+    for b, opts in stylemap.P.items():
+        for k, n in opts:
+            assert (k != "look" or n in looks) and (k != "treat" or n in treat.FN), (b, n)
+
+
+def test_style_plan_mixes_and_treats():
+    from autopilot import stylemap
+    rows = stylemap.plan(["hook", "history", "numbers", "payoff"], seed=1, recent=[])
+    assert any(k == "treat" for _, k, _ in rows) and len({n for *_, n in rows}) >= 3
+
+
+def test_treatments_run_and_keep_size():
+    from PIL import Image
+    from autopilot import treat
+    im = Image.new("RGBA", (90, 160), (120, 160, 200, 255))
+    for n in treat.FN:
+        out = treat.apply(im, {"treat": n}, 3)
+        assert out.size == im.size and out.mode == "RGBA", n
+
+
+def test_gate_needs_a_treated_scene_with_ved():
+    import types
+    from autopilot import director
+    j = {"scenes": [{"layers": [{"type": "character", "id": "ved"}]}]}
+    assert director.style_mix_misses(types.SimpleNamespace(job=j))
+    j["scenes"][0]["treat"] = "pixel"
+    assert director.style_mix_misses(types.SimpleNamespace(job=j)) == []

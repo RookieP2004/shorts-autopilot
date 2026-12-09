@@ -622,6 +622,9 @@ def st_auto_camera(ctx):
 
 def style_family(scene):
     """What kind of picture a scene is, so a change of style can get a moving transition instead of a hard cut."""
+    if scene.get("treat"):                                   # an art-style change of the whole scene is its own style
+        t = scene["treat"]
+        return "treat:" + (t if isinstance(t, str) else t.get("type", "?"))
     kinds = [L.get("type") for L in scene.get("layers", [])]
     for k, fam in (("video", "3d"), ("blender", "3d"), ("scene3d", "3d"), ("look", "look"), ("motion", "motion"),
                    ("phone", "device"), ("crowd", "data"), ("hud", "data"), ("card", "card"), ("panel", "card")):
@@ -644,7 +647,8 @@ def pick_transition(ctx, scene_idx):
 def render_frame(ctx, scene_idx, t):
     scene = ctx.job["scenes"][scene_idx]
     W, H = ctx.W, ctx.H
-    cur = draw_scene(ctx, scene_idx, t)
+    from . import treat
+    cur = treat.apply(draw_scene(ctx, scene_idx, t), scene, scene_idx * 10000 + int(t * ctx.fps))
     tr = scene.get("transition", ctx.style["transition"]["type"] if scene_idx > 0 else "cut")
     if tr == "auto" and scene_idx > 0:
         tr = pick_transition(ctx, scene_idx)
@@ -652,7 +656,8 @@ def render_frame(ctx, scene_idx, t):
     T = nfr / ctx.fps
     if scene_idx > 0 and tr != "cut" and t < T:
         p = ease_in_out(clamp(t / T))
-        prev = draw_scene(ctx, scene_idx - 1, ctx.dur[scene_idx - 1] - 1 / ctx.fps)
+        prev = treat.apply(draw_scene(ctx, scene_idx - 1, ctx.dur[scene_idx - 1] - 1 / ctx.fps), ctx.job["scenes"][scene_idx - 1],
+                           (scene_idx - 1) * 10000 + int((ctx.dur[scene_idx - 1] - 1 / ctx.fps) * ctx.fps))
         if tr == "fade":
             cur = Image.blend(prev, cur, p)
         elif tr == "slide_left":

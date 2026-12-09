@@ -248,6 +248,18 @@ def world_misses(ctx):
     return miss
 
 
+def style_mix_misses(ctx):
+    """Owner, 2026-12-09: Ved and our 3D world are the base, and they change art style with the video: at least one scene
+    is a whole-scene `treat` with Ved in it, and the Short mixes several styles (autopilot/stylemap.py)."""
+    scenes = ctx.job["scenes"]
+    tr = [i for i, sc in enumerate(scenes) if sc.get("treat")]
+    if not tr:
+        return ["no whole-scene art style: give at least one scene a `treat` (newsreel, woodcut, pixel, watercolor...) so"
+                " Ved and the town change style with the story (`python -m autopilot styles --beats ...`)"]
+    ved = any(L.get("type") == "character" and L.get("id", "ved") == "ved" for i in tr for L in scenes[i].get("layers", []))
+    return [] if ved else [f"Ved is in none of the treated scenes {tr}: he changes style with the world"]
+
+
 def gate(ctx, log=print, final_mp4=None):
     """The showcase gate (owner, 2026-11-23: the bar is the 2026-11-22 Wi-Fi Short). Shorts only. Returns a list of misses;
     the run must fix them before posting (skill 3f/3g)."""
@@ -282,11 +294,15 @@ def gate(ctx, log=print, final_mp4=None):
         miss.append(f"only {mov:.1f} s of real moving 3D (need >= 8 s: Cutaway / native 3D world / animated Blender / motion 3D;"
                     " scene3d blocks do not count)")
     miss += world_misses(ctx)
+    miss += style_mix_misses(ctx)
     m = job.get("meta", {})
     if m.get("role") and not (m.get("role_visual") or "").strip():
         miss.append(f"role '{m['role']}' is not shown: set meta.role_visual to the set, prop or wear piece that shows it")
     fam = set()                                                  # the owner's mix rules still apply under the bar
     for sc in scenes:
+        if sc.get("treat"):                                      # a whole-scene art style is a style of its own
+            tt = sc["treat"]
+            fam.add("art style " + (tt if isinstance(tt, str) else tt.get("type", "?")))
         for L in sc.get("layers", []):
             t = L.get("type")
             if t == "video" or (t == "blender" and float(L.get("dur", 0.034)) > 0.05):

@@ -118,6 +118,12 @@ STYLES = {
     "RS-05 Blueprint": "RS-05", "RS-06 Bubbles": "RS-06", "RS-07 Chalk": "RS-07", "RS-08 Radar": "RS-08",
     "RS-09 Word Beat": "RS-09", "RS-10 Bite": "RS-10", "RS-11 Riso": "RS-11", "RS-12 Terminal": "RS-12",
     "RS-13 Whiteboard": "RS-13", "RS-14 Silent card": "RS-14", "RS-15 Ink brush": "RS-15",
+    "RS-16 Transit map": "RS-16", "RS-17 Kino timeline": "RS-17", "RS-18 Trend line": "RS-18", "RS-19 Pictogram": "RS-19",
+    "RS-20 Scale zoom": "RS-20", "RS-21 Flash cuts": "RS-21", "RS-22 Dossier": "RS-22", "RS-23 Microgame": "RS-23",
+    "RS-24 Fireflies": "RS-24", "RS-25 Travel poster": "RS-25",
+    **{f"whole scene as {n}": f"treat:{n}" for n in ("newsreel", "silent", "dither", "riso", "halftone", "thermal", "xray", "crt",
+                                                       "vhs", "tiltshift", "woodcut", "pixel", "watercolor", "blueprint",
+                                                       "nightvision", "toon")},
 }
 
 
@@ -161,6 +167,8 @@ def report(seed=None):
         f"         wear (optional, one or two scenes only): {ROLE_WEAR.get(role, 'none needed')}",
         f"EXPLAIN  {mode}: {EXPLAIN[mode]}",
         "STYLES   " + " + ".join(names.get(s, s) for s in styles),
+        "         better: once the script's beats are known, run `python -m autopilot styles --beats hook,history,...`",
+        "         (beats: " + ", ".join(__import__("autopilot.stylemap", fromlist=["BEATS"]).BEATS) + ")",
         "         (cut between them every 2-4 s; Ved, his white shirt and his voice never change)",
         f'meta:    "lane": "{lane}", "role": "{role}", "explain": "{mode}", "styles": {json.dumps(styles)}',
         "Suggestions, not orders: swap any of them when the topic clearly fits another role, mode or style better",

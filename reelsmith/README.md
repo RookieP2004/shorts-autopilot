@@ -21,6 +21,16 @@ same t = same picture), so any frame renders alone, in any order, on any worker.
 | RS-13 | Whiteboard | Processes and chains, drawn in marker (Lemo whiteboard engine) | full frame |
 | RS-14 | Silent Card | 1920s intertitle on scratched film (Lemo silent-film engine) | full frame |
 | RS-15 | Ink Brush | One weighty word in a brushed circle (Lemo ink-wash engine) | full frame |
+| RS-16 | Transit | A chain as a subway map: stations light up as a train rides the line (no country outlines) | full frame |
+| RS-17 | Kino | Constructivist timeline: huge slanted years slam in on red and black diagonals | full frame |
+| RS-18 | Trend | A data line draws itself on paper, notes pop where they happen, last value lands big | full frame |
+| RS-19 | Pictogram | People as sign figures; the ones that matter turn the accent colour, "1 in 5" lands | full frame |
+| RS-20 | Scale Zoom | Powers of ten: each thing shrinks to a dot inside the next bigger one, size read out | full frame |
+| RS-21 | Flash Cuts | Suspense cards: hard black/white/red cuts, typed lines, one slammed key line | full frame |
+| RS-22 | Dossier | Halftone case card: icon portrait, height chart, typed facts, verdict stamp | full frame |
+| RS-23 | Microgame | The beat as a game-show level: stage, goal, countdown, button, OK!/FAIL! burst | full frame |
+| RS-24 | Fireflies | Thousands of glowing points gather into one shape: many becoming one | full frame |
+| RS-25 | Travel Poster | Silkscreen destination poster: rising sun, skyline/sea/hills, place name, distance | full frame |
 | RS-10 | Bite | Tax, fees, middlemen, "what you actually keep". | overlay; backdrop: dim on bright sets |
 
 Use in a job: `{"type": "look", "look": "RS-03" | "balance" | "RS-03-balance", "props": {...}, "x", "y", "w", "h", "at", "dur"}`.

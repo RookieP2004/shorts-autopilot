@@ -46,7 +46,8 @@ def test_gate_fails_old_style_and_passes_a_mixed_short():
                        {"say": "one two three four five six", "layers": [
                            {"type": "image", "path": "jobs/x/assets/plate_lab_wide.png", "w": 1.0},
                            {"type": "character", "id": "extra"}, {"type": "character"}, {"type": "hud"}]},
-                       {"say": "one two three four five six", "layers": [{"type": "look", "look": "RS-05"}]},
+                       {"say": "one two three four five six", "treat": "woodcut", "layers": [
+                           {"type": "image", "path": "jobs/x/assets/plate_lab_close.png", "w": 1.0}, {"type": "character", "id": "ved"}]},
                        {"say": "one two three four five six", "layers": [{"type": "video", "path": "jobs/x/assets/world.mp4"}]}] * 3}
     n = len(good["scenes"])
     assert director.gate(SimpleNamespace(job=good, style=style, W=1080, H=1920, dur=[2.0] * n), log=lambda *a: None) == []

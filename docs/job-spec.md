@@ -370,6 +370,22 @@ characters/ved/make.py; on in every front pose). Model sheet: docs/sheets/profes
   a layered paper standee (body, head, front forearm at three depths, cream card edge) on a gold-ringed base in a lit
   Blender set; `--orbit 2` renders an orbit. About 20 s a still at 540x960 on CPU.
 
+## Art styles by moment (owner 2026-12-09; `treat` key, autopilot/treat.py, autopilot/stylemap.py)
+Our 3D world (island, city, town, townspeople) is the home base and Ved is the only constant. A Short mixes several art
+styles, chosen by what each beat is (`python -m autopilot styles --beats hook,history,place,numbers,twist,payoff`; beats:
+hook, history, story, place, journey, process, mechanism, numbers, trend, share, people, scale, science, space, tech, dark,
+profile, comedy, game, wonder, compare, money, twist, payoff):
+- **Whole-scene art style:** scene key `"treat": "newsreel"` or `{"type": "riso", "amount": 0.9, "ink": [...]}` turns the
+  place, the townspeople and Ved himself into that style; captions stay clean. 16 treatments: newsreel, silent, dither,
+  riso, halftone, thermal, xray, crt, vhs, tiltshift, woodcut, pixel, watercolor, blueprint, nightvision, toon (what each
+  is for: `treat.STYLES`). Applied before transitions, so a `morph`/`luma` cut blends one art style into the next.
+- **Purpose-made graphics:** `look` layers RS-01..RS-25 (reelsmith/README.md): maps and chains (RS-02, RS-16), timelines
+  (RS-17), trends (RS-18), people counts (RS-19, RS-24), scale (RS-20), suspense (RS-21), profiles (RS-22), games (RS-23),
+  places (RS-25), and the older ones.
+- **The gate** fails a Short with no treated scene, or whose treated scenes don't include Ved, and counts each treatment as
+  a style of its own. List every style in `meta.styles` (`treat:<name>` for treatments).
+- `stylemap.LEMO` records what each of Lemo-Opuscar's 99 styles became here (done / merged / later / skip, with reasons).
+
 ## Rules the validator enforces
 Known types/enters/loops/shapes/transitions/sfx; characters and poses exist; `y` ≤ safe-zone bottom (0.78);
 total length ≤ `max_duration` (58 s).
