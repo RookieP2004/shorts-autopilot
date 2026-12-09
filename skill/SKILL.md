@@ -130,6 +130,13 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 - **Mix, never replace (owner rule)**: every new style reference or toolkit is added to the existing house style and adapted
   to fit it, never swapped in for it. Ved, the townspeople, the bright town, cream cards, house captions, his voice and the comic
   beat always stay; each video mixes old and new pieces to suit its topic.
+- **Ved moves like a real person (owner, permanent, 2026-12-09: "fluid, versatile, from different angles, different
+  moments, like he is a REAL person, not a 2D folded paper").** He is alive by default (breathing, weight shifts, head turns
+  with the eyes leading, nods on stressed words, human gestures with wind-up and overshoot). Plan his shots like a
+  director: every Short shows him in at least 3 kinds of shot (wide, medium, close-up `h` >= 1.0, a profile walk via walking
+  `keys`, a `"view": "back"` over-the-shoulder look at the thing he explains, a `"angle": "low"` hero or `"high"` angle),
+  steer his eyes with `"turn"` / `"look_at"` toward what he talks about, and use `"calm"` for serious beats. The gate counts
+  the kinds of shot. Keys: docs/job-spec.md "Ved moves like a real person"; demo jobs/2026-12-09-ved-moves.
 - **Art styles chosen by the moment (owner, permanent, 2026-12-09: "something is suitable for some style... storytelling,
   history, mapping... make smart decisions... uniqueness and variety, feel new and active").** Our 3D world (island, city,
   town, townspeople) is the home base and Ved is the only constant (roles, occasional wardrobe). Every Short mixes several

@@ -386,6 +386,21 @@ profile, comedy, game, wonder, compare, money, twist, payoff):
   a style of its own. List every style in `meta.styles` (`treat:<name>` for treatments).
 - `stylemap.LEMO` records what each of Lemo-Opuscar's 99 styles became here (done / merged / later / skip, with reasons).
 
+## Ved moves like a real person (owner 2026-12-09; characters/ved/make.py, autopilot/acting.py `life`)
+Ved is alive by default: breathing, weight moving between his legs, head turns while he talks (the eyes lead, the chest
+follows a beat later), nods on stressed words, head tilts on think/smirk, leaning in when he speaks hard, natural blinks
+(also when he turns his head), and gestures with a small wind-up, a quick move, a touch of overshoot and the hands
+landing after the elbows. His head and chest are mapped onto rounded volumes, so turns are real three-quarter views.
+Character layer keys (Ved):
+- `"view"`: `"auto"` (default: front, and a profile walk with real knees and swinging arms whenever `keys` walk him
+  across; a three-quarter turn into and out of the walk), `"front"`, `"side"`, `"back"` (over-the-shoulder, head turning).
+- `"angle"`: `"low"` (camera below him: heroic) or `"high"`; `"angle_amount"` 0.1-0.2.
+- `"turn"`: `[[t, yaw], ...]` directed head turns (deg, + = his face to the viewer's right); `"look_at"`: screen x he turns
+  toward; `"calm"`: 0.3-1 (less motion for a serious beat); `"alive": false` only for a deliberately frozen beat.
+- Size is the shot: wide `h` < 0.62, medium 0.62-1.0, close-up `h` >= 1.0 (crop his face and shoulders).
+The gate wants Ved in at least 3 kinds of shot per Short (wide, medium, close-up, walk, back, low, high). Reference demo:
+`jobs/2026-12-09-ved-moves`.
+
 ## Rules the validator enforces
 Known types/enters/loops/shapes/transitions/sfx; characters and poses exist; `y` ≤ safe-zone bottom (0.78);
 total length ≤ `max_duration` (58 s).
