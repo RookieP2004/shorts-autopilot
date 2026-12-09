@@ -1,0 +1,7491 @@
+{
+ "id": "2026-12-09-a",
+ "title": "America banned alcohol. New York got 32,000 secret bars 🍸",
+ "description": "What happens if you ban alcohol overnight? America ran that experiment from January 1920 to December 1933. Drinking did drop at first, to about 30% of its old level, then climbed back to 60-70% within a decade. Meanwhile New York ended up with as many as 32,000 speakeasies, Al Capone earned an estimated $60 million a year supplying them, and governments lost billions in tax revenue. On December 5, 1933 the 21st Amendment ended national Prohibition.\n\nSources: History.com (Prohibition ends); The Mob Museum (the speakeasies of the 1920s); NPR (Dry Manhattan); Miron & Zwiebel, Alcohol Consumption During Prohibition (NBER / AER 1991).",
+ "tags": [
+  "prohibition",
+  "speakeasy",
+  "1920s",
+  "Al Capone",
+  "Repeal Day",
+  "21st Amendment",
+  "history",
+  "what if",
+  "explained",
+  "american history"
+ ],
+ "hashtags": [
+  "#history",
+  "#prohibition"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#history",
+   "#prohibition",
+   "#speakeasy",
+   "#1920s",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "dark-files",
+  "topic": "what Prohibition did (1920-1933), run as a what-if: ban it -> drinking falls to ~30% -> thirst stays -> gangs supply it (Capone ~$60M a year) -> up to 32,000 New York speakeasies -> drinking back to 60-70% within a decade, money to gangs not taxes -> repealed Dec 5 1933; payoff 'ban the drink and the thirst finds a new supplier'",
+  "hook": "number-shock",
+  "idea_source": "ideas.md dark-files examples (Prohibition 1920-1933); trending (Repeal Day anniversary Dec 5, US news this week) + viral-shaped (a famous policy run like a stand-up)",
+  "lane": "dark side of the real world",
+  "role": "project lead",
+  "explain": "what-if simulation",
+  "role_visual": "Ved with a badge running a stand-up in an office with a whiteboard plan, sticky notes and mugs (RS-13 Whiteboard for the plan)",
+  "styles": [
+   "scene3d stand-up office",
+   "scene3d 1920s street",
+   "scene3d speakeasy",
+   "RS-13",
+   "hud",
+   "optcard",
+   "stamp",
+   "tag",
+   "comic"
+  ],
+  "characters": [
+   "ved"
+  ],
+  "sources": [
+   "https://www.history.com/this-day-in-history/december-5/prohibition-ends",
+   "https://prohibition.themobmuseum.org/the-history/the-prohibition-underworld/the-speakeasies-of-the-1920s/",
+   "https://www.npr.org/2007/03/16/8958672/dry-manhattan-traces-prohibitions-failure",
+   "https://ideas.repec.org/p/nbr/nberwo/3675.html"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "humour": {
+   "trend": "timeless dry stand-up status card ('status: the ban is shipping beer'); no current US meme fitted naturally",
+   "beat": "deadpan",
+   "scene": 9
+  },
+  "claims": [
+   {
+    "claim": "national Prohibition began Jan 17 1920 and ended Dec 5 1933",
+    "tag": "PROVEN",
+    "source": "https://www.history.com/this-day-in-history/december-5/prohibition-ends"
+   },
+   {
+    "claim": "New York had as many as 32,000 speakeasies",
+    "tag": "PROVEN (estimate)",
+    "source": "https://prohibition.themobmuseum.org/the-history/the-prohibition-underworld/the-speakeasies-of-the-1920s/"
+   },
+   {
+    "claim": "Al Capone made an estimated $60 million a year from illegal liquor",
+    "tag": "PROVEN (estimate)",
+    "source": "https://prohibition.themobmuseum.org/the-history/the-prohibition-underworld/the-speakeasies-of-the-1920s/"
+   },
+   {
+    "claim": "consumption fell to ~30% then rose to ~60-70% of pre-Prohibition levels",
+    "tag": "PROVEN (estimate)",
+    "source": "https://ideas.repec.org/p/nbr/nberwo/3675.html"
+   },
+   {
+    "claim": "governments lost billions in tax revenue",
+    "tag": "PROVEN",
+    "source": "https://www.history.com/this-day-in-history/december-5/prohibition-ends"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "32,000 *SECRET BARS*",
+  "title_y": 0.16,
+  "title_size": 140,
+  "max_w": 0.95,
+  "blur": 3,
+  "glow": "#ffd98a",
+  "glow_x": 0.5,
+  "glow_y": 0.6,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1a1410",
+   "#b07a44"
+  ],
+  "tint_amount": 0.3,
+  "bg": [
+   {
+    "type": "scene3d",
+    "enter": "none",
+    "sky": [
+     "#1a1410",
+     "#3a2618"
+    ],
+    "fog": {
+     "color": "#2a1a10",
+     "near": 10,
+     "far": 26,
+     "max": 0.45
+    },
+    "light": [
+     0.3,
+     -0.75,
+     0.6
+    ],
+    "camera": {
+     "pos": [
+      0,
+      2.2,
+      -3
+     ],
+     "target": [
+      0,
+      1.6,
+      5
+     ],
+     "fov": 56
+    },
+    "objects": [
+     {
+      "shape": "plane",
+      "w": 30,
+      "d": 30,
+      "color": "#3a2618",
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "shape": "box",
+      "size": [
+       20,
+       6,
+       0.3
+      ],
+      "pos": [
+       0,
+       3,
+       7
+      ],
+      "color": "#5a3a24"
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.3,
+       6,
+       20
+      ],
+      "pos": [
+       -7,
+       3,
+       0
+      ],
+      "color": "#4a3020"
+     },
+     {
+      "shape": "box",
+      "size": [
+       0.3,
+       6,
+       20
+      ],
+      "pos": [
+       7,
+       3,
+       0
+      ],
+      "color": "#4a3020"
+     },
+     {
+      "shape": "box",
+      "size": [
+       20,
+       0.3,
+       20
+      ],
+      "pos": [
+       0,
+       6,
+       0
+      ],
+      "color": "#2a1a10"
+     },
+     {
+      "shape": "box",
+      "size": [
+       8,
+       1.1,
+       0.8
+      ],
+      "pos": [
+       0,
+       0.55,
+       5.0
+      ],
+      "color": "#7a4a28"
+     },
+     {
+      "shape": "box",
+      "size": [
+       8.2,
+       0.08,
+       1.0
+      ],
+      "pos": [
+       0,
+       1.12,
+       5.0
+      ],
+      "color": "#b07a44"
+     },
+     {
+      "shape": "box",
+      "size": [
+       7,
+       0.08,
+       0.4
+      ],
+      "pos": [
+       0,
+       2.2,
+       6.7
+      ],
+      "color": "#b07a44"
+     },
+     {
+      "shape": "box",
+      "size": [
+       7,
+       0.08,
+       0.4
+      ],
+      "pos": [
+       0,
+       3.0,
+       6.7
+      ],
+      "color": "#b07a44"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       -3.0,
+       2.45,
+       6.6
+      ],
+      "color": "#3f9a4a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       -2.45,
+       3.25,
+       6.6
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       -1.9,
+       2.45,
+       6.6
+      ],
+      "color": "#c9a46a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       -1.3499999999999999,
+       3.25,
+       6.6
+      ],
+      "color": "#3f9a4a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       -0.7999999999999998,
+       2.45,
+       6.6
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       -0.25,
+       3.25,
+       6.6
+      ],
+      "color": "#c9a46a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       0.30000000000000027,
+       2.45,
+       6.6
+      ],
+      "color": "#3f9a4a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       0.8500000000000005,
+       3.25,
+       6.6
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       1.4000000000000004,
+       2.45,
+       6.6
+      ],
+      "color": "#c9a46a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       1.9500000000000002,
+       3.25,
+       6.6
+      ],
+      "color": "#3f9a4a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       2.5,
+       2.45,
+       6.6
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.07,
+      "h": 0.4,
+      "pos": [
+       3.0500000000000007,
+       3.25,
+       6.6
+      ],
+      "color": "#c9a46a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.5,
+      "h": 1.1,
+      "pos": [
+       -5.5,
+       0.55,
+       5.5
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.5,
+      "h": 1.1,
+      "pos": [
+       -5.5,
+       0.55,
+       4.4
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.5,
+      "h": 1.1,
+      "pos": [
+       5.5,
+       0.55,
+       5.5
+      ],
+      "color": "#8a5a34"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.02,
+      "h": 1.4,
+      "pos": [
+       -3,
+       5.3,
+       2.5
+      ],
+      "color": "#2a2420"
+     },
+     {
+      "shape": "sphere",
+      "r": 0.28,
+      "pos": [
+       -3,
+       4.5,
+       2.5
+      ],
+      "color": "#ffd98a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.02,
+      "h": 1.4,
+      "pos": [
+       0,
+       5.3,
+       2.5
+      ],
+      "color": "#2a2420"
+     },
+     {
+      "shape": "sphere",
+      "r": 0.28,
+      "pos": [
+       0,
+       4.5,
+       2.5
+      ],
+      "color": "#ffd98a"
+     },
+     {
+      "shape": "cylinder",
+      "r": 0.02,
+      "h": 1.4,
+      "pos": [
+       3,
+       5.3,
+       2.5
+      ],
+      "color": "#2a2420"
+     },
+     {
+      "shape": "sphere",
+      "r": 0.28,
+      "pos": [
+       3,
+       4.5,
+       2.5
+      ],
+      "color": "#ffd98a"
+     },
+     {
+      "shape": "person",
+      "pos": [
+       -2.5,
+       0,
+       3.8
+      ],
+      "rot": [
+       0,
+       180,
+       0
+      ],
+      "color": "#2f3a4a",
+      "legs": "#1a1410",
+      "action": "idle",
+      "phase": 0.0
+     },
+     {
+      "shape": "person",
+      "pos": [
+       -1.2,
+       0,
+       4.0
+      ],
+      "rot": [
+       0,
+       180,
+       0
+      ],
+      "color": "#6a2f3a",
+      "legs": "#1a1410",
+      "action": "cheer",
+      "phase": 0.35
+     },
+     {
+      "shape": "person",
+      "pos": [
+       0.6,
+       0,
+       3.9
+      ],
+      "rot": [
+       0,
+       180,
+       0
+      ],
+      "color": "#3a4a2f",
+      "legs": "#1a1410",
+      "action": "idle",
+      "phase": 0.7
+     },
+     {
+      "shape": "person",
+      "pos": [
+       2.0,
+       0,
+       3.8
+      ],
+      "rot": [
+       0,
+       180,
+       0
+      ],
+      "color": "#4a3a2f",
+      "legs": "#1a1410",
+      "action": "wave",
+      "phase": 1.0499999999999998
+     },
+     {
+      "shape": "person",
+      "pos": [
+       -3.4,
+       0,
+       1.8
+      ],
+      "rot": [
+       0,
+       180,
+       0
+      ],
+      "color": "#2f2f3a",
+      "legs": "#1a1410",
+      "action": "idle",
+      "phase": 1.4
+     },
+     {
+      "shape": "person",
+      "pos": [
+       3.2,
+       0,
+       2.0
+      ],
+      "rot": [
+       0,
+       180,
+       0
+      ],
+      "color": "#5a2f2f",
+      "legs": "#1a1410",
+      "action": "cheer",
+      "phase": 1.75
+     }
+    ]
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.5,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "allow_outside_safe": true,
+    "ground": false,
+    "talk": false
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "style_override": {
+  "scene_pad": 0.0,
+  "scene_lead": 0.0
+ },
+ "scenes": [
+  {
+   "say": "In 1920, America banned alcohol.",
+   "lead": 0.1,
+   "caption_y": 0.74,
+   "caption": "In 1920, America *banned* alcohol.",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 26,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       1.5,
+       2.2,
+       -15
+      ],
+      "target": [
+       -5.8,
+       1.8,
+       -5
+      ],
+      "fov": 52,
+      "move": {
+       "to": [
+        0.5,
+        2.0,
+        -12.5
+       ],
+       "dur": 2.8
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 80,
+       "color": "#4a4440",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 7,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 9,
+       "color": "#7d5a44",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6,
+       "color": "#a0603c",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 8,
+       "color": "#8a4636",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6.5,
+       "color": "#6f5a4a",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 10,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        2.4,
+        2.0
+       ],
+       "pos": [
+        -5.9,
+        1.2,
+        -6
+       ],
+       "color": "#3a2618"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        1.6,
+        -6
+       ],
+       "rot": [
+        20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        0.9,
+        -6
+       ],
+       "rot": [
+        -20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.15,
+        0.7,
+        3.2
+       ],
+       "pos": [
+        -5.85,
+        3.0,
+        -6
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.5,
+        0,
+        -14
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.6,
+        0,
+        -11
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#7a4a6f",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.3
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.8,
+        0,
+        -8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3f6a4a",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.6
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.6,
+        0,
+        -5
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#a0603c",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.8999999999999999
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.74,
+     "y": 0.78,
+     "h": 0.44,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "AMERICA BANS *ALCOHOL*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.16,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#1a1410",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "New York ended up with thirty-two thousand secret bars.",
+   "caption": "New York ended up with *32,000* secret bars.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#1a1410",
+      "#3a2618"
+     ],
+     "fog": {
+      "color": "#2a1a10",
+      "near": 10,
+      "far": 26,
+      "max": 0.45
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       0,
+       2.2,
+       -4
+      ],
+      "target": [
+       0,
+       1.6,
+       5
+      ],
+      "fov": 56,
+      "move": {
+       "to": [
+        0,
+        1.9,
+        -1.5
+       ],
+       "dur": 3.0
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 30,
+       "d": 30,
+       "color": "#3a2618",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        6,
+        0.3
+       ],
+       "pos": [
+        0,
+        3,
+        7
+       ],
+       "color": "#5a3a24"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        -7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        0.3,
+        20
+       ],
+       "pos": [
+        0,
+        6,
+        0
+       ],
+       "color": "#2a1a10"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8,
+        1.1,
+        0.8
+       ],
+       "pos": [
+        0,
+        0.55,
+        5.0
+       ],
+       "color": "#7a4a28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8.2,
+        0.08,
+        1.0
+       ],
+       "pos": [
+        0,
+        1.12,
+        5.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        2.2,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        3.0,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -3.0,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -2.45,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.9,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.3499999999999999,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.7999999999999998,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.25,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.30000000000000027,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.8500000000000005,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.4000000000000004,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.9500000000000002,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        2.5,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        3.0500000000000007,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        4.4
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        -3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        -3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        0,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        0,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.5,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f3a4a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -1.2,
+        0,
+        4.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#6a2f3a",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 0.35
+      },
+      {
+       "shape": "person",
+       "pos": [
+        0.6,
+        0,
+        3.9
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3a4a2f",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.7
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.0,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a3a2f",
+       "legs": "#1a1410",
+       "action": "wave",
+       "phase": 1.0499999999999998
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.4,
+        0,
+        1.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f2f3a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 1.4
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.2,
+        0,
+        2.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#5a2f2f",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 1.75
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "SECRET BARS IN NEW YORK",
+     "to": 32000,
+     "suffix": "",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.3,
+     "count_dur": 1.1,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "sub": "AT THE PEAK, ESTIMATE (MOB MUSEUM)"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Let's run the plan.",
+   "min_dur": 1.9,
+   "caption_y": 0.74,
+   "transition": "zoomblur",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#cfd9df",
+      "#e8eef2"
+     ],
+     "fog": {
+      "color": "#e8eef2",
+      "near": 16,
+      "far": 40,
+      "max": 0.3
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       -3.5,
+       2.2,
+       -4.5
+      ],
+      "target": [
+       0,
+       2.0,
+       6
+      ],
+      "fov": 54,
+      "move": {
+       "to": [
+        -2.2,
+        2.1,
+        -3.2
+       ],
+       "dur": 2.2
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 40,
+       "d": 40,
+       "color": "#9a8a78",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        24,
+        7,
+        0.3
+       ],
+       "pos": [
+        0,
+        3.5,
+        7
+       ],
+       "color": "#e8eef2"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        -8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.0,
+        3.0,
+        0.1
+       ],
+       "pos": [
+        0,
+        2.4,
+        6.8
+       ],
+       "color": "#ffffff"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.2,
+        0.12,
+        0.25
+       ],
+       "pos": [
+        0,
+        0.85,
+        6.7
+       ],
+       "color": "#9aa4ab"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.0,
+        1.6,
+        0.12
+       ],
+       "pos": [
+        -5.2,
+        3.0,
+        6.8
+       ],
+       "color": "#9fd0ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.2,
+        0.1,
+        1.4
+       ],
+       "pos": [
+        0,
+        1.0,
+        2.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        -1.4,
+        0.5,
+        2.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        1.4,
+        0.5,
+        3.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        -0.6,
+        1.15,
+        2.4
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        0.8,
+        1.15,
+        2.7
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -2.1,
+        2.6,
+        6.72
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -0.7000000000000002,
+        2.6,
+        6.72
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        0.6999999999999997,
+        2.6,
+        6.72
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        2.099999999999999,
+        2.6,
+        6.72
+       ],
+       "color": "#e9a23b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        -1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        0.0,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -2.5
+       ],
+       "color": "#f7a8c4"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        2.5
+       ],
+       "color": "#a8e0f7"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.2,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        20,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.3,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        -20,
+        0
+       ],
+       "color": "#b5533c",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.4
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.34,
+     "y": 0.8,
+     "h": 0.4,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "tag",
+     "text": "WHAT-IF: CHANGE ONE RULE",
+     "x": 0.08,
+     "y": 0.16,
+     "at": 0.1,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Step one: ban it. Drinking drops to about thirty percent.",
+   "caption": "Step one: ban it. Drinking drops to about *30%*.",
+   "transition": "push",
+   "caption_y": 0.8,
+   "pad": 0.2,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#cfd9df",
+      "#e8eef2"
+     ],
+     "fog": {
+      "color": "#e8eef2",
+      "near": 16,
+      "far": 40,
+      "max": 0.3
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       0,
+       2.3,
+       2.0
+      ],
+      "target": [
+       0,
+       2.4,
+       6.8
+      ],
+      "fov": 48,
+      "move": {
+       "to": [
+        0,
+        2.3,
+        3.0
+       ],
+       "dur": 3.2
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 40,
+       "d": 40,
+       "color": "#9a8a78",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        24,
+        7,
+        0.3
+       ],
+       "pos": [
+        0,
+        3.5,
+        7
+       ],
+       "color": "#e8eef2"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        -8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.0,
+        3.0,
+        0.1
+       ],
+       "pos": [
+        0,
+        2.4,
+        6.8
+       ],
+       "color": "#ffffff"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.2,
+        0.12,
+        0.25
+       ],
+       "pos": [
+        0,
+        0.85,
+        6.7
+       ],
+       "color": "#9aa4ab"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.0,
+        1.6,
+        0.12
+       ],
+       "pos": [
+        -5.2,
+        3.0,
+        6.8
+       ],
+       "color": "#9fd0ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.2,
+        0.1,
+        1.4
+       ],
+       "pos": [
+        0,
+        1.0,
+        2.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        -1.4,
+        0.5,
+        2.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        1.4,
+        0.5,
+        3.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        -0.6,
+        1.15,
+        2.4
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        0.8,
+        1.15,
+        2.7
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -2.1,
+        2.6,
+        6.72
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -0.7000000000000002,
+        2.6,
+        6.72
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        0.6999999999999997,
+        2.6,
+        6.72
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        2.099999999999999,
+        2.6,
+        6.72
+       ],
+       "color": "#e9a23b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        -1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        0.0,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -2.5
+       ],
+       "color": "#f7a8c4"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        2.5
+       ],
+       "color": "#a8e0f7"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.2,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        20,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.3,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        -20,
+        0
+       ],
+       "color": "#b5533c",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.4
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-13",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.94,
+     "h": 0.62,
+     "at": 0.0,
+     "props": {
+      "title": "THE PLAN: BAN ALCOHOL",
+      "steps": [
+       "BAN IT",
+       "DRINKING: ~30%",
+       "THEN?"
+      ],
+      "key": 1,
+      "note": "vs before the ban (NBER)",
+      "backdrop": "dim"
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the thirst doesn't vanish.",
+   "min_dur": 1.9,
+   "caption": "But the thirst doesn't *vanish*.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 26,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       3,
+       2.4,
+       -16
+      ],
+      "target": [
+       -2,
+       1.2,
+       -4
+      ],
+      "fov": 50,
+      "orbit": 6
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 80,
+       "color": "#4a4440",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 7,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 9,
+       "color": "#7d5a44",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6,
+       "color": "#a0603c",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 8,
+       "color": "#8a4636",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6.5,
+       "color": "#6f5a4a",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 10,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        2.4,
+        2.0
+       ],
+       "pos": [
+        -5.9,
+        1.2,
+        -6
+       ],
+       "color": "#3a2618"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        1.6,
+        -6
+       ],
+       "rot": [
+        20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        0.9,
+        -6
+       ],
+       "rot": [
+        -20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.15,
+        0.7,
+        3.2
+       ],
+       "pos": [
+        -5.85,
+        3.0,
+        -6
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.5,
+        0,
+        -14
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.6,
+        0,
+        -11
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#7a4a6f",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.3
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.8,
+        0,
+        -8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3f6a4a",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.6
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.6,
+        0,
+        -5
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#a0603c",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.8999999999999999
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Someone has to supply it.",
+   "min_dur": 1.9,
+   "caption": "Someone has to *supply* it.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#2c2a4a",
+      "#e9875a"
+     ],
+     "fog": {
+      "color": "#e9875a",
+      "near": 26,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       -2.5,
+       1.3,
+       6
+      ],
+      "target": [
+       1.6,
+       1.2,
+       -8
+      ],
+      "fov": 50,
+      "move": {
+       "to": [
+        -2.0,
+        1.5,
+        4
+       ],
+       "dur": 2.2
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 80,
+       "color": "#2a2632",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 7,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 9,
+       "color": "#7d5a44",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6,
+       "color": "#a0603c",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 8,
+       "color": "#8a4636",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6.5,
+       "color": "#6f5a4a",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 10,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        2.4,
+        2.0
+       ],
+       "pos": [
+        -5.9,
+        1.2,
+        -6
+       ],
+       "color": "#3a2618"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        1.6,
+        -6
+       ],
+       "rot": [
+        20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        0.9,
+        -6
+       ],
+       "rot": [
+        -20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.15,
+        0.7,
+        3.2
+       ],
+       "pos": [
+        -5.85,
+        3.0,
+        -6
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -10
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -10
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -1
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -1
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        8
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        8
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        17
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        17
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        2.0,
+        1.8,
+        4.2
+       ],
+       "pos": [
+        1.6,
+        1.3,
+        -18
+       ],
+       "color": "#3d4a3a",
+       "move": {
+        "to": [
+         1.6,
+         1.3,
+         2
+        ],
+        "dur": 3.0,
+        "at": 0
+       }
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.9,
+        1.2,
+        1.4
+       ],
+       "pos": [
+        1.6,
+        1.0,
+        -15.3
+       ],
+       "color": "#2a2420",
+       "move": {
+        "to": [
+         1.6,
+         1.0,
+         4.7
+        ],
+        "dur": 3.0,
+        "at": 0
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Gangs take the job.",
+   "min_dur": 1.8,
+   "caption": "*Gangs* take the job.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#1a1410",
+      "#3a2618"
+     ],
+     "fog": {
+      "color": "#2a1a10",
+      "near": 10,
+      "far": 26,
+      "max": 0.45
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       -4.0,
+       2.6,
+       -2.5
+      ],
+      "target": [
+       0,
+       1.4,
+       4.5
+      ],
+      "fov": 52,
+      "orbit": -8
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 30,
+       "d": 30,
+       "color": "#3a2618",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        6,
+        0.3
+       ],
+       "pos": [
+        0,
+        3,
+        7
+       ],
+       "color": "#5a3a24"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        -7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        0.3,
+        20
+       ],
+       "pos": [
+        0,
+        6,
+        0
+       ],
+       "color": "#2a1a10"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8,
+        1.1,
+        0.8
+       ],
+       "pos": [
+        0,
+        0.55,
+        5.0
+       ],
+       "color": "#7a4a28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8.2,
+        0.08,
+        1.0
+       ],
+       "pos": [
+        0,
+        1.12,
+        5.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        2.2,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        3.0,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -3.0,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -2.45,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.9,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.3499999999999999,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.7999999999999998,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.25,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.30000000000000027,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.8500000000000005,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.4000000000000004,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.9500000000000002,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        2.5,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        3.0500000000000007,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        4.4
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        -3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        -3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        0,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        0,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.5,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f3a4a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -1.2,
+        0,
+        4.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#6a2f3a",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 0.35
+      },
+      {
+       "shape": "person",
+       "pos": [
+        0.6,
+        0,
+        3.9
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3a4a2f",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.7
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.0,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a3a2f",
+       "legs": "#1a1410",
+       "action": "wave",
+       "phase": 1.0499999999999998
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.4,
+        0,
+        1.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f2f3a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 1.4
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.2,
+        0,
+        2.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#5a2f2f",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 1.75
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "NEW SUPPLIER",
+     "tone": "red",
+     "angle": -6,
+     "size": 92,
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.4,
+     "sfx": "thud"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Al Capone made about sixty million dollars a year.",
+   "caption": "Al Capone made about *$60 million* a year.",
+   "transition": "cut",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#1a1410",
+      "#3a2618"
+     ],
+     "fog": {
+      "color": "#2a1a10",
+      "near": 10,
+      "far": 26,
+      "max": 0.45
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       1.0,
+       2.8,
+       -1.5
+      ],
+      "target": [
+       0,
+       1.4,
+       5
+      ],
+      "fov": 46,
+      "dolly": [
+       1.0,
+       0.85
+      ]
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 30,
+       "d": 30,
+       "color": "#3a2618",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        6,
+        0.3
+       ],
+       "pos": [
+        0,
+        3,
+        7
+       ],
+       "color": "#5a3a24"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        -7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        0.3,
+        20
+       ],
+       "pos": [
+        0,
+        6,
+        0
+       ],
+       "color": "#2a1a10"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8,
+        1.1,
+        0.8
+       ],
+       "pos": [
+        0,
+        0.55,
+        5.0
+       ],
+       "color": "#7a4a28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8.2,
+        0.08,
+        1.0
+       ],
+       "pos": [
+        0,
+        1.12,
+        5.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        2.2,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        3.0,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -3.0,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -2.45,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.9,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.3499999999999999,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.7999999999999998,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.25,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.30000000000000027,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.8500000000000005,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.4000000000000004,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.9500000000000002,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        2.5,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        3.0500000000000007,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        4.4
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        -3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        -3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        0,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        0,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.5,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f3a4a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -1.2,
+        0,
+        4.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#6a2f3a",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 0.35
+      },
+      {
+       "shape": "person",
+       "pos": [
+        0.6,
+        0,
+        3.9
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3a4a2f",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.7
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.0,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a3a2f",
+       "legs": "#1a1410",
+       "action": "wave",
+       "phase": 1.0499999999999998
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.4,
+        0,
+        1.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f2f3a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 1.4
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.2,
+        0,
+        2.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#5a2f2f",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 1.75
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "A YEAR, FROM ILLEGAL LIQUOR",
+     "to": 60,
+     "prefix": "$",
+     "suffix": "M",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.2,
+     "count_dur": 1.0,
+     "enter": "pop",
+     "sfx": "cash",
+     "tone": "gold",
+     "indian": false,
+     "sub": "ESTIMATE, LATE 1920s (MOB MUSEUM)"
+    },
+    {
+     "type": "tag",
+     "text": "PROVEN: ESTIMATE",
+     "x": 0.08,
+     "y": 0.29,
+     "at": 0.7,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "The bars hide behind locked doors.",
+   "min_dur": 2.0,
+   "caption": "The bars hide behind *locked doors*.",
+   "transition": "zoomblur",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#2c2a4a",
+      "#e9875a"
+     ],
+     "fog": {
+      "color": "#e9875a",
+      "near": 26,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       1.0,
+       1.9,
+       -11
+      ],
+      "target": [
+       -5.8,
+       1.4,
+       -6
+      ],
+      "fov": 46,
+      "move": {
+       "to": [
+        -1.0,
+        1.8,
+        -9.0
+       ],
+       "dur": 2.2
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 80,
+       "color": "#2a2632",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 7,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 9,
+       "color": "#7d5a44",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6,
+       "color": "#a0603c",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 8,
+       "color": "#8a4636",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6.5,
+       "color": "#6f5a4a",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 10,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        2.4,
+        2.0
+       ],
+       "pos": [
+        -5.9,
+        1.2,
+        -6
+       ],
+       "color": "#3a2618"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        1.6,
+        -6
+       ],
+       "rot": [
+        20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        0.9,
+        -6
+       ],
+       "rot": [
+        -20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.15,
+        0.7,
+        3.2
+       ],
+       "pos": [
+        -5.85,
+        3.0,
+        -6
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -10
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -10
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -1
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -1
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        8
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        8
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        17
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        17
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.5,
+        0,
+        -14
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.6,
+        0,
+        -11
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#7a4a6f",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.3
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.8,
+        0,
+        -8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3f6a4a",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.6
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.6,
+        0,
+        -5
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#a0603c",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.8999999999999999
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.78,
+     "y": 0.8,
+     "h": 0.42,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ]
+     ],
+     "allow_outside_safe": true
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "",
+   "dur": 0.1,
+   "captions": false,
+   "transition": "cut",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#cfd9df",
+      "#e8eef2"
+     ],
+     "fog": {
+      "color": "#e8eef2",
+      "near": 16,
+      "far": 40,
+      "max": 0.3
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       0,
+       2.0,
+       -1.5
+      ],
+      "target": [
+       0,
+       1.9,
+       6
+      ],
+      "fov": 48,
+      "move": {
+       "to": [
+        0,
+        2.0,
+        -2.3
+       ],
+       "dur": 1.6
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 40,
+       "d": 40,
+       "color": "#9a8a78",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        24,
+        7,
+        0.3
+       ],
+       "pos": [
+        0,
+        3.5,
+        7
+       ],
+       "color": "#e8eef2"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        -8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.0,
+        3.0,
+        0.1
+       ],
+       "pos": [
+        0,
+        2.4,
+        6.8
+       ],
+       "color": "#ffffff"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.2,
+        0.12,
+        0.25
+       ],
+       "pos": [
+        0,
+        0.85,
+        6.7
+       ],
+       "color": "#9aa4ab"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.0,
+        1.6,
+        0.12
+       ],
+       "pos": [
+        -5.2,
+        3.0,
+        6.8
+       ],
+       "color": "#9fd0ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.2,
+        0.1,
+        1.4
+       ],
+       "pos": [
+        0,
+        1.0,
+        2.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        -1.4,
+        0.5,
+        2.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        1.4,
+        0.5,
+        3.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        -0.6,
+        1.15,
+        2.4
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        0.8,
+        1.15,
+        2.7
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -2.1,
+        2.6,
+        6.72
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -0.7000000000000002,
+        2.6,
+        6.72
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        0.6999999999999997,
+        2.6,
+        6.72
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        2.099999999999999,
+        2.6,
+        6.72
+       ],
+       "color": "#e9a23b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        -1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        0.0,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -2.5
+       ],
+       "color": "#f7a8c4"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        2.5
+       ],
+       "color": "#a8e0f7"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.2,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        20,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.3,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        -20,
+        0
+       ],
+       "color": "#b5533c",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.4
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "deadpan",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": [
+      [
+       "deadpan",
+       0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": false,
+     "rig_args": {
+      "wear": "badge"
+     }
+    }
+   ],
+   "beat": {
+    "kind": "deadpan",
+    "at": 0.05,
+    "text": "status: the ban is shipping beer",
+    "text_y": 0.22
+   },
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Within a decade, drinking climbed back to sixty or seventy percent.",
+   "caption": "Within a decade, drinking climbed back to *60-70%*.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#1a1410",
+      "#3a2618"
+     ],
+     "fog": {
+      "color": "#2a1a10",
+      "near": 10,
+      "far": 26,
+      "max": 0.45
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       3.5,
+       2.6,
+       -2.5
+      ],
+      "target": [
+       0,
+       1.3,
+       4
+      ],
+      "fov": 54,
+      "orbit": 9
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 30,
+       "d": 30,
+       "color": "#3a2618",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        6,
+        0.3
+       ],
+       "pos": [
+        0,
+        3,
+        7
+       ],
+       "color": "#5a3a24"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        -7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        6,
+        20
+       ],
+       "pos": [
+        7,
+        3,
+        0
+       ],
+       "color": "#4a3020"
+      },
+      {
+       "shape": "box",
+       "size": [
+        20,
+        0.3,
+        20
+       ],
+       "pos": [
+        0,
+        6,
+        0
+       ],
+       "color": "#2a1a10"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8,
+        1.1,
+        0.8
+       ],
+       "pos": [
+        0,
+        0.55,
+        5.0
+       ],
+       "color": "#7a4a28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        8.2,
+        0.08,
+        1.0
+       ],
+       "pos": [
+        0,
+        1.12,
+        5.0
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        2.2,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "box",
+       "size": [
+        7,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        3.0,
+        6.7
+       ],
+       "color": "#b07a44"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -3.0,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -2.45,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.9,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -1.3499999999999999,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.7999999999999998,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        -0.25,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.30000000000000027,
+        2.45,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        0.8500000000000005,
+        3.25,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.4000000000000004,
+        2.45,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        1.9500000000000002,
+        3.25,
+        6.6
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        2.5,
+        2.45,
+        6.6
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 0.4,
+       "pos": [
+        3.0500000000000007,
+        3.25,
+        6.6
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        -5.5,
+        0.55,
+        4.4
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.5,
+       "h": 1.1,
+       "pos": [
+        5.5,
+        0.55,
+        5.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        -3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        -3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        0,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        0,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.02,
+       "h": 1.4,
+       "pos": [
+        3,
+        5.3,
+        2.5
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.28,
+       "pos": [
+        3,
+        4.5,
+        2.5
+       ],
+       "color": "#ffd98a"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.5,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f3a4a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -1.2,
+        0,
+        4.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#6a2f3a",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 0.35
+      },
+      {
+       "shape": "person",
+       "pos": [
+        0.6,
+        0,
+        3.9
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3a4a2f",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 0.7
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.0,
+        0,
+        3.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a3a2f",
+       "legs": "#1a1410",
+       "action": "wave",
+       "phase": 1.0499999999999998
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.4,
+        0,
+        1.8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#2f2f3a",
+       "legs": "#1a1410",
+       "action": "idle",
+       "phase": 1.4
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.2,
+        0,
+        2.0
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#5a2f2f",
+       "legs": "#1a1410",
+       "action": "cheer",
+       "phase": 1.75
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "DRINKING VS BEFORE THE BAN",
+     "steps": [
+      [
+       0.0,
+       30
+      ],
+      [
+       0.9,
+       65
+      ]
+     ],
+     "suffix": "%",
+     "indian": false,
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.1,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "sub": "FROM ~30% TO ~60-70% (NBER)"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the money went to gangs, not taxes.",
+   "caption": "And the money went to *gangs*, not taxes.",
+   "transition": "whip",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 26,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       0,
+       6,
+       -20
+      ],
+      "target": [
+       0,
+       0.5,
+       -2
+      ],
+      "fov": 50,
+      "move": {
+       "to": [
+        0,
+        4,
+        -15
+       ],
+       "dur": 2.6
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 80,
+       "color": "#4a4440",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 7,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 9,
+       "color": "#7d5a44",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6,
+       "color": "#a0603c",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 8,
+       "color": "#8a4636",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6.5,
+       "color": "#6f5a4a",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 10,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        2.4,
+        2.0
+       ],
+       "pos": [
+        -5.9,
+        1.2,
+        -6
+       ],
+       "color": "#3a2618"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        1.6,
+        -6
+       ],
+       "rot": [
+        20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        0.9,
+        -6
+       ],
+       "rot": [
+        -20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.15,
+        0.7,
+        3.2
+       ],
+       "pos": [
+        -5.85,
+        3.0,
+        -6
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.5,
+        0,
+        -14
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.6,
+        0,
+        -11
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#7a4a6f",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.3
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.8,
+        0,
+        -8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3f6a4a",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.6
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.6,
+        0,
+        -5
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#a0603c",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.8999999999999999
+      }
+     ]
+    },
+    {
+     "type": "optcard",
+     "label": "the money",
+     "text": "TAXES",
+     "tone": "blue",
+     "x": 0.28,
+     "y": 0.18,
+     "w": 0.4,
+     "at": 0.2,
+     "verdict": "cross",
+     "verdict_at": 0.8,
+     "sfx": "pop"
+    },
+    {
+     "type": "optcard",
+     "label": "the money",
+     "text": "GANGS",
+     "tone": "red",
+     "x": 0.72,
+     "y": 0.18,
+     "w": 0.4,
+     "at": 1.0,
+     "verdict": "tick",
+     "verdict_at": 1.5,
+     "sfx": "pop"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "So in 1933, America cancelled the ban.",
+   "caption": "So in 1933, America *cancelled* the ban.",
+   "transition": "zoomblur",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#cfd9df",
+      "#e8eef2"
+     ],
+     "fog": {
+      "color": "#e8eef2",
+      "near": 16,
+      "far": 40,
+      "max": 0.3
+     },
+     "light": [
+      0.3,
+      -0.75,
+      0.6
+     ],
+     "camera": {
+      "pos": [
+       0.5,
+       2.6,
+       -3.5
+      ],
+      "target": [
+       0,
+       2.3,
+       6.8
+      ],
+      "fov": 50,
+      "move": {
+       "to": [
+        0.3,
+        2.5,
+        -2.2
+       ],
+       "dur": 2.6
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 40,
+       "d": 40,
+       "color": "#9a8a78",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "box",
+       "size": [
+        24,
+        7,
+        0.3
+       ],
+       "pos": [
+        0,
+        3.5,
+        7
+       ],
+       "color": "#e8eef2"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        -8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.3,
+        7,
+        20
+       ],
+       "pos": [
+        8,
+        3.5,
+        0
+       ],
+       "color": "#dfe6ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.0,
+        3.0,
+        0.1
+       ],
+       "pos": [
+        0,
+        2.4,
+        6.8
+       ],
+       "color": "#ffffff"
+      },
+      {
+       "shape": "box",
+       "size": [
+        6.2,
+        0.12,
+        0.25
+       ],
+       "pos": [
+        0,
+        0.85,
+        6.7
+       ],
+       "color": "#9aa4ab"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.0,
+        1.6,
+        0.12
+       ],
+       "pos": [
+        -5.2,
+        3.0,
+        6.8
+       ],
+       "color": "#9fd0ea"
+      },
+      {
+       "shape": "box",
+       "size": [
+        3.2,
+        0.1,
+        1.4
+       ],
+       "pos": [
+        0,
+        1.0,
+        2.5
+       ],
+       "color": "#8a5a34"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        -1.4,
+        0.5,
+        2.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.12,
+        1.0,
+        0.12
+       ],
+       "pos": [
+        1.4,
+        0.5,
+        3.0
+       ],
+       "color": "#3a2f28"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        -0.6,
+        1.15,
+        2.4
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.09,
+       "h": 0.2,
+       "pos": [
+        0.8,
+        1.15,
+        2.7
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -2.1,
+        2.6,
+        6.72
+       ],
+       "color": "#2f6fb5"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        -0.7000000000000002,
+        2.6,
+        6.72
+       ],
+       "color": "#e94e3c"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        0.6999999999999997,
+        2.6,
+        6.72
+       ],
+       "color": "#3f9a4a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        1.0,
+        0.6,
+        0.02
+       ],
+       "pos": [
+        2.099999999999999,
+        2.6,
+        6.72
+       ],
+       "color": "#e9a23b"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        -1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        0.0,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.35,
+        0.06,
+        0.02
+       ],
+       "pos": [
+        1.4,
+        2.6,
+        6.71
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.9,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        -2.5
+       ],
+       "color": "#f7a8c4"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        3.6,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        2.5
+       ],
+       "color": "#a8e0f7"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.4,
+        0.4,
+        0.02
+       ],
+       "pos": [
+        4.1,
+        2.4,
+        6.72
+       ],
+       "rot": [
+        0,
+        0,
+        7.5
+       ],
+       "color": "#f6e27f"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.2,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        20,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.3,
+        0,
+        1.4
+       ],
+       "rot": [
+        0,
+        -20,
+        0
+       ],
+       "color": "#b5533c",
+       "legs": "#2a2420",
+       "action": "idle",
+       "phase": 0.4
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.3,
+     "y": 0.8,
+     "h": 0.4,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "REPEALED 1933",
+     "tone": "green",
+     "angle": -6,
+     "size": 92,
+     "x": 0.5,
+     "y": 0.16,
+     "at": 0.6,
+     "sfx": "thud"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.09,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ban the drink, and the thirst just finds a new supplier.",
+   "caption": "Ban the drink, and the thirst finds a *new supplier*.",
+   "caption_y": 0.78,
+   "transition": "whip",
+   "layers": [
+    {
+     "type": "scene3d",
+     "enter": "none",
+     "sky": [
+      "#8fc7ea",
+      "#d9ecf5"
+     ],
+     "fog": {
+      "color": "#d9ecf5",
+      "near": 26,
+      "far": 70,
+      "max": 0.5
+     },
+     "light": [
+      0.3,
+      -0.7,
+      0.65
+     ],
+     "camera": {
+      "pos": [
+       1.5,
+       2.2,
+       -12.5
+      ],
+      "target": [
+       -5.8,
+       1.8,
+       -5
+      ],
+      "fov": 52,
+      "move": {
+       "to": [
+        1.5,
+        2.2,
+        -15
+       ],
+       "dur": 2.8
+      }
+     },
+     "objects": [
+      {
+       "shape": "plane",
+       "w": 60,
+       "d": 80,
+       "color": "#4a4440",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 7,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 9,
+       "color": "#7d5a44",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        -9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6,
+       "color": "#a0603c",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        -6
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 8,
+       "color": "#8a4636",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        3
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 6.5,
+       "color": "#6f5a4a",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "building",
+       "pos": [
+        9,
+        0,
+        12
+       ],
+       "w": 6,
+       "d": 8,
+       "h": 10,
+       "color": "#9b4a35",
+       "windows": "#f6d98a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.2,
+        2.4,
+        2.0
+       ],
+       "pos": [
+        -5.9,
+        1.2,
+        -6
+       ],
+       "color": "#3a2618"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        1.6,
+        -6
+       ],
+       "rot": [
+        20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.25,
+        0.25,
+        2.6
+       ],
+       "pos": [
+        -5.8,
+        0.9,
+        -6
+       ],
+       "rot": [
+        -20,
+        0,
+        0
+       ],
+       "color": "#c9a46a"
+      },
+      {
+       "shape": "box",
+       "size": [
+        0.15,
+        0.7,
+        3.2
+       ],
+       "pos": [
+        -5.85,
+        3.0,
+        -6
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -10
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -10
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        -1
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        -1
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        8
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        8
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        -5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        -5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "cylinder",
+       "r": 0.07,
+       "h": 3.6,
+       "pos": [
+        5.2,
+        1.8,
+        17
+       ],
+       "color": "#2a2420"
+      },
+      {
+       "shape": "sphere",
+       "r": 0.22,
+       "pos": [
+        5.2,
+        3.7,
+        17
+       ],
+       "color": "#f6f1e6"
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -3.5,
+        0,
+        -14
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#4a6fa5",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.0
+      },
+      {
+       "shape": "person",
+       "pos": [
+        -2.6,
+        0,
+        -11
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#7a4a6f",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.3
+      },
+      {
+       "shape": "person",
+       "pos": [
+        2.8,
+        0,
+        -8
+       ],
+       "rot": [
+        0,
+        180,
+        0
+       ],
+       "color": "#3f6a4a",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": -1.1,
+       "phase": 0.6
+      },
+      {
+       "shape": "person",
+       "pos": [
+        3.6,
+        0,
+        -5
+       ],
+       "rot": [
+        0,
+        0,
+        0
+       ],
+       "color": "#a0603c",
+       "legs": "#2a2420",
+       "walk": 1.6,
+       "travel": 1.1,
+       "phase": 0.8999999999999999
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "smirk",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": [
+      [
+       "smirk",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": false
+    },
+    {
+     "type": "tag",
+     "text": "THE LESSON HISTORIANS DRAW",
+     "x": 0.08,
+     "y": 0.16,
+     "at": 0.3,
+     "size": 60
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

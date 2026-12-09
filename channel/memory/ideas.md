@@ -99,7 +99,7 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - Money laundering in three steps, told through a real bank case (HSBC and the Sinaloa cartel's cash, 2012 settlement)
 - Why cartels are run like businesses: franchising, logistics, and why killing a kingpin rarely shrinks the trade
 - How match-fixing works and how betting data catches it
-- Prohibition 1920-1933: what banning alcohol actually did to crime (and what Portugal tried with drugs in 2001)
+- What Portugal tried with drugs in 2001 (decriminalisation) and what the numbers show since (Prohibition half used 2026-12-09)
 - Where your phone's metals come from, and how armed groups profit from them (conflict minerals)
 - Movie mafia vs the real one: what court records show about how the Mafia actually earns
 - [wild-story] The accountant who took down Al Capone · IRS agent Frank Wilson found a gambling ledger that tied the cash to Capone; follow-up to the laundromat myth Short (runner-up 2026-11-16) · https://www.history.com/articles/frank-wilson
@@ -211,3 +211,5 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [scale-shock | history's wild stories] The Wright brothers' first flight (Dec 17, 1903) was shorter than a jumbo jet's wingspan · 12 s, 120 ft; US-calendar tie-in for mid-December; runner-up 2026-12-01 · verify
 - [wild-story | history's wild stories] Why candles on Christmas trees made insurers stop paying (1908) · follow-up angle on the lights Short only if it did well; runner-up 2026-12-01 · https://www.mentalfloss.com/holidays/christmas/edison-leds-brief-history-christmas-tree-lights
 - [big-question | everyday mechanisms] Why does one dead bulb kill a whole old string of lights? · series vs parallel wiring, shown with water pipes; December tie-in; runner-up 2026-12-01 · https://spectrum.ieee.org/history-electric-christmas-lights
+- [dark-files | dark side of the real world] Portugal decriminalised all drugs in 2001: what happened next · evidence-weighted, no verdict on values; runner-up 2026-12-09 · verify
+- [myth-bust | history's wild stories] "Repeal ended Prohibition everywhere" · Mississippi stayed dry until 1966; dry counties still exist; runner-up 2026-12-09 · https://www.history.com/this-day-in-history/december-5/prohibition-ends
