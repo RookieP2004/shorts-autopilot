@@ -310,7 +310,7 @@ Every factual claim is checked with a search in the same run, with sources in `m
 - Runs start early enough for real moving 3D and **post as soon as the gate passes**, in the same run; never wait
   for a later time (2026-11-25: a run told to wait ended without posting).
 - Free plan (100 tasks/month): slot a daily; bonus slots b/c only near the end of the billing cycle.
-- Deep Dive (long video): Saturday, live ~21:30 IST (11 AM ET Saturday; run starts 19:56), weekly (1 upload + 1 thumbnail call). On the free plan it replaces that
+- **Weekly long video paused (owner, 2026-12-09)** so the free plan carries a Short with its thumbnail every day, Saturdays included; the review uses 1 stats call and no Docs sync. Old rule, kept for when it returns: Deep Dive (long video): Saturday, live ~21:30 IST (11 AM ET Saturday; run starts 19:56), weekly (1 upload + 1 thumbnail call). On the free plan it replaces that
   Saturday's regular Short (`budget --need upload --ref <id>-a` exits 4 on Saturdays, since slot a now runs before it).
 - Weekly review: Sunday 10:20 IST (stats + sync with the Google Docs: 3 Zapier calls).
 
@@ -394,3 +394,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-11-08 | 1, 2, 3 | niche = complex topics made simple; cinematic Blender 3D + infographic text; even-handed politics/economics; callbacks only when essential | owner request |
 | 2026-12-01 | 3 | 🔒 Live style changes: style shifts happen inside one native-res 3D world or through fast whips, never as a hard cut | owner: "this one is nice and also remember the style change" |
 | 2026-12-09 | 3, 10 | 🔒 back to the November standard (Blender sets + townspeople, no scene3d sets, visual check before upload); posting at a different heatmap peak time each day via publish_at | owner: "look back to your old work... uploads used to be at different times" |
+| 2026-12-09 | 10 | weekly long video paused, review cut to 1 call, Saturday gets a Short (free plan carries ~18 auto Shorts to 27 Dec, then owner-upload packs until the 6 Jan reset) | owner's choice |

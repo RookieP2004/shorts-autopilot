@@ -99,14 +99,16 @@
     "tasks_per_call": 2,
     "reserve_tasks": 4,
     "window_days": 31,
-    "keep_for_review": 3,
+    "keep_for_review": 1,
     "cycle_day": 6,
     "bonus_days": 7,
     "max_per_day": 3,
     "trial_until": "2026-11-20",
     "trial_tasks": 1000,
     "youtube_connection_id": "029bdbdf-efad-8d4d-99cf-ca39964f214b",
-    "youtube_channel_id": "UC1EZXIfUVW6FJisvvWYIewA"
+    "youtube_channel_id": "UC1EZXIfUVW6FJisvvWYIewA",
+    "deep_dive": false,
+    "_why_2026_12_09": "owner chose to drop the weekly long video (and the review's Google Docs sync) so the free plan's 100 tasks carry a Short with its thumbnail every day; the review uses 1 stats call"
   },
   "safe_zone": {
     "top": 0.08,

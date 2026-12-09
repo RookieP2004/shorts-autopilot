@@ -118,7 +118,7 @@ def status(now=None, path=LEDGER, style=None):
     long_today = any(e.get("ref", "").endswith("-L") for e in uploads_today)
     todays = [e for e in uploads_today if not e.get("ref", "").endswith("-L")]   # the 3-a-day cap is for Shorts
     today_uploads = len(todays)
-    deep_dive_day = today.weekday() == DEEP_DIVE_WEEKDAY        # slot a now runs at midday, before the evening long video
+    deep_dive_day = today.weekday() == DEEP_DIVE_WEEKDAY and s.get("deep_dive", True)   # off since 2026-12-09 (owner)
     regular_done = any(e.get("ref", "").endswith("-a") for e in todays) or (
         (long_today or deep_dive_day) and s["cycle_day"] not in (None, "trial"))   # slot a = the daily regular Short
     thumbed = {e.get("ref") for e in seen if e["kind"] in ("thumb", "thumb_owner")}
