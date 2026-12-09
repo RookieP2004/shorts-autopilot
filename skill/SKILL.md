@@ -274,7 +274,8 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   abstract ideas; reuse and extend the props in blendkit; textures are drawn with PIL in `assets/tex/make_textures.py`, always
   fictional designs. Open every plate and cut-out with Read before using it, and re-render only what's wrong (`BK_SKIP_EXISTING=1`
   after deleting those files). Budget: about 6–10 min of Blender per video. Animated `blender` shots (about 7 s per frame) only for
-  a moment that truly needs a moving 3D camera; the low-poly `scene3d` layer only for quick crowds or maps.
+  a moment that truly needs a moving 3D camera; the low-poly `scene3d` layer only as a small inset for quick crowds or maps,
+  never as a set (the gate fails a full-frame scene3d set, owner 2026-12-09).
 - **Look references**: `docs/sheets/professor_ved_character_sheet.png`, `vast_world_style_guide.png` and `vast_world_3d_guide.png`.
   Check new props and sets against them, and rebuild them with `scripts/build_sheets.py` whenever the cast changes.
 - **Formats**: each video uses exactly one format from the Bible, starting from its skeleton in `jobs/_templates/`:
@@ -331,9 +332,27 @@ of a YouTube id (postcheck accepts that). When he sends the YouTube link, put it
 `budget --add thumb_owner --ref <id>`.
 For slot `a`, pass `--ref <slot id>`: exit code 4 means today is the long video's day (Saturday, free plan). Stop quietly.
 
+**Back to the November standard (owner, 2026-12-09: "look back to your old work... your graphics are mismatching,
+merging and overlapping").** From 6 to 9 Dec every Short was built from `scene3d` boxes and bald mannequins (no Blender, no
+townspeople) because each run copied the previous job. Never again:
+- **Start every Short from a reference build, never from the latest job:** `jobs/2026-11-28-b`, `jobs/2026-11-29-a`,
+  `jobs/2026-11-30-a` (their `assets.py` + `build_job.py`): 2-3 dressed Blender sets with wide / medium / close plates,
+  Blender prop cut-outs, the 2D townspeople (`character` id "extra") acting the story, Ved in the set, clean cards and HUD
+  chips. Look at `channel/reference/november_bar.jpg` (the bar) and `channel/reference/december_mistake.jpg` (what not to do)
+  before planning. Budget ~10-15 min of Blender for the plates; slot a starts at 13:06 and posts by schedule, so there is time.
+- The gate now fails: scene3d as a set (it is only a small inset), fewer than 60% of scenes on a real set (Blender plate/shot
+  or a rendered 3D clip from assets), and townspeople in fewer than 2 scenes.
+- **Visual check by eye before upload (mandatory):** `python -m autopilot qa jobs/<id>/job.json jobs/<id>/out/final.mp4`
+  writes contact sheets (a frame every 0.5 s) and `jobs/<id>/qa.json`. Read every sheet and the reference sheet, answer each
+  question honestly (text touching text, text cut off or past its card, text over Ved or Ved over text, props through
+  people, graphics merging or half-faded leftovers, anything in YouTube's button zone, blocky/cheap shots, matches the
+  reference), list every problem with its time, fix, re-render and run qa again. Set `"pass": true` only when all answers are
+  "no" and matches_reference is "yes". `python -m autopilot zapier` refuses to give upload fields until it passes. Commit qa.json.
+
 **The bar (owner, 2026-11-23: "compare this with what we created yesterday... is it really the improved version?").** Every
 Short must match `jobs/2026-11-22-m1` (the Wi-Fi Short), not the old house Shorts: real **moving 3D** (at least 8 s of
-Cutaway shots, animated `blender` shots with a moving camera, `scene3d` or motion 3D; a 2D push on a still does not count),
+Cutaway shots, the native 3D world, animated `blender` shots with a moving camera or motion 3D; a 2D push on a still and
+`scene3d` blocks do not count),
 a new shot every 2-4 s (at least one shot per 3.5 s), Ved coming and going between shots, at most 2 text pieces on screen
 at once besides the captions (no headline + chips + stamps + cards piled together), clean 2-word captions low on the screen
 (the style default since 2026-11-23), the role actually **visible** (a set, a prop or a wardrobe piece, named in
@@ -418,10 +437,17 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
 **h. Publish.**
 1. Run `scripts/push_media.sh jobs/<id>/out/final.mp4 <id>`. It prints the public URL and waits until the URL serves the file.
    Exit code 2 means the URL isn't reachable. Retry once; if it still fails, stop and notify the owner.
-2. Run `python -m autopilot zapier jobs/<id>/job.json` to get the upload fields.
+2. Run `python -m autopilot zapier jobs/<id>/job.json` to get the upload fields (exit 5 = the visual check hasn't passed).
+   Then `python -m autopilot schedule --slot <a|b|c>` (owner, 2026-12-09: a different peak time every day from his viewer
+   heatmap, channel/style.json "schedule"). It prints SCHEDULE with a `publish_at` value, or NOW if the slot is past/too close.
 3. Call Zapier *YouTube: Upload Video* with `connection_id` = `zapier.youtube_connection_id`, video = the URL, title, description,
-   tags (list), privacy_status, category_id "27", made_for_kids "false", notify_subscribers "true", default_language and
-   default_audio_language "en". Check `channelId` in the response equals `zapier.youtube_channel_id`; if not, tell the owner at once.
+   tags (list), category_id "27", made_for_kids "false", notify_subscribers "true", default_language and
+   default_audio_language "en", and **on SCHEDULE: privacy_status "private" + publish_at = the printed value** (on NOW: privacy
+   "public", no publish_at). Upload right away either way: YouTube publishes it at the slot time, the run never waits.
+   Check `channelId` in the response equals `zapier.youtube_channel_id`; if not, tell the owner at once. Check the response's
+   status shows the publishAt time; if the call is refused for publish_at, retry at once without it as public (a different
+   request, so not throttled); if it was accepted but no publishAt came back, make it public with *Make API Mutating Request*
+   (PUT videos?part=status, privacyStatus public) so it never stays private. Log the line with the scheduled time.
    Read the video id, then run `python -m autopilot budget --add upload --ref <slot id>`.
    If the call fails (an error costs 0 tasks) with 429 or "throttled without retry", **don't repeat the same URL**: Zapier
    holds back identical failing requests (2026-11-24 and 11-26 were blocked this way while the account was fine). Retry
@@ -475,7 +501,7 @@ was learned.
    - topic, script or format choice: the job content;
    - look or sound tweaks: `style_override` in job.json (deep-merged over style.json for this video only);
    - voice for one video: scene or job `voice`;
-   - new props or sets: inline SVG or `scene3d` inside this job.
+   - new props or sets: Blender props/sets in this job's assets.py, or inline SVG for flat props.
    Never edit the backbone files to get the effect.
 3. Describe the one-off changes in plain words in `meta.overrides`. They're recorded in the log, and the review
    treats that video as an experiment, not as the normal format.

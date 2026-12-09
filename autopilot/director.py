@@ -186,7 +186,7 @@ def check(ctx, final_mp4, out_dir, log=print):
 
 TEXTY = {"text", "hud", "optcard", "stamp", "dateline", "tipnum", "bignum", "dottext", "eqbar", "tracker", "lower_third",
          "card", "panel", "quote", "source", "chapter", "tiles", "clock", "nodes"}
-MOVING_3D = {"video", "scene3d", "motion"}
+MOVING_3D = {"video", "motion"}     # scene3d is NOT real 3D (owner 2026-12-09: block-built Shorts)
 
 
 def dark_spans(path, min_s=1.2):
@@ -210,6 +210,42 @@ def smoothness(path):
         if run == 15:
             still += 1
     return {"held": float(held.mean()), "still": still}
+
+
+def _is_set(L, sid):
+    """A real set behind the scene: a Blender plate or shot, or a rendered 3D clip from this job's assets."""
+    t, p = L.get("type"), str(L.get("path", ""))
+    if t == "blender":
+        return True
+    if t in ("image", "video") and "/assets/" in p and float(L.get("w", 1)) >= 0.95:
+        return "plate" in p.split("/")[-1] or t == "video"
+    return False
+
+
+def world_misses(ctx):
+    """Owner, 2026-12-09 ("look back to your old work"): the December Shorts were built from scene3d boxes and bald
+    mannequins instead of the Blender sets and 2D townspeople of the November Shorts. Hard rules:
+    - scene3d is only for a small inset (crowd, map): never a full-frame set, and in at most 2 scenes;
+    - at least 60% of scenes stand on a real set (Blender plate/shot or a rendered 3D clip from jobs/<id>/assets);
+    - the townspeople (`character` id "extra") act in at least 2 scenes, unless meta.no_cast gives a reason."""
+    scenes, sid = ctx.job["scenes"], ctx.job.get("id", "")
+    miss = []
+    s3 = [i for i, sc in enumerate(scenes) if any(L.get("type") == "scene3d" for L in sc.get("layers", []))]
+    big = [i for i in s3 if any(L.get("type") == "scene3d" and float(L.get("w", 1)) * float(L.get("h", 1)) >= 0.4
+                                for L in scenes[i].get("layers", []))]
+    if big:
+        miss.append(f"scene3d used as a full set in scene(s) {big}: build sets in Blender (assets.py plates) or the native"
+                    " 3D world; scene3d is only a small inset for crowds or maps")
+    elif len(s3) > 2:
+        miss.append(f"scene3d in {len(s3)} scenes (max 2, small insets only)")
+    real = sum(1 for sc in scenes if any(_is_set(L, sid) for L in sc.get("layers", [])))
+    if scenes and real / len(scenes) < 0.6:
+        miss.append(f"only {real}/{len(scenes)} scenes stand on a real set (need >= 60%: Blender plates/shots from assets.py"
+                    " or rendered 3D clips; reference builds 2026-11-28-b, 2026-11-29-a, 2026-11-30-a)")
+    cast = sum(1 for sc in scenes if any(L.get("type") == "character" and L.get("id") == "extra" for L in sc.get("layers", [])))
+    if cast < 2 and not (ctx.job.get("meta", {}).get("no_cast") or "").strip():
+        miss.append(f"townspeople in only {cast} scene(s) (need >= 2, `character` id \"extra\"; or meta.no_cast with a reason)")
+    return miss
 
 
 def gate(ctx, log=print, final_mp4=None):
@@ -243,7 +279,9 @@ def gate(ctx, log=print, final_mp4=None):
                for L in sc.get("layers", [])):
             mov += ctx.dur[i]
     if mov < 8.0:
-        miss.append(f"only {mov:.1f} s of real moving 3D (need >= 8 s: Cutaway / animated Blender / scene3d / motion 3D)")
+        miss.append(f"only {mov:.1f} s of real moving 3D (need >= 8 s: Cutaway / native 3D world / animated Blender / motion 3D;"
+                    " scene3d blocks do not count)")
+    miss += world_misses(ctx)
     m = job.get("meta", {})
     if m.get("role") and not (m.get("role_visual") or "").strip():
         miss.append(f"role '{m['role']}' is not shown: set meta.role_visual to the set, prop or wear piece that shows it")
@@ -251,7 +289,7 @@ def gate(ctx, log=print, final_mp4=None):
     for sc in scenes:
         for L in sc.get("layers", []):
             t = L.get("type")
-            if t == "video" or (t == "blender" and float(L.get("dur", 0.034)) > 0.05) or t == "scene3d":
+            if t == "video" or (t == "blender" and float(L.get("dur", 0.034)) > 0.05):
                 fam.add("moving 3D")
             elif t == "character":
                 fam.add("Ved in the world")

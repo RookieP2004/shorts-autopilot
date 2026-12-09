@@ -42,10 +42,12 @@ def test_gate_fails_old_style_and_passes_a_mixed_short():
     style = json.load(open("channel/style.json"))
     good = {"meta": {"lane": "the body", "role": "scientist", "role_visual": "lab bench, goggles", "explain": "experiment",
                      "styles": ["cutaway", "hud", "RS-05"]},
-            "scenes": [{"say": "one two three four five six", "layers": [{"type": "video"}]},
-                       {"say": "one two three four five six", "layers": [{"type": "character"}, {"type": "hud"}]},
+            "scenes": [{"say": "one two three four five six", "layers": [{"type": "video", "path": "jobs/x/assets/world.mp4"}]},
+                       {"say": "one two three four five six", "layers": [
+                           {"type": "image", "path": "jobs/x/assets/plate_lab_wide.png", "w": 1.0},
+                           {"type": "character", "id": "extra"}, {"type": "character"}, {"type": "hud"}]},
                        {"say": "one two three four five six", "layers": [{"type": "look", "look": "RS-05"}]},
-                       {"say": "one two three four five six", "layers": [{"type": "video"}]}] * 3}
+                       {"say": "one two three four five six", "layers": [{"type": "video", "path": "jobs/x/assets/world.mp4"}]}] * 3}
     n = len(good["scenes"])
     assert director.gate(SimpleNamespace(job=good, style=style, W=1080, H=1920, dur=[2.0] * n), log=lambda *a: None) == []
     old = {"meta": {"role": "chef"}, "scenes": [{"layers": [{"type": "text"}, {"type": "hud"}, {"type": "stamp"}]}] * 4}

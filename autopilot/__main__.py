@@ -33,6 +33,8 @@ def main(argv=None):
     rp.add_argument("--frame", default="polaroid"); rp.add_argument("--caption", default=""); rp.add_argument("--out", required=True)
     rp.add_argument("--job", default=None); rp.add_argument("--seed", type=int, default=0)
     pc = sub.add_parser("postcheck"); pc.add_argument("id")
+    qa = sub.add_parser("qa"); qa.add_argument("job"); qa.add_argument("video")
+    sc = sub.add_parser("schedule"); sc.add_argument("--date", default=None); sc.add_argument("--slot", default="a")
     vr = sub.add_parser("variety"); vr.add_argument("--seed", type=int, default=None)
     lg = sub.add_parser("logline"); lg.add_argument("job"); lg.add_argument("--youtube-id", default="")
     th = sub.add_parser("thumbnail"); th.add_argument("job"); th.add_argument("--out")
@@ -64,11 +66,23 @@ def main(argv=None):
         render(args.job, out, workers=args.workers)
     elif args.cmd == "zapier":
         from .publish import zapier_fields
+        from .qa import passed
         job = load_json(args.job)
+        if job.get("kind", "short") not in ("long", "deep-dive", "deepdive") and not args.job.rstrip("/").endswith("-L/job.json"):
+            ok, why = passed(args.job)
+            if not ok:                      # owner 2026-12-09: no Short goes up before its frames were checked by eye
+                print("QA NOT PASSED: " + why)
+                raise SystemExit(5)
         print(json.dumps(zapier_fields(job, job_style(job), args.job), indent=2, ensure_ascii=False))
     elif args.cmd == "refphoto":
         from .refphoto import get
         print(get(args.name, args.license, args.author, args.frame, args.caption, args.out, args.job, args.seed))
+    elif args.cmd == "qa":
+        from .qa import main as qam
+        raise SystemExit(qam(args.job, args.video))
+    elif args.cmd == "schedule":
+        from .schedule import report
+        print(report(args.date, args.slot))
     elif args.cmd == "postcheck":
         from .postcheck import main as pcm
         raise SystemExit(pcm([args.id]))

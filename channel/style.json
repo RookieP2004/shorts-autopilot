@@ -235,5 +235,23 @@
   },
   "camera": {
     "auto": true
+  },
+  "schedule": {
+    "_why": "owner 2026-12-09: a different peak time each day from the 2026-11-27 viewer heatmap (18:00-23:59 IST peak; Sat 19-22 brightest; Tue 17:00 busy); YouTube publishes at publish_at, the run never waits",
+    "slot_a": {
+      "mon": "19:30",
+      "tue": "17:45",
+      "wed": "20:30",
+      "thu": "18:30",
+      "fri": "21:15",
+      "sat": "19:45",
+      "sun": "20:00"
+    },
+    "offset_min": {
+      "a": 0,
+      "b": 180,
+      "c": 300
+    },
+    "min_lead_min": 20
   }
 }

@@ -150,5 +150,18 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   (2) a court plane laid on top of a grass plane (and water on sand) drew as torn blue/green stripes in `scene3d`.
 - **Cause:** (1) the job builders' default camera keys (`KINDS`) end at t=2.5 s, so in longer scenes the frame stops
   moving as soon as a full-frame look finishes; (2) `scene3d` sorts whole polygons by depth, so overlapping coplanar planes fight.
-- **Rule:** default camera keys in a job builder run to t=5 s with a real zoom change (reference `jobs/2026-12-08-a/build_job.py`);
+- **Rule:** default camera keys in a job builder run to t=5 s with a real zoom change (see the `KINDS` keys in `jobs/2026-12-08-a/build_job.py`; NOT a reference build: its sets are scene3d blocks, lesson 12-09);
   in `scene3d`, never stack one ground plane on another: tile the ground around the feature instead (court, pool, road).
+
+## 2026-12-09: December Shorts fell far below November (owner: "look back to your old work... improve")
+- **What:** 6-9 Dec every Short was built from `scene3d` boxes and bald mannequins: no Blender sets, no townspeople, empty
+  grey rooms and alleys for seconds at a time, cards and circles overlapping, text cut off by panels. All four went live at
+  ~13:35 IST (3 AM in New York), the quietest block of the owner's heatmap, every day.
+- **Cause (mine):** (1) my 11-30 gate counted `scene3d` as "moving 3D" and as a style while demanding a shot every 2.5 s, so
+  the cheapest way to pass was a whole Short of scene3d blocks; (2) each run copied the previous job as its template, and the
+  12-08 lesson even named a scene3d job as the reference, so it spread; (3) nothing looked at the finished frames side by side
+  with the old work; (4) runs posted the moment they finished, and they finished early because the cheap path is fast.
+- **Rule:** scene3d is never a set (gate fails it); >= 60% of scenes on real Blender/rendered-3D sets; townspeople in >= 2
+  scenes; start from the reference builds 11-28-b / 11-29-a / 11-30-a; a visual check by eye (`autopilot qa`) must pass
+  before `autopilot zapier` gives upload fields; YouTube publishes at the day's heatmap slot via publish_at. A check must
+  never reward the cheap path: when I add a rule, ask what the laziest passing video looks like.

@@ -135,6 +135,11 @@ every week, and edits the owner makes in the Google Doc are pulled back in by th
   ~6 h before posting to make room for the 3D. The bar is quality, not a template: all the owner's other rules (style mix,
   versatility, lanes, wardrobe, reference photos, sound, humour) still apply and the gate checks the style mix and the
   variety choices too. Match the Wi-Fi Short's polish; never copy its look.
+- **🔒 Back to the November standard (owner, 2026-12-09: "look back to your old work... graphics mismatching, merging,
+  overlapping").** Every Short starts from a reference build (2026-11-28-b, 2026-11-29-a, 2026-11-30-a): dressed Blender
+  sets (wide/medium/close plates), Blender prop cut-outs, the 2D townspeople acting, Ved in the set, clean cards. scene3d is
+  never a set. The gate fails block-built Shorts; a visual check by eye (`autopilot qa`, frames every 0.5 s against
+  channel/reference/november_bar.jpg) must pass before upload.
 - **🔒 Live style changes (owner, 2026-12-01: "this one is nice... remember the style change")**: reference is the
   black-hole showcase (lessons.md, 11-30). In every Short the style changes happen smoothly inside the picture, never as a hard
   cut from one style to another: the world itself morphs (real space -> blueprint grid -> real -> glowing grid -> clock HUD),
@@ -296,8 +301,12 @@ Every factual claim is checked with a search in the same run, with sources in `m
 - Spacing rule (owner, 2026-11-12): at least ~5 hours between Shorts. Our first week showed it: the first Short after an
   18-hour gap always got 800-1,400 views, while Shorts posted 1-3 hours after the previous one got 4, 86, 164 and 565.
 - **Posting times from the audience heatmap (owner, 2026-11-27): viewers are on YouTube most at 18:00-23:59 IST (peak Sat
-  19-22, Sun evening), least at 12:00-17:59; 56.6% US.** Slot a starts 13:06 and goes live ~15:00-17:30, just before the
-  peak; b 16:36, c 21:06. This replaces the 11-22 midday test (that data mixed topic with time).
+  19-22, Sun evening), least at 12:00-17:59; 56.6% US.**
+- **A different peak time every day (owner, 2026-12-09).** In December every Short went live ~13:35 IST (3 AM in New York,
+  the quietest block) because runs posted the moment they finished. Now the run uploads private with `publish_at` and
+  YouTube publishes it at the day's slot (`python -m autopilot schedule`, channel/style.json "schedule"): Mon 19:30,
+  Tue 17:45, Wed 20:30, Thu 18:30, Fri 21:15, Sat 19:45, Sun 20:00 IST; bonus b +3 h, c +5 h. Slot a still starts at
+  13:06 so there is time for Blender sets and the visual check.
 - Runs start early enough for real moving 3D and **post as soon as the gate passes**, in the same run; never wait
   for a later time (2026-11-25: a run told to wait ended without posting).
 - Free plan (100 tasks/month): slot a daily; bonus slots b/c only near the end of the billing cycle.
@@ -384,3 +393,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-11-08 | 1, 3 | style = 2D characters in a 3D world (Rick's Clips) + 2D infographic panels + clean 3D objects | owner request |
 | 2026-11-08 | 1, 2, 3 | niche = complex topics made simple; cinematic Blender 3D + infographic text; even-handed politics/economics; callbacks only when essential | owner request |
 | 2026-12-01 | 3 | 🔒 Live style changes: style shifts happen inside one native-res 3D world or through fast whips, never as a hard cut | owner: "this one is nice and also remember the style change" |
+| 2026-12-09 | 3, 10 | 🔒 back to the November standard (Blender sets + townspeople, no scene3d sets, visual check before upload); posting at a different heatmap peak time each day via publish_at | owner: "look back to your old work... uploads used to be at different times" |
