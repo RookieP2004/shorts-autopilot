@@ -15,8 +15,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 QUESTIONS = {
     "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
-    "text_cut_off": "Is any text or graphic cut off by the frame edge, or running past its own card or panel?",
-    "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved cover something the viewer must read?",
+    "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+    "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
     "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
     "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the "
                        "previous shot)?",
@@ -29,7 +29,7 @@ QUESTIONS = {
 REFERENCE = "channel/reference/november_bar.jpg"
 
 
-def sheets(video, out_dir, step=0.5, cols=5, rows=4, w=216):
+def sheets(video, out_dir, step=0.5, cols=4, rows=4, w=270):
     os.makedirs(out_dir, exist_ok=True)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
                                capture_output=True, text=True).stdout.strip() or 0)

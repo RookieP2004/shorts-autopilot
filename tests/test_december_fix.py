@@ -117,3 +117,17 @@ def test_gate_wants_ved_from_several_angles():
                        {"layers": [{"type": "character", "id": "ved", "h": 1.2}]},
                        {"layers": [{"type": "character", "id": "ved", "h": 0.7, "view": "back"}]}]}
     assert director.ved_angle_misses(types.SimpleNamespace(job=many)) == []
+
+
+def test_daylight_stamp_sits_on_a_dark_card():
+    import json
+    from autopilot import night
+    st = json.load(open("channel/style.json"))
+    L = {"type": "stamp", "text": "PICK YOUR RACE", "tone": "gold", "size": 74}
+    day = night.stamp_image(st, L, 1.0)
+    ink = night.stamp_image(st, dict(L, card=False), 1.0)
+    a_day = sum(day.getchannel("A").getdata()) / (day.width * day.height)
+    a_ink = sum(ink.getchannel("A").getdata()) / (ink.width * ink.height)
+    assert a_day > 2 * a_ink
+    nite = night.stamp_image(dict(st, night_vignette={}), L, 1.0)
+    assert sum(nite.getchannel("A").getdata()) / (nite.width * nite.height) < 1.2 * a_ink

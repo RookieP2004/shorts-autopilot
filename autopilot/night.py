@@ -233,7 +233,7 @@ def tracker_image(style, L, lt, W=1080):
 
 
 @lru_cache(maxsize=32)
-def _stamp_base(text, col, size, angle, seed):
+def _stamp_base(text, col, size, angle, seed, card=False):
     f = font("stamp", size)
     tw = f.getlength(text)
     pad = size * 0.32
@@ -249,13 +249,20 @@ def _stamp_base(text, col, size, angle, seed):
     noise = rng.random(a.shape)
     a = a * (noise > 0.13) * (0.82 + 0.18 * rng.random(a.shape))
     im.putalpha(Image.fromarray(a.astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.6)))
+    if card:                                                        # daylight: ink on a dark card, or it vanishes on sky
+        base = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        ImageDraw.Draw(base).rounded_rectangle([0, 0, w - 1, h - 1], radius=size // 7, fill=(13, 19, 32, 232))
+        im = Image.alpha_composite(base, im)
     return im.rotate(angle, expand=True, resample=Image.BICUBIC)
 
 
 def stamp_image(style, L, lt, W=1080):
     s = W / 1080
     col = rgb(tone(style, L.get("tone"), "red"))
-    im = _stamp_base(L["text"], col, int(L.get("size", 120) * s), L.get("angle", -8), L.get("seed", 3))
+    # owner 2026-12-10 check-in: gold and green ink on a bright sky could not be read ("PICK YOUR RACE", "0 OF 32"), so
+    # outside the night look a stamp sits on a dark card unless the layer says "card": false
+    card = L.get("card", not style.get("night_vignette"))
+    im = _stamp_base(L["text"], col, int(L.get("size", 120) * s), L.get("angle", -8), L.get("seed", 3), card=card)
     p = clamp(lt / 0.16)                                            # slam: big and faint -> lands hard
     sc = 1.9 - 0.9 * eout(p)
     if sc != 1:

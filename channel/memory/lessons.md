@@ -181,3 +181,14 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** blendrun now clears stale PNGs before a non-cached shot (fixed in autopilot/blendrun.py). Run `frames`/`render`
   with `nohup` once a job has Blender shots. Print `Stage.place()` for every Ved/townsperson spot (x within 0.15-0.85,
   feet on open floor, not on a desk or block) before the first render.
+
+## 2026-12-10 check-in on 12-10-a (first Short under the full standard)
+- **Good:** dressed Blender track + classroom sets, townspeople racing, Ved walking in, turning to the board, a low-angle
+  thermal scene, a back view at the board and close-ups; a fibre-interior shot and a comic card. Close to the November bar.
+- **Missed:** (1) Ved's head hid the "FAST" label on the chalkboard and the board's "SLOW" was cut by the frame edge
+  (5-6.5 s, 28-30.5 s), but qa.json said no to both; (2) gold and green stamps on the bright sky were hard to read ("0 OF 32",
+  the payoff "PICK YOUR RACE"); (3) the "FAST 45%" bubble stayed pale and touched the "SLOW" one (16-17.5 s).
+- **Fix:** stamps outside the night look now sit on a dark card (`"card": false` to opt out); QA frames are bigger (4 a row)
+  and its questions name words on boards, signs and screens. **Rule:** stand Ved beside the words of a board or sign, never in
+  front of them, and frame the plate so none of its words touch the edge; when a number bubble or chip sits on sky or a pale
+  set, check it is as readable as the captions.
