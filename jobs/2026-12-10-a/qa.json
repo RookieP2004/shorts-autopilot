@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-10-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge, or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved cover something the viewer must read?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "fixed": [
+  "v1: Ved off-screen at the chalkboard (5-6.5 s, 27.5-31 s): re-placed by floor position",
+  "v1: drumstick/breast floating mid-air and the breast over Ved's head (13-15.7 s): props set on the front desks, Ved in the aisle",
+  "v1: Ved standing on starting block 5 (31-33.8 s): moved off the blocks; tag no longer touches his head",
+  "v1: number chips touching the watermark (20-22 s): moved to y 0.17",
+  "v2: 71% FAST / ~1 IN 5 chips half-faded over the next shot in transitions (23.5 s, 31 s): fade out before the cut",
+  "v1: judder 9% (held frames in 2-3 s scenes): stronger, never-stopping camera keys"
+ ],
+ "notes": "stamps (0 OF 32 green, PICK YOUR RACE gold) are lighter on the sky than ideal but readable"
+}

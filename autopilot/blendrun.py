@@ -53,6 +53,10 @@ def main():
     ns = {k: getattr(blendkit, k) for k in dir(blendkit) if not k.startswith("_")}
     ns.update(DUR=dur, FPS=fps, W=w, H=h, OUT=out, SAMPLES=samples, __file__=script, __name__="__shot__")
     t0 = time.time()
+    if os.path.isdir(out) and not os.environ.get("BK_FRAMES"):   # lesson 2026-12-10: frames left by a killed run
+        for f in os.listdir(out):                                 # are not a finished shot
+            if f.endswith(".png"):
+                os.remove(os.path.join(out, f))
     exec(compile(src, script, "exec"), ns)
     if not (os.path.isdir(out) and any(f.endswith(".png") for f in os.listdir(out))):
         blendkit.render(out)

@@ -171,3 +171,13 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   the moment (`autopilot styles --beats`, a treated scene with Ved), show Ved alive in at least 3 kinds of shot (wide,
   close-up, walk, back view, low/high angle; `turn`/`look_at` toward what he explains), pass the gate and `autopilot qa`,
   upload at the heatmap time from `autopilot schedule`. The gate enforces the sets, extras, style mix and Ved's shots.
+
+## 2026-12-10: a killed preview left a 6-frame Blender shot that the renderer treated as finished
+- **What:** `autopilot frames` renders the Blender shots too (it runs prepare); it hit the 10-minute tool limit mid-shot.
+  The next render saw PNGs in `out/shots/s08_l00`, skipped the shot and marked it done with 6 of 48 frames (caught by eye).
+  The same run's first QA sheets showed Ved off-screen in two chalkboard shots, props floating over his head and him
+  standing on a starting block: Stage positions were guessed, not checked.
+- **Cause:** blendrun only rendered when the folder had no PNGs; I placed people by guessed floor metres.
+- **Rule:** blendrun now clears stale PNGs before a non-cached shot (fixed in autopilot/blendrun.py). Run `frames`/`render`
+  with `nohup` once a job has Blender shots. Print `Stage.place()` for every Ved/townsperson spot (x within 0.15-0.85,
+  feet on open floor, not on a desk or block) before the first render.

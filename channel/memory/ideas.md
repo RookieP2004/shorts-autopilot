@@ -213,3 +213,5 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | everyday mechanisms] Why does one dead bulb kill a whole old string of lights? · series vs parallel wiring, shown with water pipes; December tie-in; runner-up 2026-12-01 · https://spectrum.ieee.org/history-electric-christmas-lights
 - [dark-files | dark side of the real world] Portugal decriminalised all drugs in 2001: what happened next · evidence-weighted, no verdict on values; runner-up 2026-12-09 · verify
 - [myth-bust | history's wild stories] "Repeal ended Prohibition everywhere" · Mississippi stayed dry until 1966; dry counties still exist; runner-up 2026-12-09 · https://www.history.com/this-day-in-history/december-5/prohibition-ends
+- [big-question | human upgrades] The skier whose blood was naturally 'doped' · Eero Mantyranta's EPOR mutation gave him ~50% more red blood cells (verify); runner-up 2026-12-10 · verify
+- [myth-bust | the body] "Lactic acid makes your muscles burn" · lactate is fuel, the burn is more about acid/ions; runner-up 2026-12-10 · verify

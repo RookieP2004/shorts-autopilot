@@ -1,0 +1,1577 @@
+{
+ "id": "2026-12-10-a",
+ "title": "Why a sprinter can't win a marathon 🏃",
+ "description": "Swap a world-class sprinter and a marathon champion, and both lose. The reason is inside their legs. Muscle is made of two kinds of fibre: slow twitch (red, runs on oxygen, hardly tires) and fast twitch (pale, explosive, worn out in seconds). Chicken shows it: dark leg meat stands and walks all day, white breast meat powers short bursts of flapping. Most untrained people are roughly half and half (about 55% slow); elite distance runners averaged about 79% slow twitch in the 1975 Elite Runners Study, while a muscle biopsy of a champion sprinter found 71% fast twitch (J Appl Physiol, 2015). Genes play a part: about 18% of people (in the populations studied first; it varies around the world) can't make alpha-actinin-3, a protein in fast fibres, and in a 2003 study none of 32 sprint Olympians lacked it. Training makes both kinds of fibre stronger, but your starting mix comes with you.\n\nSources: Cooper Institute, 1975 Elite Runners Study; Trappe et al., J Appl Physiol 2015; Yang et al., Am J Hum Genet 2003; Science Learning Hub, Marathon versus sprint.",
+ "tags": [
+  "sprinter vs marathon runner",
+  "fast twitch",
+  "slow twitch",
+  "muscle fibers",
+  "ACTN3",
+  "sprint gene",
+  "human body",
+  "running",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#running",
+  "#science"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#running",
+   "#musclefibers",
+   "#sprinting",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "why a sprinter can't win a marathon: slow twitch (red, oxygen, tireless) vs fast twitch (pale, explosive, seconds); chicken dark vs white meat; untrained ~55% slow, elite distance runners ~79% slow (1975 Elite Runners Study), champion sprinter 71% fast (Trappe 2015); ACTN3: ~18% make no alpha-actinin-3, 0 of 32 sprint Olympians (Yang 2003); training helps, the mix starts in genes",
+  "hook": "versus",
+  "idea_source": "viral-shaped (a famous sports question answered with one chicken analogy) + unique angle (the fibre mix and the sprint gene as a versus); lane human upgrades",
+  "lane": "human upgrades",
+  "role": "teacher",
+  "explain": "versus",
+  "role_visual": "Teacher Ved runs a class: a school running track with starting blocks and two pupils (Dash the sprinter, Miles the distance runner), and his biology classroom with the MUSCLE FIBRES chalkboard (SLOW vs FAST bundles), desks and the chicken lesson",
+  "styles": [
+   "blender-3d",
+   "track-plates",
+   "classroom-plates",
+   "muscle-interior",
+   "treat:thermal",
+   "RS-06",
+   "hud",
+   "tag",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://www.cooperinstitute.org/blog/the-1975-elite-runners-study-how-are-elite-distance-runners-different-from-the-rest-of-us",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4469925",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1180686",
+   "https://www.sciencelearn.org.nz/resources/1912-marathon-versus-sprint"
+  ],
+  "humour": {
+   "trend": "'me after one flight of stairs' self-own caption format (evergreen US meme caption, bent to the white-meat lesson); dry side-eye",
+   "beat": "side_eye",
+   "scene": 9
+  },
+  "claims": [
+   {
+    "claim": "untrained people are roughly half slow / half fast twitch (~55% slow)",
+    "tag": "PROVEN",
+    "source": "https://www.cooperinstitute.org/blog/the-1975-elite-runners-study-how-are-elite-distance-runners-different-from-the-rest-of-us"
+   },
+   {
+    "claim": "elite distance runners averaged ~79% slow-twitch fibres",
+    "tag": "PROVEN",
+    "source": "https://www.cooperinstitute.org/blog/the-1975-elite-runners-study-how-are-elite-distance-runners-different-from-the-rest-of-us"
+   },
+   {
+    "claim": "a champion sprinter's muscle was 71% fast-twitch",
+    "tag": "PROVEN",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4469925"
+   },
+   {
+    "claim": "~18% of people (white populations studied) make no alpha-actinin-3; 0 of 32 sprint Olympians lacked it",
+    "tag": "PROVEN",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1180686"
+   },
+   {
+    "claim": "fibre mix comes from genes plus training",
+    "tag": "PROVEN",
+    "source": "https://www.sciencelearn.org.nz/resources/1912-marathon-versus-sprint"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "SPRINT *VS* MARATHON",
+  "title_y": 0.2,
+  "title_size": 140,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd25a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#7a1f1f",
+   "#ff8a5c"
+  ],
+  "tint_amount": 0.15,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-10-a/assets/plate_track_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-10-a/assets/drumstick.png",
+    "x": 0.25,
+    "y": 0.6,
+    "w": 0.32,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.68,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-10-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Swap a sprinter and a marathoner. *Both* lose.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-10-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "SPRINTER *VS* MARATHONER",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Why? Look inside their *legs*.",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_track_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2955,
+     "y": 0.5956,
+     "h": 0.1577,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "slim",
+       "hair": [
+        "#6b4226",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#3fa9ff"
+       ],
+       "top": [
+        "#3fa9ff",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "shorts"
+       ],
+       "shoes": "#ffd25a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8126,
+     "y": 0.5945,
+     "h": 0.1564,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       0.9
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "top": [
+        "#ff4d5e",
+        "tshirt"
+       ],
+       "bottom": [
+        "#22243a",
+        "shorts"
+       ],
+       "shoes": "#ffffff"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6741,
+     "y": 0.6765,
+     "h": 0.265,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.3
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.2671,
+       "y": 0.6507,
+       "scale": 0.8755
+      },
+      {
+       "t": 1.1,
+       "x": 0.6741,
+       "y": 0.6765,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Muscle comes in two kinds of *fibre*.",
+   "sfx": "pop",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.46,
+       0.46
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.44000000000000006,
+       0.45000000000000007
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_class_board.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.6962,
+     "y": 0.8434,
+     "h": 0.8486,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.9,
+       -25
+      ],
+      [
+       1.9,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Slow twitch: red, burns oxygen, never *tires*.",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-10-a/shots/b_fibres.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "tag",
+     "text": "SLOW TWITCH = RED",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.4,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Fast twitch: pale, explosive, empty in *seconds*.",
+   "treat": "thermal",
+   "transition": "zoomblur",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.38,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_track_start.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.4008,
+     "y": 0.483,
+     "h": 0.2222,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       0.5
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "top": [
+        "#ff4d5e",
+        "tshirt"
+       ],
+       "bottom": [
+        "#22243a",
+        "shorts"
+       ],
+       "shoes": "#ffffff"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.4008,
+       "y": 0.483,
+       "scale": 1.0
+      },
+      {
+       "t": 0.9,
+       "x": 0.5653,
+       "y": 0.4888,
+       "scale": 0.5612,
+       "walk": true
+      },
+      {
+       "t": 1.6,
+       "x": 0.6901,
+       "y": 0.4916,
+       "scale": 0.356,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "surprised",
+     "x": 0.4258,
+     "y": 0.4612,
+     "h": 0.5143,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16,
+     "look_at": 0.35
+    },
+    {
+     "type": "tag",
+     "text": "FAST TWITCH = PALE",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.5,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Like chicken: dark meat walks, white meat *bursts*.",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.15,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.215,
+      "focus": [
+       0.5,
+       0.44000000000000006
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_class_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5246,
+     "y": 0.5973,
+     "h": 0.2343,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ],
+      [
+       "smirk",
+       2.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.4
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/drumstick.png",
+     "x": 0.26,
+     "y": 0.55,
+     "w": 0.13,
+     "at": 0.3,
+     "enter": "none",
+     "keys": [
+      {
+       "t": 0,
+       "y": 0.20000000000000007,
+       "rot": -12
+      },
+      {
+       "t": 0.45,
+       "y": 0.55,
+       "rot": 0,
+       "ease": "bounce"
+      }
+     ],
+     "sfx": "thud",
+     "sfx_gain": 0.6
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/breast.png",
+     "x": 0.77,
+     "y": 0.6,
+     "w": 0.2,
+     "at": 1.5,
+     "enter": "none",
+     "keys": [
+      {
+       "t": 0,
+       "y": 0.25,
+       "rot": -12
+      },
+      {
+       "t": 0.45,
+       "y": 0.6,
+       "rot": 0,
+       "ease": "bounce"
+      }
+     ],
+     "sfx": "thud",
+     "sfx_gain": 0.6
+    },
+    {
+     "type": "tag",
+     "text": "DARK = SLOW",
+     "x": 0.26,
+     "y": 0.4,
+     "at": 0.6,
+     "size": 50
+    },
+    {
+     "type": "tag",
+     "text": "WHITE = FAST",
+     "x": 0.75,
+     "y": 0.5,
+     "at": 1.8,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Most people are about half and *half*.",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_track_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.4,
+       "scale": 1.3
+      },
+      {
+       "t": 4.0,
+       "scale": 1.42
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-06",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 1.0,
+     "h": 0.66,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "backdrop": "dim",
+     "props": {
+      "title": "YOUR LEGS",
+      "items": [
+       [
+        "SLOW",
+        55,
+        "#ff5c78"
+       ],
+       [
+        "FAST",
+        45,
+        "#f4e6d4"
+       ]
+      ],
+      "focus": 0,
+      "suffix": "%"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Elite marathoners? Seventy-nine percent *slow*.",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.54,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.56,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_track_finish.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": -0.2488,
+     "y": 0.6551,
+     "h": 0.2682,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "happy",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "slim",
+       "hair": [
+        "#6b4226",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#3fa9ff"
+       ],
+       "top": [
+        "#3fa9ff",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "shorts"
+       ],
+       "shoes": "#ffd25a"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.2488,
+       "y": 0.6551,
+       "scale": 1.0
+      },
+      {
+       "t": 2.6,
+       "x": 0.5372,
+       "y": 0.647,
+       "scale": 0.8807,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6581,
+     "y": 0.7672,
+     "h": 0.6982,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "think",
+       1.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "turn": [
+      [
+       0.0,
+       -20
+      ],
+      [
+       1.4,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "elite distance runners",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "79% SLOW"
+    },
+    {
+     "type": "tag",
+     "text": "ELITE RUNNERS STUDY, 1975",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 1.2,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "A champion sprinter? Seventy-one percent *fast*.",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.2,
+     "type": "blender",
+     "script": "jobs/2026-12-10-a/shots/c_dash.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "champion sprinter",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "71% FAST",
+     "until": 2.3,
+     "exit": "fade"
+    },
+    {
+     "type": "tag",
+     "text": "MUSCLE BIOPSY, 2015",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 1.1,
+     "size": 50,
+     "until": 2.3,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "dur": 1.5,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_class_board.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.6,
+       "scale": 1.32
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.35,
+    "who": "ved",
+    "text": "me after one flight of stairs: *100% white meat*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Then there's a gene: A C T N 3.",
+   "caption": "Then there's a gene: *ACTN3*.",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.0,
+     "type": "blender",
+     "script": "jobs/2026-12-10-a/shots/d_gene.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "tag",
+     "text": "THE SPRINT GENE: ACTN3",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.3,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "One in five people can't make its fast-fibre *protein*.",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.06,
+      "focus": [
+       0.48,
+       0.46
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 0.93,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 0.865,
+      "focus": [
+       0.51,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_class_board.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.3991,
+     "y": 0.8434,
+     "h": 0.8486,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back"
+    },
+    {
+     "type": "hud",
+     "label": "no alpha-actinin-3",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "~1 IN 5",
+     "until": 2.8,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Sprint Olympians lacking it in one study? *Zero*.",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.51
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_track_start.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2301,
+     "y": 0.4858,
+     "h": 0.1747,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "top": [
+        "#ff4d5e",
+        "tshirt"
+       ],
+       "bottom": [
+        "#22243a",
+        "shorts"
+       ],
+       "shoes": "#ffffff"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.3,
+       0.06,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.6529,
+     "y": 0.4798,
+     "h": 0.2431,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "0 OF 32",
+     "tone": "green",
+     "angle": -7,
+     "size": 84,
+     "x": 0.5,
+     "y": 0.15,
+     "at": 1.0,
+     "sfx": "thud"
+    },
+    {
+     "type": "tag",
+     "text": "AM J HUM GENET, 2003",
+     "x": 0.5,
+     "y": 0.22,
+     "at": 1.4,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Training helps, but your mix starts in your *genes*.",
+   "sfx": "whoosh",
+   "caption_y": 0.66,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_class_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.3
+      },
+      {
+       "t": 3.0,
+       "scale": 1.5
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "explain",
+       1.4
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "calm": 0.5
+    },
+    {
+     "type": "tag",
+     "text": "GENES + TRAINING",
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.5,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Pick your race. Your legs already *did*.",
+   "caption_y": 0.76,
+   "min_dur": 2.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 3.4,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 6.8,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.51
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-10-a/assets/plate_track_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2955,
+     "y": 0.5956,
+     "h": 0.1577,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "happy",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "slim",
+       "hair": [
+        "#6b4226",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#3fa9ff"
+       ],
+       "top": [
+        "#3fa9ff",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "shorts"
+       ],
+       "shoes": "#ffd25a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8126,
+     "y": 0.5945,
+     "h": 0.1564,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "top": [
+        "#ff4d5e",
+        "tshirt"
+       ],
+       "bottom": [
+        "#22243a",
+        "shorts"
+       ],
+       "shoes": "#ffffff"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.5,
+       0.05,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.6741,
+     "y": 0.6765,
+     "h": 0.265,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "smirk",
+       1.8
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "PICK YOUR RACE",
+     "tone": "gold",
+     "angle": -6,
+     "size": 74,
+     "x": 0.5,
+     "y": 0.13,
+     "at": 1.4,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}
