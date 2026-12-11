@@ -198,6 +198,9 @@ def validate_job(job, style, chars, root=ROOT):
                 errs.append(f"{where}: beat text over 60 characters - keep it punchy")
         for j, L in enumerate(s.get("layers", [])):
             w = f"{where} layer {j}"
+            if (L.get("type") == "tag" and job.get("kind", "short") != "long"
+                    and L.get("size", 26) * 1080 / 1920 < 40):      # lesson 2026-12-11
+                errs.append(f"{w}: a doc 'tag' draws tiny and left-anchored on a Short; use a display text layer")
             t = L.get("type")
             if t not in LAYER_TYPES:
                 errs.append(f"{w}: type '{t}' not in {sorted(LAYER_TYPES)}")

@@ -192,3 +192,14 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   and its questions name words on boards, signs and screens. **Rule:** stand Ved beside the words of a board or sign, never in
   front of them, and frame the plate so none of its words touch the edge; when a number bubble or chip sits on sky or a pale
   set, check it is as readable as the captions.
+
+## 2026-12-11: caught before posting (12-11-a, "Why did 2026 fly by?")
+- **What:** (1) the hook's animated clouds drifted through the cockpit (a white smear for ~1 s); (2) the first render
+  failed the gate at 7.6 s of moving 3D because shots are cut to their scene's voice length, not their `dur`; (3) the
+  doc-toolkit `tag` layer (copied from 12-10-a's builder) draws ~28 px and left-anchored at `x` on a 1080-wide Short, so
+  "centred" tags sat right of centre, too small to read, one over the AGE 7 sign; (4) captions sat over the set's YEAR
+  2026 screen at the end of the hook push; (5) the container restarted mid-render (exit 137), killing the job silently.
+- **Rule:** keep animated scenery that moves toward the camera beyond the set's walls (delete or bound it); budget moving
+  3D from the scenes' spoken length (plan >= 10 s of shots so it clears 8 s); on Shorts use a display `text` layer for
+  short labels, never `tag`; set `caption_y` clear of any screen/sign the camera pushes into; run long renders with
+  `setsid nohup ... &` and check `uptime` if a poll dies with 137 (re-run: everything rendered is cached).

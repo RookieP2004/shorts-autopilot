@@ -15,6 +15,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 (no "drug lord" / "cartel" in it). Try the countdown hook on 2 Shorts; keep every Short at 25-35 s.)
 (Previous steer 2026-11-15: myth-busts and picturable physics/body questions; "you've been told X" on 2 Shorts — done.)
 
+- [big-question | mind and psychology] Why do you forget why you walked into a room? · the doorway effect: walking through a doorway is an "event boundary" that files the old scene away (Radvansky, Notre Dame, 2011); runner-up 2026-12-11 · https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/
+- [myth-bust | mind and psychology] "Most New Year's resolutions fail by February" · what the studies actually measured; January tie-in; runner-up 2026-12-11 · verify
 - [big-question | the body] Why can't you see colours in the dark? · rods vs cones, the Purkinje shift at dusk; follow-up angle on reindeer eyes; runner-up 2026-12-04 · verify
 - [myth-bust | cosmos and physics] "Snow is white" · each crystal is clear ice; white comes from light scattering off countless faces; runner-up 2026-12-04 · verify
 - [scale-shock | everyday mechanisms] How fast would Santa have to fly? · a classic number shock over one night of homes, US calendar · verify with fresh sources

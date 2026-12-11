@@ -1,0 +1,1265 @@
+{
+ "id": "2026-12-11-a",
+ "title": "Why did 2026 fly by so fast? ✈️",
+ "description": "Your brain doesn't keep a clock for the past. When you look back, it judges how long a stretch lasted by how many new memories it laid down. A kid's year is packed with firsts (first school, first snow, first pet), so it fills the shelf and feels long. An adult's year is mostly routine, and familiar days are barely stored, so in hindsight the whole year shrinks. Psychologist Claudia Hammond calls one version of this the holiday paradox: a good trip whizzes by, yet feels long when you look back. There's also an older idea, Paul Janet's proportional theory (1877): at five, one year is a fifth of your life; at fifty, one fiftieth. In a 2005 survey of 499 people aged 14 to 94 (Wittmann & Lenhoff), older people felt the last decade had passed faster.\n\nSources: Scientific American, \"Why does time seem to speed up with age?\"; Claudia Hammond, Time Warped; Psychology Today, \"Why does time seem to pass at different speeds?\".",
+ "tags": [
+  "why time flies",
+  "time perception",
+  "why time goes faster as you get older",
+  "holiday paradox",
+  "memory",
+  "psychology",
+  "brain",
+  "2026",
+  "end of year",
+  "explained"
+ ],
+ "hashtags": [
+  "#psychology",
+  "#brain"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#psychology",
+   "#timeflies",
+   "#brainfacts",
+   "#memory",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "why the year flies by: looking back, the brain measures time by new memories; kids' years are full of firsts (long), adult routine is barely stored (short); holiday paradox (Hammond); proportional theory (Janet 1877): a year is 1/5 of life at 5, 1/50 at 50; Wittmann & Lenhoff 2005 (499 people, 14-94); payoff 'fill 2027 with firsts'",
+  "hook": "question",
+  "idea_source": "trending (end of year, 'where did 2026 go') + viral-shaped (a feeling everyone has, made simple with a bookshelf); lane mind and psychology",
+  "lane": "mind and psychology",
+  "role": "pilot",
+  "explain": "scale zoom",
+  "role_visual": "Captain Ved (headset) on his flight deck: two seats, yokes, thrust levers, a YEAR 2026 screen at 95%, sky over a cloud deck; he makes the captain's announcements",
+  "styles": [
+   "blender-3d",
+   "cockpit-plates",
+   "archive-plates",
+   "memory-shelves",
+   "treat:xray",
+   "treat:toon",
+   "treat:pixel",
+   "RS-04",
+   "hud",
+   "tag",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/",
+   "https://www.themarginalian.org/2013/07/15/time-warped-claudia-hammond/",
+   "https://www.psychologytoday.com/us/blog/out-of-the-darkness/201107/why-does-time-seem-to-pass-at-different-speeds"
+  ],
+  "humour": {
+   "trend": "'me in December: it was March yesterday' end-of-year self-own caption (US year-end posts this week; this week's rising TikTok formats, e.g. 'Losing our baby faces together', didn't fit cleanly); dry side-eye",
+   "beat": "side_eye",
+   "scene": 9
+  },
+  "claims": [
+   {
+    "claim": "looking back, the brain judges elapsed time by how many new memories formed",
+    "tag": "PROVEN (research consensus)",
+    "source": "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/"
+   },
+   {
+    "claim": "childhood/youth full of firsts, over-represented in memory",
+    "tag": "THEORY (well supported)",
+    "source": "https://www.themarginalian.org/2013/07/15/time-warped-claudia-hammond/"
+   },
+   {
+    "claim": "holiday paradox: a trip flies by yet feels long looking back",
+    "tag": "THEORY",
+    "source": "https://www.themarginalian.org/2013/07/15/time-warped-claudia-hammond/"
+   },
+   {
+    "claim": "proportional theory: a year is 1/5 of life at 5, 1/50 at 50 (Janet 1877)",
+    "tag": "THEORY",
+    "source": "https://www.psychologytoday.com/us/blog/out-of-the-darkness/201107/why-does-time-seem-to-pass-at-different-speeds"
+   },
+   {
+    "claim": "499 people aged 14-94: older people felt the last decade passed faster",
+    "tag": "PROVEN",
+    "source": "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "WHERE DID *2026* GO?",
+  "title_y": 0.2,
+  "title_size": 140,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd25a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1c3f73",
+   "#ff8a5c"
+  ],
+  "tint_amount": 0.15,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-11-a/assets/plate_ck_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-11-a/assets/cake.png",
+    "x": 0.27,
+    "y": 0.62,
+    "w": 0.4,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.68,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "headset"
+    }
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-11-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "This is your captain. Twenty twenty-six just *flew* by.",
+   "caption": "This is your captain. *2026* just flew by.",
+   "caption_y": 0.5,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-11-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "WHERE DID *2026* GO?",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 118,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Here's why. Your brain keeps no clock for the *past*.",
+   "sfx": "whoosh",
+   "caption_y": 0.74,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_ck_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6828,
+     "y": 0.6556,
+     "h": 0.5176,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.2234,
+       "y": 0.6785,
+       "scale": 1.126
+      },
+      {
+       "t": 1.1,
+       "x": 0.6828,
+       "y": 0.6556,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "headset"
+     },
+     "look_at": 0.45
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Looking back, it just counts new *memories*.",
+   "treat": "xray",
+   "transition": "zoomblur",
+   "caption_y": 0.66,
+   "sfx": "pop",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_ck_dash.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.0,
+       "scale": 1.25
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "explain",
+       1.2
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "turn": [
+      [
+       0.0,
+       -20
+      ],
+      [
+       1.0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Every new memory is a book on the *shelf*.",
+   "transition": "morph",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "hold",
+     "x": 0.6195,
+     "y": 0.5533,
+     "h": 0.1651,
+     "enter": "none",
+     "acting": [
+      [
+       "hold",
+       0
+      ],
+      [
+       "give",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "bun"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "skirt"
+       ],
+       "shoes": "#25262b",
+       "necklace": "#f2b04a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.4099,
+     "y": 0.5891,
+     "h": 0.2694,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.1149,
+       "y": 0.6375,
+       "scale": 1.4967
+      },
+      {
+       "t": 1.2,
+       "x": 0.4099,
+       "y": 0.5891,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.62
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "A kid's year is packed with *firsts*.",
+   "sfx": "whoosh",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-11-a/shots/b_shelf.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "age 7",
+     "x": 0.5,
+     "y": 0.45,
+     "at": 0.0,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "indian": false,
+     "text": "FULL SHELF",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "First school, first snow, first *pet*.",
+   "caption_y": 0.76,
+   "sfx": "pop",
+   "layers": [
+    {
+     "dur": 3.0,
+     "type": "blender",
+     "script": "jobs/2026-12-11-a/shots/d_firsts.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Lots of books, so the year feels *long*.",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.48,
+       0.46
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.47,
+       0.44000000000000006
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_lib_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5565,
+     "y": 0.6091,
+     "h": 0.3086,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "warm",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "But adult life? Same commute, same desk, same *lunch*.",
+   "treat": "toon",
+   "transition": "morph",
+   "caption_y": 0.76,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3985,
+     "y": 0.5572,
+     "h": 0.1754,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#2a2320",
+        "short"
+       ],
+       "hat": [
+        "bowler",
+        "#2a2a30"
+       ],
+       "top": [
+        "#5a6378",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3f4e",
+        "trousers"
+       ],
+       "shoes": "#1d1d22",
+       "tie": "#7c2533",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.3985,
+       "y": 0.5572,
+       "scale": 1.0
+      },
+      {
+       "t": 1.1,
+       "x": 0.6015,
+       "y": 0.5572,
+       "scale": 1.0,
+       "walk": true
+      },
+      {
+       "t": 1.4,
+       "x": 0.6015,
+       "y": 0.5572,
+       "scale": 1.0,
+       "walk": true
+      },
+      {
+       "t": 2.5,
+       "x": 0.3985,
+       "y": 0.5572,
+       "scale": 1.0,
+       "walk": true
+      },
+      {
+       "t": 2.8,
+       "x": 0.3985,
+       "y": 0.5572,
+       "scale": 1.0,
+       "walk": true
+      },
+      {
+       "t": 3.9,
+       "x": 0.6015,
+       "y": 0.5572,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.6564,
+     "y": 0.5993,
+     "h": 0.2976,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "shrug",
+       2.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.45
+    },
+    {
+     "type": "hud",
+     "label": "routine",
+     "x": 0.5,
+     "y": 0.36,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "REPEAT x 365",
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Your brain files it all as one *book*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.06,
+      "focus": [
+       0.56,
+       0.46
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 0.93,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 0.865,
+      "focus": [
+       0.47,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_lib_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.6348,
+     "y": 0.6375,
+     "h": 0.4032,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back"
+    },
+    {
+     "type": "stamp",
+     "text": "FILED: ONE BOOK",
+     "tone": "red",
+     "angle": -6,
+     "size": 70,
+     "x": 0.5,
+     "y": 0.36,
+     "at": 0.2,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "dur": 1.5,
+   "captions": false,
+   "treat": "pixel",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_ck_dash.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.6,
+       "scale": 1.32
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.35,
+    "who": "ved",
+    "text": "me in December: it was *March* yesterday",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Plus, at five, one year is a fifth of your *life*.",
+   "caption_y": 0.78,
+   "sfx": "whoosh",
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-11-a/shots/c_cake.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "age 5: one year",
+     "x": 0.5,
+     "y": 0.14,
+     "at": 0.9,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "= 20% OF LIFE",
+     "until": 3.0,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "At fifty? Just *two* percent.",
+   "transition": "zoom",
+   "caption_y": 0.78,
+   "min_dur": 2.7,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_ck_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.4,
+       "scale": 1.3
+      },
+      {
+       "t": 4.0,
+       "scale": 1.42
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-04",
+     "x": 0.5,
+     "y": 0.36,
+     "w": 0.92,
+     "h": 0.4,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "backdrop": "dim",
+     "props": {
+      "from": 20,
+      "to": 2,
+      "suffix": "%",
+      "label": "AGE 50: ONE YEAR OF LIFE",
+      "tone": "gold"
+     }
+    },
+    {
+     "type": "text",
+     "text": "THEORY: P. JANET, 1877",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.6,
+     "size": 56,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "It's why a new trip flies by, but feels long looking *back*.",
+   "caption_y": 0.74,
+   "sfx": "whoosh",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_ck_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6,
+     "y": 0.84,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ],
+      [
+       "smirk",
+       3.0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.15,
+     "look_at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "THE HOLIDAY PARADOX",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 56,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Want a longer twenty twenty-seven? Fill it with *firsts*.",
+   "caption": "Want a longer *2027?* Fill it with firsts.",
+   "caption_y": 0.76,
+   "min_dur": 2.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.4,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 6.8,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-11-a/assets/plate_ck_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.1518,
+     "y": 0.6806,
+     "h": 0.5654,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "curly"
+       ],
+       "hat": [
+        "cap",
+        "#ff8a5c"
+       ],
+       "top": [
+        "#ffd25a",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f5a7a",
+        "trousers"
+       ],
+       "shoes": "#ffffff",
+       "bag": "#c8322b"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.5,
+       0.05,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.6828,
+     "y": 0.6556,
+     "h": 0.5176,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "smirk",
+       1.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     },
+     "look_at": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "MORE FIRSTS",
+     "tone": "gold",
+     "angle": -6,
+     "size": 80,
+     "x": 0.5,
+     "y": 0.14,
+     "at": 1.4,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}
