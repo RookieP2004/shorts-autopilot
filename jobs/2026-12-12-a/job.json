@@ -1,0 +1,1349 @@
+{
+ "id": "2026-12-12-a",
+ "title": "Your hand warmer is secretly rusting 🔥",
+ "description": "That little packet in your pocket gets hot because it's rusting. Air-activated hand warmers hold fine iron powder, water, salt, activated charcoal and vermiculite. The outer wrapper keeps air away; open it and oxygen gets in through the breathable inner pouch. Iron + oxygen + water = rust, and that reaction gives off heat. It's the same chemistry that slowly rusts a bike chain, but a powder has a huge surface for oxygen to reach, and salt speeds the reaction up, so it happens fast enough to warm your hands: about 135 F (57 C), typically for around 8-10 hours. Charcoal spreads the heat and vermiculite holds the water. When the iron has rusted away, the heat stops: you're holding a bag of rust. (Don't put one directly on bare skin for long, and keep them away from small kids.)\n\nSources: Wikipedia, Hand warmer; HowStuffWorks; WCCO / CBS Minnesota; Field & Stream; The Weather Network.",
+ "tags": [
+  "hand warmer",
+  "how do hand warmers work",
+  "hand warmers",
+  "rust",
+  "chemistry",
+  "exothermic reaction",
+  "winter",
+  "science",
+  "everyday science",
+  "explained"
+ ],
+ "hashtags": [
+  "#science",
+  "#chemistry"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#chemistry",
+   "#handwarmers",
+   "#winterhacks",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "how a hand warmer gets hot: it's rusting; sealed wrapper keeps air out, inner pouch lets oxygen in through tiny holes; iron powder + oxygen + water -> rust + heat (exothermic); salt speeds it, charcoal spreads heat, vermiculite holds water; powder = huge surface so it's fast (a bike chain rusts slowly); ~135 F, up to ~10 h; when cold it's a bag of rust",
+  "hook": "contradiction",
+  "idea_source": "trending (US winter cold, hand-warmer season) + viral-shaped (a mystery in your pocket made simple: it's just rust) + unique angle (inside the packet); lane everyday mechanisms",
+  "lane": "everyday mechanisms",
+  "role": "radio host",
+  "explain": "inside the machine",
+  "role_visual": "late-night radio host Ved in a headset in his booth: glowing ON AIR light, a big broadcast mic on a boom, a mixing desk, a LINE 1 CHICAGO caller screen, foam walls, a window onto the snowy night city; he takes a caller's question",
+  "styles": [
+   "blender-3d",
+   "booth-plates",
+   "street-plates",
+   "packet-interior",
+   "treat:blueprint",
+   "treat:thermal",
+   "RS-05",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hand_warmer",
+   "https://science.howstuffworks.com/disposable-hand-warmers.htm",
+   "https://www.cbsnews.com/minnesota/news/how-do-hand-warmer-packets-work",
+   "https://www.fieldandstream.com/gear/how-do-hand-warmers-work",
+   "https://www.theweathernetwork.com/en/news/science/explainers/how-hand-warmers-work"
+  ],
+  "humour": {
+   "trend": "'me paying $X to ...' self-own caption (evergreen US caption shape; this week's rising TikTok formats, e.g. Hunger Games 'Panem' and 'warning us' audios, didn't fit a chemistry beat without forcing); dry side-eye",
+   "beat": "side_eye",
+   "scene": 12
+  },
+  "claims": [
+   {
+    "claim": "hand warmers heat up because iron powder oxidises (rusts), an exothermic reaction",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Hand_warmer"
+   },
+   {
+    "claim": "the outer wrapper keeps air out; the inner pouch lets oxygen in",
+    "tag": "PROVEN",
+    "source": "https://www.cbsnews.com/minnesota/news/how-do-hand-warmer-packets-work"
+   },
+   {
+    "claim": "salt speeds the reaction; charcoal spreads the heat",
+    "tag": "PROVEN",
+    "source": "https://www.cbsnews.com/minnesota/news/how-do-hand-warmer-packets-work"
+   },
+   {
+    "claim": "fine powder = more surface = faster reaction",
+    "tag": "PROVEN",
+    "source": "https://www.fieldandstream.com/gear/how-do-hand-warmers-work"
+   },
+   {
+    "claim": "about 135 F",
+    "tag": "PROVEN",
+    "source": "https://www.fieldandstream.com/gear/how-do-hand-warmers-work"
+   },
+   {
+    "claim": "lasts up to ~10 hours (8-10 typical)",
+    "tag": "PROVEN",
+    "source": "https://science.howstuffworks.com/disposable-hand-warmers.htm"
+   },
+   {
+    "claim": "grain shots are magnified and the glow is illustrative",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "IT'S *RUSTING*",
+  "title_y": 0.2,
+  "title_size": 150,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ff8a3c",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1c3f73",
+   "#ff6a1a"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-12-a/assets/plate_st_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-12-a/assets/packet.png",
+    "x": 0.28,
+    "y": 0.6,
+    "w": 0.44,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "headset"
+    }
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-12-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Your hand warmer is *rusting*. That's the heat.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-12-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "IT'S *RUSTING*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.13,
+     "size": 124,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "MAGNIFIED VIEW",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.22,
+     "size": 56,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Line one, from snowy *Chicago*:",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.5468,
+     "y": 0.6746,
+     "h": 0.558,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.3197,
+       "y": 0.7199,
+       "scale": 1.2315
+      },
+      {
+       "t": 1.1,
+       "x": 0.5468,
+       "y": 0.6746,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "headset"
+     },
+     "look_at": 0.25
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "how does this little packet get *hot*?",
+   "caption_y": 0.62,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_mic.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.66,
+     "y": 0.8,
+     "h": 1.02,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "surprised",
+       1.4
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "headset"
+     },
+     "turn": [
+      [
+       0.0,
+       -15
+      ],
+      [
+       1.0,
+       0
+      ]
+     ]
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/packet.png",
+     "x": 0.24,
+     "y": 0.53,
+     "w": 0.32,
+     "at": 0.3,
+     "enter": "none",
+     "keys": [
+      {
+       "t": 0,
+       "y": 0.18000000000000005,
+       "rot": -12
+      },
+      {
+       "t": 0.45,
+       "y": 0.53,
+       "rot": 0,
+       "ease": "bounce"
+      }
+     ],
+     "sfx": "thud",
+     "sfx_gain": 0.6
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The wrapper keeps air *out*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_st_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "sad",
+     "x": 0.1648,
+     "y": 0.629,
+     "h": 0.3372,
+     "enter": "none",
+     "acting": [
+      [
+       "sad",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "curly"
+       ],
+       "hat": [
+        "beret",
+        "#ff5c78"
+       ],
+       "top": [
+        "#2f8fd6",
+        "jacket"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222",
+       "bag": "#ffd25a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "hold",
+     "x": 0.3371,
+     "y": 0.6481,
+     "h": 0.3848,
+     "enter": "none",
+     "acting": [
+      [
+       "hold",
+       0
+      ],
+      [
+       "take",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#5ad690"
+       ],
+       "top": [
+        "#ff8a5c",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#1d1d22"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6514,
+     "y": 0.7032,
+     "h": 0.5388,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "SEALED: NO AIR",
+     "tone": "blue",
+     "angle": -6,
+     "size": 66,
+     "x": 0.5,
+     "y": 0.14,
+     "at": 0.1,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Rip it open, and oxygen slips in through tiny *holes*.",
+   "sfx": "paper",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "dur": 3.6,
+     "type": "blender",
+     "script": "jobs/2026-12-12-a/shots/b_pores.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "air in",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "OXYGEN",
+     "until": 2.6,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Inside: iron powder, salt water, *charcoal*.",
+   "transition": "zoom",
+   "caption_y": 0.8,
+   "min_dur": 3.3,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.0,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-05",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 1.0,
+     "h": 0.68,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "backdrop": "dim",
+     "props": {
+      "title": "HEAT PACK",
+      "sheet": "SHEET 1",
+      "parts": [
+       {
+        "label": "IRON POWDER",
+        "shape": "circle",
+        "note": "the fuel"
+       },
+       {
+        "label": "SALT WATER",
+        "shape": "cyl",
+        "note": "speeds it up"
+       },
+       {
+        "label": "CHARCOAL",
+        "shape": "box",
+        "note": "spreads the heat"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Iron plus oxygen plus water makes *rust*,",
+   "sfx": "whoosh",
+   "caption_y": 0.78,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-12-a/shots/c_rust.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "IRON + O2 + WATER",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.13,
+     "size": 96,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "and rusting gives off *heat*.",
+   "treat": "blueprint",
+   "transition": "morph",
+   "caption_y": 0.62,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_mic.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 7
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6,
+     "y": 0.8,
+     "h": 1.04,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "RUST = HEAT",
+     "tone": "red",
+     "angle": -6,
+     "size": 84,
+     "x": 0.5,
+     "y": 0.15,
+     "at": 0.05,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Same thing that eats a bike chain. Just way *faster*:",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.56,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5900000000000001,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_st_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.6453,
+     "y": 0.5008,
+     "h": 0.4434,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back"
+    },
+    {
+     "type": "text",
+     "text": "SAME RUST, SLOWER",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 56,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "a powder is millions of tiny grains, all rusting at *once*.",
+   "caption_y": 0.78,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-12-a/shots/d_pile.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "surface",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "MORE SURFACE",
+     "until": 3.2,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "About a hundred thirty-five *degrees*,",
+   "treat": "thermal",
+   "transition": "luma",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 0.885,
+      "focus": [
+       0.52,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_st_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.1648,
+     "y": 0.629,
+     "h": 0.3372,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "curly"
+       ],
+       "hat": [
+        "beret",
+        "#ff5c78"
+       ],
+       "top": [
+        "#2f8fd6",
+        "jacket"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#222222",
+       "bag": "#ffd25a"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.1,
+       0.04,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "hold",
+     "x": 0.2336,
+     "y": 0.6655,
+     "h": 0.4281,
+     "enter": "none",
+     "acting": [
+      [
+       "hold",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "regular",
+       "hair": [
+        "#2a2320",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f5a7a"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#25262b",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.2336,
+       "y": 0.6655,
+       "scale": 1.0
+      },
+      {
+       "t": 1.6,
+       "x": 0.4842,
+       "y": 0.6541,
+       "scale": 0.9334,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6849,
+     "y": 0.7137,
+     "h": 0.5659,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "warm",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "hud",
+     "label": "heat",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "~135 F / 57 C"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "for up to ten *hours*.",
+   "transition": "auto",
+   "caption_y": 0.76,
+   "min_dur": 2.4,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.44000000000000006
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.4746,
+     "y": 0.5197,
+     "h": 0.6065,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "crossed",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16
+    },
+    {
+     "type": "hud",
+     "label": "lasts",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.0,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "UP TO 10 HOURS"
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_mic.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.7,
+       "scale": 1.3
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.45,
+    "who": "ved",
+    "text": "me paying $2 to hold *rust*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "When it goes cold, you're holding a bag of *rust*.",
+   "caption_y": 0.8,
+   "min_dur": 3.0,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 6.4,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/plate_booth_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "shrug",
+     "x": 0.691,
+     "y": 0.7035,
+     "h": 0.6402,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ],
+      [
+       "smirk",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-12-a/assets/packet.png",
+     "x": 0.2,
+     "y": 0.62,
+     "w": 0.22,
+     "at": 0.2,
+     "enter": "none",
+     "keys": [
+      {
+       "t": 0,
+       "y": 0.27,
+       "rot": -12
+      },
+      {
+       "t": 0.45,
+       "y": 0.62,
+       "rot": 0,
+       "ease": "bounce"
+      }
+     ],
+     "sfx": "thud",
+     "sfx_gain": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "BAG OF RUST",
+     "tone": "gold",
+     "angle": -6,
+     "size": 84,
+     "x": 0.5,
+     "y": 0.14,
+     "at": 1.2,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}

@@ -168,7 +168,6 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | everyday mechanisms] How does a bathroom scale know your weight? · strain gauges: a metal bar bends by microns · verify
 - [big-question | everyday mechanisms] How does a key actually open a lock? · pin tumbler, shear line, shown cut open (no lock-picking how-to) · verify
 - [big-question | everyday mechanisms] How does a zip zip? · hooks and hollows, the slider as a wedge · verify
-- [big-question | everyday mechanisms] How does a fridge make cold? · it moves heat out, the back is warm, evaporation · verify
 - [big-question | everyday mechanisms] How does a toilet flush with no pump? · the siphon, shown with glass pipes · verify
 - [big-question | everyday mechanisms] How does a lift know which floor to stop at? · the controller's queue, counterweight saves energy · verify
 - [scale-shock | cosmos and physics] Galaxies are flying apart: how fast? · Hubble's law, 70 km/s per megaparsec, the raisin-bread loaf · verify
@@ -217,3 +216,6 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [myth-bust | history's wild stories] "Repeal ended Prohibition everywhere" · Mississippi stayed dry until 1966; dry counties still exist; runner-up 2026-12-09 · https://www.history.com/this-day-in-history/december-5/prohibition-ends
 - [big-question | human upgrades] The skier whose blood was naturally 'doped' · Eero Mantyranta's EPOR mutation gave him ~50% more red blood cells (verify); runner-up 2026-12-10 · verify
 - [myth-bust | the body] "Lactic acid makes your muscles burn" · lactate is fuel, the burn is more about acid/ions; runner-up 2026-12-10 · verify
+- [big-question | everyday mechanisms] How does a fridge make cold? · it moves heat out, the back is warm, evaporation; winter-proof angle 'your fridge is a heater'; runner-up 2026-12-12 · verify
+- [myth-bust | the body] "You lose most heat through your head" · ~its share of skin; winter tie-in; runner-up 2026-12-12 · verify (BMJ 2008)
+- [big-question | everyday mechanisms] Why do reusable gel hand warmers click? · supercooled sodium acetate crystallises, a follow-up to the rust warmer; runner-up 2026-12-12 · verify
