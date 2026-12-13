@@ -203,3 +203,13 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   3D from the scenes' spoken length (plan >= 10 s of shots so it clears 8 s); on Shorts use a display `text` layer for
   short labels, never `tag`; set `caption_y` clear of any screen/sign the camera pushes into; run long renders with
   `setsid nohup ... &` and check `uptime` if a poll dies with 137 (re-run: everything rendered is cached).
+
+## 2026-12-13: caught before posting (12-13-a, "Swiping apps closed can drain your battery")
+- **What:** (1) RS-16 Transit's left stop labels ("PROCESSOR", "STORAGE") were cut off: the scene's camera zoom cropped the
+  full-width look, and long stop names run past its card; (2) two optcards stacked at y 0.12/0.27 touched each other and
+  the channel handle; (3) a judge seal and plaque sat behind Ved's head in the low bench shot; (4) `key(rot=...)` takes
+  degrees, and passing `math.radians()` froze the gavel (seen only after a preview).
+- **Rule:** no camera zoom on a scene whose main layer is a full-frame look, keep looks at w <= 0.86 and stop names short
+  (<= 7 letters); show a myth card and its answer card one after the other (`until` + `exit`), not stacked; check every
+  plate's signs against Ved's spot (lesson 12-10); blendkit `key()` rotations are degrees. qa.json keeps fixed items under
+  `fixed` and `problems` empty once it passes (`autopilot zapier` refuses while `problems` has entries).
