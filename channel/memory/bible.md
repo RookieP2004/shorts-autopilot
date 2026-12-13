@@ -177,9 +177,9 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
 ## 6. Formats 🔄
 | format | weight | length | structure | hooks |
 |---|---|---|---|---|
-| big-question | 0.14 | 25-35 s | Ved asks, question on screen at frame 0 → the mechanism as full-screen 2D/3D visuals (voice-over) → Ved reaction beat → payoff that answers it | question |
+| big-question | 0.16 | 25-35 s | Ved asks, question on screen at frame 0 → the mechanism as full-screen 2D/3D visuals (voice-over) → Ved reaction beat → payoff that answers it | question |
 | myth-bust | 0.21 | 20-30 s | "MYTH:" headline + Ved deadpan → the truth shown as visuals/evidence (voice-over) → why the myth exists | myth-bust |
-| scale-shock | 0.13 | 20-30 s | huge number counting up at frame 0 → make it visible in full-screen 3D (voice-over) → a comparison the viewer feels | number-shock |
+| scale-shock | 0.11 | 20-30 s | huge number counting up at frame 0 → make it visible in full-screen 3D (voice-over) → a comparison the viewer feels | number-shock |
 | what-if | 0.08 | 30-40 s | "WHAT IF...?" at frame 0 → the real science it starts from (PROVEN tag) → play it out step by step in the town, each leap tagged THEORY or SPECULATION → the surprising consequence → what it means for us today | what-if |
 | frontier | 0.08 | 30-40 s | "HOW COULD WE REALLY...?" (teleportation, interstellar travel, fusion, CERN) → what already works today (PROVEN) → what the best current research is trying (R&D, with the lab or experiment named) → what is still missing → how far away it really is | question |
 | wild-story | 0.07 | 30-45 s | a true, crazy story behind a discovery, experiment or thinker, told as a mini-drama with the townspeople as the cast → the twist → what it taught us | story |
@@ -245,6 +245,13 @@ physical (gold, goosebumps, prisoner's dilemma all 1,100+), and economics stays 
 format (Capone laundering 202, hawala 911, Escobar hippos 2 views after 35 h, likes 13.5 per 1k vs ~20 for the others), so its
 weight drops to the 0.10 minimum and its titles stay calm and literal (no "drug lord", "cartel", "crime" words in the title).
 Big-questions earn the fewest likes (14.9 per 1k; foot-asleep 1,141 views but 6 per 1k): concrete and physical only.
+**Review 2026-12-13 (28-day stats, 33 Shorts older than 48 h, median 877 views, 16.5 likes per 1k):** reach fell from
+996 (15-21 Nov) to 617 (22 Nov-1 Dec) to 303 for the four block-built Shorts of 6-9 Dec. Back on Blender sets, 12-10 and
+12-11 still sat at 303-329, but the hand-warmer Short (12-12, everyday mechanisms, "it's secretly rusting") reached 1,215
+in 15 h, the month's best start. The everyday-mechanisms lane leads (Wi-Fi 967, hand warmer 1,215) and animals next
+(turkeys 1,086, wolves 1,062); mind and psychology (221, 385, 303) and history (172, 434) trail. So big-question 0.14 -> 0.16,
+aimed at an object in the viewer's hand or home, and scale-shock 0.13 -> 0.11 (fake shop 127, returns 877: uneven).
+A Short on the November standard is the floor, not the reach: the topic still decides the views.
 Skeletons: `jobs/_templates/<format>.json`. Never the same format three days in a row. Deep Dives can use any format too
 (a what-if or frontier topic makes a great long video).
 
@@ -286,6 +293,10 @@ question · myth-bust · number-shock · "you've been told X" · countdown. The 
 - Review 2026-11-29: the week's two best Shorts were tied to the US calendar (turkeys on Thanksgiving week 1,079 views; returns
   the day after Black Friday 825), while three off-calendar Shorts stalled at 221-476. Prefer a topical US hook (a holiday,
   season or shopping moment that week) when one fits the day's lane; it is a tie-in, never a reason to skip the lane rule.
+- Review 2026-12-13: the "contradiction" hook about an everyday object ("Your Wi-Fi router fires MICROWAVES" 967,
+  24.8 likes per 1k; "Your hand warmer is secretly rusting" 1,215 in 15 h) is the best recent hook: a thing you own secretly
+  does something surprising. Preferred when the lane is everyday mechanisms, the body or tech. Countdown ran once (12-08,
+  155 views, 6.5 per 1k) on a block-built Short, so it is not judged yet; at most 1 more trial.
 - A myth-bust needs a myth the viewer actually believes and can picture (blood, brain, Great Wall: 1,284-1,466). Straw-man
   premises ("Skyscrapers stand still?", 354) don't hook.
 
@@ -314,6 +325,8 @@ Every factual claim is checked with a search in the same run, with sources in `m
   YouTube publishes it at the day's slot (`python -m autopilot schedule`, channel/style.json "schedule"): Mon 19:30,
   Tue 17:45, Wed 20:30, Thu 18:30, Fri 21:15, Sat 19:45, Sun 20:00 IST; bonus b +3 h, c +5 h. Slot a still starts at
   13:06 so there is time for Blender sets and the visual check.
+- Review 2026-12-13: the heatmap times began on 12-10 (Thu 18:30, Fri 21:15, Sat 19:45 IST). Two of three stayed near 300
+  views, so time alone isn't the fix; judge them next week with 7 Shorts.
 - Runs start early enough for real moving 3D and **post as soon as the gate passes**, in the same run; never wait
   for a later time (2026-11-25: a run told to wait ended without posting).
 - Free plan (100 tasks/month): slot a daily; bonus slots b/c only near the end of the billing cycle.
@@ -345,6 +358,10 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 - Review 2026-11-29 (provisional, topic confounded): 5 of 6 Shorts used timeless cards; 'I was promised a shelf' (returns,
   19.4/1k) held up; 'all leg day, no wing day' (turkey, 11.1/1k) and the Charlie Conspiracy evidence-board card (sugar,
   13.6/1k) were below the channel's 18.8/1k. 'Skill issue' (emus) too new to judge.
+- Review 2026-12-13 (provisional): the 'me after one flight of stairs' self-own caption (sprinter, 24.3/1k) landed; 'me in
+  December: it was March yesterday' (9.9/1k) and 'me paying $2 to hold rust' (12.3/1k) did not lift likes, and three 'me ...'
+  captions ran in a row: treat a caption shape like a meme, at most twice a week. Timeless status card ('status: the ban is
+  shipping beer', 14.4/1k) average; 'Skill issue' (emus) had 52/1k on few views.
 
 ## 12. Change log
 | date | section | change | evidence |
@@ -405,3 +422,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-09 | 3 | 🔒 art styles chosen per beat: 16 whole-scene treatments (Ved and the town change style too) + 10 new looks RS-16..RS-25; gate needs a treated scene with Ved; 99 Lemo styles mapped | owner: "use your hive brain... specific styles for specific things... the 3D base converted into multiple styles" |
 | 2026-12-09 | 3 | 🔒 Ved alive: breathing, weight shifts, head and chest turns (3/4 views), nods on stressed words, human gestures, profile walk with knees, back view, low/high angles; gate needs 3 kinds of Ved shot | owner: "fluid, versatile, different angles... like a REAL person, not a 2D folded paper" |
 | 2026-12-10 | 3 | owner approved the Ved movement demo and told me to keep all the 12-09 settings for every video: November build + art styles by moment + Ved alive from several angles + heatmap upload times | owner: "yess this looks good, from now on keep all these settings" |
+| 2026-12-13 | 6, 7, 10, 11 | big-question 0.14 -> 0.16, scale-shock 0.13 -> 0.11; everyday-object contradiction hook preferred; heatmap times judged next week; caption shapes at most twice a week | review 2026-12-13 |

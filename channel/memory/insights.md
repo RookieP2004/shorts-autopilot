@@ -2,6 +2,36 @@
 
 The weekly review writes a new entry at the top: date · data window · findings with numbers · decisions · next week's experiment.
 
+## 2026-12-13 · window 2026-11-15 to 2026-12-13 (28 days; YouTube API via Zapier, 1 call; 35 public Shorts + 2 public long)
+- Totals (37 videos): 24,853 views. 33 Shorts older than 48 h: median 877 views (11-29: 1,023), 16.5 likes per 1k.
+  Best this window: hand warmer 1,215 in ~15 h (12-12), then mantis shrimp 1,158, foot asleep 1,146, breath hold 1,132.
+  12-03-a and 12-04-a were owner uploads with no YouTube id in the log, so they are missing from the stats.
+- **Reach by period (median views):** 15-21 Nov 996 (16 Shorts) -> 22 Nov-1 Dec 617 (12) -> 6-9 Dec 303 (4, all block-built
+  in scene3d) -> 10-12 Dec 329 (3, back on Blender sets; the hand warmer is still climbing).
+- **November standard check (owner rule 12-09, against channel/reference/november_bar.jpg):**
+  - Below it: 12-06 (bystander, 385), 12-07 (card tap, 220), 12-08 (photosynthesis, 155), 12-09 (Prohibition, 554). All four
+    were 100% scene3d boxes, 0 Blender sets, 0 townspeople (job.json); 12-09 checked by eye: blocky saloon and street,
+    bald mannequins, an empty grey alley for ~2 s (12-13.5 s), headline text cut off at 3 s and 27 s. The 12-06 to 12-08
+    videos are no longer on the media branch (it keeps the last 8 files), so they were judged from job.json + lesson 12-09.
+  - At the standard, with small slips: 12-10 sprinter (track + classroom sets, townspeople racing; "SLOW" on the board cut
+    by the frame edge at 6 s and 28-30 s, a pixel-blurred frame at 3 s, pale FAST bubble); 12-11 year flew by (cockpit +
+    library sets; "2%" chip over a heavily blurred cockpit with a tiny serif tag at 27-28.5 s); 12-12 hand warmer (iron
+    powder close-ups, studio and street sets, blueprint and thermal treatments; the "me paying $2" card blends into the ON AIR
+    sign at ~31.5 s, the studio floor is a large empty pink circle in 4 shots).
+- **What wins:** lane everyday mechanisms (Wi-Fi 967, hand warmer 1,215) and animals (turkeys 1,086, wolves 1,062).
+  Weak: mind and psychology (sugar 221, bystander 385, year 303), history (emus 172, Christmas lights 434), bio-engineering
+  (infrared eyes 491, photosynthesis 155). Hooks: everyday-object "contradiction" best (24.8 likes per 1k on Wi-Fi);
+  myth-bust median 868; countdown 1 trial (155, block-built Short, not judged). Formats (28 d): big-question 987 (7),
+  myth-bust 868 (8), scale-shock 656 (4), wild-story 542 (4), dark-files 380 (4), build-it 323 (2).
+- Length: 29-41 s; 40-41 s Shorts did better (993 vs 648) but they are mostly from the 15-21 Nov period: noise, keep 25-35 s.
+- Long videos: Semmelweis 2 views, Turkey 2 views (both re-published late): long videos are paused (owner, 12-09).
+- Decisions (Bible §6, §7, §10, §11): big-question 0.14 -> 0.16 (about an object in your hand or home), scale-shock 0.13 ->
+  0.11; everyday-object contradiction hook preferred; heatmap times (since 12-10) judged next week; caption shapes at most
+  twice a week (three 'me ...' captions ran in a row). No 🔒 changes. Google Docs not synced (owner, 12-09: 1 call only).
+- Next week's experiment: 2 Shorts with the "a thing you own secretly does X" hook in lanes that allow it (everyday
+  mechanisms, the body, tech), e.g. the fridge is a heater, why gel warmers click, closing apps drains the battery. Compare
+  48 h views with 877, and the heatmap times with the old 13:35 posts.
+
 ## 2026-11-29 · window 2026-11-01 to 2026-11-29 (28 days; YouTube API, 44 public Shorts + 3 public long, 1 held long)
 - Totals (all 47): 37,544 views. 43 public videos older than 48 h: channel median 1,023 views (last week 1,042), 18.8 likes
   per 1k for myth-bust. Still no breakout: best ever is still blue blood 1,466.

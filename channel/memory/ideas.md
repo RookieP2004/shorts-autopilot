@@ -7,14 +7,20 @@ different topic lane than the last 4 (`python -m autopilot variety` picks the la
 galaxies flying apart the next, then "is God real?", then a Narnia-style portal, then the perfect fighter. Lines are tagged
 `[format | lane]`; verify every fact before use (Bible section 9).
 
-**Steer (review 2026-11-29):** tie into the US calendar when the lane allows (December: Christmas lights, reindeer,
+**Steer (review 2026-12-13):** when the lane allows, "a thing you own secretly does X" (Wi-Fi 967, hand warmer 1,215 in
+15 h): objects in the viewer's hand, home or winter coat. Animals stay strong. Mind and psychology and history only with a
+concrete, picturable object at the centre (the doorway, not "memory"). Winter and end-of-year US tie-ins until Jan.
+(Previous steer 2026-11-29: tie into the US calendar when the lane allows (December: Christmas lights, reindeer,
 Santa's delivery maths, winter solstice Dec 21, New Year's resolutions, gift returns); myth-busts only for myths people
-truly believe and can picture; scale-shocks around the viewer's own life; countdown hook on 2 Shorts; 25-35 s.
+truly believe and can picture; scale-shocks around the viewer's own life; countdown hook on 2 Shorts; 25-35 s.)
 (Previous steer 2026-11-22: lean on myth-busts and scale-shocks (the steadiest and best-liked); big-questions only about a
 physical thing you can picture; economics only wallet-first. Dark-files at most about once a week, with a calm, literal title
 (no "drug lord" / "cartel" in it). Try the countdown hook on 2 Shorts; keep every Short at 25-35 s.)
 (Previous steer 2026-11-15: myth-busts and picturable physics/body questions; "you've been told X" on 2 Shorts — done.)
 
+- [big-question | everyday mechanisms] Your fridge is secretly a heater · it moves heat out of the box into your kitchen (the warm coils at the back); contradiction hook, winter angle; steer 2026-12-13 · verify
+- [big-question | the body] Your fingers wrinkle on purpose in the bath · nerve-controlled, not soaking; wrinkled fingers grip wet things better (Kareklas 2013, debated by later studies) · verify
+- [myth-bust | tech and the internet] Your phone charger "uses power" when nothing is plugged in · how tiny standby draw really is (cents a year) · verify
 - [big-question | mind and psychology] Why do you forget why you walked into a room? · the doorway effect: walking through a doorway is an "event boundary" that files the old scene away (Radvansky, Notre Dame, 2011); runner-up 2026-12-11 · https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/
 - [myth-bust | mind and psychology] "Most New Year's resolutions fail by February" · what the studies actually measured; January tie-in; runner-up 2026-12-11 · verify
 - [big-question | the body] Why can't you see colours in the dark? · rods vs cones, the Purkinje shift at dusk; follow-up angle on reindeer eyes; runner-up 2026-12-04 · verify
