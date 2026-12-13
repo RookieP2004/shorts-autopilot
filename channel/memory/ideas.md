@@ -201,7 +201,8 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | animals and nature] How does a mantis shrimp punch faster than a bullet? · cavitation bubbles boil the water · verify
 - [big-question | animals and nature] Do trees talk to each other? · fungal networks, what is proven and what is hype · verify
 - [big-question | animals and nature] Why can't you outrun a volcano's ash cloud? · pyroclastic flows at 100+ km/h · verify
-- [myth-bust | tech and the internet] "Closing apps saves your battery" · iOS/Android freeze background apps; relaunching costs more; runner-up 2026-11-29 · verify
+- [myth-bust | tech and the internet] "Charging overnight ruins your battery" · optimized/adaptive charging holds at ~80% then tops off; heat is the real enemy; runner-up 2026-12-13 · verify
+- [big-question | tech and the internet] Does airplane mode on a plane actually matter? · interference with cockpit headsets, FCC/FAA rules; runner-up 2026-12-13 · verify
 - [dark-files | tech and the internet] Who cuts undersea cables? · anchors drag (Baltic 2024-25, Red Sea 2024 = ~25% of Europe-Asia traffic), repair ships, documentary view; runner-up 2026-11-29 · https://www.ungeneva.org/en/news-media/news/2026/02/115416/invisible-highways-vast-network-undersea-cables-powering-our
 - [big-question | tech and the internet] How does GPS know where you are? · four satellites, timing to a billionth of a second · verify
 - [big-question | tech and the internet] How does an AI "learn" a cat? · weights nudged millions of times, shown with dials · verify

@@ -1,0 +1,1597 @@
+{
+ "id": "2026-12-13-a",
+ "title": "Swiping apps closed can drain your battery 🔋",
+ "description": "Swiping away every app to save battery? On modern iPhones and Android phones, it usually does the opposite. An app you left in the background isn't running: the phone pauses it in memory, where it uses almost no power. Swipe it away and the next launch is a 'cold start': the app is loaded from storage and set up again, which makes the processor work harder than waking a paused app. Apple's own support page says to close an app only if it's unresponsive, and in 2016 Apple's software chief Craig Federighi answered a customer asking whether he quits apps for battery life: 'No and no.' What really drains a battery: screen brightness, a weak signal, location and background refresh. Exceptions: close an app that's frozen or misbehaving; apps that really work in the background (navigation, calls, music) are a different case.\n\nSources: Apple Support (Close an app on your iPhone); MacRumors (2016); How-To Geek; TechRadar; BGR.",
+ "tags": [
+  "closing apps battery",
+  "does closing apps save battery",
+  "force quit apps",
+  "iphone battery tips",
+  "android battery",
+  "battery myth",
+  "phone battery",
+  "tech myths",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#tech",
+  "#iphone"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#tech",
+   "#iphonetips",
+   "#batterylife",
+   "#techmyths",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "myth-bust",
+  "topic": "does closing apps save battery: background apps are paused in memory (almost no power); swiping them away forces a cold start from storage (more processor work); Apple Support: close an app only if it's unresponsive; Federighi 2016 'No and no'; real drains: screen, weak signal, location; verdict: let them sleep, close only frozen apps",
+  "hook": "contradiction",
+  "idea_source": "viral-shaped (a habit almost everyone has, flipped in 30 s) + trending-adjacent (holiday travel season, battery anxiety) + the review's 'a thing you own secretly does X' experiment; lane tech and the internet (ideas.md runner-up 2026-11-29)",
+  "lane": "tech and the internet",
+  "role": "judge",
+  "explain": "countdown list",
+  "role_visual": "Judge Ved in a blazer in his own COURT OF EVERYDAY MYTHS: raised wooden bench with a gavel and an ORDER plaque, the court seal, jury box, gallery pews, an evidence table with a giant phone tagged EXHIBIT A; exhibits counted down 3-2-1 and a gavel verdict",
+  "styles": [
+   "blender-3d",
+   "court-plates",
+   "bedroom-plates",
+   "phone-interior",
+   "treat:crt",
+   "treat:silent",
+   "treat:watercolor",
+   "RS-16",
+   "optcard",
+   "hud",
+   "stamp",
+   "tracker",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://support.apple.com/109359",
+   "https://www.macrumors.com/2016/03/10/force-quitting-apps-doesnt-help-battery/",
+   "https://www.howtogeek.com/771413/stop-closing-apps-on-your-android-phone",
+   "https://www.techradar.com/phones/does-swiping-away-apps-actually-save-your-phones-battery-life-the-answer-isnt-what-you-think",
+   "https://bgr.com/1951943/why-closing-apps-android-phone-hurts-battery"
+  ],
+  "humour": {
+   "trend": "courtroom 'objection / overruled' card in a silent-film frame (timeless dry card; this week's rising US formats didn't fit a battery myth without forcing; 'me ...' captions rested per the 12-13 review)",
+   "beat": "side_eye",
+   "scene": 11
+  },
+  "claims": [
+   {
+    "claim": "Apple: close an app only if it's unresponsive",
+    "tag": "PROVEN",
+    "source": "https://support.apple.com/109359"
+   },
+   {
+    "claim": "Federighi (2016) on quitting apps for battery: 'No and no'",
+    "tag": "PROVEN",
+    "source": "https://www.macrumors.com/2016/03/10/force-quitting-apps-doesnt-help-battery/"
+   },
+   {
+    "claim": "background apps are suspended in memory and use little or no power",
+    "tag": "PROVEN",
+    "source": "https://www.techradar.com/phones/does-swiping-away-apps-actually-save-your-phones-battery-life-the-answer-isnt-what-you-think"
+   },
+   {
+    "claim": "relaunching a closed app (cold start) takes more processor work than resuming it",
+    "tag": "PROVEN",
+    "source": "https://www.howtogeek.com/771413/stop-closing-apps-on-your-android-phone"
+   },
+   {
+    "claim": "screen brightness, signal and location are bigger drains",
+    "tag": "PROVEN",
+    "source": "https://www.techradar.com/phones/does-swiping-away-apps-actually-save-your-phones-battery-life-the-answer-isnt-what-you-think"
+   },
+   {
+    "claim": "memory hall, storage and battery shots are illustrative",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "STOP *SWIPING*",
+  "title_y": 0.2,
+  "title_size": 150,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd25a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1c2f63",
+   "#ff8a3c"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-13-a/assets/plate_court_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-13-a/assets/appblock.png",
+    "x": 0.27,
+    "y": 0.6,
+    "w": 0.4,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "blazer"
+    }
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-13-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Swiping your apps closed to save battery? It can drain it *faster*.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 3.6,
+     "type": "blender",
+     "script": "jobs/2026-12-13-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "SWIPING DRAINS *MORE?*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.12,
+     "size": 112,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "ILLUSTRATIVE",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.26,
+     "size": 44,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Order in court! Three exhibits, counting *down*.",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3656,
+     "y": 0.6113,
+     "h": 0.288,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "regular",
+       "hair": [
+        "#2a2320",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f5a7a"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.5771,
+     "y": 0.5809,
+     "h": 0.2324,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.3
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.8352,
+       "y": 0.5593,
+       "scale": 0.8012
+      },
+      {
+       "t": 1.1,
+       "x": 0.5771,
+       "y": 0.5809,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "blazer"
+     }
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "surprised",
+     "x": 0.8018,
+     "y": 0.5842,
+     "h": 0.2323,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "idle",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ffd25a",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#1d1d22",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "tracker",
+     "n": 3,
+     "done": [],
+     "x": 0.5,
+     "y": 0.14,
+     "at": 0.3,
+     "size": 1.0,
+     "enter": "pop",
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Exhibit three: that app wasn't even *running*.",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.47
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.44
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.42500000000000004
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_evidence.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6266,
+     "y": 0.6308,
+     "h": 0.8753,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "text",
+     "text": "EXHIBIT *3*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.1,
+     "size": 100,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Your phone paused it in memory. Almost zero *power*.",
+   "sfx": "whoosh",
+   "caption_y": 0.78,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-13-a/shots/b_frozen.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "paused apps",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "~0% CPU",
+     "until": 3.0,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Exhibit two: swipe it away, and next time it starts from *scratch*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.45,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.42500000000000004,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_bed_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "hold",
+     "x": 0.4019,
+     "y": 0.5184,
+     "h": 0.3038,
+     "enter": "none",
+     "acting": [
+      [
+       "hold",
+       0
+      ],
+      [
+       "give",
+       1.2
+      ],
+      [
+       "happy",
+       2.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "slim",
+       "hair": [
+        "#1d1a18",
+        "curly"
+       ],
+       "top": [
+        "#5ad690",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.6343,
+     "y": 0.651,
+     "h": 0.7261,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back"
+    },
+    {
+     "type": "text",
+     "text": "EXHIBIT *2*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.12,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Loading it from storage makes the processor work *harder*",
+   "sfx": "whoosh",
+   "caption_y": 0.78,
+   "layers": [
+    {
+     "dur": 3.4,
+     "type": "blender",
+     "script": "jobs/2026-12-13-a/shots/c_cold.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "cold start",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "MORE WORK",
+     "until": 3.0,
+     "exit": "fade"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "than waking up a paused *app*.",
+   "transition": "zoom",
+   "caption_y": 0.82,
+   "min_dur": 2.8,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_bed_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.0,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-16",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.84,
+     "h": 0.6,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "backdrop": "dim",
+     "props": {
+      "title": "COLD START",
+      "stops": [
+       "STORAGE",
+       "MEMORY",
+       "CPU",
+       "SCREEN"
+      ],
+      "line": "#ff5c5c",
+      "key": 2
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Exhibit one: the people who built the *phone*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.44000000000000006
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_bench.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.7442,
+     "y": 0.6286,
+     "h": 0.4889,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16,
+     "rig_args": {
+      "wear": "blazer"
+     },
+     "look_at": 0.45
+    },
+    {
+     "type": "text",
+     "text": "EXHIBIT *1*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.12,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Apple's own help page: close an app only if it's *frozen*.",
+   "treat": "crt",
+   "transition": "morph",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_evidence.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.62,
+     "y": 0.86,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "optcard",
+     "label": "APPLE SUPPORT",
+     "text": "\"Close an app only\nif it's unresponsive\"",
+     "tone": "blue",
+     "x": 0.5,
+     "y": 0.2,
+     "w": 0.84,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Their software boss, asked if he does it:",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3656,
+     "y": 0.6113,
+     "h": 0.288,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "regular",
+       "hair": [
+        "#2a2320",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f5a7a"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8018,
+     "y": 0.5842,
+     "h": 0.2323,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ffd25a",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#1d1d22",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.5771,
+     "y": 0.5809,
+     "h": 0.2324,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "explain",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.75
+    },
+    {
+     "type": "text",
+     "text": "APPLE SOFTWARE CHIEF, 2016",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.14,
+     "size": 56,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "'No and *no*.'",
+   "caption_y": 0.8,
+   "min_dur": 1.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_bench.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "deadpan",
+     "x": 0.55,
+     "y": 0.8,
+     "h": 1.08,
+     "enter": "none",
+     "acting": [
+      [
+       "deadpan",
+       0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "stamp",
+     "text": "NO AND NO",
+     "tone": "red",
+     "angle": -7,
+     "size": 90,
+     "x": 0.5,
+     "y": 0.16,
+     "at": 0.25,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "captions": false,
+   "treat": "silent",
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.8,
+       "scale": 1.3
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.5,
+    "who": "ved",
+    "text": "objection: it's *satisfying*. overruled.",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The real drains?",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.6
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.625
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_bed_close.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "text",
+     "text": "THE *REAL* DRAINS",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.16,
+     "size": 100,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "A bright screen, weak signal, *location*.",
+   "caption_y": 0.82,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_bed_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "surprised",
+     "x": 0.4019,
+     "y": 0.5184,
+     "h": 0.3038,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "shrug",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "slim",
+       "hair": [
+        "#1d1a18",
+        "curly"
+       ],
+       "top": [
+        "#5ad690",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3f55",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5914,
+     "y": 0.5628,
+     "h": 0.45,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.35
+    },
+    {
+     "type": "optcard",
+     "label": "MYTH",
+     "text": "SWIPING APPS",
+     "tone": "red",
+     "x": 0.5,
+     "y": 0.17,
+     "w": 0.7,
+     "at": 0.0,
+     "enter": "pop",
+     "sfx": "click",
+     "verdict": "cross",
+     "verdict_at": 0.4,
+     "until": 1.15,
+     "exit": "fade"
+    },
+    {
+     "type": "optcard",
+     "label": "REAL",
+     "text": "SCREEN / SIGNAL / GPS",
+     "tone": "green",
+     "x": 0.5,
+     "y": 0.17,
+     "w": 0.8,
+     "at": 1.2,
+     "enter": "pop",
+     "sfx": "click",
+     "verdict": "tick",
+     "verdict_at": 1.7
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Verdict: let them *sleep*.",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.0,
+   "layers": [
+    {
+     "dur": 2.4,
+     "type": "blender",
+     "script": "jobs/2026-12-13-a/shots/d_gavel.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "stamp",
+     "text": "LET THEM SLEEP",
+     "tone": "green",
+     "angle": -6,
+     "size": 84,
+     "x": 0.5,
+     "y": 0.14,
+     "at": 0.95,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Close only the frozen *ones*.",
+   "treat": "watercolor",
+   "transition": "luma",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 6.0,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-13-a/assets/plate_court_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.3656,
+     "y": 0.6113,
+     "h": 0.288,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "regular",
+       "hair": [
+        "#2a2320",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f5a7a"
+       ],
+       "top": [
+        "#2f5a7a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.9,
+       0.04,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.8018,
+     "y": 0.5842,
+     "h": 0.2323,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#ff5c78"
+       ],
+       "top": [
+        "#ffd25a",
+        "shirt"
+       ],
+       "bottom": [
+        "#2d2f45",
+        "trousers"
+       ],
+       "shoes": "#1d1d22",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.5771,
+     "y": 0.5809,
+     "h": 0.2324,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "smirk",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "tracker",
+     "n": 3,
+     "done": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "x": 0.5,
+     "y": 0.14,
+     "at": 0.0,
+     "size": 1.0,
+     "enter": "pop",
+     "sfx": "tick"
+    }
+   ]
+  }
+ ]
+}
