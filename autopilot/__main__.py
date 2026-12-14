@@ -32,7 +32,7 @@ def main(argv=None):
     rp.add_argument("--license", required=True); rp.add_argument("--author", required=True)
     rp.add_argument("--frame", default="polaroid"); rp.add_argument("--caption", default=""); rp.add_argument("--out", required=True)
     rp.add_argument("--job", default=None); rp.add_argument("--seed", type=int, default=0)
-    pc = sub.add_parser("postcheck"); pc.add_argument("id")
+    pc = sub.add_parser("postcheck"); pc.add_argument("id", nargs="?"); pc.add_argument("--stale-reels", action="store_true")
     qa = sub.add_parser("qa"); qa.add_argument("job"); qa.add_argument("video")
     sc = sub.add_parser("schedule"); sc.add_argument("--date", default=None); sc.add_argument("--slot", default="a")
     vr = sub.add_parser("variety"); vr.add_argument("--seed", type=int, default=None)
@@ -86,7 +86,7 @@ def main(argv=None):
         print(report(args.date, args.slot))
     elif args.cmd == "postcheck":
         from .postcheck import main as pcm
-        raise SystemExit(pcm([args.id]))
+        raise SystemExit(pcm(["--stale-reels"] if args.stale_reels or not args.id else [args.id]))
     elif args.cmd == "styles":
         from .stylemap import report as sreport
         print(sreport([b.strip() for b in args.beats.split(",") if b.strip()], args.seed))

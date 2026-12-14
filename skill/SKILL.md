@@ -489,11 +489,21 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
 5. Append `python -m autopilot logline jobs/<id>/job.json --youtube-id <video id>` to `channel/memory/log.md`. In `ideas.md`,
    remove the idea you used and add the 2–3 runners-up.
 6. `git add jobs/<id>/job.json channel/ && git commit -m "short <id>: <title>" && git push`.
-7. **Instagram Reel: the owner gets 30 minutes to post it by hand, then it posts itself** (owner's rule, 2026-11-15; free,
-   no Zapier tasks; do it right after step 6, and do step 4's thumbnail inside the 30-minute wait). Only if the run's prompt
-   gives `IG_TOKEN` (a secret: never write it into the repo, a file or a message).
+7. **Instagram Reel: at the YouTube time, the owner gets 30 minutes to post it by hand, then it posts itself** (owner's rules,
+   2026-11-15 and 2026-12-14: "Reel waits for YT time"; free, no Zapier tasks). Only if the run's prompt gives `IG_TOKEN` (a
+   secret: never write it into the repo, a file or a message).
    1. Render the thumbnail if step 4 hasn't yet (`python -m autopilot thumbnail jobs/<id>/job.json`, Read it) and host it with
       `KEEP=8 scripts/push_media.sh jobs/<id>/out/thumbnail.jpg <id>-thumb`.
+   **Wait for the YouTube time.** If the upload was scheduled (`SCHEDULE` with a `publish_at`), the Reel goes out then, not
+   now: append ` | IG queued <HH:MM IST>` to the Short's log.md line, commit and push, then call `send_later` (Claude Code
+   Remote tools; load it with ToolSearch "send_later") with `at` = the publish_at time and the message "Instagram time for
+   <id>: do skill/SKILL.md 3h step 7.2-7.4 now (cd to the repo or re-clone it as in section 0, git pull; IG_TOKEN is in this
+   session's first message)". Finish steps 4 and i (postcheck accepts the queued Reel) and send the report, which says the
+   Reel is queued for that time. When the message arrives, do 7.2-7.4, replace ` | IG queued ...` with the Reel's link,
+   commit, push and send Sujal one line with the Reel link. Only when the upload went public right away (`NOW`), or
+   `send_later` is not in the session, do 7.2-7.4 at once (and say so in the report). Before anything else in step 7, run
+   `python -m autopilot postcheck --stale-reels`: a Reel listed there was queued but never posted, so post it first
+   (7.2-7.4 for that id, late is better than never) and add a lesson.
    2. **Notify the owner** (PushNotification if available, and one SendUserMessage): "Time to post today's Reel! 🎬" with the
       video link (the media URL from step 1), the cover link, the caption in a code block ready to copy
       (`python -m autopilot instagram jobs/<id>/job.json --caption-only`), and the reminder: upload in the Instagram app, paste
@@ -619,7 +629,7 @@ Slot id `YYYY-MM-DD-L` (IST date). If `log.md` already has it, stop.
 
 ## 5. Scheduled tasks
 Created in setup with `create_trigger` (time zone Asia/Calcutta, `requires_local_device` false):
-- Production slot a, daily 13:06 (posts when ready, about 15:00-17:30, before the 18-23h IST peak): "Use the shorts-autopilot skill in Produce mode for today's slot `a` (IST date). Post one Short."
+- Production slot a, daily 13:06 (uploads when ready, goes public at the day's heatmap time from `autopilot schedule`, 17:45-21:15 IST; the Reel follows at the same time, 3h step 7): "Use the shorts-autopilot skill in Produce mode for today's slot `a` (IST date). Post one Short."
 - Bonus slots b and c, daily 16:36 and 21:06 (post ~18:00-20:30 and ~22:30-01:00): "Use the shorts-autopilot skill: bonus slot `<b|c>` (IST date). Check
   `budget --bonus` first and stop quietly if it is 0."
 - Review, Sunday 10:20: "Use the shorts-autopilot skill in Review mode."
@@ -643,4 +653,5 @@ Every Short is also posted as a Reel on @explainerthe_ (3h step 7) through Meta'
 Poster" app's system-user token, which never expires. The token is given only in the scheduled tasks' prompts, never stored in
 the public repo. No Zapier tasks are used. Meta allows 100 API posts a day. Meta AI voice translation can't be switched on
 through the API (and the API can't make app drafts), so the owner gets 30 minutes to post each Reel by hand with translation on
-before the run posts it itself (3h step 7).
+before the run posts it itself (3h step 7). The Reel goes out at the same time the Short goes public on YouTube (owner,
+2026-12-14), via a `send_later` wake-up of the run's own session.

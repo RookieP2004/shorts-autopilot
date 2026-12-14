@@ -131,3 +131,19 @@ def test_daylight_stamp_sits_on_a_dark_card():
     assert a_day > 2 * a_ink
     nite = night.stamp_image(dict(st, night_vignette=st["looks"]["night"]["night_vignette"]), L, 1.0)
     assert sum(nite.getchannel("A").getdata()) / (nite.width * nite.height) < 1.2 * a_ink
+
+
+def test_queued_reel_counts_as_handled_and_goes_stale_when_missed(tmp_path, monkeypatch):
+    import datetime as dt, json, os
+    from autopilot import postcheck
+    (tmp_path / "channel" / "memory").mkdir(parents=True)
+    (tmp_path / "channel" / "memory" / "log.md").write_text(
+        "2026-12-15-a | x | t | https://youtube.com/shorts/abcdefghijk | IG queued 19:45 IST\n"
+        "2026-12-14-a | x | t | https://youtube.com/shorts/abcdefghijk | IG queued 19:30 IST | IG https://www.instagram.com/reel/X/ (auto)\n")
+    (tmp_path / "channel" / "zapier_ledger.json").write_text(json.dumps(
+        {"calls": [{"ref": "2026-12-15-a", "kind": "upload"}, {"ref": "2026-12-15-a", "kind": "thumb"}]}))
+    monkeypatch.setattr(postcheck, "ROOT", str(tmp_path))
+    assert postcheck.check("2026-12-15-a") == []
+    ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
+    assert postcheck.stale_reels(dt.datetime(2026, 12, 15, 20, 0, tzinfo=ist)) == []
+    assert postcheck.stale_reels(dt.datetime(2026, 12, 16, 13, 10, tzinfo=ist)) == ["2026-12-15-a"]

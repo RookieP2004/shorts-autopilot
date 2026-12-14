@@ -222,3 +222,12 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** headlines and tags start at `y` >= 0.15 (two-line headlines 0.17); place a prop by Ved's screen box (x and y
   ranges from `Stage.place`), never over his head; swap words the voice check mishears ("copy machine", "print shop");
   preview the LAST frame of every moving shot (`BK_FRAMES=<last>`) for screens and signs at the edge; on-screen tags >= 56 px.
+
+## 2026-12-14: the Reel went out hours before the Short went public on YouTube
+- **What:** since 12-11 every Short was scheduled on YouTube for the heatmap time (19:30 today), but the Reel was posted
+  30 minutes after the video was ready (~15:20 IST, about 5 AM in the US). The owner saw it on Instagram and not on YouTube
+  and thought the YouTube upload had failed.
+- **Cause:** step 7 ran right after the upload; nobody moved it when uploads became scheduled (12-09).
+- **Rule (owner, 2026-12-14: "Reel waits for YT time"):** the Reel is queued (` | IG queued HH:MM IST`) and the run wakes
+  itself with `send_later` at the publish time to notify the owner and start the 30-minute window. `postcheck
+  --stale-reels` catches any queued Reel that never went out. When a schedule changes, check every step that depends on it.
