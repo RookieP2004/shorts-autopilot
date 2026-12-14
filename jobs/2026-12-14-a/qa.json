@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-14-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "fixed": [
+  "0-6 s, 17-19 s, 31 s: headlines at y 0.10-0.12 ran into the channel handle -> moved to y 0.15-0.17",
+  "12-14 s: the dropped bill landed on Ved's head in the back-view copier shot -> Ved moved left (x 0.18), bill to the right",
+  "11-11.5 s: the CANNOT COPY screen ran off the right edge at the end of the copier shot -> shot camera reframed, re-rendered",
+  "16 s: CANNOT COPY stamp over Ved's face in the blueprint scene -> stamp moved onto the bill, earlier (reading time)",
+  "24.5-26 s: '<1 MM' chip touched the handle and the cork board cards were cut by the left edge -> wide plate, chip at y 0.24, floating magnifier prop removed",
+  "0-4 s, 9-12 s, 21-24 s: 44 px tags (DOTS ENLARGED, PLAY MONEY) too small -> 60-62 px",
+  "voice: 'copier'/'copy shop' misheard -> 'copy machines', 'print shop', 'machine'; 14/14 lines heard back"
+ ],
+ "notes": "Checked all 5 sheets of the final render against november_bar.jpg. Transient overlaps only inside transitions (zoom/luma/morph) and the bill's 0.3 s drop past the handle at 12.0 s."
+}

@@ -226,3 +226,5 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | everyday mechanisms] How does a fridge make cold? · it moves heat out, the back is warm, evaporation; winter-proof angle 'your fridge is a heater'; runner-up 2026-12-12 · verify
 - [myth-bust | the body] "You lose most heat through your head" · ~its share of skin; winter tie-in; runner-up 2026-12-12 · verify (BMJ 2008)
 - [big-question | everyday mechanisms] Why do reusable gel hand warmers click? · supercooled sodium acetate crystallises, a follow-up to the rust warmer; runner-up 2026-12-12 · verify
+- [big-question | tech and the internet] Why does Photoshop refuse to open a scan of money? · the Counterfeit Deterrence System built into image software (separate from the copier ring pattern); runner-up 2026-12-14 · verify
+- [dark-files | dark side of the real world] How a fake $100 gets caught at the bank · counterfeit-detection features (colour-shift ink, security thread under UV, watermark) told as a case, documentary view; runner-up 2026-12-14 · https://www.uscurrency.gov

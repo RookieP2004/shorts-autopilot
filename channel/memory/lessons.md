@@ -213,3 +213,12 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   (<= 7 letters); show a myth card and its answer card one after the other (`until` + `exit`), not stacked; check every
   plate's signs against Ved's spot (lesson 12-10); blendkit `key()` rotations are degrees. qa.json keeps fixed items under
   `fixed` and `problems` empty once it passes (`autopilot zapier` refuses while `problems` has entries).
+
+## 2026-12-14: caught before posting (12-14-a, "Your color printer may be signing every page")
+- **What:** (1) two-line headlines and tags at `y` 0.10-0.12 ran into the channel handle at the top (0-6 s, 17-19 s, 31 s);
+  (2) a dropped prop (the bill) landed on Ved's head in the back-view copier shot; (3) Kokoro says "copier" so that the
+  voice check heard "copy of" / "copies", and "copy shop" as "Carpyshop"; (4) the copier's CANNOT COPY screen ran off the
+  right edge at the end of the shot's camera push; (5) 44 px tags ("DOTS ENLARGED") were too small to read.
+- **Rule:** headlines and tags start at `y` >= 0.15 (two-line headlines 0.17); place a prop by Ved's screen box (x and y
+  ranges from `Stage.place`), never over his head; swap words the voice check mishears ("copy machine", "print shop");
+  preview the LAST frame of every moving shot (`BK_FRAMES=<last>`) for screens and signs at the edge; on-screen tags >= 56 px.
