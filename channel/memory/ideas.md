@@ -26,7 +26,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 - [big-question | the body] Why can't you see colours in the dark? · rods vs cones, the Purkinje shift at dusk; follow-up angle on reindeer eyes; runner-up 2026-12-04 · verify
 - [myth-bust | cosmos and physics] "Snow is white" · each crystal is clear ice; white comes from light scattering off countless faces; runner-up 2026-12-04 · verify
 - [scale-shock | everyday mechanisms] How fast would Santa have to fly? · a classic number shock over one night of homes, US calendar · verify with fresh sources
-- [big-question | cosmos and physics] Why is Dec 21 the shortest day? · axial tilt shown with a lamp and an orange; solstice tie-in · verify (NASA)
+- [big-question | cosmos and physics] Why is the earliest sunset ~2 weeks BEFORE the shortest day? · the equation of time (orbit speed + tilt), early-December sunsets, January sunrises · runner-up 2026-12-15 · verify (timeanddate)
+- [big-question | cosmos and physics] The Geminids come from a rock, not a comet · 3200 Phaethon, a 'rock comet' baked by the Sun; mid-December tie-in · runner-up 2026-12-15 · verify (NASA)
 - [myth-bust | the body] "You lose most heat through your head" · roughly its share of skin; winter tie-in · verify (BMJ "Medical myths", 2008)
 
 - [scale-shock] How many atoms are in one grain of sand? · physics niche, counter-up hook · https://en.wikipedia.org/wiki/Avogadro_constant

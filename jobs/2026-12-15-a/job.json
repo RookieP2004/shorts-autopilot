@@ -1,0 +1,1525 @@
+{
+ "id": "2026-12-15-a",
+ "title": "It's winter when Earth is CLOSEST to the Sun ❄️",
+ "description": "In early January Earth reaches perihelion, its closest point to the Sun all year: about 147 million km away, roughly 5 million km closer than in early July. So distance can't be why it's cold. The real reason is that Earth's axis is tilted about 23.4 degrees. In December the Northern Hemisphere leans away from the Sun, so sunlight arrives at a low angle and spreads over more ground (try a flashlight on a table: straight down it's a small bright spot, at an angle the same light covers a big dim patch), and the days are short: in much of the US only about 9-10 hours of sun, against up to ~15 in June. At the same time the Southern Hemisphere leans toward the Sun, which is why Australia has its summer in December.\n\nSources: NASA Space Place, \"What causes the seasons?\"; OpenStax Astronomy 4.2 \"The Seasons\"; EarthSky (perihelion 2027); timeanddate.com (perihelion, aphelion and the cause of seasons).",
+ "tags": [
+  "why is winter cold",
+  "perihelion",
+  "earth closest to sun",
+  "seasons explained",
+  "axial tilt",
+  "winter solstice",
+  "earth tilt",
+  "astronomy",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#space",
+  "#science"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#space",
+   "#wintersolstice",
+   "#astronomy",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "myth-bust",
+  "topic": "it's winter when Earth is closest to the Sun: perihelion 3 Jan 2027 (~147.1M km), ~5M km closer than in July (~3%); seasons come from the ~23.4 degree tilt: in December the north leans away, sunlight hits low and spreads thin (flashlight test) and days are short (~9-10 h vs ~15 h in June, US); Australia has summer at the same time",
+  "hook": "contradiction",
+  "idea_source": "viral-shaped (a myth most people believe, busted with a flashlight) + trending (December solstice 21 Dec, perihelion 3 Jan, first cold snaps) + unique angle (closest to the Sun AND freezing, with Australia's beach as proof); ideas.md 'Why is Dec 21 the shortest day?'",
+  "lane": "cosmos and physics",
+  "role": "ski instructor",
+  "explain": "myth vs fact + experiment (flashlight test)",
+  "role_visual": "Ski-instructor Ved in goggles and a scarf at his SKI SCHOOL lodge in a snowy ski village (ski rack, sleds, snowman, a COLD thermometer, snowy pines, a low winter sun); two skiers are his class; a cut to Summer Bay, Australia, where beach-goers celebrate December",
+  "styles": [
+   "blender-3d",
+   "ski-village-plates",
+   "beach-plates",
+   "treat:watercolor",
+   "treat:thermal",
+   "treat:toon",
+   "RS-07",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "one-off: Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+   "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+   "https://spaceplace.nasa.gov/seasons/en",
+   "https://www.timeanddate.com/astronomy/seasons-causes.html",
+   "https://openstax.org/books/astronomy/pages/4-2-the-seasons"
+  ],
+  "humour": {
+   "trend": "the rising US TikTok lip-sync line 'Panem today, Panem tomorrow, Panem forever' (Virlo, week of 8-14 Dec 2026), bent into a dry side-eye card about Earth's tilt",
+   "beat": "side_eye",
+   "scene": 11
+  },
+  "claims": [
+   {
+    "claim": "Earth is closest to the Sun in early January (perihelion 3 Jan 2027, ~147.1M km)",
+    "tag": "PROVEN",
+    "source": "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+   },
+   {
+    "claim": "about 5 million km closer than at aphelion in early July (~152.1M km)",
+    "tag": "PROVEN",
+    "source": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+   },
+   {
+    "claim": "the seasons are caused by the ~23.4 degree tilt of Earth's axis, not distance",
+    "tag": "PROVEN",
+    "source": "https://spaceplace.nasa.gov/seasons/en"
+   },
+   {
+    "claim": "low winter Sun spreads its rays over a wider area, heating less",
+    "tag": "PROVEN",
+    "source": "https://openstax.org/books/astronomy/pages/4-2-the-seasons"
+   },
+   {
+    "claim": "US winter days ~9-10 h of sunshine vs up to ~15 h in June",
+    "tag": "PROVEN",
+    "source": "https://openstax.org/books/astronomy/pages/4-2-the-seasons"
+   },
+   {
+    "claim": "the Southern Hemisphere has summer in December",
+    "tag": "PROVEN",
+    "source": "https://spaceplace.nasa.gov/seasons/en"
+   },
+   {
+    "claim": "the orbit, Earth and the flashlight test are illustrative (not to scale)",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "CLOSEST = *COLDEST?*",
+  "title_y": 0.2,
+  "title_size": 140,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd25a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1c3a6a",
+   "#ffb070"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-15-a/assets/plate_ski_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-15-a/assets/globe.png",
+    "x": 0.28,
+    "y": 0.58,
+    "w": 0.46,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "goggles,scarf"
+    }
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-15-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "In January, Earth is the closest it gets to the *Sun*.",
+   "caption_y": 0.74,
+   "layers": [
+    {
+     "dur": 4.2,
+     "type": "blender",
+     "script": "jobs/2026-12-15-a/shots/a_orbit.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "CLOSEST: *JANUARY*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.2,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So why is it *freezing*?",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.9,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "sad",
+     "x": 0.2009,
+     "y": 0.677,
+     "h": 0.5055,
+     "enter": "none",
+     "acting": [
+      [
+       "sad",
+       0
+      ],
+      [
+       "shrug",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "hat": [
+        "beret",
+        "#2f8fd6"
+       ],
+       "top": [
+        "#e8453c",
+        "jacket"
+       ],
+       "bottom": [
+        "#2f3a55",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "WHY SO *COLD?*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 110,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Ski instructor Ved here.",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.5,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7538,
+     "y": 0.6344,
+     "h": 0.3288,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "hat": [
+        "beret",
+        "#2f8fd6"
+       ],
+       "top": [
+        "#e8453c",
+        "jacket"
+       ],
+       "bottom": [
+        "#2f3a55",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8397,
+     "y": 0.6095,
+     "h": 0.2708,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "slim",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#ffd25a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.2609,
+     "y": 0.7017,
+     "h": 0.5005,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.4761,
+       "y": 0.7171,
+       "scale": 1.0743
+      },
+      {
+       "t": 1.0,
+       "x": 0.2609,
+       "y": 0.7017,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "goggles,scarf"
+     },
+     "look_at": 0.7
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Most think winter means we're *farther* away.",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.56
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.5650000000000001
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7538,
+     "y": 0.6344,
+     "h": 0.3288,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "hat": [
+        "beret",
+        "#2f8fd6"
+       ],
+       "top": [
+        "#e8453c",
+        "jacket"
+       ],
+       "bottom": [
+        "#2f3a55",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8397,
+     "y": 0.6095,
+     "h": 0.2708,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "slim",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#ffd25a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.2609,
+     "y": 0.7017,
+     "h": 0.5005,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "goggles,scarf"
+     },
+     "look_at": 0.7
+    },
+    {
+     "type": "text",
+     "text": "MYTH: *FARTHER*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.24,
+     "size": 92,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Nope. We're about five million kilometers *closer*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.3915,
+     "y": 0.4749,
+     "h": 0.5516,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16,
+     "look_at": 0.35
+    },
+    {
+     "type": "hud",
+     "label": "closer in january",
+     "x": 0.5,
+     "y": 0.62,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "5,000,000 KM"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "And Australia? Beach weather, *right now*.",
+   "treat": "watercolor",
+   "transition": "morph",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_beach_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.2933,
+     "y": 0.6573,
+     "h": 0.357,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "wave",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "regular",
+       "hair": [
+        "#2a2320",
+        "curly"
+       ],
+       "hat": [
+        "straw",
+        "#f2d27a"
+       ],
+       "top": [
+        "#ff8a5c",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f8fd6",
+        "shorts"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "cheer",
+     "x": 0.7023,
+     "y": 0.6311,
+     "h": 0.2995,
+     "enter": "none",
+     "acting": [
+      [
+       "cheer",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e8c09a",
+       "build": "slim",
+       "hair": [
+        "#c9a45a",
+        "bun"
+       ],
+       "hat": [
+        "cap",
+        "#e8453c"
+       ],
+       "top": [
+        "#ffd25a",
+        "tshirt"
+       ],
+       "bottom": [
+        "#5ad690",
+        "shorts"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.5,
+       0.05,
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The real reason: Earth is *tilted*, about twenty-three degrees.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.2,
+     "type": "blender",
+     "script": "jobs/2026-12-15-a/shots/b_tilt.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "23.4 DEGREES",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 72,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "In December, the north leans *away* from the Sun.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.15,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.215,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.73,
+     "y": 0.9,
+     "h": 1.02,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.1
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.25
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/globe.png",
+     "x": 0.27,
+     "y": 0.36,
+     "w": 0.42,
+     "at": 0.0,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "keys": [
+      {
+       "t": 0,
+       "rot": -4
+      },
+      {
+       "t": 3.0,
+       "rot": 3
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "NORTH LEANS *AWAY*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 64,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So sunlight hits low, and spreads *thin*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.9,
+   "layers": [
+    {
+     "dur": 4.2,
+     "type": "blender",
+     "script": "jobs/2026-12-15-a/shots/c_torch.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "STRAIGHT",
+     "font": "display",
+     "x": 0.28,
+     "y": 0.16,
+     "size": 60,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.1
+    },
+    {
+     "type": "text",
+     "text": "*LOW ANGLE*",
+     "font": "display",
+     "x": 0.72,
+     "y": 0.16,
+     "size": 60,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Same light, more ground, less *heat*.",
+   "treat": "thermal",
+   "transition": "morph",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "sad",
+     "x": 0.8397,
+     "y": 0.6095,
+     "h": 0.2708,
+     "enter": "none",
+     "acting": [
+      [
+       "sad",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "slim",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#ffd25a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.2025,
+     "y": 0.7812,
+     "h": 0.6921,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back",
+     "look_at": 0.6
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "And days are short: nine hours of sun, not *fifteen*.",
+   "transition": "zoom",
+   "caption_y": 0.84,
+   "min_dur": 3.2,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.07,
+      "focus": [
+       0.5,
+       0.43
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.4,
+       "scale": 1.2
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-07",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.84,
+     "h": 0.56,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "backdrop": "dim",
+     "props": {
+      "title": "HOURS OF SUN (US)",
+      "lines": [
+       "JUNE: ~15 H",
+       "@y:DEC: ~9 H"
+      ],
+      "answer": "LESS TIME TO WARM"
+     }
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "captions": false,
+   "treat": "toon",
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 6,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.8,
+       "scale": 1.3
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.5,
+    "who": "ved",
+    "text": "earth: tilt today, tilt tomorrow, *tilt forever*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Less sunlight, fewer hours. That's *winter*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.46
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.45000000000000007
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6,
+     "y": 0.8,
+     "h": 1.04,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "crossed",
+       1.2
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So it's not the distance. It's the *lean*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 0.95,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 6.0,
+      "zoom": 0.885,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-15-a/assets/plate_ski_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.7538,
+     "y": 0.6344,
+     "h": 0.3288,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#5a3a22",
+        "long"
+       ],
+       "hat": [
+        "beret",
+        "#2f8fd6"
+       ],
+       "top": [
+        "#e8453c",
+        "jacket"
+       ],
+       "bottom": [
+        "#2f3a55",
+        "trousers"
+       ],
+       "shoes": "#25262b"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.9,
+       0.05,
+       0.4
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "cheer",
+     "x": 0.8397,
+     "y": 0.6095,
+     "h": 0.2708,
+     "enter": "none",
+     "acting": [
+      [
+       "cheer",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "slim",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#ffd25a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "crossed",
+     "x": 0.2609,
+     "y": 0.7017,
+     "h": 0.5005,
+     "enter": "none",
+     "acting": [
+      [
+       "crossed",
+       0
+      ],
+      [
+       "smirk",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "goggles,scarf"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "MYTH BUSTED",
+     "tone": "green",
+     "angle": -6,
+     "size": 86,
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.6,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}
