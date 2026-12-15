@@ -231,3 +231,14 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule (owner, 2026-12-14: "Reel waits for YT time"):** the Reel is queued (` | IG queued HH:MM IST`) and the run wakes
   itself with `send_later` at the publish time to notify the owner and start the 30-minute window. `postcheck
   --stale-reels` catches any queued Reel that never went out. When a schedule changes, check every step that depends on it.
+
+## 2026-12-15: caught before posting (12-15-a, "It's winter when Earth is CLOSEST to the Sun")
+- **What:** (1) the space shots rendered Earth almost black: the star dome and the Sun ball cast shadows, so neither the
+  point light inside the Sun nor a sun lamp reached Earth; (2) with a black sky the gate failed them as "mostly-black frames";
+  (3) the flashlight demo's payoff (the long dim patch) came after the scene had already cut; (4) a watercolor treatment
+  made the scene's headline unreadable; (5) a hud chip covered Ved's face in a low-angle shot; (6) a changed kit file did
+  not re-render its shots (the shot cache keys on the shot script only).
+- **Rule:** in space sets give the dome and the Sun `visible_shadow = False` and light Earth with a sun lamp; use a navy
+  starfield, not black; finish a shot's key action by ~2 s (shots are cut to the line's length); no headline text inside
+  watercolor/heavy treatments (the caption carries it); place hud chips by Ved's screen box; after editing an exec'd kit,
+  delete the affected `out/shots/sNN_lMM` folders so they re-render.
