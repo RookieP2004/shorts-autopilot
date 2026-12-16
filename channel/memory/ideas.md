@@ -167,7 +167,9 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [fiction-made-real | fiction made real] Could the Earth be hollow? · gravity maths says no, and seismic waves prove the core · verify
 - [fiction-made-real | fiction made real] Could a giant like in fairy tales stand up? · square-cube law: bones snap above ~3 m · verify
 - [deep-question | philosophy and God] Is God real? What science can and can't test · the strongest arguments on each side, no verdict, respectful · even-handed
-- [deep-question | philosophy and God] Are you still you after your cells are replaced? · Ship of Theseus + real turnover numbers (Sender & Milo 2021: ~330 billion cells a day; neurons and lens cells last a lifetime, the '7 years' myth) · verify
+- [wild-story | history's wild stories] Japan's Ise Grand Shrine is torn down and rebuilt every 20 years, for 1,300 years · a real Ship of Theseus (follow-up to 2026-12-16-a) · verify
+- [myth-bust | the body] "Your body is brand new every 7 years" · by mass ~1.5 years; neurons and lens cells never (Sender & Milo 2021; Bhardwaj 2006) · verify
+- [deep-question | mind and psychology] Are you the same person you were at 7? · memories are rebuilt each time you recall them (reconsolidation) · verify
 - [deep-question | mind and psychology] Red button or blue button? · the viral survival poll as a game-theory lesson (trust, coordination) · even-handed
 - [deep-question | philosophy and God] Are we living in a simulation? · Bostrom's trilemma, why it can't be tested yet · verify
 - [deep-question | philosophy and God] What happens to "you" if you're copied atom by atom? · the teleporter paradox · thought experiment

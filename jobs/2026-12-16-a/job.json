@@ -1,0 +1,1710 @@
+{
+ "id": "2026-12-16-a",
+ "title": "Your body swaps 330 billion cells a day. Are you still you? 🚢",
+ "description": "Every day your body replaces about 330 billion cells (Sender & Milo, Nature Medicine 2021), mostly blood cells. Ancient Athens had the same puzzle with a ship: Plutarch tells how the Athenians kept the hero Theseus's ship for generations, swapping each rotten plank for new timber until none of the original wood was left. Was it still the same ship? Thomas Hobbes added a twist: if someone kept every old plank and rebuilt the ship from them, which of the two would be the real one?\n\nYou are that ship, with a catch. Red blood cells last about four months and your gut lining is replaced every few days; by weight you replace roughly your whole body every year and a half (not every seven years, a popular myth). But the neurons of your cerebral cortex are as old as you are: carbon-14 dating shows they are not replaced in adulthood (Spalding et al. 2005; Bhardwaj et al., PNAS 2006). So part of you is the repaired ship and part of you is the original. Philosophers still disagree on which matters for being 'you': the same stuff, or the same continuing pattern. What do you think?\n\nSources: Plutarch, Life of Theseus 23.1 and Hobbes, De Corpore (via Wikipedia, Ship of Theseus); Sender & Milo, Nature Medicine 2021 (Weizmann Institute); Bhardwaj et al., PNAS 2006; Spalding et al., Cell 2005.",
+ "tags": [
+  "ship of theseus",
+  "philosophy",
+  "are you still you",
+  "cell turnover",
+  "your body replaces cells",
+  "7 year cell myth",
+  "neurons",
+  "identity",
+  "thought experiment",
+  "explained"
+ ],
+ "hashtags": [
+  "#philosophy",
+  "#science"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#philosophy",
+   "#shipoftheseus",
+   "#humanbody",
+   "#thoughtexperiment",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "deep-question",
+  "topic": "are you still you after your cells are replaced: the Ship of Theseus (Plutarch: Athenians swapped rotten planks until none original), Hobbes's twist (rebuild from the old planks: two ships); ~330 billion cells a day (Sender & Milo 2021), red blood cells ~120 days, gut lining a few days, body mass ~1.5 years (not 7); cortical neurons as old as you (C-14, Spalding 2005, Bhardwaj 2006); no verdict: same stuff vs same pattern, viewer decides",
+  "hook": "number-shock",
+  "idea_source": "viral-shaped (a famous philosophy paradox made instantly visual with a real ship and real cell numbers) + unique angle (Hobbes's rebuilt-ship twist turned onto the viewer: your neurons are the original planks); ideas.md 'Are you still you after your cells are replaced?'",
+  "lane": "philosophy and God",
+  "role": "tour guide",
+  "explain": "story (one ship, a twist, then you)",
+  "role_visual": "Tour-guide Ved with a guide badge on an ancient Greek harbour pier beside a SHIP TOURS board, showing tourists the hero's galley (planks old grey and new honey), then both ships side by side",
+  "styles": [
+   "blender-3d",
+   "harbour-plates",
+   "treat:riso",
+   "treat:xray",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+   "https://www.nature.com/articles/s41591-020-01182-9",
+   "https://wis-wander.weizmann.ac.il/node/11205",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1567918",
+   "https://pubmed.ncbi.nlm.nih.gov/16009139/"
+  ],
+  "humour": {
+   "trend": "the US TikTok 'while they're out partying' / 'Huss Huss Huss' format (latest wave from 13 Nov 2026, still spreading in December), bent into a dry side-eye card: everyone out partying, philosophers still on the planks",
+   "beat": "side_eye",
+   "scene": 9
+  },
+  "claims": [
+   {
+    "claim": "the body replaces about 330 billion cells a day",
+    "tag": "PROVEN",
+    "source": "https://wis-wander.weizmann.ac.il/node/11205"
+   },
+   {
+    "claim": "Plutarch: Athenians replaced the ship's decayed planks with new timber",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   },
+   {
+    "claim": "Hobbes's twist: a ship rebuilt from the old planks",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   },
+   {
+    "claim": "red blood cells live about four months (~120 days)",
+    "tag": "PROVEN",
+    "source": "https://wis-wander.weizmann.ac.il/node/11205"
+   },
+   {
+    "claim": "gut lining cells are replaced every few days",
+    "tag": "PROVEN",
+    "source": "https://wis-wander.weizmann.ac.il/node/11205"
+   },
+   {
+    "claim": "neocortical neurons are as old as the person (not replaced in adulthood)",
+    "tag": "PROVEN",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1567918"
+   },
+   {
+    "claim": "which one is 'really you' is a philosophical question with no settled answer",
+    "tag": "THEORY",
+    "source": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   },
+   {
+    "claim": "the ship, planks and cells are illustrative (not to scale)",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "STILL *YOU?*",
+  "title_y": 0.2,
+  "title_size": 160,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd25a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#103a6a",
+   "#ffb070"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-16-a/assets/plate_hb_two.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-16-a/assets/brain.png",
+    "x": 0.27,
+    "y": 0.6,
+    "w": 0.44,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "badge"
+    }
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-16-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Every day, your body replaces about three hundred thirty billion *cells*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-16-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "*330 BILLION* A DAY",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So are you still *you*?",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.5,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.0,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "surprised",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.08,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "think",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.7
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Ancient Athens argued about this with a *ship*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.56
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.5650000000000001
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2228,
+     "y": 0.6052,
+     "h": 0.2307,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#e8453c"
+       ],
+       "top": [
+        "#ffd25a",
+        "dress"
+       ],
+       "bottom": [
+        "#3a3e48",
+        "skirt"
+       ],
+       "shoes": "#2b2b30",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3575,
+     "y": 0.5942,
+     "h": 0.2064,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e8c09a",
+       "build": "regular",
+       "hair": [
+        "#c9a45a",
+        "short"
+       ],
+       "hat": [
+        "straw",
+        "#f2d27a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "shirt"
+       ],
+       "bottom": [
+        "#c9b48a",
+        "shorts"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.5445,
+     "y": 0.5649,
+     "h": 0.1423,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#1d3f66"
+       ],
+       "top": [
+        "#f4efe4",
+        "tshirt"
+       ],
+       "bottom": [
+        "#1d3f66",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.3377,
+     "y": 0.682,
+     "h": 0.4102,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.0901,
+       "y": 0.7059,
+       "scale": 1.1316
+      },
+      {
+       "t": 1.0,
+       "x": 0.3377,
+       "y": 0.682,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "badge"
+     },
+     "look_at": 0.75
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "They kept hero Theseus's ship for *generations*.",
+   "treat": "riso",
+   "transition": "morph",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.56,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5900000000000001,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.2246,
+     "y": 0.6512,
+     "h": 0.6986,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "badge"
+     },
+     "look_at": 0.8
+    },
+    {
+     "type": "text",
+     "text": "PLUTARCH'S STORY",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 66,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Each rotten plank got swapped for a *new* one,",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.52,
+       0.52
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.58,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.6099999999999999,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/old_plank.png",
+     "x": 0.74,
+     "y": 0.27,
+     "w": 0.4,
+     "at": 0.1,
+     "enter": "pop",
+     "sfx": "thud",
+     "sfx_gain": 0.5,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.74,
+       "y": 0.27,
+       "rot": -8
+      },
+      {
+       "t": 1.0,
+       "x": 0.74,
+       "y": 0.27,
+       "rot": -6
+      },
+      {
+       "t": 1.5,
+       "x": 1.35,
+       "y": 0.2,
+       "rot": 40
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/new_plank.png",
+     "x": 0.74,
+     "y": 0.36,
+     "w": 0.4,
+     "at": 1.1,
+     "enter": "drop",
+     "sfx": "pop",
+     "sfx_gain": 0.6,
+     "keys": [
+      {
+       "t": 0,
+       "rot": 6
+      },
+      {
+       "t": 2.5,
+       "rot": -2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "until no original plank was *left*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.77,
+     "y": 0.92,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16,
+     "look_at": 0.3,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "hud",
+     "label": "original planks",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.1,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "steps": [
+      [
+       0.1,
+       100
+      ],
+      [
+       0.6,
+       40
+      ],
+      [
+       1.1,
+       0
+      ]
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Same ship? Then Hobbes added a *twist*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.15,
+      "focus": [
+       0.56,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.215,
+      "focus": [
+       0.5900000000000001,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "shrug",
+     "x": 0.5445,
+     "y": 0.5649,
+     "h": 0.1423,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "slim",
+       "hair": [
+        "#5a3a22",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#1d3f66"
+       ],
+       "top": [
+        "#f4efe4",
+        "tshirt"
+       ],
+       "bottom": [
+        "#1d3f66",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.3919,
+     "y": 0.6582,
+     "h": 0.3567,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back",
+     "look_at": 0.7
+    },
+    {
+     "type": "text",
+     "text": "THOMAS HOBBES' TWIST",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 66,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Someone keeps every old plank, and rebuilds *it*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-16-a/shots/b_rebuild.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "ALL OLD PLANKS",
+     "font": "display",
+     "x": 0.32,
+     "y": 0.17,
+     "size": 60,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Two ships. Which one's the *real* one?",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_two.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "point",
+     "x": 0.3707,
+     "y": 0.6034,
+     "h": 0.1669,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#e8453c"
+       ],
+       "top": [
+        "#ffd25a",
+        "dress"
+       ],
+       "bottom": [
+        "#3a3e48",
+        "skirt"
+       ],
+       "shoes": "#2b2b30",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true,
+     "flip": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "point",
+     "x": 0.6214,
+     "y": 0.5953,
+     "h": 0.1567,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e8c09a",
+       "build": "regular",
+       "hair": [
+        "#c9a45a",
+        "short"
+       ],
+       "hat": [
+        "straw",
+        "#f2d27a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "shirt"
+       ],
+       "bottom": [
+        "#c9b48a",
+        "shorts"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "shrug",
+     "x": 0.5,
+     "y": 0.6986,
+     "h": 0.2922,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ],
+      [
+       "think",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "OLD PLANKS",
+     "font": "display",
+     "x": 0.27,
+     "y": 0.21,
+     "size": 58,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.2
+    },
+    {
+     "type": "text",
+     "text": "THE KEPT SHIP",
+     "font": "display",
+     "x": 0.73,
+     "y": 0.21,
+     "size": 58,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "captions": false,
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_two.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.9,
+       "scale": 1.3
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.6,
+    "who": "ved",
+    "text": "everyone: out partying. philosophers: *the planks*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "And *you're* that ship.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.4,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 1.8,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.1,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.5
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Your red blood cells last about four *months*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-16-a/shots/c_blood.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "red blood cell lifespan",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.8,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "~120 DAYS"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Your gut lining? Just a few *days*.",
+   "treat": "xray",
+   "transition": "morph",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.3575,
+     "y": 0.7542,
+     "h": 0.573,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "hud",
+     "label": "gut lining replaced",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "EVERY FEW DAYS"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "But the neurons in your *cortex*?",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.15,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.215,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.72,
+     "y": 0.9,
+     "h": 1.04,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.25
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/brain.png",
+     "x": 0.28,
+     "y": 0.36,
+     "w": 0.44,
+     "at": 0.0,
+     "enter": "pop",
+     "sfx": "pop",
+     "sfx_gain": 0.6,
+     "keys": [
+      {
+       "t": 0,
+       "rot": -4
+      },
+      {
+       "t": 2.0,
+       "rot": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "As old as *you* are. Never replaced.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_med.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.2246,
+     "y": 0.6512,
+     "h": 0.6986,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "crossed",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "badge"
+     },
+     "look_at": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "SAME AGE AS YOU",
+     "tone": "green",
+     "angle": -6,
+     "size": 74,
+     "x": 0.5,
+     "y": 0.18,
+     "at": 0.5,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.4,
+   "lead": 0.04,
+   "say": "So you are both ships. Which part is *really* you?",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 2.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.1,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.0,
+      "zoom": 0.97,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 6.0,
+      "zoom": 0.905,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-16-a/assets/plate_hb_two.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "shrug",
+     "x": 0.3707,
+     "y": 0.6034,
+     "h": 0.1669,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#e8453c"
+       ],
+       "top": [
+        "#ffd25a",
+        "dress"
+       ],
+       "bottom": [
+        "#3a3e48",
+        "skirt"
+       ],
+       "shoes": "#2b2b30",
+       "bag": "#8a5a3c"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "shrug",
+     "x": 0.6214,
+     "y": 0.5953,
+     "h": 0.1567,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e8c09a",
+       "build": "regular",
+       "hair": [
+        "#c9a45a",
+        "short"
+       ],
+       "hat": [
+        "straw",
+        "#f2d27a"
+       ],
+       "top": [
+        "#2f9e6a",
+        "shirt"
+       ],
+       "bottom": [
+        "#c9b48a",
+        "shorts"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5,
+     "y": 0.6986,
+     "h": 0.2922,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ],
+      [
+       "smirk",
+       2.4
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "text",
+     "text": "WHICH ONE IS *YOU?*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.18,
+     "size": 104,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.6
+    }
+   ]
+  }
+ ]
+}

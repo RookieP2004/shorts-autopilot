@@ -242,3 +242,13 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   starfield, not black; finish a shot's key action by ~2 s (shots are cut to the line's length); no headline text inside
   watercolor/heavy treatments (the caption carries it); place hud chips by Ved's screen box; after editing an exec'd kit,
   delete the affected `out/shots/sNN_lMM` folders so they re-render.
+
+## 2026-12-16: Zapier's sign-in had expired, so the Short could not be uploaded (12-16-a)
+- **What:** at the start of the run the Zapier connector was listed as "needs reconnect" and its tools were missing, so
+  *YouTube: Upload Video* could not be called. The Short itself was finished (gate PASS, qa PASS).
+- **Cause:** the connector's saved sign-in expired on Zapier/claude.ai's side; nothing a run can fix. Section 0 says "stop and
+  tell the owner", which would have wasted a full day's Short.
+- **Rule (until the owner decides otherwise):** check the Zapier tools at the start; if they are missing, push-notify the owner
+  at once (so he can reconnect before the heatmap time), still make the Short in full, and finish with the same "upload this
+  yourself" pack as the Zapier-used-up path (video + thumbnail links, title, description, tags, the heatmap time to schedule
+  it for), log `YT manual (owner)`, and queue the Reel for the heatmap time as usual. Only the upload step is skipped.
