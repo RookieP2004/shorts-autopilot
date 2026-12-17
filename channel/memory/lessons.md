@@ -252,3 +252,8 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   at once (so he can reconnect before the heatmap time), still make the Short in full, and finish with the same "upload this
   yourself" pack as the Zapier-used-up path (video + thumbnail links, title, description, tags, the heatmap time to schedule
   it for), log `YT manual (owner)`, and queue the Reel for the heatmap time as usual. Only the upload step is skipped.
+- **12-17 follow-up:** the owner reconnected Zapier at 17:17 on 12-16, but nothing picked the finished Short back up, so it
+  stayed off YouTube until he asked ("you did not post that one on yt?"). Uploaded 12-17 03:55 IST, public 21:30 IST
+  (slot b time, 3 h after 12-17-a). **Rule:** at the start of every run, look in log.md for a recent Short logged
+  `YT manual (owner)` whose video is on the media branch; if Zapier works and the budget allows, upload it at the next free
+  slot time (b or c) and say so in the report.
