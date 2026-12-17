@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-17-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "fixed": [
+  "0-4 s: '$207 MILLION' headline sat on the BEAN TOWN sign in the hook shot -> sign and menus hidden in that shot (re-rendered)",
+  "9-10.5 s: '+$50 TODAY' chip touched the BEAN TOWN sign, then the menu boards -> moved down over the pastry case, card below it",
+  "13-15.5 s: tiltshift blurred the 43% chip and its label -> treatment moved to the close-up 'The trick?' (dither), crowd shot untreated",
+  "17.5 s: $244 chip label ran into the channel handle at the end of the push -> chip lower (y 0.21)",
+  "20-22 s: Ved's head covered the BEAN TOWN sign in the low shot -> Ved moved left of the sign",
+  "22.5 s: BREAKAGE stamp sat on the sign -> moved onto the green wall; scene held longer so it can be read",
+  "27.5-29 s: $207.6M chip sat on the menu board -> moved over the wall left of the till",
+  "29.5-32 s: 'UNCLAIMED PROPERTY' tag smeared by the vhs treatment -> tag removed (the caption carries it)",
+  "32.5 s: 'CHECK YOUR DRAWER' ran off the right edge -> smaller, one line",
+  "profit shot: cards hidden in the pastry case / espresso machine filled the frame -> action moved beside the till",
+  "voice: 'booked as pure profit' heard as 'booked his' -> 'it becomes pure profit'"
+ ],
+ "notes": "Checked all 5 sheets of the final render against november_bar.jpg: dressed Blender cafe at Christmas (counter, till, tree, string lights, gift-card rack, snowy windows) and a home kitchen with a junk drawer; townspeople (Grandma, a regular, customers, 'you'); moving 3D cups-to-cards, drawer, cards-to-coins and drawer-arc shots; dither treated close-up with Ved, vhs kitchen scene; RS-01 receipt; clean hud chips and stamp. Ved's back view in the crowd shot is cut by the left frame edge on purpose (over-the-shoulder). Voice check hears 'drawer' as 'draw' (US pronunciation), kept."
+}

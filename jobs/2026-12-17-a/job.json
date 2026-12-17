@@ -1,0 +1,1495 @@
+{
+ "id": "2026-12-17-a",
+ "title": "Starbucks made $200M from coffee nobody drank ☕",
+ "description": "In fiscal 2024 Starbucks booked $207.6 million of 'breakage': money loaded onto gift cards that nobody ever spent. Here's how it works. When someone buys a $50 gift card in December, the store gets the cash right away but owes you $50 of coffee. If the card sits in a junk drawer and is never used, that debt quietly turns into revenue after a while. It adds up: in Bankrate's 2024 survey, 43% of US adults had at least one unused gift card, voucher or store credit, worth $244 on average. In some US states (at least 19, including Delaware), stores must hand unspent gift-card money to the state's unclaimed property program instead. And federal rules say a gift card can't expire within five years of purchase. So check your drawer: that balance is your money.\n\nSources: Starbucks FY2024 annual report figures (via davemanuel.com); Bankrate gift card survey (Aug 2024); PBS NewsHour, 'Forget to spend an old gift card? Here's what happens to that money'.\nThe BEAN TOWN cafe and all cards shown are fictional.",
+ "tags": [
+  "gift cards",
+  "unused gift cards",
+  "breakage",
+  "starbucks gift card",
+  "how stores make money",
+  "personal finance",
+  "christmas gifts",
+  "money explained",
+  "gift card balance",
+  "explained"
+ ],
+ "hashtags": [
+  "#money",
+  "#giftcards"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#money",
+   "#giftcards",
+   "#personalfinance",
+   "#christmasgifts",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "how stores profit from unspent gift cards: Starbucks booked $207.6M of breakage in FY2024; the store gets the cash at purchase and owes the coffee; 43% of US adults hold an unused card, $244 on average (Bankrate 2024); unspent balances become revenue after a while (breakage); in at least 19 states the money goes to unclaimed property instead; payoff 'check your drawer'",
+  "hook": "number-shock",
+  "idea_source": "trending (gift-card season: the week before Christmas, when ~1 in 5 Americans get one) + viral-shaped (a money trick everyone owns a piece of, made obvious with one $50 card) + wallet-first; runner-ups: Roman coin debasement, who owns the Moon",
+  "lane": "money and power",
+  "role": "store manager",
+  "explain": "case file (the clue: coffee nobody drank; the reveal: breakage)",
+  "role_visual": "Store-manager Ved with a manager's badge in his own BEAN TOWN cafe at Christmas (counter, till, gift-card rack, tree), selling Grandma a $50 card, then in the viewer's kitchen at the junk drawer",
+  "styles": [
+   "blender-3d",
+   "cafe-plates",
+   "kitchen-plates",
+   "treat:dither",
+   "treat:vhs",
+   "RS-01",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://www.davemanuel.com/2025/03/13/breakage-starbucks-amazon-unredeemed-gift-card-balances/",
+   "https://www.bankrate.com/credit-cards/news/gift-cards-survey/",
+   "https://www.pbs.org/newshour/economy/forget-to-spend-an-old-gift-card-heres-what-happens-to-that-money",
+   "https://wjla.com/news/nation-world/americans-have-23-billion-worth-of-unspent-gift-cards-personal-finance-household-budgets-store-credit-frequent-flyer-miles-hotel-points-inflation"
+  ],
+  "humour": {
+   "trend": "timeless dry 'me vs my ...' contrast card (no current US trend fitted naturally this week); side-eye at the junk drawer holding $244",
+   "beat": "side_eye",
+   "scene": 7
+  },
+  "claims": [
+   {
+    "claim": "Starbucks realised $207.6M of gift-card breakage in fiscal 2024",
+    "tag": "PROVEN",
+    "source": "https://www.davemanuel.com/2025/03/13/breakage-starbucks-amazon-unredeemed-gift-card-balances/"
+   },
+   {
+    "claim": "43% of US adults have an unused gift card, $244 on average",
+    "tag": "PROVEN",
+    "source": "https://www.bankrate.com/credit-cards/news/gift-cards-survey/"
+   },
+   {
+    "claim": "unredeemed gift-card balances are booked as revenue (breakage) after a while",
+    "tag": "PROVEN",
+    "source": "https://www.pbs.org/newshour/economy/forget-to-spend-an-old-gift-card-heres-what-happens-to-that-money"
+   },
+   {
+    "claim": "in at least 19 states unspent gift-card money goes to unclaimed property programs",
+    "tag": "PROVEN",
+    "source": "https://www.pbs.org/newshour/economy/forget-to-spend-an-old-gift-card-heres-what-happens-to-that-money"
+   },
+   {
+    "claim": "the $50 card, receipt and cafe are illustrative",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "FREE *MONEY?*",
+  "title_y": 0.2,
+  "title_size": 160,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd25a",
+  "glow_x": 0.5,
+  "glow_y": 0.5,
+  "glow_strength": 1.1,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1d4a3a",
+   "#ffb070"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-17-a/assets/plate_cafe_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-17-a/assets/gcard.png",
+    "x": 0.27,
+    "y": 0.6,
+    "w": 0.46,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.7,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "badge"
+    }
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-17-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Starbucks made two hundred million dollars in a year from coffee nobody *drank*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-17-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "*$207 MILLION*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 110,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "COFFEE NEVER DRUNK",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.235,
+     "size": 58,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 5,
+     "enter": "pop",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The trick? Gift *cards*.",
+   "treat": "dither",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.5,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.0,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.08,
+     "enter": "none",
+     "acting": [
+      [
+       "side_eye",
+       0
+      ],
+      [
+       "point",
+       0.7
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.75
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Grandma pays the store fifty bucks in *December*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.56
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.54,
+       0.56
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.56,
+       0.56
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.8053,
+     "y": 0.5875,
+     "h": 0.317,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f6a54"
+       ],
+       "top": [
+        "#ffcf3a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3e48",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "give",
+     "x": 0.6416,
+     "y": 0.5646,
+     "h": 0.245,
+     "enter": "none",
+     "acting": [
+      [
+       "give",
+       0
+      ],
+      [
+       "happy",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e8c09a",
+       "build": "round",
+       "hair": [
+        "#dcd6cc",
+        "bun"
+       ],
+       "top": [
+        "#b23a48",
+        "dress"
+       ],
+       "bottom": [
+        "#5a3a4a",
+        "skirt"
+       ],
+       "shoes": "#3a2a20",
+       "bag": "#8a5a3c",
+       "necklace": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.1762,
+     "y": 0.6351,
+     "h": 0.4858,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.2146,
+       "y": 0.6504,
+       "scale": 1.104
+      },
+      {
+       "t": 1.0,
+       "x": 0.1762,
+       "y": 0.6351,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "rig_args": {
+      "wear": "badge"
+     },
+     "look_at": 0.7
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/gcard.png",
+     "x": 0.64,
+     "y": 0.27,
+     "w": 0.3,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "pop",
+     "sfx_gain": 0.6,
+     "keys": [
+      {
+       "t": 0,
+       "rot": -6
+      },
+      {
+       "t": 2.5,
+       "rot": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The store gets that cash right *now*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.15,
+      "focus": [
+       0.56,
+       0.48
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.215,
+      "focus": [
+       0.5900000000000001,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_counter.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/gcard.png",
+     "x": 0.42,
+     "y": 0.64,
+     "w": 0.38,
+     "at": 0.0,
+     "enter": "drop",
+     "sfx": "thud",
+     "sfx_gain": 0.5,
+     "keys": [
+      {
+       "t": 0,
+       "rot": -8
+      },
+      {
+       "t": 2.5,
+       "rot": -3
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "cash in the till",
+     "x": 0.5,
+     "y": 0.47,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "indian": false,
+     "text": "+$50 TODAY"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "You get a card for the junk *drawer*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-17-a/shots/b_drawer.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Almost half of Americans have one they haven't *used*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.53
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.1909,
+     "y": 0.5717,
+     "h": 0.2674,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e0b48c",
+       "build": "regular",
+       "hair": [
+        "#c9a45a",
+        "long"
+       ],
+       "hat": [
+        "beret",
+        "#e8453c"
+       ],
+       "top": [
+        "#2f9e6a",
+        "dress"
+       ],
+       "bottom": [
+        "#3a3e48",
+        "skirt"
+       ],
+       "shoes": "#2b2b30"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.6416,
+     "y": 0.5646,
+     "h": 0.245,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e8c09a",
+       "build": "round",
+       "hair": [
+        "#dcd6cc",
+        "bun"
+       ],
+       "top": [
+        "#b23a48",
+        "dress"
+       ],
+       "bottom": [
+        "#5a3a4a",
+        "skirt"
+       ],
+       "shoes": "#3a2a20",
+       "bag": "#8a5a3c",
+       "necklace": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "shrug",
+     "x": 0.7876,
+     "y": 0.5816,
+     "h": 0.2986,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#6b4430",
+       "build": "round",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "top": [
+        "#5c8fd6",
+        "shirt"
+       ],
+       "bottom": [
+        "#c9b48a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "tie": "#e2313b"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.4527,
+     "y": 0.5907,
+     "h": 0.3272,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#f0c8a8",
+       "build": "slim",
+       "hair": [
+        "#7a3b1e",
+        "bun"
+       ],
+       "top": [
+        "#c8463a",
+        "jacket"
+       ],
+       "bottom": [
+        "#30343c",
+        "trousers"
+       ],
+       "shoes": "#222222",
+       "bag": "#f2d27a"
+      }
+     },
+     "allow_outside_safe": true,
+     "flip": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6499,
+     "y": 0.6105,
+     "h": 0.3894,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8d5a3b",
+       "build": "regular",
+       "hair": [
+        "#1d1a18",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f6a54"
+       ],
+       "top": [
+        "#ffcf3a",
+        "jacket"
+       ],
+       "bottom": [
+        "#3a3e48",
+        "trousers"
+       ],
+       "shoes": "#222222"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.2041,
+     "y": 0.7233,
+     "h": 0.7787,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back",
+     "look_at": 0.6
+    },
+    {
+     "type": "hud",
+     "label": "US adults with an unused card",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "steps": [
+      [
+       0.3,
+       0
+      ],
+      [
+       1.2,
+       43
+      ]
+     ],
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Worth about two hundred forty dollars *each*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.55
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_kit_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "surprised",
+     "x": 0.6703,
+     "y": 0.5751,
+     "h": 0.36,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e66",
+       "build": "slim",
+       "hair": [
+        "#3a2a20",
+        "curly"
+       ],
+       "top": [
+        "#3f8fe0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2b3a55",
+        "trousers"
+       ],
+       "shoes": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.2084,
+     "y": 0.6231,
+     "h": 0.5403,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.6
+    },
+    {
+     "type": "hud",
+     "label": "average unused balance",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "$244"
+    }
+   ]
+  },
+  {
+   "dur": 1.8,
+   "captions": false,
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_kit_drawer.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.15
+      },
+      {
+       "t": 1.9,
+       "scale": 1.3
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.6,
+    "who": "ved",
+    "text": "me: i'm broke. my junk drawer: *$244*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Every card nobody spends has a *name*:",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.26,
+     "y": 0.92,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.16,
+     "look_at": 0.75,
+     "rig_args": {
+      "wear": "badge"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "*breakage*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 1.7,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.46
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.44000000000000006
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_counter.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "stamp",
+     "text": "BREAKAGE",
+     "tone": "red",
+     "angle": -6,
+     "size": 96,
+     "x": 0.5,
+     "y": 0.36,
+     "at": 0.1,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.6,
+   "lead": 0.04,
+   "say": "On the books, it's money in, with no coffee *out*.",
+   "transition": "zoom",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_cafe_counter.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 14,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 4.0,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-01",
+     "x": 0.5,
+     "y": 0.42,
+     "w": 0.84,
+     "h": 0.58,
+     "at": 0.0,
+     "props": {
+      "title": "BEAN TOWN",
+      "subtitle": "one gift card",
+      "items": [
+       [
+        "Card sold",
+        50
+       ],
+       [
+        "Coffee served",
+        0
+       ]
+      ],
+      "currency": "$",
+      "total": 50,
+      "total_label": "KEPT",
+      "note": "ILLUSTRATIVE"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "After a while, it becomes pure *profit*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-17-a/shots/c_profit.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "Starbucks breakage, FY2024",
+     "x": 0.4,
+     "y": 0.31,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "$207.6M"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "In some states, the money goes to the state *instead*.",
+   "treat": "vhs",
+   "transition": "morph",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_kit_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6703,
+     "y": 0.5751,
+     "h": 0.36,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e66",
+       "build": "slim",
+       "hair": [
+        "#3a2a20",
+        "curly"
+       ],
+       "top": [
+        "#3f8fe0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2b3a55",
+        "trousers"
+       ],
+       "shoes": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.2084,
+     "y": 0.6231,
+     "h": 0.5403,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "explain",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.6
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So check that *drawer*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.2,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-17-a/shots/d_payoff.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "CHECK YOUR *DRAWER*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.18,
+     "size": 80,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "pop",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "pad": 0.4,
+   "lead": 0.04,
+   "say": "That's your money, not *theirs*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 2.2,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 2.0,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.43
+      ]
+     },
+     {
+      "t": 4.0,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.42
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-17-a/assets/plate_kit_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.4,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.08,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "smirk",
+       1.2
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.5
+    }
+   ]
+  }
+ ]
+}
