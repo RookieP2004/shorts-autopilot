@@ -67,6 +67,11 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
    `channel/memory/bible.md`, the top entry of `insights.md`, `ideas.md`, and the last 30 lines of `log.md`.
    Then `channel/style.json` and `docs/job-spec.md`, and run `python -m autopilot characters`.
 
+4. **Leftover Shorts** (owner, 2026-12-17): if log.md has a Short from the last 3 days logged `YT manual (owner)` (Zapier was
+   down or used up) and Zapier works now, upload it at today's slot b time (`autopilot schedule --slot b`, private +
+   publish_at) with its thumbnail, budget allowing, update its log line and say so in the report. Check with the owner's
+   channel first only if he may have uploaded it himself (the pack was sent more than a day ago).
+
 ## 1. Consistency rules (never break these)
 - **Look**: use only the palette, fonts, background and caption style in `style.json`. Don't override them per video unless the Bible's format allows it.
 - **Topics: complex ideas made simple.** Economics and money, philosophy, quantum physics and big science, the human body and
