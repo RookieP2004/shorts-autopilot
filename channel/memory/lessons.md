@@ -257,3 +257,11 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   (slot b time, 3 h after 12-17-a). **Rule:** at the start of every run, look in log.md for a recent Short logged
   `YT manual (owner)` whose video is on the media branch; if Zapier works and the budget allows, upload it at the next free
   slot time (b or c) and say so in the report.
+
+## 2026-12-17: caught before posting (12-17-a, "Starbucks made $200M from coffee nobody drank")
+- **What:** (1) the `tiltshift` treatment blurred the hud chip at the top of the crowd shot (the 43% and its label unreadable);
+  (2) headlines, chips and stamps first sat on the set's own sign and menu boards (BEAN TOWN), reading as merged text;
+  (3) a kit's PIL textures are cached in `assets/tex_*.png`, so changing their colours did nothing until those files were deleted.
+- **Rule:** no hud/text on a `tiltshift` scene (it blurs the top and bottom bands; use it on a text-free shot); hide set signs in
+  a shot that carries a headline, and place chips on plain wall/glass, never on a sign or menu; after changing a texture
+  function, delete its `tex_*.png` before re-rendering.
