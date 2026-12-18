@@ -160,7 +160,8 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [scale-shock | animals and nature] The spotted salamander: algae live inside its embryo's cells (the only known vertebrate case) · runner-up 2026-12-08 · https://www.nationalgeographic.com/science/article/will-we-ever-photosynthesise-like-plants
 - [what-if | bio-engineering what-ifs] What if humans had photosynthetic skin from birth (Scalzi's 3-5% advantage idea vs Turnbull's 1%) · runner-up 2026-12-08 · https://www.livescience.com/what-if-humans-had-green-skin-photosynthesis.html
 - [build-it | bio-engineering what-ifs] Building a human with a tail · why we lost ours (TBXT gene), what a tail would actually do for balance · verify
-- [fiction-made-real | fiction made real] Could a wardrobe portal to another world (Narnia-style) exist? · wormholes, negative energy, why time runs differently there · original art only
+- [fiction-made-real | fiction made real] Could a flying broomstick or carpet hover? · lift needs moving air; the closest real thing is a hoverboard on magnets (superconductor levitation, PROVEN) · verify
+- [big-question | tech and the internet] Why does a game like GTA 6 take 10+ years to make? · team sizes, asset counts, testing (trending Dec 2026) · verify
 - [fiction-made-real | fiction made real] Could a dragon actually fly and breathe fire? · square-cube law, wing loading, bombardier beetle chemistry · verify
 - [fiction-made-real | fiction made real] Could an invisibility cloak work? · metamaterials bend light (R&D), why you'd be blind inside it · verify
 - [fiction-made-real | fiction made real] Could a flying carpet fly? · lift, a carpet-sized wing, the closest real thing (wingsuits, ground effect) · verify

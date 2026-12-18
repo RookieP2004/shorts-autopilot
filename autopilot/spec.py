@@ -234,6 +234,14 @@ def validate_job(job, style, chars, root=ROOT):
                     if pose not in chars[cid]["poses"]:
                         errs.append(f"{w}: pose '{pose}' missing for '{cid}' "
                                     f"(has {chars[cid]['poses']})")
+                    # lesson 2026-12-18: an acting list named a pose the townspeople don't have ('think') and the
+                    # render crashed after an hour of 3D; check every acting pose here
+                    if isinstance(L.get("acting"), list):
+                        for a in L["acting"]:
+                            ap = a[0] if isinstance(a, (list, tuple)) and a else None
+                            if isinstance(ap, str) and ap not in chars[cid]["poses"]:
+                                errs.append(f"{w}: acting pose '{ap}' missing for '{cid}' "
+                                            f"(has {chars[cid]['poses']})")
             elif t == "text" and not L.get("text"):
                 errs.append(f"{w}: text layer needs 'text'")
             elif t == "shape" and L.get("shape") not in SHAPES:

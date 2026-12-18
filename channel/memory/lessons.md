@@ -273,3 +273,15 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   now lists `shortsAspectRatio` (sardefault 1080x1920), which is the sign it took.
 - **Rule:** count the 10 minutes from the upload response's `publishedAt`, never from when the call was sent; after
   *Update Video Thumbnail*, check its answer has `shortsAspectRatio`; if not, wait 10 minutes and set it once more.
+
+## 2026-12-18: caught before posting (12-18-a, "Could a Narnia wardrobe really be a portal?")
+- **What:** (1) the first full render crashed after ~1 h of Blender shots: a townsperson's `acting` list used `think`, a
+  pose only Ved has (`validate` said OK because it checked only the starting `pose`); (2) the first gate FAILed: 12 shots in
+  39 s, 9% repeated frames (an RS-07 chalk scene held still, and a payoff camera keyed to zoom out from 1.08 below 1.0,
+  which clamps, so it never moved), and a navy (#13224a) starfield shot counted as mostly black; (3) RS-07's `answer` prop
+  never drew in a 4 s slot; (4) thin serif `tag` text on blueprint line art and in a push-in scene touched the channel handle.
+- **Rule:** `validate` now checks every pose in an `acting` list (autopilot/spec.py); townspeople have idle, happy, cheer,
+  sad, give, take, hold, shrug, point, explain, wave, surprised. Camera moves on plates always zoom in (z1 > z0 >= 1.0).
+  Space backgrounds at least #2b4c8e. Put the RS-07 result in `lines` (`@y:` line), not `answer`. On treated or busy
+  scenes use `hud` chips (y >= 0.21), not `tag` text. Plan >= 1 scene per 2.3 s before rendering any Blender shot, and keep
+  scene indices stable (shot caches are folders named by scene index: copy `sNN_lMM` when scenes shift).

@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-18-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "fixed": [
+  "6-7.5 s and 8-9.5 s: thin serif tags (EINSTEIN 1935 / THEORY) on blueprint lines, and the 1935 tag touched the channel handle at 7 s -> hud chips at y 0.24-0.25",
+  "9.5-12 s: ILLUSTRATION tag 46 px -> 58 px",
+  "13-14.5 s: NEGATIVE ENERGY chip touched the channel handle under the camera push -> y 0.21",
+  "17-19 s: thin serif Casimir tag -> green PROVEN chip",
+  "30.5-32.5 s: satellite cut-out overlapped the book stack on the crate -> moved right/up, smaller",
+  "33-36 s: RS-07 chalk never wrote its answer (answer prop not drawn) -> the +38 microseconds line is now a chalk line with a yellow box",
+  "first render: payoff camera zoomed 1.08 -> 0.95 (clamped, so still frames) and chalk held still; scenes split for shot rate"
+ ],
+ "notes": "Minor, accepted: the hook headline sits over a ceiling lamp (an object, no text) and the HOPELESS stamp over the wardrobe crown; both read clearly. Wormhole and Casimir shots are labelled illustrations."
+}
