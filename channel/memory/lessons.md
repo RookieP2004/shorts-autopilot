@@ -265,3 +265,11 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** no hud/text on a `tiltshift` scene (it blurs the top and bottom bands; use it on a text-free shot); hide set signs in
   a shot that carries a headline, and place chips on plain wall/glass, never on a sign or menu; after changing a texture
   function, delete its `tex_*.png` before re-rendering.
+
+## 2026-12-18: the late 12-16-a upload went public without its thumbnail
+- **What:** my upload call on 12-17 ran about 2.5 h after I sent it (publishedAt 01:00Z = 06:30 IST); I took the wait for
+  YouTube's processing time and set the thumbnail about a minute after the real upload. YouTube said OK but dropped it (the
+  answer had no `shortsAspectRatio` entry). The owner saw the Short with no thumbnail. Set again 12-18 12:35 IST: the answer
+  now lists `shortsAspectRatio` (sardefault 1080x1920), which is the sign it took.
+- **Rule:** count the 10 minutes from the upload response's `publishedAt`, never from when the call was sent; after
+  *Update Video Thumbnail*, check its answer has `shortsAspectRatio`; if not, wait 10 minutes and set it once more.

@@ -489,7 +489,9 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
    big (about `h` 0.95, `y` 0.93, `x` 0.5, a strong face such as "surprised", `acting: "none"`, `talk: false`, `ground: false`)
    plus one key prop, and a 1-3 word title with one *accent* word. `python -m autopilot thumbnail jobs/<id>/job.json` writes a
    1080x1920 out/thumbnail.jpg; Read it, then `KEEP=8 scripts/push_media.sh jobs/<id>/out/thumbnail.jpg <id>-thumb` and Zapier
-   *YouTube: Update Video Thumbnail* (video_id, thumbnail = that URL), then `budget --add thumb --ref <slot id>`. Never skip
+   *YouTube: Update Video Thumbnail* (video_id, thumbnail = that URL), then `budget --add thumb --ref <slot id>`. The 10
+   minutes count from the upload answer's `publishedAt`, not from when you sent the call; the thumbnail answer must list
+   `shortsAspectRatio`, or YouTube dropped it: wait 10 minutes and set it once more (lessons.md 12-18). Never skip
    it; if the call fails, send the owner the file to set in Studio and record `budget --add thumb_owner --ref <id>` once he has.
 5. Append `python -m autopilot logline jobs/<id>/job.json --youtube-id <video id>` to `channel/memory/log.md`. In `ideas.md`,
    remove the idea you used and add the 2–3 runners-up.
