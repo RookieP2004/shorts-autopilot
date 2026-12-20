@@ -202,8 +202,9 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [wild-story | history's wild stories] The dancing plague of 1518 · a town that couldn't stop dancing · verify
 - [wild-story | history's wild stories] Penicillin was found because someone left a dish out · Fleming's holiday mould · verify
 - [build-it | engineering and megaprojects] How to build a city on Mars · radiation, pressure, water from ice, why underground · verify
-- [build-it | engineering and megaprojects] How to build a truly unsinkable ship · compartments, why the Titanic's weren't sealed at the top · verify
 - [big-question | engineering and megaprojects] Why don't skyscrapers fall over in the wind? · tuned mass dampers (Taipei 101's 660-tonne ball) · verify
+- [wild-story | engineering and megaprojects] Titanic's twin Olympic sailed 24 more years after the refit (raised bulkheads, inner hull), nicknamed "Old Reliable"; runner-up 2026-12-20 · verify
+- [big-question | engineering and megaprojects] Why did a bridge twist itself apart in 1940? · Tacoma Narrows, wind and flutter, why decks are now aerodynamic; runner-up 2026-12-20 · verify
 - [scale-shock | engineering and megaprojects] The deepest hole humans ever dug · Kola Superdeep, 12 km, rock flowed like plastic · verify
 - [big-question | animals and nature] How does a mantis shrimp punch faster than a bullet? · cavitation bubbles boil the water · verify
 - [big-question | animals and nature] Do trees talk to each other? · fungal networks, what is proven and what is hype · verify

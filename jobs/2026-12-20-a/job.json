@@ -1,0 +1,1435 @@
+{
+ "id": "2026-12-20-a",
+ "title": "Titanic could float with 4 rooms flooded. It got 6 🧊",
+ "description": "Titanic had 16 watertight compartments and could stay afloat with the first four flooded. The iceberg opened six. The real flaw: the walls between the compartments stopped only a few feet above the waterline, with no tops. As the bow dipped, each compartment filled and spilled over into the next, like an ice cube tray. She sank about 2 hours 40 minutes after the collision. Afterwards her sister ships were rebuilt with taller walls and a second inner hull, and the 1914 SOLAS treaty made lifeboat places for everyone aboard an international rule.\n\nSources: Live Science, 'Titanic: The true story behind the unsinkable ship'; Titanic Wiki, 'Watertight Bulkheads'; Wikipedia, 'Changes in safety practices after the sinking of the Titanic'; Mental Floss, 'How Titanic changed maritime safety'.\nAll art is our own original illustration; the ship model is a generic four-funnel liner.",
+ "tags": [
+  "titanic",
+  "why did the titanic sink",
+  "titanic engineering",
+  "watertight compartments",
+  "bulkheads",
+  "ice cube tray",
+  "ship design",
+  "engineering explained",
+  "history",
+  "explained"
+ ],
+ "hashtags": [
+  "#titanic",
+  "#engineering"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#history",
+   "#titanic",
+   "#engineering",
+   "#shipwreck",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "why Titanic sank: 16 watertight compartments, could float with the first 4 flooded, the iceberg opened 6; the walls stopped a few feet above the waterline with open tops, so as the bow dipped each compartment spilled into the next (ice cube tray); sank in ~2 h 40 min; the fix: sister ships got taller walls and a double hull, SOLAS 1914 lifeboats for everyone; payoff 'walls don't save ships, tall walls do'",
+  "hook": "number-shock",
+  "idea_source": "viral-shaped (a famous disaster made simple with one ice cube tray) + trending tie-in (the film's US release anniversary, 19 Dec 1997) + unique angle (the wall height, not the iceberg); lane engineering and megaprojects (ideas.md 'unsinkable ship')",
+  "lane": "engineering and megaprojects",
+  "role": "shipbuilder",
+  "explain": "debate (two shipyard workers argue, Ved settles it with the evidence and an ice tray)",
+  "role_visual": "Shipbuilder Ved (a hardhat in two scenes) in his shipyard design hall: a glass test tank with a cutaway liner model, a drafting table with ship plans, a liner poster, lifebuoys, a ship's wheel, a hardhat shelf; his foreman and riveter; the shipyard canteen",
+  "styles": [
+   "blender-3d",
+   "hall-plates",
+   "canteen-plates",
+   "treat:blueprint",
+   "treat:newsreel",
+   "RS-04",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://www.livescience.com/38102-titanic-facts.html",
+   "https://titanic.fandom.com/wiki/Watertight_Bulkheads",
+   "https://en.wikipedia.org/wiki/Changes_in_safety_practices_after_the_sinking_of_the_Titanic",
+   "https://www.mentalfloss.com/history/titanic/how-titanic-changed-maritime-safety"
+  ],
+  "humour": {
+   "trend": "timeless dry card 'ice tray: unpaid naval engineer' (this week's rising US formats, e.g. 'huss huss huss', Jupiter Incident 2011, didn't fit cleanly; no joke about the loss of life)",
+   "beat": "side_eye",
+   "scene": 8
+  },
+  "claims": [
+   {
+    "claim": "16 watertight compartments; afloat with the first four flooded; the iceberg opened six",
+    "tag": "PROVEN",
+    "source": "https://www.livescience.com/38102-titanic-facts.html"
+   },
+   {
+    "claim": "the bulkheads rose only a few feet above the waterline; water spilled over the tops",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Changes_in_safety_practices_after_the_sinking_of_the_Titanic"
+   },
+   {
+    "claim": "she sank about 2 h 40 min after the strike",
+    "tag": "PROVEN",
+    "source": "https://www.livescience.com/38102-titanic-facts.html"
+   },
+   {
+    "claim": "Olympic and Britannic got raised bulkheads and a double hull",
+    "tag": "PROVEN",
+    "source": "https://titanic.fandom.com/wiki/Watertight_Bulkheads"
+   },
+   {
+    "claim": "SOLAS 1914 made lifeboats for all an international standard",
+    "tag": "PROVEN",
+    "source": "https://www.mentalfloss.com/history/titanic/how-titanic-changed-maritime-safety"
+   },
+   {
+    "claim": "the tank model and tray shots are illustrations",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "*6* OF 16",
+  "title_y": 0.2,
+  "title_size": 170,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#bfe0ff",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1c3f73",
+   "#ffb070"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-20-a/assets/plate_hall_tank.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.66,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "hardhat"
+    }
+   },
+   {
+    "type": "image",
+    "path": "jobs/2026-12-20-a/assets/tray.png",
+    "x": 0.3,
+    "y": 0.62,
+    "w": 0.42,
+    "enter": "none"
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-20-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Titanic could float with four rooms flooded. The iceberg opened *six*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-20-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "SAFE WITH *4*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 116,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "the iceberg opened",
+     "x": 0.5,
+     "y": 0.28,
+     "at": 2.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "6 ROOMS"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So what really sank her? My crew can't *agree*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.56
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.545
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "explain",
+     "x": 0.2053,
+     "y": 0.6248,
+     "h": 0.399,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "round",
+       "hair": [
+        "#2a1d17",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f2b62a"
+       ],
+       "top": [
+        "#e07a2a",
+        "vest"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "belt": "#1d1d22"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7235,
+     "y": 0.6447,
+     "h": 0.4492,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a3b1e",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#2f5a7a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#c9b48e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.4331,
+     "y": 0.7009,
+     "h": 0.6153,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "explain",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.1038,
+       "y": 0.7448,
+       "scale": 1.1906
+      },
+      {
+       "t": 1.1,
+       "x": 0.4331,
+       "y": 0.7009,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.3,
+     "rig_args": {
+      "wear": "hardhat"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "One says: build more *walls*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "point",
+     "x": 0.6288,
+     "y": 0.5993,
+     "h": 0.5059,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "round",
+       "hair": [
+        "#2a1d17",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f2b62a"
+       ],
+       "top": [
+        "#e07a2a",
+        "vest"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "belt": "#1d1d22"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "the foreman",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "MORE WALLS"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The other: walls don't *work*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.58,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.6,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.61,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_desk.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.6288,
+     "y": 0.5993,
+     "h": 0.5059,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       0.9
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "round",
+       "hair": [
+        "#2a1d17",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f2b62a"
+       ],
+       "top": [
+        "#e07a2a",
+        "vest"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "belt": "#1d1d22"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "explain",
+     "x": 0.3176,
+     "y": 0.6099,
+     "h": 0.5379,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "shrug",
+       0.7
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a3b1e",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#2f5a7a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#c9b48e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "the riveter",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "WALLS FAIL"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Both miss it. She had *sixteen* walled rooms.",
+   "treat": "blueprint",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.45
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.42
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.40499999999999997
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_tank.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 8,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 2.6,
+       "scale": 1.17
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.08,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.7
+    },
+    {
+     "type": "hud",
+     "label": "watertight compartments",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "16"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "But the walls stopped just above the *waterline*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-20-a/shots/d_walls.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "open on top",
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "SHORT WALLS"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Picture an ice cube *tray*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.4,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_can_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2322,
+     "y": 0.5966,
+     "h": 0.3705,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       0.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a3b1e",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#2f5a7a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#c9b48e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.6368,
+     "y": 0.6211,
+     "h": 0.4499,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.45
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/tray.png",
+     "x": 0.46,
+     "y": 0.5,
+     "w": 0.24,
+     "at": 0.25,
+     "enter": "pop",
+     "sfx": "pop",
+     "sfx_gain": 0.6,
+     "keys": [
+      {
+       "t": 0,
+       "rot": -4
+      },
+      {
+       "t": 2.0,
+       "rot": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Fill one end, and each cell spills into the *next*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-20-a/shots/c_tray.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "captions": false,
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_can_close.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.12
+      },
+      {
+       "t": 1.8,
+       "scale": 1.25
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.5,
+    "who": "ved",
+    "text": "ice tray: *unpaid naval engineer*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "As the bow dipped, room after room *filled*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-20-a/shots/b_spill.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    }
+   ]
+  },
+  {
+   "pad": 0.55,
+   "lead": 0.04,
+   "say": "Two hours, forty minutes. *Gone*.",
+   "treat": "newsreel",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.7,
+     "y": 0.8,
+     "h": 0.4,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ]
+     ],
+     "calm": 0.7,
+     "look_at": 0.3,
+     "allow_outside_safe": true
+    },
+    {
+     "type": "look",
+     "look": "RS-04",
+     "x": 0.5,
+     "y": 0.25,
+     "w": 0.8,
+     "h": 0.2,
+     "at": 0.0,
+     "props": {
+      "text": "2:40",
+      "label": "HOURS : MINUTES",
+      "tone": "red",
+      "backdrop": "dim"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "The fix? Her sister ship got taller walls and a second *hull*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.52
+      ]
+     },
+     {
+      "t": 5.2,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_tank.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.5869,
+     "y": 0.654,
+     "h": 0.6958,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       1.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back",
+     "look_at": 0.6
+    },
+    {
+     "type": "hud",
+     "label": "sister ship: + a second hull",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "indian": false,
+     "text": "TALL WALLS"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "And by 1914: lifeboats for *everyone*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.4,
+     "y": 0.94,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.15,
+     "look_at": 0.75
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/lifeboat.png",
+     "x": 0.76,
+     "y": 0.36,
+     "w": 0.34,
+     "at": 0.3,
+     "enter": "slide_left",
+     "sfx": "whoosh",
+     "sfx_gain": 0.5,
+     "keys": [
+      {
+       "t": 0,
+       "rot": -5
+      },
+      {
+       "t": 2.4,
+       "rot": 2
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "SEATS FOR ALL",
+     "tone": "green",
+     "angle": -6,
+     "size": 80,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.9,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.35,
+   "lead": 0.04,
+   "say": "Walls don't save ships. *Tall* walls do.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 2.4,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-20-a/assets/plate_hall_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2053,
+     "y": 0.6248,
+     "h": 0.399,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "happy",
+       0.7
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "round",
+       "hair": [
+        "#2a1d17",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f2b62a"
+       ],
+       "top": [
+        "#e07a2a",
+        "vest"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "belt": "#1d1d22"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.9,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7235,
+     "y": 0.6447,
+     "h": 0.4492,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a3b1e",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#2f5a7a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#c9b48e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.4331,
+     "y": 0.7009,
+     "h": 0.6153,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "smirk",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.5,
+     "rig_args": {
+      "wear": "hardhat"
+     }
+    }
+   ]
+  }
+ ]
+}

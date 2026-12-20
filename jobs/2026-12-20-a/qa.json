@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-20-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "fixed": [
+  "25-26.5 s: RS-04 flipboard's dim panel covered Ved's head (newsreel scene) -> panel moved up and made smaller, Ved stands lower right",
+  "27.5-30 s: 'TALL WALLS + 2ND HULL' hud ran off both frame edges -> shortened to 'TALL WALLS' with the hull in the label",
+  "30.5-33 s: lifeboat cut-out touched Ved's head and his left shoulder was cut by the frame edge -> lifeboat moved up-right, Ved moved to x 0.4",
+  "16-17.5 s: ice tray cut-out floated over the ceiling lamp, then touched the riveter's arm -> placed by Ved's hand between them"
+ ],
+ "notes": "Checked all 5 sheets at 0.5 s. One-frame blurs/ghosts at 7.0, 10.5, 22.0, 24.5, 30.0 s are morph/zoom transitions (single frames, not on 2 consecutive frames). Hook: the model's bow reads as a dark block and the iceberg as a white rock, acceptable; the spill shot (22.5-24 s) is subtle but readable (blue rooms, tilt)."
+}

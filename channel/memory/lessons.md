@@ -296,3 +296,11 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** in qa, any problem visible on 2 consecutive 0.5 s frames is a real problem, not a transition: fix it. Never a
   whole-scene `toon` treatment on a set that carries most of the Short; Ved's head and both shoulders stay inside the frame
   in every shot (a back view included); a chip or card never fades over a different scene.
+
+## 2026-12-20: the first render crashed after ~50 min of Blender shots on a bad `hops` value (12-20-a, caught before posting)
+- **What:** a townsperson layer had `"hops": [0.9]` (a bare time); `validate` said OK, all four 3D shots rendered, then the
+  edit crashed in `motion.hop` ("'float' object is not subscriptable"). The re-run reused the cached shots (4 min).
+- **Cause:** `validate` never checked the shape of `hops`; each hop is `[t, height]` or `[t, height, dur]`.
+- **Rule:** `validate` now refuses a hop that isn't a list of at least two numbers (autopilot/spec.py). Write hops as
+  `[[t, 0.05]]`. Also learned: in a glass-tank set, give flood water a strong emissive blue and keep the tank water nearly
+  clear (alpha ~0.15), or flooded and dry compartments look the same through the glass.

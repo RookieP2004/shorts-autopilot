@@ -242,6 +242,10 @@ def validate_job(job, style, chars, root=ROOT):
                             if isinstance(ap, str) and ap not in chars[cid]["poses"]:
                                 errs.append(f"{w}: acting pose '{ap}' missing for '{cid}' "
                                             f"(has {chars[cid]['poses']})")
+                    # lesson 2026-12-20: hops=[0.9] (a bare time) crashed the edit after 50 min of 3D shots
+                    for hp in L.get("hops", []) or []:
+                        if not (isinstance(hp, (list, tuple)) and len(hp) >= 2):
+                            errs.append(f"{w}: each hop must be [t, height] or [t, height, dur], got {hp!r}")
             elif t == "text" and not L.get("text"):
                 errs.append(f"{w}: text layer needs 'text'")
             elif t == "shape" and L.get("shape") not in SHAPES:
