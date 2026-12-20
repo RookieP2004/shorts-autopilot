@@ -55,6 +55,9 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 ## 0. Start of every run
 1. **Repo**: `add_repo(owner="RookieP2004", repo="shorts-autopilot", access="push")`, run the clone command it returns, then
    `register_repo_root`. If the repo can't be attached, stop and tell the owner.
+   **Slot a only, right after cloning:** `python -m autopilot makeup --start <id>`, then commit and push
+   `channel/runs/<id>.started` at once (owner, 2026-12-20: a run that dies must not leave a silent missing day; the bonus
+   runs use this marker to tell a dead run from one still working).
    For a bonus run (slot `b`/`c`), run section 3c step 1 now, before installing anything.
    Then `pip install -q -r requirements.txt --break-system-packages`, `bash scripts/fetch_models.sh` (~350 MB, about 1 minute),
    `bash scripts/fetch_blender.sh` (Blender from the repo's `deps` branch, about 10 s) and `sh scripts/fetch_instruments.sh`
@@ -547,7 +550,12 @@ was learned.
 
 ## 3c. Bonus slots (use every Zapier task before the reset)
 1. At the very start of a bonus run (slot `b` or `c`), right after cloning and before installing models or researching, run
-   `python -m autopilot budget --bonus`. If the last line is `BONUS 0`, stop at once and don't message the owner.
+   `python -m autopilot makeup`. If its last line is `MAKEUP <id>`, today's regular Short is missing (its run never started
+   or died): make THAT Short now instead of a bonus one, with id `<id>` (the `-a` id) and every slot-a rule (November standard,
+   gate, qa, thumbnail, Reel at the YouTube time), upload it at this slot's time (`autopilot schedule --slot b`, or `--slot c`
+   in slot c), and tell Sujal in the report that the regular run failed and this is its make-up. Only if it prints
+   `MAKEUP none`, run `python -m autopilot budget --bonus`; if the last line is `BONUS 0`, stop at once and don't message the
+   owner.
 2. Otherwise make **one** Short for this slot with the full Produce flow (sections 3a–3i, same quality bar, different topic and
    format from today's other Shorts), with id `YYYY-MM-DD-b` or `-c`.
 3. If the owner uses Zapier for anything else and tells you the "tasks used" figure from Zapier's billing page, run

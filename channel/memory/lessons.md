@@ -304,3 +304,11 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** `validate` now refuses a hop that isn't a list of at least two numbers (autopilot/spec.py). Write hops as
   `[[t, 0.05]]`. Also learned: in a glass-tank set, give flood water a strong emissive blue and keep the tank water nearly
   clear (alpha ~0.15), or flooded and dry compartments look the same through the glass.
+
+## 2026-12-20: no Short on 12-19 and nothing said so
+- **What:** the 12-19 slot-a run left no job, commit, ledger entry or message, so the day was simply missing until the owner
+  asked ("why no video uploaded yesterday?"). The session's own record isn't readable from the repo, so the cause is unknown.
+- **Fix:** slot a now pushes `channel/runs/<id>.started` right after cloning; `budget --bonus` (run first by every bonus slot)
+  checks `autopilot makeup` and, when today's `-a` Short is missing (never started, or started over 3 h ago and never
+  logged), prints `MAKEUP <id>` and `BONUS 1 (make-up)`: slot b (16:36) or c (21:06) makes the missing Short at its own
+  time and says so. A failed day is now caught the same evening, not by the owner.

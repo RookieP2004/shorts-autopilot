@@ -32,6 +32,7 @@ def main(argv=None):
     rp.add_argument("--license", required=True); rp.add_argument("--author", required=True)
     rp.add_argument("--frame", default="polaroid"); rp.add_argument("--caption", default=""); rp.add_argument("--out", required=True)
     rp.add_argument("--job", default=None); rp.add_argument("--seed", type=int, default=0)
+    mk = sub.add_parser("makeup"); mk.add_argument("--start")
     pc = sub.add_parser("postcheck"); pc.add_argument("id", nargs="?"); pc.add_argument("--stale-reels", action="store_true")
     qa = sub.add_parser("qa"); qa.add_argument("job"); qa.add_argument("video")
     sc = sub.add_parser("schedule"); sc.add_argument("--date", default=None); sc.add_argument("--slot", default="a")
@@ -84,6 +85,9 @@ def main(argv=None):
     elif args.cmd == "schedule":
         from .schedule import report
         print(report(args.date, args.slot))
+    elif args.cmd == "makeup":
+        from .makeup import main as mkm
+        raise SystemExit(mkm(["--start", args.start] if args.start else []))
     elif args.cmd == "postcheck":
         from .postcheck import main as pcm
         raise SystemExit(pcm(["--stale-reels"] if args.stale_reels or not args.id else [args.id]))
@@ -124,7 +128,16 @@ def main(argv=None):
         print(f"Zapier: {st['calls_used']} calls ({st['tasks_used']} tasks) in {span}; "
               f"cap {st['cap_calls']} calls of the {st['plan_tasks']}-task plan; {st['calls_left']} left")
         if args.bonus:
-            print(f"BONUS {budget.bonus_today(st)}")
+            from .makeup import check as _mk
+            _sid, _why = _mk()
+            if _sid:
+                # owner 2026-12-20: today's regular Short is missing (its run never started or died). The bonus run makes
+                # it instead of a bonus Short (skill 3c step 1), so this check never says BONUS 0 for it.
+                print(f"MAKEUP {_sid}: {_why}. Make today's regular Short now with id {_sid} (skill 3c step 1), "
+                      "upload it at this slot's time and tell Sujal it is the make-up.")
+                print("BONUS 1 (make-up)")
+            else:
+                print(f"BONUS {budget.bonus_today(st)}")
         if args.spare:
             print(f"SPARE {budget.spare(st)}")
         if args.need == "upload" and budget.replaced_by_long(args.ref, st):

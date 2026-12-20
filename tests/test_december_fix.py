@@ -147,3 +147,20 @@ def test_queued_reel_counts_as_handled_and_goes_stale_when_missed(tmp_path, monk
     ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
     assert postcheck.stale_reels(dt.datetime(2026, 12, 15, 20, 0, tzinfo=ist)) == []
     assert postcheck.stale_reels(dt.datetime(2026, 12, 16, 13, 10, tzinfo=ist)) == ["2026-12-15-a"]
+
+
+def test_makeup_finds_a_missing_or_dead_daily_run(tmp_path, monkeypatch):
+    import datetime as dt
+    from autopilot import makeup
+    (tmp_path / "channel" / "memory").mkdir(parents=True)
+    log = tmp_path / "channel" / "memory" / "log.md"
+    log.write_text("2026-12-18-a | x\n")
+    monkeypatch.setattr(makeup, "ROOT", str(tmp_path))
+    ist = makeup.IST
+    t = dt.datetime(2026, 12, 19, 16, 40, tzinfo=ist)
+    assert makeup.check(t)[0] == "2026-12-19-a"                      # never started
+    makeup.start("2026-12-19-a", dt.datetime(2026, 12, 19, 15, 10, tzinfo=ist))
+    assert makeup.check(t)[0] is None                                 # still working
+    assert makeup.check(dt.datetime(2026, 12, 19, 21, 10, tzinfo=ist))[0] == "2026-12-19-a"   # died
+    log.write_text("2026-12-19-a | x\n")
+    assert makeup.check(dt.datetime(2026, 12, 19, 21, 10, tzinfo=ist))[0] is None
