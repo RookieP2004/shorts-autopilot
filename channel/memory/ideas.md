@@ -7,9 +7,12 @@ different topic lane than the last 4 (`python -m autopilot variety` picks the la
 galaxies flying apart the next, then "is God real?", then a Narnia-style portal, then the perfect fighter. Lines are tagged
 `[format | lane]`; verify every fact before use (Bible section 9).
 
-**Steer (review 2026-12-13):** when the lane allows, "a thing you own secretly does X" (Wi-Fi 967, hand warmer 1,215 in
+**Steer (review 2026-12-20):** pick topics the viewer can feel or picture in their own life or body (hand warmer 1,329,
+cells/Ship of Theseus 1,125, breath hold 1,133) and famous animals (turkeys, wolves); avoid abstract systems (gift-card
+accounting 68, printer dots 103, fake shops 127). Famous puzzles pointed at "you" work. 30-36 s.
+(Previous steer 2026-12-13: when the lane allows, "a thing you own secretly does X" (Wi-Fi 967, hand warmer 1,215 in
 15 h): objects in the viewer's hand, home or winter coat. Animals stay strong. Mind and psychology and history only with a
-concrete, picturable object at the centre (the doorway, not "memory"). Winter and end-of-year US tie-ins until Jan.
+concrete, picturable object at the centre (the doorway, not "memory"). Winter and end-of-year US tie-ins until Jan.)
 (Previous steer 2026-11-29: tie into the US calendar when the lane allows (December: Christmas lights, reindeer,
 Santa's delivery maths, winter solstice Dec 21, New Year's resolutions, gift returns); myth-busts only for myths people
 truly believe and can picture; scale-shocks around the viewer's own life; countdown hook on 2 Shorts; 25-35 s.)
@@ -234,3 +237,7 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [dark-files | dark side of the real world] How a fake $100 gets caught at the bank · counterfeit-detection features (colour-shift ink, security thread under UV, watermark) told as a case, documentary view; runner-up 2026-12-14 · https://www.uscurrency.gov
 - [myth-bust | money and power] "Gift cards expire fast" · US federal rule: not within 5 years of purchase/last load (2010); some states longer (NY 9 years); runner-up 2026-12-17 · https://www.pbs.org/newshour/economy/forget-to-spend-an-old-gift-card-heres-what-happens-to-that-money
 - [big-question | money and power] Why do stores hand out "free" $10 coupons after you spend $50? · bounce-back offers and breakage, wallet-first; runner-up 2026-12-17 · verify
+- [deep-question | philosophy and God] If a teleporter copies you atom by atom, is the copy you? · the Ship of Theseus Short's best follow-up (Parfit's teleporter), pointed at the viewer; review 2026-12-20 · verify
+- [big-question | the body] Your skeleton rebuilds itself about every 10 years · osteoclasts and osteoblasts remodel bone; picturable, "you" angle; review 2026-12-20 · verify
+- [what-if | animals and nature] What if wolves came back to your town? · animals lane is strong (wolves 1,064); grounded in real recolonisation (Europe, California) · verify
+- [big-question | the body] Why do your teeth chatter when you're cold? · shivering as a heater you can feel; winter tie-in · verify

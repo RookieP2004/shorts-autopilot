@@ -2,6 +2,43 @@
 
 The weekly review writes a new entry at the top: date · data window · findings with numbers · decisions · next week's experiment.
 
+## 2026-12-20 · window 2026-11-22 to 2026-12-20 (28 days; YouTube API via Zapier, 1 call; 25 public Shorts + 1 public long)
+- Totals (26 videos): 12,634 views. 24 Shorts older than 48 h: median 370 views (12-13: 877 over 11-15..12-13).
+  This week (12-13..12-17, all >= 64 h old): battery 86, printer 103, winter Earth 240, cells/Ship of Theseus 1,125,
+  Starbucks 68: median 103. Narnia (12-18) has 3 views after ~37 h: almost no feed test at all.
+  **No Short was posted on 12-19** (no job, no commit, no log line). 12-03-a and 12-04-a still have no YouTube id in the log.
+- **November standard check (by eye, against channel/reference/november_bar.jpg; contact sheets at 1 fps):**
+  - Below it: **12-15 winter Earth** - the ski village and beach shots read as flat cartoon (toon treatment + flat snow light,
+    little depth or soft light, unlike the bar's dressed rooms); Earth's night side fills the space shots at ~13-16 s; the
+    "HOURS OF SUN" chalkboard sits half-faded over the thermal scene at ~19-20 s (merged graphics); Ved blurred at ~22-23 s.
+  - At the standard, with slips: **12-16 cells** (Blender harbour, townspeople; thin small serif headlines "THOMAS HOBBES'
+    TWIST" / "ALL OLD PLANKS" / "OLD PLANKS - THE KEPT SHIP" at 15-22 s, a blurred "100%" chip at ~13 s, a fully blurred gut
+    shot at ~28 s); **12-17 Starbucks** (Blender cafe; Ved half cut off by the left edge at ~21-22 s, the "$207.6M" chip
+    half-faded at ~30 s, Ved's legs alone behind the drawer at ~32 s, sparse kitchen set); **12-18 Narnia** (Blender wardrobe
+    room; Ved's head out of frame under the "NEGATIVE ENERGY" chip at ~13-14 s, full-frame blur on Ved at ~11, 23 and 25 s,
+    "HOPELESS" stamp touching the top edge at ~22 s, townspeople in only 2 scenes).
+  - 12-13 battery and 12-14 printer: their videos are off the media branch (it keeps the last 8 files), so judged from the
+    plates and job.json: dressed Blender court/bedroom and office/copy-shop sets, townspeople in 8 and 5 layers - at the standard.
+  - All six qa.json files say "no problems"; the slips above were missed by the self-check (see lessons.md 12-20).
+- **What wins (28 d, median views):** lanes everyday mechanisms (hand warmer 1,329), philosophy (cells 1,125), animals (1,075,
+  n=2), human upgrades (734). Weak: money and power (68), tech (223, n=3), cosmos (240), history (303), bio-engineering (325),
+  dark side (341, n=4), mind and psychology (352, n=3). Formats: myth-bust 354 (7), big-question 335 (7). The top 5 (1,064-1,329)
+  all centre on a thing you can feel or picture in your own life or a famous animal; the bottom 5 (3-127) are abstract
+  systems (fake shops, printer dots, battery myths, gift-card accounting, a portal).
+- Length: 40-42 s Shorts median 219 vs 394 for 30-40 s (battery 42 s, printer 40 s, Narnia 41 s were this week's lows).
+- Last week's experiment ("a thing you own secretly does X"): battery 86, printer 103 - failed. The hook shape doesn't
+  carry a weak topic; the hand warmer worked because it is warm in your hand.
+- Heatmap times: 8 Shorts (12-10..12-17) median 288 (86-1,329) - no time effect visible. The 12-16 late upload went public
+  3 h after 12-17-a (68 views): the 5 h spacing was broken.
+- Long video: Turkey 3 views (paused since 12-09).
+- Decisions (Bible §6, §7, §10): myth-bust 0.21 -> 0.19, deep-question 0.05 -> 0.07 (still at most weekly); every Short
+  30-36 s; contradiction hook no longer preferred; late uploads keep 5 h from any other Short. No 🔒 changes. Google Docs
+  not synced (owner, 12-09: 1 call only).
+- Next week's experiment: one deep-question that points a famous puzzle at the viewer's own body or mind (like the Ship of
+  Theseus Short), and every Short at 30-36 s; compare 48 h views with this window's 370 median.
+- For the owner: please check in YouTube Studio why the Narnia Short (j_jrJIh1gyk) has 3 views (any restriction or
+  "limited" notice?), and why the 12-19 run posted nothing.
+
 ## 2026-12-13 · window 2026-11-15 to 2026-12-13 (28 days; YouTube API via Zapier, 1 call; 35 public Shorts + 2 public long)
 - Totals (37 videos): 24,853 views. 33 Shorts older than 48 h: median 877 views (11-29: 1,023), 16.5 likes per 1k.
   Best this window: hand warmer 1,215 in ~15 h (12-12), then mantis shrimp 1,158, foot asleep 1,146, breath hold 1,132.

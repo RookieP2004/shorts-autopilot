@@ -178,15 +178,19 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
 | format | weight | length | structure | hooks |
 |---|---|---|---|---|
 | big-question | 0.16 | 25-35 s | Ved asks, question on screen at frame 0 → the mechanism as full-screen 2D/3D visuals (voice-over) → Ved reaction beat → payoff that answers it | question |
-| myth-bust | 0.21 | 20-30 s | "MYTH:" headline + Ved deadpan → the truth shown as visuals/evidence (voice-over) → why the myth exists | myth-bust |
+| myth-bust | 0.19 | 20-30 s | "MYTH:" headline + Ved deadpan → the truth shown as visuals/evidence (voice-over) → why the myth exists | myth-bust |
 | scale-shock | 0.11 | 20-30 s | huge number counting up at frame 0 → make it visible in full-screen 3D (voice-over) → a comparison the viewer feels | number-shock |
 | what-if | 0.08 | 30-40 s | "WHAT IF...?" at frame 0 → the real science it starts from (PROVEN tag) → play it out step by step in the town, each leap tagged THEORY or SPECULATION → the surprising consequence → what it means for us today | what-if |
 | frontier | 0.08 | 30-40 s | "HOW COULD WE REALLY...?" (teleportation, interstellar travel, fusion, CERN) → what already works today (PROVEN) → what the best current research is trying (R&D, with the lab or experiment named) → what is still missing → how far away it really is | question |
 | wild-story | 0.07 | 30-45 s | a true, crazy story behind a discovery, experiment or thinker, told as a mini-drama with the townspeople as the cast → the twist → what it taught us | story |
-| deep-question | 0.05 | 35-45 s | occasional philosophy ("Are humans a kind of AI?", "Can communism actually work?", "Are your facts real or propaganda?") → the strongest answers on each side, fairly → a thinking tool the viewer can use → Ved leaves the final call to the viewer | question |
+| deep-question | 0.07 | 35-45 s | occasional philosophy ("Are humans a kind of AI?", "Can communism actually work?", "Are your facts real or propaganda?") → the strongest answers on each side, fairly → a thinking tool the viewer can use → Ved leaves the final call to the viewer | question |
 | dark-files | 0.08 | 30-45 s (and Deep Dives) | a hidden economy or crime world (drug markets, cartels, mafias and the underworld, hawala, money laundering, gambling, smuggling, illegal trades) → one true case as a mini-drama → how the system really works, at the level of a news documentary → where it touches your everyday world (prices, banks, sport, phones, elections) → what it costs people and how it ends for those involved → what actually works against it (the evidence) | story / number-shock |
 | build-it | 0.10 | 30-40 s | "HOW TO BUILD THE PERFECT...?" (soldier, fighter, athlete, a human with four arms, a city on Mars, an unsinkable ship) → the design brief → one upgrade per shot from real science (training, genetics, biology, tech), each with its cost and an honesty tag → the trade-off nobody escapes → the closest real thing today | build-it / what-if |
 | fiction-made-real | 0.06 | 30-40 s | "COULD <A FAMOUS FICTIONAL WORLD OR POWER> BE REAL?" (a wardrobe portal to another world, dragons, invisibility, flying carpets, a hollow Earth) → what the story asks of physics or biology → the real science that comes closest (PROVEN / THEORY / R&D) → where it breaks → the coolest real thing that does part of it | what-if |
+
+- Review 2026-12-20: in 28 days the 40-42 s Shorts had a median of 219 views vs 394 for 30-40 s (battery 42 s 86,
+  printer 40 s 103, Narnia 41 s 3). Keep every Short at 30-36 s whatever the format's range above says; over 38 s only
+  when a story beat truly needs it.
 
 **Added 2026-11-13 by the owner (additions only; nothing above changes):** what-if thought experiments, frontier
 "how could it really work" explainers, wild true stories from science and philosophy, and occasional philosophy questions.
@@ -297,6 +301,11 @@ question · myth-bust · number-shock · "you've been told X" · countdown. The 
   24.8 likes per 1k; "Your hand warmer is secretly rusting" 1,215 in 15 h) is the best recent hook: a thing you own secretly
   does something surprising. Preferred when the lane is everyday mechanisms, the body or tech. Countdown ran once (12-08,
   155 views, 6.5 per 1k) on a block-built Short, so it is not judged yet; at most 1 more trial.
+- Review 2026-12-20: the contradiction hook is no longer preferred. Its week's trial: battery 86, printer 103 (12-13, 12-14),
+  winter 240; with Wi-Fi 968 and hand warmer 1,329 its median is 240. The winners share a picturable object the viewer
+  holds or feels (a warm pouch, a router, their own body), not the hook shape. Use it only for an object in the hand.
+  Best of the week: "Your body swaps 330 billion cells a day. Are you still you?" (1,125): a famous puzzle (Ship of
+  Theseus) pointed at the viewer's own body.
 - A myth-bust needs a myth the viewer actually believes and can picture (blood, brain, Great Wall: 1,284-1,466). Straw-man
   premises ("Skyscrapers stand still?", 354) don't hook.
 
@@ -327,6 +336,9 @@ Every factual claim is checked with a search in the same run, with sources in `m
   13:06 so there is time for Blender sets and the visual check.
 - Review 2026-12-13: the heatmap times began on 12-10 (Thu 18:30, Fri 21:15, Sat 19:45 IST). Two of three stayed near 300
   views, so time alone isn't the fix; judge them next week with 7 Shorts.
+- Review 2026-12-20: 8 heatmap-time Shorts (12-10 to 12-17) median 288 views (86-1,329): the time doesn't explain the
+  spread; the topic does. Keep the owner's times. Spacing still matters: on 12-17 the late 12-16 upload went public 3 h
+  after 12-17-a, which got 68 views. A late upload goes out at least 5 h from any other Short.
 - Runs start early enough for real moving 3D and **post as soon as the gate passes**, in the same run; never wait
   for a later time (2026-11-25: a run told to wait ended without posting).
 - Free plan (100 tasks/month): slot a daily; bonus slots b/c only near the end of the billing cycle.
@@ -424,3 +436,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-10 | 3 | owner approved the Ved movement demo and told me to keep all the 12-09 settings for every video: November build + art styles by moment + Ved alive from several angles + heatmap upload times | owner: "yess this looks good, from now on keep all these settings" |
 | 2026-12-13 | 6, 7, 10, 11 | big-question 0.14 -> 0.16, scale-shock 0.13 -> 0.11; everyday-object contradiction hook preferred; heatmap times judged next week; caption shapes at most twice a week | review 2026-12-13 |
 | 2026-12-14 | 3 | Instagram Reel now goes out at the same time the Short goes public on YouTube (queued, run wakes itself with send_later; postcheck --stale-reels as a safety net) | owner: "Reel waits for YT time" |
+| 2026-12-20 | 6, 7, 10 | myth-bust 0.21 -> 0.19, deep-question 0.05 -> 0.07; Shorts 30-36 s; contradiction hook no longer preferred (object in the hand only); late uploads keep 5 h spacing | review 2026-12-20 |

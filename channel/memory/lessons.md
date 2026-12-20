@@ -285,3 +285,14 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   Space backgrounds at least #2b4c8e. Put the RS-07 result in `lines` (`@y:` line), not `answer`. On treated or busy
   scenes use `hud` chips (y >= 0.21), not `tag` text. Plan >= 1 scene per 2.3 s before rendering any Blender shot, and keep
   scene indices stable (shot caches are folders named by scene index: copy `sNN_lMM` when scenes shift).
+
+## 2026-12-20: the visual self-check passed slips that the weekly review found (12-15 to 12-18)
+- **What:** every qa.json this week said "no problems" and "matches reference", but the review's 1 fps sheets showed: the
+  12-15 ski village and beach flattened by the toon treatment (no soft light or depth, unlike the bar); a half-faded chalkboard
+  card over another scene (12-15 ~19 s) and a half-faded "$207.6M" chip (12-17 ~30 s); Ved cut by the frame edge (12-17 ~21 s,
+  12-18 ~13 s with a chip over the missing head); full-frame defocus blur on Ved for ~1 s (12-15, 12-16, 12-18, several times).
+- **Cause:** the qa answers were written as "transient, inside transitions" without checking how long each lasted; blurred and
+  half-faded frames lasting a whole second are not transitions.
+- **Rule:** in qa, any problem visible on 2 consecutive 0.5 s frames is a real problem, not a transition: fix it. Never a
+  whole-scene `toon` treatment on a set that carries most of the Short; Ved's head and both shoulders stay inside the frame
+  in every shot (a back view included); a chip or card never fades over a different scene.
