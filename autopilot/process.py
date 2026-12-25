@@ -50,6 +50,7 @@ class Board:
         self.messages = []          # {"from", "to", "text", "fix"}
         self.trace = []
         self.metrics = None
+        self.plan = []              # the shot plan: one beat per line (see plan_critic)
 
     def tell(self, sender, to, text, fix=None):
         self.messages.append({"from": sender, "to": to, "text": text, "fix": fix or {}})
@@ -203,7 +204,41 @@ def promise_critic(board, step, stages_by, final=False):
     return out
 
 
-CRITICS = [quality_critic, promise_critic, style_critic, hotword_critic]
+MECHANICAL = ("spin", "spinner", "gear", "conveyor", "belt", "loop", "rotate", "clock hand", "wheel", "scroll")
+
+
+def plan_critic(board, step, stages_by, final=False):
+    """The shot plan, checked on the first step (our own direction rules; docs/style-skills.md 2c).
+
+    Each beat in board.plan: {"t": [start, end], "what": ..., "from": ..., "to": ..., "ease": ...,
+    "light": ..., "camera": ..., "sound": ..., "group": optional name of things that enter together}.
+    Movement, light, camera and sound are four tracks; every beat must fill all four."""
+    if board.done[:1] != [step[0].name] or not board.plan or final and len(board.done) > len(step):
+        return []
+    out = []
+    for i, bt in enumerate(board.plan):
+        tag = f"beat {i + 1} ({bt.get('what', '?')})"
+        for track in ("ease", "light", "camera", "sound"):
+            if not bt.get(track):
+                out.append(Issue("plan", None, f"{tag}: no {track} chosen - it falls back to a cheap default", red=False))
+        ease = str(bt.get("ease", "")).lower()
+        if ease == "linear" and not any(m in str(bt.get("what", "")).lower() for m in MECHANICAL):
+            out.append(Issue("plan", None, f"{tag}: linear easing on something organic - use ease in-out, a spring or an overshoot", red=False))
+    cams = [str(bt.get("camera", "")).lower() for bt in board.plan]
+    if cams and all(c in ("", "locked", "static", "none") for c in cams):
+        out.append(Issue("plan", None, "the camera never moves - add a push-in, drift or parallax", red=False))
+    groups = {}
+    for bt in board.plan:
+        if bt.get("group"):
+            groups.setdefault(bt["group"], []).append(float(bt["t"][0]))
+    for g, starts in groups.items():
+        st = sorted(starts)
+        if any(b - a < 0.03 for a, b in zip(st, st[1:])):
+            out.append(Issue("plan", None, f"group '{g}': members start together - stagger them 30-80 ms apart", red=False))
+    return out
+
+
+CRITICS = [plan_critic, quality_critic, promise_critic, style_critic, hotword_critic]
 
 
 def _apply_fix(board, issue, stage):

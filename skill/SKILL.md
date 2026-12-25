@@ -162,6 +162,14 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   Short, mixed from several styles in the style atlas so the channel reads as one trained artist; they never use one
   reference style alone. Ved stays his approved 2D drawing, lit by the scene (key, rim, cast shadow); never toy-like 3D
   people. See `docs/keyword-ladder.md`.
+- **Motion Director and the Lemo guides are used directly, never copied (owner, 2026-12-25).** At the start of any
+  animated build, run `python -m autopilot.motiondir where` and read the owner's Motion Director (SKILL.md and
+  reference/) from the folder it prints, then plan and build by it: a shot plan line per beat (what moves from where to
+  where, duration, easing | light | camera | sound) put in the process model's `board.plan`, where the plan critic
+  checks it. When a shot borrows a Lemo-Opuscar style, `sh scripts/lemo_styles.sh` fetches the library to /tmp/lemo and
+  the run reads that style's guide there. Neither text is ever written into this public repo, a job, a commit or a
+  log: Motion Director has no licence, and the Lemo guides are CC BY-NC. Lemo's MIT code may be vendored as before.
+  If Motion Director is not installed, follow docs/style-skills.md 2c.
 - **Cinematic motion and story (owner, permanent, 2026-12-25: "your motion is too basic ... give me a story, a
   documentary, something which hooks people").** Tell each Short as a story: cold open on the mystery in a moving 3D shot,
   2-4 moving 3D shots for the moments that need a camera, every plate scene with a camera move, Ved acting like a person

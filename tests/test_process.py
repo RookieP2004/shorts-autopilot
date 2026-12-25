@@ -38,3 +38,12 @@ def test_critic_sends_the_fix_to_the_owner_and_the_step_is_redone():
     assert b.params['exposure'] < 6.0
     assert any(m['to'] == 'r10' for m in b.messages)
     assert 0.05 <= float(b.img.mean()) <= 0.38 + 0.05
+
+
+def test_plan_critic_flags_cheap_defaults():
+    b = process.Board()
+    b.plan = [{"t": [0, 1], "what": "sun flares", "ease": "linear", "light": "key from flare", "camera": "locked", "sound": "whoosh", "group": "rays"},
+              {"t": [0, 1], "what": "rays", "ease": "ease out", "light": "", "camera": "static", "sound": "", "group": "rays"}]
+    b = process.run_plan(_stages([]), [7], b, critics=[process.plan_critic])
+    texts = " | ".join(i["text"] for t in b.trace for i in t["issues"])
+    assert "linear easing" in texts and "camera never moves" in texts and "stagger" in texts and "no light" in texts
