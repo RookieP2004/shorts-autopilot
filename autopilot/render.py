@@ -180,7 +180,8 @@ def voice_for(ctx, scene):
     return v
 
 
-def caption_chunks(text, t0, t1, per_chunk):
+def caption_chunks(text, t0, t1, per_chunk, layout=None, phrases=None):
+    text = re.sub(r"\[(?:pause \d*\.?\d+|/?slow|/?fast|up|down)\]", " ", text)
     words = text.replace("*", "").split()
     if not words:
         return []
@@ -192,9 +193,19 @@ def caption_chunks(text, t0, t1, per_chunk):
         weights.append(wt)
     tot = sum(weights)
     times, acc = [], t0
-    for wt in weights:
-        times.append(acc)
-        acc += (t1 - t0) * wt / tot
+    if layout and phrases and sum(p["n_words"] for p in phrases) == len(words):
+        k = 0                                          # the pace map knows where each phrase really sits
+        for p, L in zip(phrases, layout):
+            ws = weights[k:k + p["n_words"]]
+            a0, span = t0 + L["start"], L["end"] - L["start"]
+            for wt in ws:
+                times.append(a0)
+                a0 += span * wt / sum(ws)
+            k += p["n_words"]
+    else:
+        for wt in weights:
+            times.append(acc)
+            acc += (t1 - t0) * wt / tot
     chunks, cur = [], []
     for i, w in enumerate(words):
         cur.append(i)
@@ -209,17 +220,44 @@ def caption_chunks(text, t0, t1, per_chunk):
     return out
 
 
+def _speak_all(ctx, log=print):
+    """Every spoken line of the video, voiced with the pace map (autopilot/pace.py) unless voice.pace is false.
+    Lines that share a voice are made together (one model load for Chatterbox)."""
+    from . import pace
+    scenes = ctx.job["scenes"]
+    said = [i for i, s in enumerate(scenes) if s.get("say")]
+    out, groups = {}, {}
+    for i in said:
+        v = voice_for(ctx, scenes[i])
+        groups.setdefault(json.dumps(v, sort_keys=True), (v, []))[1].append(i)
+    for v, idx in groups.values():
+        if v.get("pace", True) is False:
+            for i in idx:
+                out[i] = (audio.narrator(scenes[i]["say"], v.get("voice"), v.get("speed", 1.0), v.get("lang", "en-us"),
+                                         v.get("pitch", 0.0), v.get("warmth", 0.0)), {})
+            continue
+        items = [{"text": scenes[i]["say"], "role": scenes[i].get("role"),
+                  "energy": scenes[i].get("energy", 0.7 if i == said[0] else 0.5),
+                  "first": i == said[0], "last": i == said[-1]} for i in idx]
+        for i, r in zip(idx, pace.speak_lines(items, v, log)):
+            out[i] = r
+    return out
+
+
 def prepare(ctx, log=print):
     st = ctx.style
     per = st["captions"].get("words_per_chunk", 3)
     t = 0.0
+    spoken = _speak_all(ctx, log)
+    ctx.pace_info = {}
     for i, s in enumerate(ctx.job["scenes"]):
         lead = ctx.lead_of(i)
         if s.get("say"):
             v = voice_for(ctx, s)
-            x = audio.narrator(s["say"], v.get("voice"), v.get("speed", 1.0), v.get("lang", "en-us"),
-                               v.get("pitch", 0.0), v.get("warmth", 0.0))
-            log(f"  scene {i}: voice {v.get('voice')} {len(x)/audio.SR:.2f}s")
+            x, info = spoken[i]
+            ctx.pace_info[i] = info
+            log(f"  scene {i}: voice {v.get('voice')} {len(x)/audio.SR:.2f}s"
+                + (f", pace map {len(info.get('phrases', []))} phrases" if info.get("layout") else ""))
         else:
             x = np.zeros(0, dtype=np.float32)
         speech = len(x) / audio.SR
@@ -238,7 +276,10 @@ def prepare(ctx, log=print):
         env = audio.envelope(x, ctx.fps) if len(x) else np.zeros(0)
         ctx.env.append(env)
         ctx.vis.append(audio.visemes(env, audio.brightness(x, ctx.fps)) if len(x) else [])
-        ctx.captions.append(caption_chunks(s.get("caption", s.get("say", "")), lead, lead + speech, per)
+        pi = ctx.pace_info.get(i, {})
+        same = "caption" not in s or s["caption"] == s.get("say")
+        ctx.captions.append(caption_chunks(s.get("caption", s.get("say", "")), lead, lead + speech, per,
+                                           pi.get("layout") if same else None, pi.get("phrases") if same else None)
                             if s.get("say") else [])
         ctx.dur.append(dur)
         ctx.frames.append(frames)
@@ -595,6 +636,7 @@ def render(job_path, out_dir, root=ROOT, workers=None, log=print):
     except Exception:
         info_credits = []
     info = {"duration": round(total, 2), "frames": sum(ctx.frames), "scenes": n, "credits": info_credits,
+            "scene_starts": [round(x, 3) for x in ctx.start],
             "size_mb": round(os.path.getsize(final) / 1e6, 1), "w": ctx.W, "h": ctx.H,
             "scene_starts": [round(s, 2) for s in ctx.start]}
     try:                                                 # measured, not heard: loudness, sync, clutter, balance
@@ -618,6 +660,20 @@ def render(job_path, out_dir, root=ROOT, workers=None, log=print):
             info["voice"] = {"clear": sum(r["ok"] for r in vr), "lines": len(vr)}
         except Exception as e:
             log(f"voice: skipped ({str(e)[:120]})")
+    if getattr(ctx, "pace_info", None) and not os.environ.get("NO_PACE_CHECK"):
+        try:                                             # did Ved's delivery follow the pace map? (measured, never blocking)
+            from . import pace
+            rows = [(np.asarray(ctx.vo[i], np.float32), inf, pace.plan_line(ctx.job["scenes"][i]["say"])[0])
+                    for i, inf in ctx.pace_info.items() if inf.get("layout")]
+            if rows:
+                pr = pace.analyze(rows)
+                with open(os.path.join(out_dir, "pace.json"), "w") as f:
+                    json.dump(pr, f, indent=1, default=float)
+                log(pace.line(pr))
+                info["pace"] = {k: pr[k] for k in ("pass", "rate_follow", "f0_range_st", "stress_lift_st", "ends_right",
+                                                   "pause_err_s")}
+        except Exception as e:
+            log(f"pace: skipped ({str(e)[:120]})")
     with open(os.path.join(out_dir, "render.json"), "w") as f:
         json.dump(info, f, indent=2)
     log(f"done -> {final}")

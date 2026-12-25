@@ -153,6 +153,20 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   abrupt transitions, light recipe and techniques per shot, sound per beat. Every rule above still holds (gate, qa,
   November quality, our own base in every Short, no country outlines). Full map: docs/production-map.md; atlas:
   channel/atlas/style_atlas.json; hot words: channel/atlas/lexicon.json.
+- **Ved's pace (owner, permanent, 2026-12-25: "pace should look like a human speaking, not a computer narrating").**
+  Every line goes through the pace map (autopilot/pace.py, docs/pace.md): phrases get their own speed (numbers and
+  punch lines slower, asides and lists quicker), planned pauses, stressed words lifted, statements falling and yes/no
+  questions rising. Mark the words that matter with `*word*` in the script; use `[slow]`, `[fast]`, `[pause 0.4]`,
+  `[up]`, `[down]` where a line needs a special delivery. Read the `pace:` line after rendering; WEAK means re-mark
+  the script (stress, punctuation) and render again. Engine: Kokoro (Ved's own voice) unless the owner switches
+  voice.engine to "chatterbox".
+- **Graphics checklist (owner, permanent, 2026-12-25: "adding it properly is the best thing").** After the render, run
+  `python -m autopilot graphcheck jobs/<id>/job.json jobs/<id>/out/final.mp4` and open out/graphcheck.jpg: each shot is
+  checked against its style's light kind (exposure, contrast, saturation, texture, grain, bloom, vignette, warm/cool
+  grade, motion), the plan's hot words for that beat, and picture quality (blown highlights, crushed shadows, burnt or
+  washed-out colour, colour cast, hue harmony, grade jumps, softness, noise, banding, compression blocks, frozen frames,
+  stutter, Ved lit like his set with a contact shadow). Fix every red, judge the blue eye lines by looking, and answer
+  qa.json's `graphics_red`. What raises and lowers quality: docs/graphics-checklist.md.
 - **Style skills and hot words (owner, 2026-12-25).** Two more style skills and a set of rendering techniques are part of
   the setup: the Explainer Video skill (132 three.js/Canvas templates), the C++ 3D Styles library (630 C++ film styles, best
   for one beautiful 2-5 s 3D moment), the ten hot-word film styles (Clockwork Macro,
@@ -387,6 +401,9 @@ townspeople) because each run copied the previous job. Never again:
   before planning. Budget ~10-15 min of Blender for the plates; slot a starts at 13:06 and posts by schedule, so there is time.
 - The gate now fails: scene3d as a set (it is only a small inset), fewer than 60% of scenes on a real set (Blender plate/shot
   or a rendered 3D clip from assets), and townspeople in fewer than 2 scenes.
+- **Graphics checklist before the eye check (mandatory, 2026-12-25):** `python -m autopilot graphcheck jobs/<id>/job.json
+  jobs/<id>/out/final.mp4`; open out/graphcheck.jpg with Read; fix the reds; write the production plan to
+  jobs/<id>/plan.json (`autopilot plan ... --out`) so the check knows each beat's style and hot words.
 - **Visual check by eye before upload (mandatory):** `python -m autopilot qa jobs/<id>/job.json jobs/<id>/out/final.mp4`
   writes contact sheets (a frame every 0.5 s) and `jobs/<id>/qa.json`. Read every sheet and the reference sheet, answer each
   question honestly (text touching text, text cut off or past its card, text over Ved or Ved over text, props through

@@ -281,6 +281,7 @@ def transition_layer(beats, styles, shots):
 
 def light_layer(beat, style, lex):
     rec = dict(lex["light_recipes"][style["light"]])
+    rec["kind"] = style["light"]
     rec["mood"] = lex["mood_light"].get(beat.get("mood") or style["mood"], "")
     t = (style["name"] + " " + style["text"]).lower()
     tech = []
@@ -333,7 +334,9 @@ def plan(idea, beats=None, seed=7, recent=()):
                                          "continent": s["continent"], "dim": s["dim"], "status": s["status"],
                                          "why": why[i]},
                           "ved": ved_layer(L1, b, s), "shot": shots[i], "light": light_layer(b, s, lex),
-                          "transition_out": trans[i] if i < len(trans) else None})
+                          "transition_out": trans[i] if i < len(trans) else None,
+                          "hot_words": [w["word"] for w in lex["words"] if s["id"] in w.get("styles", ())
+                                        and w["kind"] in ("style", "technique", "lighting", "texture", "camera")][:6]})
     snd = sound_layer(L1, L3, styles, trans)
     for b, c in zip(beats_out, snd["per_beat"]):
         b["sound"] = c

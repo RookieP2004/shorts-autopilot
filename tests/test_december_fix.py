@@ -202,3 +202,41 @@ def test_ved_has_the_new_role_outfits():
     plain = v.figure(pose="explain")
     for w in ("labcoat,stethoscope,badge", "hardhat,hivis", "trench"):
         assert v.figure(pose="explain", wear=w) != plain
+
+
+def test_pace_map_kinds():
+    from autopilot import pace
+    clean, ph = pace.plan_line("Hey, ever wondered why you can't feel it? You fly at *half a million* miles an hour. "
+                               "And yet... nothing. Clue two: [slow]it never stops[/slow].", first=True)
+    kinds = [p["kind"] for p in ph]
+    assert "*" not in clean and "[" not in clean
+    assert kinds[0] == "hook" and "question" in kinds and "number" in kinds and "label" in kinds
+    q = ph[kinds.index("question")]
+    assert q["end"] == "rise"
+    num = ph[kinds.index("number")]
+    words = num["text"].split()
+    assert {words[j] for j in num["stress"]} >= {"half", "million"} and "a" not in {words[j] for j in num["stress"]}
+    assert num["rate"] < 1.0
+    yet = [p for p in ph if p["text"].startswith("And yet")][0]
+    assert yet["end"] == "level" and yet["after"] >= 0.35
+    slow = ph[-1]
+    assert slow["rate"] < 0.95
+    _, wh = pace.plan_line("Why does it fall?")
+    assert wh[0]["end"] == "fall"
+
+
+def test_graphcheck_measures_style_and_quality():
+    import numpy as np
+    from autopilot import graphcheck as G
+    rng = np.random.default_rng(1)
+    clean = np.full((480, 270, 3), 128, np.uint8)
+    blown = clean.copy(); blown[:200] = 255
+    m1, m2 = G.measure(clean), G.measure(blown)
+    assert m2["clip_hi"] > 0.3 and m1["clip_hi"] < 0.01
+    grainy = np.clip(clean + rng.normal(0, 6, clean.shape), 0, 255).astype(np.uint8)
+    assert G.measure(grainy)["grain"] > m1["grain"]
+    frames = np.stack([np.roll(grainy, k, axis=1) for k in range(8)])
+    items, eyes, _ = G.check_shot(frames, None, "film-archival", ["Film grain", "Soft shadows"], None)
+    names = {i["check"] for i in items}
+    assert "Film grain" in names and "no blown highlights" in names and "darker corners (vignette)" in names
+    assert any("Soft shadows" in e for e in eyes)

@@ -37,7 +37,7 @@ def _num(tok):
 
 def words(text):
     """Normalised word list: lowercase, numbers spelled out, %/₹/$ as words, punctuation gone."""
-    t = text.replace("*", "").replace("%", " percent").replace("₹", " rupees ").replace("$", " dollars ")
+    t = re.sub(r"\[(?:pause \d*\.?\d+|/?slow|/?fast|up|down)\]", " ", text).replace("*", "").replace("%", " percent").replace("₹", " rupees ").replace("$", " dollars ")
     t = re.sub(r"(\d),(\d)", r"\1\2", t)
     out = []
     for tok in re.findall(r"[A-Za-z']+|\d+(?:\.\d+)?", t):

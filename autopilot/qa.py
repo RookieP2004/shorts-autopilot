@@ -23,6 +23,8 @@ QUESTIONS = {
     "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
     "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed "
                        "Blender set with townspeople?",
+    "graphics_red": "Run `python -m autopilot graphcheck jobs/<id>/job.json <video>` and open out/graphcheck.jpg: is any "
+                    "check still red, or does any shot miss its style's light, texture or hot words (the eye lines)?",
     "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished "
                          "(dressed set, soft light, depth, clean cards)? Answer yes or no.",
 }

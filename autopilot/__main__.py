@@ -22,6 +22,11 @@ from .spec import ROOT, job_style, load_characters, load_json, load_style, valid
 
 
 def main(argv=None):
+    import sys as _sys
+    _a = list(_sys.argv[1:] if argv is None else argv)
+    if _a and _a[0] in ("pace", "graphcheck"):            # these take their own options
+        mod = __import__(f"autopilot.{_a[0]}", fromlist=["main"])
+        raise SystemExit(mod.main(_a[1:]))
     ap = argparse.ArgumentParser(prog="autopilot")
     sub = ap.add_subparsers(dest="cmd", required=True)
     v = sub.add_parser("validate"); v.add_argument("job")
@@ -36,6 +41,8 @@ def main(argv=None):
     at = sub.add_parser("atlas"); at.add_argument("rest", nargs="*")
     lx = sub.add_parser("lexicon"); lx.add_argument("rest", nargs="*")
     pl = sub.add_parser("plan"); pl.add_argument("rest", nargs=argparse.REMAINDER)
+    pc = sub.add_parser("pace"); pc.add_argument("rest", nargs=argparse.REMAINDER)
+    gc = sub.add_parser("graphcheck"); gc.add_argument("rest", nargs=argparse.REMAINDER)
     pc = sub.add_parser("postcheck"); pc.add_argument("id", nargs="?"); pc.add_argument("--stale-reels", action="store_true")
     qa = sub.add_parser("qa"); qa.add_argument("job"); qa.add_argument("video")
     sc = sub.add_parser("schedule"); sc.add_argument("--date", default=None); sc.add_argument("--slot", default="a")
@@ -97,6 +104,12 @@ def main(argv=None):
     elif args.cmd == "plan":
         from .production import main as prm
         raise SystemExit(prm(args.rest))
+    elif args.cmd == "pace":
+        from .pace import main as pcm
+        raise SystemExit(pcm(args.rest))
+    elif args.cmd == "graphcheck":
+        from .graphcheck import main as gcm
+        raise SystemExit(gcm(args.rest))
     elif args.cmd == "makeup":
         from .makeup import main as mkm
         raise SystemExit(mkm(["--start", args.start] if args.start else []))
