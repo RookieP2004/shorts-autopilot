@@ -40,7 +40,7 @@ DOMAINS = {   # topic domain -> (keywords, Ved's wardrobe, music palette, stock 
               "trade", "blazer", "lofi", ("Mischievous", "Elegant")),
     "history": ("history war empire ancient king queen century medieval roman egypt revolution titanic invention 19",
                 "scarf", "doc", ("Tense", "Awe")),
-    "dark": ("scam crime cartel mafia smuggling laundering hacker heist murder secret conspiracy fraud drug trade",
+    "dark": ("scam crime cartel mafia smuggling smuggle laundering launder hacker heist murder secret conspiracy fraud drug trade",
              "trench", "night", ("Tense", "Eerie")),
     "physics": ("physics quantum atom energy gravity light speed time heat sound wave relativity magnet",
                 "goggles", "wonder", ("Awe", "Kinetic")),
@@ -60,6 +60,10 @@ SKELETON = [("hook", "hook"), ("setup", None), ("mechanism", "mechanism"), ("mec
 STATUS_W = {"house": 1.0, "adapt": 0.8, "study": 0.45, "needs-skill": 0.3, "low-fit": 0.15, "excluded": 0.0}
 CHARSTYLE = {"painted": "ink", "layered-paper": "riso", "film-archival": "film", "flat-graphic": None, "physical-3d": None,
              "emissive": None, "dream": None}
+VED_DRAWN = {"physical-3d": "2.5D rig shaded by the set's key, contact shadow on its floor",
+             "emissive": "2.5D rig lit from one side by the glow's colour",
+             "dream": "rig with a soft glow, colours pushed to the dream palette",
+             "flat-graphic": "flat vector with the style's tinted drop shadow"}
 VED_SHOTS = ["wide", "medium", "close", "walk", "back", "low", "high"]
 SMALL_SFX = {"Data & Diagrams": "tick", "Type & Motion Graphics": "pop", "Screens & Tech": "click", "Paper & Print": "paper",
              "Paint & Ink": "marker", "Cinema & Archive": "projector", "Clay & Miniatures": "pop",
@@ -82,7 +86,8 @@ def idea_layer(idea):
     words = " " + re.sub(r"[^a-z0-9 ]", " ", idea.lower()) + " "
     words = " " + " ".join(w[:-1] if w.endswith("s") and len(w) > 3 else w for w in words.split()) + " " + words
     sc = {d: sum(1 for w in v[0].split() if f" {w} " in words) for d, v in DOMAINS.items()}
-    dom = max(sc, key=sc.get) if max(sc.values()) else "everyday"
+    order = ["dark"] + [d for d in DOMAINS if d != "dark"]          # dark files win ties: they need the documentary rules
+    dom = max(order, key=lambda d: sc[d]) if max(sc.values()) else "everyday"
     fmt = next((f for f, rx in FORMATS.items() if re.search(rx, idea.lower())), "explainer")
     return {"idea": idea, "domain": dom, "format": fmt, "mood": DOMAINS[dom][3][0], "alt_mood": DOMAINS[dom][3][1]}
 
@@ -121,7 +126,7 @@ def style_layer(L1, beats, atlas, seed=7, recent=()):
     def fit(s, beat):
         t = " ".join([s["name"], s.get("category", ""), s["text"]]).lower()
         dom = sum(1 for w in dom_words.split() if w in t)
-        return (2.0 * (beat["purpose"] in s["purposes"]) + 0.6 * min(dom, 3) +
+        return (2.0 * (beat["purpose"] in s["purposes"]) + 1.0 * min(dom, 3) +
                 0.8 * (s["mood"] in DOMAINS[L1["domain"]][3]) + 1.5 * STATUS_W[s["status"]] -
                 1.2 * ("country outlines" in s.get("note", "")))          # our rule: never draw country outlines
 
@@ -140,7 +145,12 @@ def style_layer(L1, beats, atlas, seed=7, recent=()):
         else:
             base = prev or home
             ent = [by[x] for x in base["entangled"] if x in by and by[x] in pool]
-            far = sorted(pool, key=lambda s: -(fit(s, b) * (0.4 + amplitude(base, s)) + rng.random() * 0.6))[:12]
+            def on_topic(s):                                   # a jump still has to be about the topic or the beat
+                t = " ".join([s["name"], s.get("category", ""), s["text"]]).lower()
+                return b["purpose"] in s["purposes"] or sum(1 for w in dom_words.split() if w in t) >= 1
+            jump_pool = [s for s in pool if on_topic(s)] or pool
+            far = sorted(jump_pool, key=lambda s: -(fit(s, b) * (0.4 + amplitude(base, s)) + rng.random() * 0.6))[:12]
+            ent = [s for s in ent if on_topic(s)]
             cands = ent + far
             cands = sorted(cands, key=lambda s: -(fit(s, b) + 1.2 * (s in ent) + rng.random() * 0.5))
             pick = cands[0]
@@ -198,8 +208,13 @@ def style_layer(L1, beats, atlas, seed=7, recent=()):
         i = max(range(len(beats)), key=lambda k: (beats[k]["role"] == "payoff") * 2 + (beats[k]["purpose"] in ("place", "people", "story")))
         planned = chosen[i]
         treats = [s for s in atlas["styles"] if s["source"] == "house"]
-        tr = min(treats, key=lambda t: _dist(planned, t))
-        chosen[i] = dict(by[base_id], treat=tr["slug"] if _dist(planned, tr) < 50 else None, echo=planned["name"])
+        if L1["domain"] == "dark":
+            fitting = [t for t in treats if "dark" in t["purposes"]]
+        else:
+            fitting = [t for t in treats if t["mood"] == beats[i]["mood"] or beats[i]["purpose"] in t["purposes"]] or treats
+        tr = min(fitting, key=lambda t: _dist(planned, t))
+        ok = tr["continent"] == planned["continent"] or _dist(planned, tr) < 40
+        chosen[i] = dict(by[base_id], treat=tr["slug"] if ok else None, echo=planned["name"])
         why[i] = (f"back to our own base ({by[base_id]['name']})" +
                   (f", re-styled with the {tr['slug']} treatment to echo {planned['name']}" if chosen[i]["treat"] else ""))
     return chosen, why, home
@@ -214,7 +229,7 @@ def ved_layer(L1, beat, style):
         energy = max(energy, 0.85)                       # the hook and the twist always land with energy
     expr = {"hook": "surprised", "twist": "surprised", "payoff": "smirk", "setup": "smile"}.get(beat["role"], "neutral")
     return {"wear": wear, "manner": {"energy": energy, "calm": round(1 - energy, 2), "expr": expr},
-            "drawn_as": CHARSTYLE.get(style["light"]) or "flat vector, lit like the shot",
+            "drawn_as": CHARSTYLE.get(style["light"]) or VED_DRAWN.get(style["light"], "flat vector, lit like the shot"),
             "treat": style["slug"] if style["source"] == "house" else style.get("treat"),
             "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"}
 
