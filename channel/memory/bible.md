@@ -437,3 +437,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-13 | 6, 7, 10, 11 | big-question 0.14 -> 0.16, scale-shock 0.13 -> 0.11; everyday-object contradiction hook preferred; heatmap times judged next week; caption shapes at most twice a week | review 2026-12-13 |
 | 2026-12-14 | 3 | Instagram Reel now goes out at the same time the Short goes public on YouTube (queued, run wakes itself with send_later; postcheck --stale-reels as a safety net) | owner: "Reel waits for YT time" |
 | 2026-12-20 | 6, 7, 10 | myth-bust 0.21 -> 0.19, deep-question 0.05 -> 0.07; Shorts 30-36 s; contradiction hook no longer preferred (object in the hand only); late uploads keep 5 h spacing | review 2026-12-20 |
+| 2026-12-25 | 3 | added style skills: Explainer Video (132 templates), the ten hot-word film styles, and the rendering techniques with their libraries (docs/style-skills.md); demo until approved | owner: "add these... we want to use these as skills" |

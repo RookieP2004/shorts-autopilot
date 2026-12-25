@@ -1,0 +1,13 @@
+{
+  "name": "explainer-fx",
+  "private": true,
+  "description": "3D effect libraries for The Explainer's three.js shots (owner 2026-12-25). See docs/style-skills.md.",
+  "dependencies": {
+    "three": "~0.187.0",
+    "three.quarks": "^0.18.0",
+    "n8ao": "^2.1.2",
+    "postprocessing": "^6.39.6",
+    "three-good-godrays": "^0.12.2",
+    "@dgreenheck/ez-tree": "^1.1.0"
+  }
+}

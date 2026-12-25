@@ -12,3 +12,4 @@ motion/.bundle/
 third_party/lemo/core/audio/instruments/
 third_party/lemo/.release/
 third_party/lemo/core/assets/
+fx/node_modules/

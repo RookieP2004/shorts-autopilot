@@ -55,6 +55,7 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 ## 0. Start of every run
 1. **Repo**: `add_repo(owner="RookieP2004", repo="shorts-autopilot", access="push")`, run the clone command it returns, then
    `register_repo_root`. If the repo can't be attached, stop and tell the owner.
+   Then `sh scripts/fetch_style_skills.sh` (the style skills and 3D effect libraries, docs/style-skills.md).
    **Slot a only, right after cloning:** `python -m autopilot makeup --start <id>`, then commit and push
    `channel/runs/<id>.started` at once (owner, 2026-12-20: a run that dies must not leave a silent missing day; the bonus
    runs use this marker to tell a dead run from one still working).
@@ -145,6 +146,13 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   `keys`, a `"view": "back"` over-the-shoulder look at the thing he explains, a `"angle": "low"` hero or `"high"` angle),
   steer his eyes with `"turn"` / `"look_at"` toward what he talks about, and use `"calm"` for serious beats. The gate counts
   the kinds of shot. Keys: docs/job-spec.md "Ved moves like a real person"; demo jobs/2026-12-09-ved-moves.
+- **Style skills and hot words (owner, 2026-12-25).** Two more style skills and a set of rendering techniques are part of
+  the setup: the Explainer Video skill (132 three.js/Canvas templates), the ten hot-word film styles (Clockwork Macro,
+  Living Woodblock, Clay Motion, Light Painting, Tiny World, Pop-Up Book, Blown Glass, Folk Art, Living Oil Paint, Knitted
+  World) and the techniques (displacement mapping, fractal trees, alpha masking, procedural textures, soft shadows, ambient
+  occlusion, planar reflection, flow maps, particles, volumetric lighting, emission + bloom). Name them in the plan; the
+  table in docs/style-skills.md says which tool makes each. Mixed in, never replacing Ved, the cast or the town; new looks
+  are DEMO until the owner approves; techniques from the templates, never another channel's identity.
 - **Art styles chosen by the moment (owner, permanent, 2026-12-09: "something is suitable for some style... storytelling,
   history, mapping... make smart decisions... uniqueness and variety, feel new and active").** Our 3D world (island, city,
   town, townspeople) is the home base and Ved is the only constant (roles, occasional wardrobe). Every Short mixes several
