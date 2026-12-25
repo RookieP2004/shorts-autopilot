@@ -36,6 +36,45 @@ Use one or two per Short, for the moment they fit (see "Art styles chosen by the
 cast are re-dressed in the same style for that beat. `node render.mjs <scene> --video` in `/tmp/code-animation/kit`
 renders the included films (study only).
 
+## 2b. C++ 3D Styles: 630 film styles (petergpt/cpp-3d-styles, MIT)
+Clone: `/tmp/cpp-3d-styles`. Each style is a six-second C++ film with a recipe (form, surface, light, motion, the frame
+to check). It is the best-looking 3D we can make here: a 1024x576 frame renders in about 6-13 s on our two cores,
+compile included (tested 2026-12-25 on ten styles, sheet in the owner's chat). Needs only clang++/g++ (C++20) and FFmpeg.
+
+Find a look (from `/tmp/cpp-3d-styles`): `python3 styles.py find "<material, light or movement>"`, `show <n>`,
+`code <n>` (which functions to change), `extract <n> /tmp/study-<n>`, then `bash run.sh --preview <frame>` in the study
+folder. `tools/render.py --solo <file.cpp>` compiles an adapted shot whose `main(width, height, first, count)` takes any
+size, so portrait 1080x1920 works for an adapted scene (the stock clips are 16:9).
+
+The owner's hot words in this library (the poster frame each rendered here):
+
+| Hot word | Style no. |
+|---|---|
+| Clay Motion | #370 Claymation |
+| Clockwork Macro | #19 Folded brass automata, #441 Stacked focal relief (gears) |
+| Tiny World | #271 Tilt-shift miniatures, #241 Miniature diorama, #612 Tilt-shift time-lapse |
+| Knitted World | #419 Needle-felt stop motion, #10 Cable-knit relief |
+| Blown Glass | #42 Prismatic lantern glass, #9 Cathedral flash glass |
+| Pop-Up Book | #426 Dimensional paper animation |
+| Light Painting | #208 Torch calligraphy, #584 Rear-curtain flash, #450 star trails |
+| Living Oil Paint | #8 Sunlit impasto, #116 Palette knife swipes |
+| Living Woodblock | #305 Ukiyo-e woodblock printing, #326 Cordel woodcut |
+| Volumetric lighting | #569 Searchlight in sea fog, #163 Sunlight through lace |
+
+How it fits a Short: like a Cutaway shot, 2-5 s for one moment that needs a beautiful real 3D look. Adapt the style's
+C++ to our story and props (never use its own characters or story), render it as a plate or short clip, and put Ved and
+the house cards over it as usual (2D characters in a 3D world). Cost: a portrait frame takes roughly 3x a 1024 frame,
+so a 4 s shot at 24 fps is about 30-45 min here; prefer a few rendered angles animated in 2D, or one short moving shot.
+Leave out the "Sora in C++" and "Parkour" films: they rebuild other companies' launch videos.
+
+## 2c. Motion direction checklist (from the owner's Motion Director skill, kept on his laptop)
+Every animated piece is planned beat by beat (time, what moves from where to where, easing, light, camera, sound) and
+checked against: nothing organic moves at constant speed or in straight lines; things that settle use springs; groups
+start 30-80 ms apart; attached parts (hair, cloth, tails, a second text line) arrive 40-120 ms after the lead; a small
+wind-up before big moves; one light direction for every highlight and shadow, soft shadows tinted by the background;
+the camera always moves a little (push-ins, drift, parallax by depth layer); every visible event has a sound cue, cuts
+and landings on the beat or a stressed word. Ved's rig (acting.py) and the director gate already cover most of this.
+
 ## 3. Rendering techniques (the second list)
 Blender (our 3D) has all of these built in; the libraries are for three.js shots (Remotion `Hero3D`, Reelsmith looks,
 Explainer Video templates). Installed in `fx/node_modules` (three pinned to 0.187, the newest all of them accept).

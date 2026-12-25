@@ -9,7 +9,9 @@ EV="$HOME/.cache/doorlessai/explainer-video"                     # the path its 
 CA=/tmp/code-animation
 [ -f "$CA/SKILL.md" ] || git clone -q --depth 1 https://github.com/krisuuu2/code-animation-skill "$CA"
 [ -d "$CA/kit/node_modules" ] || (cd "$CA/kit" && npm install --silent --no-audit --no-fund >/dev/null 2>&1 || true)
+CP=/tmp/cpp-3d-styles                                             # 630 C++ film styles (petergpt/cpp-3d-styles, MIT)
+[ -f "$CP/styles.py" ] || git clone -q --depth 1 https://github.com/petergpt/cpp-3d-styles "$CP"
 NZ=/tmp/webgl-noise
 [ -d "$NZ" ] || git clone -q --depth 1 https://github.com/stegu/webgl-noise "$NZ"
 (cd "$ROOT/fx" && [ -d node_modules/three ] || npm install --silent --no-audit --no-fund >/dev/null 2>&1)
-echo "style skills: explainer-video -> $EV | code-animation -> $CA | noise -> $NZ | effects -> fx/node_modules"
+echo "style skills: explainer-video -> $EV | code-animation -> $CA | cpp-3d-styles -> $CP | noise -> $NZ | effects -> fx/node_modules"

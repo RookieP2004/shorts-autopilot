@@ -147,7 +147,8 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   steer his eyes with `"turn"` / `"look_at"` toward what he talks about, and use `"calm"` for serious beats. The gate counts
   the kinds of shot. Keys: docs/job-spec.md "Ved moves like a real person"; demo jobs/2026-12-09-ved-moves.
 - **Style skills and hot words (owner, 2026-12-25).** Two more style skills and a set of rendering techniques are part of
-  the setup: the Explainer Video skill (132 three.js/Canvas templates), the ten hot-word film styles (Clockwork Macro,
+  the setup: the Explainer Video skill (132 three.js/Canvas templates), the C++ 3D Styles library (630 C++ film styles, best
+  for one beautiful 2-5 s 3D moment), the ten hot-word film styles (Clockwork Macro,
   Living Woodblock, Clay Motion, Light Painting, Tiny World, Pop-Up Book, Blown Glass, Folk Art, Living Oil Paint, Knitted
   World) and the techniques (displacement mapping, fractal trees, alpha masking, procedural textures, soft shadows, ambient
   occlusion, planar reflection, flow maps, particles, volumetric lighting, emission + bloom). Name them in the plan; the
