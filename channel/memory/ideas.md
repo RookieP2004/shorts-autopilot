@@ -242,3 +242,5 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | the body] Your skeleton rebuilds itself about every 10 years · osteoclasts and osteoblasts remodel bone; picturable, "you" angle; review 2026-12-20 · verify
 - [what-if | animals and nature] What if wolves came back to your town? · animals lane is strong (wolves 1,064); grounded in real recolonisation (Europe, California) · verify
 - [big-question | the body] Why do your teeth chatter when you're cold? · shivering as a heater you can feel; winter tie-in · verify
+- [what-if | cosmos and physics] What if Earth suddenly stopped spinning? · you'd keep going at up to ~1,000 mph (sofa Short follow-up) · runner-up 2026-12-25 · verify
+- [big-question | cosmos and physics] Why don't astronauts feel 17,500 mph? · free fall + steady orbit, the ISS as Galileo's ship · runner-up 2026-12-25 · verify (NASA)

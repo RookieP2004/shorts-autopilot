@@ -1,0 +1,1487 @@
+{
+ "id": "2026-12-25-a",
+ "title": "You're doing 514,000 mph on your sofa. Why can't you feel it? 🛋️",
+ "description": "Sitting still on your sofa, you're moving fast: Earth spins you at up to about 1,000 mph, it carries you around the Sun at about 67,000 mph, and the Sun drags the whole solar system around the Milky Way at about 514,000 mph (828,000 km/h). So why can't you feel any of it? Galileo worked it out in 1632 with a ship: below deck on a ship gliding smoothly, flies, fish and dripping water behave exactly as they do in port. It's the same on a smooth flight, where your drink sits still at hundreds of miles an hour. Your body can't feel speed, only changes in speed: brakes, bumps and turns. Earth never brakes, and the pull from its spin is only about 0.3% of gravity. Merry Christmas from a very fast sofa.\n\nSources: Space.com, 'Why can't we feel the Earth moving?'; Live Science, 'Why don't we feel Earth spinning?'; NASA StarChild (Sun's speed around the galaxy); Wikipedia, 'Galileo's ship'; NRAO, 'Why can't we feel Earth's motion?'.\nAll art is our own original illustration.",
+ "tags": [
+  "why can't we feel the earth moving",
+  "how fast is earth moving",
+  "earth speed",
+  "galileo",
+  "relativity",
+  "physics",
+  "space",
+  "christmas",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#physics",
+  "#space"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#space",
+   "#astronomy",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "why you can't feel Earth's motion: spin ~1,000 mph, orbit ~67,000 mph, Sun around the Milky Way ~514,000 mph (NASA); Galileo's ship (1632): steady motion can't be felt from inside; a smooth flight's still drink; the body feels only changes in speed (brakes, bumps, turns); Earth never brakes and its spin's pull is ~0.3% of gravity; payoff 'Merry Christmas from a sofa doing half a million'",
+  "hook": "number-shock",
+  "idea_source": "viral-shaped (a mind-blowing speed made simple with one plane drink) + trending (Christmas Day on the sofa) + a thing you feel in your own life (insights 12-20); lane cosmos and physics",
+  "lane": "cosmos and physics",
+  "role": "fellow friend",
+  "explain": "case file (the case of the missing speed: three clues, a suspect, the reveal)",
+  "role_visual": "Friend Ved at home on Christmas Day: he strolls into his own living room in sunglasses past the tree and the stockings, cousin Mia and uncle Ray on the rug, cocoa and cookies on the coffee table with his brass orrery; then on a flight with them",
+  "styles": [
+   "blender-3d",
+   "living-room-plates",
+   "cabin-plates",
+   "treat:woodcut",
+   "treat:dither",
+   "RS-20",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "Ved speaks at 1.22x (job voice speed) to meet the 2.6 words/s bar",
+  "sources": [
+   "https://www.space.com/astronomy/earth/why-cant-we-feel-the-earth-moving",
+   "https://www.livescience.com/physics-mathematics/why-dont-we-feel-earth-spinning",
+   "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question18.html",
+   "https://en.wikipedia.org/wiki/Galileo%27s_ship",
+   "https://public.nrao.edu/?p=17836"
+  ],
+  "humour": {
+   "trend": "the rising 'Doomsday interview' TikTok format (being obsessed with a topic nobody else cares about), redrawn as our own card: 'me explaining this at Christmas dinner: nobody asked' (no clip, no real person)",
+   "beat": "side_eye",
+   "scene": 8
+  },
+  "claims": [
+   {
+    "claim": "Earth's spin carries you at up to ~1,000 mph; its orbit is ~67,000 mph",
+    "tag": "PROVEN",
+    "source": "https://www.space.com/astronomy/earth/why-cant-we-feel-the-earth-moving"
+   },
+   {
+    "claim": "the Sun circles the Milky Way at ~828,000 km/h (~514,000 mph)",
+    "tag": "PROVEN",
+    "source": "https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question18.html"
+   },
+   {
+    "claim": "Galileo's 1632 ship: steady motion can't be detected from inside",
+    "tag": "PROVEN",
+    "source": "https://en.wikipedia.org/wiki/Galileo%27s_ship"
+   },
+   {
+    "claim": "we feel acceleration, not steady speed; a cruising plane feels still",
+    "tag": "PROVEN",
+    "source": "https://www.space.com/astronomy/earth/why-cant-we-feel-the-earth-moving"
+   },
+   {
+    "claim": "Earth's spin pull at the equator ~0.03 m/s^2 (~0.3% of gravity)",
+    "tag": "PROVEN",
+    "source": "https://www.livescience.com/physics-mathematics/why-dont-we-feel-earth-spinning"
+   },
+   {
+    "claim": "the orrery and cabin shots are illustrations",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "514,000 *MPH*",
+  "title_y": 0.2,
+  "title_size": 150,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd7a0",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#3a1c5a",
+   "#ff8a4a"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-25-a/assets/plate_lr_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.66,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   },
+   {
+    "type": "image",
+    "path": "jobs/2026-12-25-a/assets/orrery.png",
+    "x": 0.28,
+    "y": 0.62,
+    "w": 0.42,
+    "enter": "none"
+   }
+  ]
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.22
+ },
+ "assets_script": "jobs/2026-12-25-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "On your sofa, you're flying at *half a million* miles an hour.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-25-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "514,000 *MPH*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 120,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "your sofa, through the galaxy",
+     "x": 0.5,
+     "y": 0.27,
+     "at": 1.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "RIGHT NOW"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "So why can't you feel it? Let's crack the *case*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.56
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.545
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2382,
+     "y": 0.5552,
+     "h": 0.263,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#d23a34"
+       ],
+       "top": [
+        "#2f8a52",
+        "jacket"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7882,
+     "y": 0.5705,
+     "h": 0.3014,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "round",
+       "hair": [
+        "#7a7a7a",
+        "short"
+       ],
+       "top": [
+        "#d23a34",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.4822,
+     "y": 0.6602,
+     "h": 0.5494,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.3
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.4051,
+       "y": 0.7739,
+       "scale": 1.5588
+      },
+      {
+       "t": 1.1,
+       "x": 0.4822,
+       "y": 0.6602,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.3,
+     "rig_args": {
+      "wear": "sunglasses"
+     }
+    },
+    {
+     "type": "hud",
+     "label": "the case of the",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "MISSING SPEED",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Clue one: Earth's spin, up to a thousand *miles an hour*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_sofa.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.3,
+     "y": 0.98,
+     "h": 0.78,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.1
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.7
+    },
+    {
+     "type": "hud",
+     "label": "clue 1: the spin",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "1,000 MPH"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Clue two: it laps the Sun at *sixty-seven thousand*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-25-a/shots/b_orrery.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "clue 2: the lap",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "67,000 MPH"
+    }
+   ]
+  },
+  {
+   "pad": 0.5,
+   "lead": 0.04,
+   "say": "Clue three: the Sun drags us round the *galaxy*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.5,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-20",
+     "x": 0.5,
+     "y": 0.42,
+     "w": 0.86,
+     "h": 0.6,
+     "at": 0.0,
+     "props": {
+      "title": "CLUE 3",
+      "steps": [
+       [
+        "EARTH",
+        "1,000 MPH",
+        "#4f9be8"
+       ],
+       [
+        "SUN",
+        "67,000 MPH",
+        "#ffcf3a"
+       ],
+       [
+        "GALAXY",
+        "514,000 MPH",
+        "#c08aff"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Suspect one: gravity? *Nope*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.55,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.58,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.595,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "point",
+     "x": 0.7882,
+     "y": 0.5705,
+     "h": 0.3014,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "shrug",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "round",
+       "hair": [
+        "#7a7a7a",
+        "short"
+       ],
+       "top": [
+        "#d23a34",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.3947,
+     "y": 0.6073,
+     "h": 0.4092,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "crossed",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.75
+    },
+    {
+     "type": "stamp",
+     "text": "NOT IT",
+     "tone": "red",
+     "angle": -6,
+     "size": 90,
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Galileo cracked it in *1632*.",
+   "treat": "woodcut",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.0,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.42,
+     "y": 0.94,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.15,
+     "look_at": 0.75
+    },
+    {
+     "type": "hud",
+     "label": "Galileo's ship, 1632",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "THE REVEAL"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "On a smooth flight, your soda sits perfectly *still*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-25-a/shots/c_soda.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "cruising at",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "~550 MPH"
+    }
+   ]
+  },
+  {
+   "dur": 1.7,
+   "captions": false,
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_cab_tray.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.12
+      },
+      {
+       "t": 1.8,
+       "scale": 1.25
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.8,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.5,
+    "who": "ved",
+    "text": "me explaining this at Christmas dinner: *nobody asked*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "You can't feel *speed*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_cab_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.5568,
+     "y": 0.5467,
+     "h": 0.2109,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "hat": [
+        "cap",
+        "#2f4f8a"
+       ],
+       "top": [
+        "#2f4f8a",
+        "jacket"
+       ],
+       "bottom": [
+        "#2f4f8a",
+        "skirt"
+       ],
+       "shoes": "#1d1d22",
+       "tie": "#d23a34"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.4089,
+     "y": 0.6326,
+     "h": 0.4799,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "serious",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.4514,
+       "y": 0.5588,
+       "scale": 0.5318
+      },
+      {
+       "t": 1.2,
+       "x": 0.4089,
+       "y": 0.6326,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Only *changes* in speed.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 1.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.08,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.21,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.275,
+      "focus": [
+       0.5,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_cab_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.5568,
+     "y": 0.5467,
+     "h": 0.2109,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "point",
+       0.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#8a5a3c",
+       "build": "regular",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "hat": [
+        "cap",
+        "#2f4f8a"
+       ],
+       "top": [
+        "#2f4f8a",
+        "jacket"
+       ],
+       "bottom": [
+        "#2f4f8a",
+        "skirt"
+       ],
+       "shoes": "#1d1d22",
+       "tie": "#d23a34"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.3997,
+     "y": 0.6485,
+     "h": 0.529,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "what your body feels",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "indian": false,
+     "text": "CHANGE"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Brakes, bumps, turns: *those* you feel.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_cab_tray.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "surprised",
+     "x": 0.3,
+     "y": 0.99,
+     "h": 0.82,
+     "enter": "none",
+     "acting": [
+      [
+       "surprised",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.55,
+       0.04
+      ]
+     ],
+     "look_at": 0.7
+    },
+    {
+     "type": "stamp",
+     "text": "YOU FEEL THESE",
+     "tone": "gold",
+     "angle": -6,
+     "size": 72,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.5,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "Earth never *brakes*.",
+   "treat": "dither",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 1.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_sofa.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.32,
+     "y": 0.98,
+     "h": 0.8,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "calm": 0.7,
+     "look_at": 0.5
+    }
+   ]
+  },
+  {
+   "pad": 0.14,
+   "lead": 0.04,
+   "say": "And its turns are too *gentle*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.48
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.47
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_table.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "hud",
+     "label": "spin's pull vs gravity",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "0.3%"
+    }
+   ]
+  },
+  {
+   "pad": 0.35,
+   "lead": 0.04,
+   "say": "Merry Christmas from a sofa doing *half a million*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 2.4,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-25-a/assets/plate_lr_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2382,
+     "y": 0.5552,
+     "h": 0.263,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "cheer",
+       0.7
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#d23a34"
+       ],
+       "top": [
+        "#2f8a52",
+        "jacket"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.9,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7882,
+     "y": 0.5705,
+     "h": 0.3014,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "happy",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "round",
+       "hair": [
+        "#7a7a7a",
+        "short"
+       ],
+       "top": [
+        "#d23a34",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "warm",
+     "x": 0.4822,
+     "y": 0.6602,
+     "h": 0.5494,
+     "enter": "none",
+     "acting": [
+      [
+       "warm",
+       0
+      ],
+      [
+       "smirk",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.5
+    }
+   ]
+  }
+ ]
+}

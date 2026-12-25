@@ -312,3 +312,15 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   checks `autopilot makeup` and, when today's `-a` Short is missing (never started, or started over 3 h ago and never
   logged), prints `MAKEUP <id>` and `BONUS 1 (make-up)`: slot b (16:36) or c (21:06) makes the missing Short at its own
   time and says so. A failed day is now caught the same evening, not by the owner.
+
+## 2026-12-25: the 12-20 Reel stayed queued for 5 days, and no run left a trace on 12-21 to 12-24
+- **What:** 12-20-a was logged ` | IG queued 20:00 IST`, but its `send_later` wake-up never posted the Reel; the 12-25 run's
+  `postcheck --stale-reels` found it and it went out late (owner notified first, then auto after 30 min). From 12-21 to
+  12-24 there is no start marker, commit, ledger entry or log line at all.
+- **Cause:** not readable from the repo (the sessions' own records aren't here). A queued Reel depends on the session
+  staying alive until the publish time; a day with no start marker means the scheduled run never started, which the
+  make-up check (run only by bonus slots) cannot catch either.
+- **Rule:** every run does `postcheck --stale-reels` before its own Reel (as written) and says in its report which days since
+  the last log line have no Short, so a silent gap is never found only by the owner. Also learned: exec'ing an old job's
+  helpers inside a shot script can overwrite the shot's globals (11-11-b defines `H(x, y)`, which replaced the frame
+  height): save and restore `W`, `H`, `FPS`, `DUR`, `SAMPLES` around such an exec (jobs/2026-12-25-a/shots/sofakit.py).
