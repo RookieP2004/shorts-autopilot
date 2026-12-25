@@ -103,7 +103,7 @@ def plan_line(text, role=None, energy=0.5, first=False, last=False):
             kind = "label"
         elif end == "?":
             kind = "question"
-        elif n == len(phrases) - 1 and len(phrases) > 2 and len(ws) <= 4:
+        elif n == len(phrases) - 1 and len(phrases) > 2 and len(ws) <= 3:
             kind = "punch"
         elif CONTRAST.match(bare):
             kind = "contrast"
@@ -111,7 +111,7 @@ def plan_line(text, role=None, energy=0.5, first=False, last=False):
             kind = "aside"
         elif NUMWORD.search(bare):
             kind = "number"
-        elif n == len(phrases) - 1 and len(ws) <= 5 and (len(phrases) > 1 or not first):
+        elif n == len(phrases) - 1 and len(ws) <= (3 if len(phrases) > 1 else 4) and not first:
             kind = "punch"
         elif first and n == 0:
             kind = "hook"

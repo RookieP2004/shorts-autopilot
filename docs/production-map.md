@@ -52,3 +52,23 @@ film-archival, flat-graphic, dream) plus a mood layer, and each says how Ved is 
 | L11 Publish | when and how | heatmap time, thumbnail 10 min after publishedAt, the Reel at the same time |
 
 New looks from the atlas stay DEMO until the owner approves one; house styles are ready now.
+
+## Cinematic motion (owner, permanent, 2026-12-25: "your motion is too basic ... a man comes and says 'do you know...'.
+## The art styles I gave you have movie-animation motion. Pick that motion too.")
+
+Every Short is told as a story with a camera, not a talking head with cards. The motion grammar, taken from the style
+repos (Motion Director, the C++ 3D styles, Explainer Video) in our own words:
+- **Open cold on the mystery**, in a moving 3D shot, before Ved says a word (the object doing the strange thing).
+- **2-4 moving 3D shots** per Short for the moments that need a real camera: push in, crane up, pull back, orbit,
+  follow the thing that flies. Plates in between still move: every scene has a camera key, never a locked frame.
+- **Ved acts like a person in a film**: anticipation before a big move (a recoil, a hop back, a turn to us), walks
+  in profile into his mark, back views looking at what he talks about, low angle for authority, high angle for the quiet
+  ending, deadpan for the joke. He changes role and outfit with the story (operator, astronomer, miner, engineer).
+- **Things move with weight**: sparks on ballistic arcs, clouds that expand as they fly, field lines that squeeze and
+  spring back, overshoot and settle on every pop.
+- **Cuts carry meaning**: match/morph for one continuous thought, whip or zoom-blur for travel, film burn into the
+  past, a hard cut with a boom and a beat of silence for the twist, a dip to black for the end. End where it began so
+  it loops.
+- **Light tells time and mood**: lamp and aurora at night, a daylight shaft for the observatory, firelight at the camp,
+  cold grid light today.
+Reference build: jobs/2026-12-25-best (build_job.py, assets.py, shots/*.py).

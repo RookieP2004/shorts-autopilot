@@ -503,6 +503,24 @@ def _compositor():
     bloom = _STATE.get("bloom", 0.25)
     if bloom <= 0:
         return
+    if not hasattr(sc, "node_tree") and hasattr(sc, "compositing_node_group"):
+        try:                                      # Blender 5: the compositor is a node group with a Group Output
+            ng = bpy.data.node_groups.new("bk_comp", "CompositorNodeTree")
+            ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+            sc.compositing_node_group = ng
+            rl = ng.nodes.new("CompositorNodeRLayers")
+            g = ng.nodes.new("CompositorNodeGlare")
+            g.inputs["Type"].default_value = "Bloom"
+            g.inputs["Threshold"].default_value = 0.8
+            g.inputs["Strength"].default_value = min(1.0, 0.15 + 0.8 * bloom)
+            g.inputs["Size"].default_value = 0.45
+            out = ng.nodes.new("NodeGroupOutput")
+            ng.links.new(rl.outputs["Image"], g.inputs["Image"])
+            ng.links.new(g.outputs["Image"], out.inputs[0])
+            return
+        except Exception as e:
+            print("blendkit: bloom skipped:", e)
+            return
     try:
         sc.use_nodes = True
         nt = sc.node_tree

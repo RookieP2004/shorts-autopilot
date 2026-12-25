@@ -153,6 +153,21 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   abrupt transitions, light recipe and techniques per shot, sound per beat. Every rule above still holds (gate, qa,
   November quality, our own base in every Short, no country outlines). Full map: docs/production-map.md; atlas:
   channel/atlas/style_atlas.json; hot words: channel/atlas/lexicon.json.
+- **Keyword ladder and the artist's blend (owner, permanent, 2026-12-25).** Build every shot one keyword per pass:
+  noise displacement, procedural modeling, instanced detail, PBR materials, shadow mapping, water shader, volumetric
+  light, sky lighting, particle systems, bloom and colour grading. One rung at a time, never together (any order or
+  subset: 1-10, 2-5, 5,2,7), through `autopilot/process.py`: steps that rely on each other run as one bundle, every
+  part (builder, rungs, lighting, style, graphics, hot words, skills) shares one board, and critics send each fix to
+  the part that owns it, then the step is redone. Shots without Ved use one blended look per
+  Short, mixed from several styles in the style atlas so the channel reads as one trained artist; they never use one
+  reference style alone. Ved stays his approved 2D drawing, lit by the scene (key, rim, cast shadow); never toy-like 3D
+  people. See `docs/keyword-ladder.md`.
+- **Cinematic motion and story (owner, permanent, 2026-12-25: "your motion is too basic ... give me a story, a
+  documentary, something which hooks people").** Tell each Short as a story: cold open on the mystery in a moving 3D shot,
+  2-4 moving 3D shots for the moments that need a camera, every plate scene with a camera move, Ved acting like a person
+  in a film (anticipation, walks, back views, low/high angles, deadpan) in the role and outfit the story needs, objects
+  moving with weight, cuts that carry meaning, an ending that loops to the start. Full grammar: docs/production-map.md
+  "Cinematic motion"; reference build jobs/2026-12-25-best.
 - **Ved's pace (owner, permanent, 2026-12-25: "pace should look like a human speaking, not a computer narrating").**
   Every line goes through the pace map (autopilot/pace.py, docs/pace.md): phrases get their own speed (numbers and
   punch lines slower, asides and lists quicker), planned pauses, stressed words lifted, statements falling and yes/no
