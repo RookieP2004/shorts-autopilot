@@ -25,17 +25,34 @@ class OpenverseBlocked(RuntimeError):
     pass
 
 
-def _get(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.read()
-    except urllib.error.HTTPError as e:
+def _get(url, timeout=25, tries=6):
+    """GET with polite back-off: anonymous Openverse use is rate-limited (429), so wait as long as it asks
+    (Retry-After) or 20, 40, 80 s... before giving up."""
+    import time
+    for k in range(tries):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and k < tries - 1:
+                wait = e.headers.get("Retry-After")
+                wait = float(wait) if wait and wait.replace('.', '', 1).isdigit() else 20 * 2 ** k
+                print(f"openverse: rate limited, waiting {min(wait, 300):.0f} s", flush=True)
+                time.sleep(min(wait, 300))
+                continue
+            return _fail(url, e)
+        except Exception as e:
+            return _fail(url, e)
+
+
+def _fail(url, e):
+    if isinstance(e, urllib.error.HTTPError):
         if e.code in (401, 429):                            # reached it; Openverse refused this request (rate or size)
             raise RuntimeError(f"Openverse answered {e.code} for {url}") from e
         raise OpenverseBlocked(f"cannot reach {urllib.parse.urlparse(url).netloc}: {e}. Allow api.openverse.org and the "
                                f"file hosts (cdn.freesound.org, upload.wikimedia.org) for this workspace.") from e
-    except Exception as e:                                  # proxy refusal shows up as a URLError / 403
+    if True:                                                # proxy refusal shows up as a URLError / 403
         raise OpenverseBlocked(f"cannot reach {urllib.parse.urlparse(url).netloc}: {e}. Allow api.openverse.org and the file "
                                f"hosts (cdn.freesound.org, upload.wikimedia.org) for this workspace.") from e
 

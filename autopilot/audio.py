@@ -367,15 +367,22 @@ def _load(path):
 PEAK_SYNC = {"press","latch","ratchet","chime","hit", "thud", "stomp", "stamp", "boom", "pop", "click", "ding", "coin", "cash", "shutter", "door", "splash", "tick",
              "braam", "register", "notify", "error", "success", "lock", "glitch", "slide", "paper", "tape"}
 APEX_LATE = {"whoosh", "swoosh_soft", "riser", "sweep"}
+PEAK_SYNC.add("spark")
 
 
-def peak_time(x, smooth=0.01):
-    """Seconds from the start of a sound to its loudest moment (smoothed envelope)."""
+def peak_time(x, smooth=0.01, strong=0.7):
+    """Seconds from the start of a sound to the moment the ear hears its hit: the FIRST transient within 3 dB of the
+    loudest one (a click-clack is heard on the click, not on whichever half happens to be a little louder)."""
     if len(x) < 4:
         return 0.0
     k = max(1, int(smooth * SR))
     env = np.convolve(np.abs(x), np.ones(k) / k, mode="same")
-    return float(np.argmax(env)) / SR
+    top = float(env.max())
+    if top <= 0:
+        return 0.0
+    i = int(np.argmax(env >= strong * top))
+    j = i + int(np.argmax(env[i:i + int(0.03 * SR)])) if i + 1 < len(env) else i   # the crest of that transient
+    return float(j) / SR
 
 
 def sfx(name, seed=1, source=None):
@@ -621,9 +628,11 @@ def score(duration, base, cues, fps_starts):
     "wonder"|"ambient"|"none", "key": ..., "bpm": ...}, ...]; each section is generated with its own settings and
     the sections crossfade over 2 s."""
     n = int(duration * SR)
-    out = np.zeros(n, np.float32)
+    stereo = bool(base.get("_stereo"))
+    out = np.zeros((n, 2) if stereo else n, np.float32)
     cues = sorted(cues, key=lambda c: c["at"])
     xf = int(2.0 * SR)
+    ramp = (lambda v: v[:, None]) if stereo else (lambda v: v)
     for i, c in enumerate(cues):
         a = c["at"]
         b = cues[i + 1]["at"] if i + 1 < len(cues) else duration
@@ -631,19 +640,23 @@ def score(duration, base, cues, fps_starts):
             continue
         cfg = {**base, **{k: v for k, v in c.items() if k != "at"}, "seed": base.get("seed", 7) + i}
         seg = music(b - a + 2.5, cfg) * c.get("gain", 1.0)
+        if stereo and seg.ndim == 1:
+            seg = np.stack([seg, seg], 1)
+        elif not stereo and seg.ndim == 2:
+            seg = seg.mean(axis=1)
         i0 = int(a * SR)
         seg = seg[: max(0, min(len(seg), n - i0))].copy()
         if i > 0:
             k = min(xf, len(seg))
-            seg[:k] *= np.linspace(0, 1, k)
+            seg[:k] *= ramp(np.linspace(0, 1, k))
         end = int((b - a) * SR)
         if i + 1 < len(cues) and cues[i + 1].get("style") == "none":
             k = min(int(0.6 * SR), end)                  # into a held silence: out BEFORE the cue, so the silence is real
-            seg[end - k:end] *= np.linspace(1, 0, k)
+            seg[end - k:end] *= ramp(np.linspace(1, 0, k))
             seg[end:] = 0
         elif end < len(seg):
             k = min(xf, len(seg) - end)
-            seg[end:end + k] *= np.linspace(1, 0, k)
+            seg[end:end + k] *= ramp(np.linspace(1, 0, k))
             seg[end + k:] = 0
         out[i0:i0 + len(seg)] += seg
     return out
@@ -659,9 +672,23 @@ def duck_curve(vo, amount, smooth=0.18):
 
 
 # Dynamic mix tiers (owner 2026-11-22): 3 = story hits (keep their punch), 2 = motion, 1 = texture / UI (vanish under the voice)
-SFX_TIER3 = {"boom", "braam", "hit", "stamp", "stomp", "thud", "ding", "success", "error", "cash", "register", "splash", "door", "glitch"}
-SFX_TIER1 = {"tick", "click", "pop", "type", "paper", "marker", "tape", "footsteps", "vibrate", "scratch"}
-SFX_BEDS = {"drone", "hum", "crickets", "projector", "bubbles"}
+SFX_TIER3 = {"boom", "braam", "hit", "stamp", "stomp", "thud", "ding", "success", "error", "cash", "register", "splash", "door", "glitch",
+             "spark"}
+SFX_TIER1 = {"tick", "click", "pop", "type", "paper", "marker", "tape", "footsteps", "vibrate", "scratch",
+             "crackle", "rain", "crowd", "wind", "sizzle", "telegraph"}
+SFX_BEDS = {"drone", "hum", "crickets", "projector", "bubbles", "crackle", "rain", "crowd", "wind", "sizzle"}
+
+
+def bed_shape(x, dur=None, fade_in=0.35, fade_out=0.6):
+    """A bed trimmed to dur seconds (when given) with a slow fade in and out, so it never starts or stops with a click."""
+    x = np.asarray(x, np.float32).copy()
+    if dur:
+        x = x[:int(dur * SR)]
+    n = len(x)
+    a, b = min(n // 3, int(fade_in * SR)), min(n // 2, int(fade_out * SR))
+    if a: x[:a] *= np.linspace(0, 1, a) ** 2
+    if b: x[n - b:] *= np.linspace(1, 0, b) ** 2
+    return x
 
 
 def sfx_priority(name):

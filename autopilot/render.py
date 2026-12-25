@@ -401,6 +401,8 @@ def mix(ctx):
     n = int(round(ctx.total * audio.SR))
     vo = np.zeros(n, dtype=np.float32)
     fx = np.zeros(n, dtype=np.float32)
+    bed_dur = {}                                         # (time, name) -> seconds a bed plays before fading out
+    pattern = set()                                      # (time, name) of cues that belong to one rhythm
     cues = []                                            # every sound effect: (time, name, gain), checked by autopilot.ears
     stings = []                                          # orchestral hits on the biggest moments: (time, kind)
     for i, s in enumerate(ctx.job["scenes"]):
@@ -425,7 +427,12 @@ def mix(ctx):
                 for c in L["_cues"]:
                     tt = (c["t"] - L.get("from", 0)) / sp
                     if 0 <= tt < ctx.dur[i] - L.get("at", 0) and c.get("sfx") in audio_names():
-                        cues.append((ctx.start[i] + L.get("at", 0) + tt, c["sfx"], c.get("gain", 1.0)))
+                        t0 = ctx.start[i] + L.get("at", 0) + tt
+                        cues.append((t0, c["sfx"], c.get("gain", 1.0)))
+                        if c.get("dur"):                 # a bed that must stop with its shot
+                            bed_dur[(round(t0, 3), c["sfx"])] = float(c["dur"])
+                        if c.get("pattern"):             # one rhythm (telegraph key, pen marks): plays whole, counts once
+                            pattern.add((round(t0, 3), c["sfx"]))
             elif L.get("type") == "look" and "sfx" not in L and L.get("_frames_dir"):   # a look brings its own cues
                 from . import looks
                 for c in looks.cues(L["_frames_dir"]):
@@ -438,7 +445,7 @@ def mix(ctx):
     cues.sort()
     kept = []
     for t, nm, g in cues:
-        if kept and t - kept[-1][0] < 0.09:
+        if kept and t - kept[-1][0] < 0.09 and nm not in audio.SFX_BEDS and kept[-1][1] not in audio.SFX_BEDS:
             continue
         kept.append((t, nm, g))
     # Dynamic, story-first mix (owner, permanent 2026-11-22): explaining is the main thing. One effect at a time (a new one
@@ -456,6 +463,8 @@ def mix(ctx):
         k = uses.get(nm, 0)
         uses[nm] = k + 1
         x = audio.sfx(nm, k + int(t * 7)) * st["sfx"]["volume"] * g
+        if nm in audio.SFX_BEDS:                         # beds breathe in and out instead of starting and stopping hard
+            x = audio.bed_shape(x, bed_dur.get((round(t, 3), nm)))
         pk = audio.peak_time(x)                          # real-sfx rule: the PEAK lands on the frame, not the start
         if nm in audio.APEX_LATE:                        # whooshes: the apex lands just after the cut
             at = t - pk + 0.08
@@ -465,7 +474,7 @@ def mix(ctx):
             at = t
         at = max(0.0, at)
         prio = audio.sfx_priority(nm)
-        if dyn:                                          # level by moment: how much is Ved speaking at the effect's peak?
+        if dyn and not st.get("stereo_master", True):  # old mono path: level by moment (the stereo bus does this smoothly)
             j = min(len(speech) - 1, int((at + pk) * audio.SR))
             sp = float(speech[max(0, j - int(0.1 * audio.SR)):j + int(0.1 * audio.SR) + 1].max()) if len(speech) else 0.0
             x = x * 10 ** ({1: -10, 2: -6, 3: -2}.get(prio, -6) * sp / 20)
@@ -473,13 +482,15 @@ def mix(ctx):
         loud = np.where(np.abs(x) > pkv * 10 ** (-24 / 20))[0]
         s0 = at + (loud[0] / audio.SR if len(loud) else 0)
         e0 = at + (loud[-1] / audio.SR if len(loud) else len(x) / audio.SR)
-        items.append({"t": t, "nm": nm, "x": x, "at": at, "pk": pk, "prio": prio, "s": s0, "e": e0, "bed": nm in audio.SFX_BEDS})
+        items.append({"t": t, "nm": nm, "x": x, "at": at, "pk": pk, "prio": prio, "s": s0, "e": e0,
+                      "bed": nm in audio.SFX_BEDS or (round(t, 3), nm) in pattern})
     dropped = []
     if dyn:
         keep2 = []
         for it in items:
-            if it["bed"]:                                # beds sit under everything, 6 dB down
-                it["x"] = it["x"] * 0.5
+            if it["bed"]:                                # beds sit under everything, 6 dB down; pattern taps keep their level
+                if it["nm"] in audio.SFX_BEDS:
+                    it["x"] = it["x"] * 0.5
                 keep2.append(it)
                 continue
             last = next((o for o in reversed(keep2) if not o["bed"]), None)
@@ -510,9 +521,11 @@ def mix(ctx):
                 x[c:c + f] *= np.linspace(1, 0, len(x[c:c + f]))
                 x[c + f:] = 0
         audio.add(fx, x, it["at"])
+        it["x_final"] = x
         placed.append((it["t"], it["nm"], round(it["at"], 3), round(it["pk"], 3)))
     ctx.sfx_dropped = dropped
-    if st["sfx"].get("voice_safe", True):                # tails step back a little more while he speaks
+    ctx.sfx_pattern = pattern
+    if st["sfx"].get("voice_safe", True) and not st.get("stereo_master", True):   # old mono path only
         fx = fx * (1 - (0.3 if dyn else 0.37) * speech)
     ctx.sfx_cues = placed
     ctx.fx_stem = fx
@@ -526,10 +539,13 @@ def mix(ctx):
         if cues:                                         # documentary score: sections that follow the story
             cl = [dict(c, at=(ctx.start[c["scene"]] + c.get("offset", 0.0)) if "scene" in c else c.get("at", 0.0))
                   for c in cues]
-            mus = audio.score(ctx.total, m, cl, ctx.start)[:n]
+            mus = audio.score(ctx.total, {**m, "_stereo": st.get("stereo_master", True)}, cl, ctx.start)[:n]
         else:
-            mus = audio.music(ctx.total, m)[:n]
-        mus = np.pad(mus, (0, n - len(mus)))
+            mus = audio.music(ctx.total, {**m, "_stereo": st.get("stereo_master", True)})[:n]
+        mus = np.pad(mus, ((0, n - len(mus)),) + ((0, 0),) * (mus.ndim - 1))
+        if mus.ndim == 2 and not st.get("stereo_master", True):
+            mus = mus.mean(axis=1)
+        col = (lambda v: v[:, None]) if mus.ndim == 2 else (lambda v: v)
         ctx.stings = []
         from . import orchestra
         if (m.get("stingers", True) and m.get("instruments", "real") == "real" and orchestra.available()
@@ -553,8 +569,8 @@ def mix(ctx):
                 dk = np.ones(n, np.float32)
                 e0, e1 = a0, min(n, a0 + int(1.2 * audio.SR))
                 dk[e0:e1] = np.linspace(0.45, 1, e1 - e0)
-                mus = mus * dk
-                mus[a0:a0 + len(seg)] += seg
+                mus = mus * col(dk)
+                mus[a0:a0 + len(seg)] += col(seg) if mus.ndim == 2 and seg.ndim == 1 else seg
                 ctx.stings.append((round(t, 2), kind))
                 last = t
         gain = np.ones(n, dtype=np.float32)            # beats with music "cut": a sudden, comic silence
@@ -568,7 +584,20 @@ def mix(ctx):
                     gain[a0:a] = np.minimum(gain[a0:a], np.linspace(1, 0, a - a0))
                     gain[a:e] = 0
                     gain[e:e1] = np.minimum(gain[e:e1], np.linspace(0, 1, e1 - e))
-        out = out + mus * gain * m.get("volume", 0.16) * audio.duck_curve(vo, m.get("duck", 0.4))
+        if st.get("stereo_master", True):
+            ctx.music_bed = (mus * m.get("volume", 0.16)).astype(np.float32); ctx.music_gain = gain
+        else:
+            out = out + mus * gain * m.get("volume", 0.16) * audio.duck_curve(vo, m.get("duck", 0.4))
+    if st.get("stereo_master", True):              # owner 2026-12-26: a real stereo master (autopilot/mixbus.py)
+        from . import mixbus
+        its = [dict(x=it.get("x_final", it["x"]), at=it["at"], nm=it["nm"], prio=it["prio"]) for it in items]
+        mb = getattr(ctx, "music_bed", None)
+        mg = getattr(ctx, "music_gain", np.ones(n, np.float32))
+        st_out, stems = mixbus.master(vo, its, mb, mg, lufs=st["loudness_lufs"], log=getattr(ctx, "log", print))
+        ctx.fx_stem = stems["fx"].mean(axis=1)
+        ctx.stems, ctx.mix_out = stems, st_out
+        ctx.mastered = True
+        return st_out
     return out
 
 
@@ -622,7 +651,7 @@ def render(job_path, out_dir, root=ROOT, workers=None, log=print):
                      "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.6)}k", "-bufsize", f"{kbps * 3}k",
                      "-x264-params", "aq-mode=3:aq-strength=0.9", "-pix_fmt", "yuv420p", "-g", "60"]
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a",
-                        *vargs, "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11", "-ar", "48000",
+                        *vargs, "-af", ("anull" if getattr(ctx, "mastered", False) else f"loudnorm=I={lufs}:TP=-1.5:LRA=11"), "-ar", "48000",
                         "-c:a", "aac", "-b:a", abr, "-shortest", "-movflags", "+faststart", tmp], check=True)
         mb = os.path.getsize(tmp) / 1e6
         if not cap_mb or mb <= cap_mb:
@@ -658,6 +687,10 @@ def render(job_path, out_dir, root=ROOT, workers=None, log=print):
             from . import voicecheck
             vr = voicecheck.check(ctx, out_dir, log)
             info["voice"] = {"clear": sum(r["ok"] for r in vr), "lines": len(vr)}
+            if getattr(ctx, "stems", None) is not None:  # and once more through the finished mix
+                vm = voicecheck.check_mix(ctx, ctx.mix_out, ctx.stems, out_dir, log)
+                info["voice_mix"] = {"clear": sum(r["ok"] for r in vm), "lines": len(vm),
+                                     "min_vbr_db": min((r["voice_over_background_db"] for r in vm), default=None)}
         except Exception as e:
             log(f"voice: skipped ({str(e)[:120]})")
     if getattr(ctx, "pace_info", None) and not os.environ.get("NO_PACE_CHECK"):

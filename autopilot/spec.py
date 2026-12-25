@@ -54,7 +54,8 @@ SFX = {"pop", "whoosh", "ding", "click", "boom", "riser", "scratch", "crickets",
        "paper", "tape", "marker", "shutter", "type", "thud", "hit", "swoosh_soft", "projector",   # documentary
        "splash", "bubbles", "footsteps", "stomp", "heartbeat", "tick", "slide", "cash", "drone",  # foley kit
        "braam", "stamp", "coin", "register", "glitch", "door", "vibrate", "notify", "error", "success", "lock",  # sound library
-       "press", "latch", "ratchet", "chime", "sweep", "hum"}  # mechanisms (Cutaway CC0 set)
+       "press", "latch", "ratchet", "chime", "sweep", "hum",
+       "crackle", "rain", "spark", "crowd", "wind", "sizzle", "telegraph"}  # mechanisms (Cutaway CC0 set); real ambiences (earshot, ear-checked)
 # comedy beats: a short, unexpected moment (see docs/job-spec.md "Beats"). Defaults per kind.
 BEATS = {
     "deadpan":    {"dur": 1.3, "sfx": "none",     "music": "cut",  "zoom": 1.55},   # flat stare at camera, arms cross

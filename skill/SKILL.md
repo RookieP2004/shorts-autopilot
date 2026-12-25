@@ -322,6 +322,18 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 - **Sound**: the voice comes from `style.json` or `character.json` (Ved: bm_lewis, en-us, speed 1.0 since 2026-11-21: the nearest
   built-in voice to the owner's own recording; was bm_george). The music settings (`style`, `key`, `bpm`,
   `progression`, `seed`) are the channel's signature sound, so don't change them per video.
+- **Stereo master and ears (owner, permanent 2026-12-26: "do it dual stereo, not mono... I'm not able to properly listen
+  what you are saying")**: every render goes through `autopilot/mixbus.py` (style `stereo_master`, default on): Ved dead
+  centre through his voice chain; the score stays in the sampler's real stereo (no fold to mono, bass under 120 Hz kept
+  centre); under speech the music's CENTRE ducks in the 250 Hz-5 kHz band and its sides barely move; effects panned by type,
+  beds wide; one linear gain to -14 LUFS, ceiling -2 dBFS (under -1 dBTP after AAC). Effects: real recordings only, period-
+  correct (no UI beeps or glitches in a story set before computers), fewer and softer under words (story hits step back
+  5 dB while a word is said), beds (`rain`, `crackle`, `wind`, `crowd`, `sizzle`) end with their shot (`dur` in sidecar cues),
+  rhythms (`telegraph`, pen marks, counted ticks) marked `pattern` play whole. Every new sound is ear-checked with earshot
+  (`match` strong + `realness`) before it joins `assets/sfx/lib/`; a fail is thrown out, never used. Each line must pass the
+  voice check THROUGH THE MIX (`voice through the mix:` line, out/voice_mix.json: transcript and voice over background
+  >= 12 dB). After the render read `earshot critique out/final.mp4` (no major issues). Sound-only fixes:
+  `python scripts/remix_audio.py jobs/<id>/job.json jobs/<id>/out/final.mp4` (minutes, no frames redrawn).
 - **Dynamic, story-first sound (owner, permanent 2026-11-22)**: explaining is the main thing, so every word must be easy to
   follow. Levels move with the moment instead of sitting flat: the score dips under the voice and breathes up in the pauses;
   small texture sounds (ticks, clicks, pops, typing) almost vanish while Ved speaks; the story hits (a slam, stamp, ding,

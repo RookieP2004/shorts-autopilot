@@ -14,6 +14,9 @@ QUERIES = {   # name -> what to ask Openverse for (real foley first; the code-ma
     "splash": "water splash", "bubbles": "underwater bubbles", "door": "door close", "register": "cash register",
     "heartbeat": "heartbeat", "tick": "clock tick", "vibrate": "phone vibrate", "marker": "marker pen writing",
     "thud": "heavy thud", "whoosh": "whoosh", "projector": "film projector",
+    # 2026-12-26 (the 1859 film): real foley for sparks, fire, weather, crowds and space
+    "spark": "electric spark arc", "crackle": "fire crackling", "rain": "rain on street", "crowd": "crowd murmur outdoors",
+    "wind": "wind night", "rumble": "deep rumble", "telegraph": "telegraph key morse", "sizzle": "frying pan sizzle",
 }
 
 

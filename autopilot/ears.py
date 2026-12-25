@@ -58,7 +58,11 @@ def check(ctx, final_mp4, out_dir, log=print):
             a, b = int(max(0, t - 0.08) * audio.SR), int(min(len(env), (t + 0.12) * audio.SR))
             if b <= a:
                 continue
-            real = (a + int(np.argmax(env[a:b]))) / audio.SR
+            if (round(t, 3), nm) in getattr(ctx, "sfx_pattern", set()):
+                continue                                # one tap of a rhythm: its neighbours sit inside any window
+            seg = env[a:b]
+            first = int(np.argmax(seg >= 0.7 * seg.max())) if seg.max() > 0 else 0   # the first strong hit, as heard
+            real = (a + first + int(np.argmax(seg[first:first + int(0.03 * audio.SR)]))) / audio.SR
             sync.append({"t": round(t, 3), "sfx": nm, "drift_ms": round((real - t) * 1000)})
         drifts = [abs(s["drift_ms"]) for s in sync]
         if drifts:
@@ -67,7 +71,8 @@ def check(ctx, final_mp4, out_dir, log=print):
             late = [s for s in sync if abs(s["drift_ms"]) > 60]
             if late:
                 warn.append(f"{len(late)} effects land more than 60 ms off their frame (worst {rep['sync_worst']})")
-        times = [c[0] for c in cues]
+        pat = getattr(ctx, "sfx_pattern", set())          # rhythms and beds are meant to sit close together
+        times = [c[0] for c in cues if (round(c[0], 3), c[1]) not in pat and c[1] not in audio.SFX_BEDS]
         rep["sfx_count"] = len(cues)
         rep["clutter"] = sum(1 for a_, b_ in zip(times, times[1:]) if b_ - a_ < 0.25)
         rep["sfx_dropped"] = getattr(ctx, "sfx_dropped", [])      # removed by the one-at-a-time rule (overlap / busy)

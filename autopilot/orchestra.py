@@ -205,10 +205,14 @@ def music(duration, cfg, root, sc, prog, bars_per_chord, beat, SR):
             sadd(st, PL.pluck(inst.split(":", 1)[1], p, max(0.4, d), vel=v), t, 1.0, pan)
     room = {"doc": .32, "tension": .26, "wonder": .45, "suspense": .3, "night": .22}.get(cfg.get("style"), .18)
     st = S.room(st, size=.4 + room / 2, mix=room)
+    stereo = bool(cfg.get("_stereo"))              # the stereo master keeps the players where the sampler placed them
     x = st.mean(axis=1).astype(np.float32)
+    side = (st[:, 0] - st[:, 1]).astype(np.float32) * .5 if stereo and st.ndim == 2 else None
     if S.SR != SR:
         from .audio import resample
         x = resample(x, S.SR, SR)
+        if side is not None:
+            side = resample(side, S.SR, SR)
     # low end: keep 20-120 Hz about 3 dB under the rest (bass-heavy beds turn narration muddy and vanish on phones)
     X = np.fft.rfft(x)
     f = np.fft.rfftfreq(len(x), 1 / SR)
@@ -219,12 +223,23 @@ def music(duration, cfg, root, sc, prog, bars_per_chord, beat, SR):
         w = np.clip((f - 100) / 40, 0, 1)                      # a smooth shelf, 100-140 Hz
         X *= g + (1 - g) * w
         x = np.fft.irfft(X, len(x)).astype(np.float32)
+    if side is not None:                           # the side carries no bass (phones and mono speakers stay solid)
+        S_ = np.fft.rfft(side); S_ *= np.clip((np.fft.rfftfreq(len(side), 1 / SR) - 120) / 80, 0, 1)
+        side = np.fft.irfft(S_, len(side)).astype(np.float32)
     # level: RMS of the busy part to -15.5 dBFS (where the synth bed sits, so 'volume' keeps its meaning);
     # real instruments have more crest than synth tones, so a look-ahead limiter holds the peaks under 0.9
     body = x[int(.5 * SR):]
     r = float(np.sqrt(np.mean(body ** 2))) if len(body) else 0
     if r > 1e-6:
         x *= 10 ** (-15.5 / 20) / r
+        if side is not None:
+            side *= 10 ** (-15.5 / 20) / r
+    if side is not None:                           # (n, 2): mid +- side, peaks held under 0.9 together
+        from .mixbus import limiter
+        lr = np.stack([x + side, x - side], 1).astype(np.float32)
+        pk = float(np.abs(lr).max())
+        lr = limiter(lr, 20 * np.log10(.9)) if pk > .9 else lr
+        return lr[: int(duration * SR)].astype(np.float32)
     from core.audio.sfx import limit               # vendored with the sampler (MIT)
     x = limit(x, .9).astype(np.float32)
     return x[: int(duration * SR)]
