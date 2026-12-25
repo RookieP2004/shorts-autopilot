@@ -110,3 +110,25 @@ Not used: patriciogonzalezvivo/lygia (Prosperity licence: free only for non-comm
 
 Rules: every effect is driven by the frame (seeded randomness, no wall clock), checked on stills before a full render, and
 kept cheap (no GPU here: AO and god rays at half resolution, particles in the hundreds, not millions).
+
+## 4. Skills added 2026-12-26 (owner: "add these skills... integrate them properly where they sit")
+
+Installed in the owner's Claude as their own skills (run as `/name`); seated in the process model by
+`autopilot.process.SKILL_SEATS` / `skill_stage()`. Added for future videos; none is used in a Short until a test shot is
+approved. Each keeps its upstream licence; media files were left out of the packages.
+
+| Skill | Upstream (licence) | Seat in the process model | What it brings |
+|---|---|---|---|
+| `/video-shotcraft` | Vincentwei1021/video-shotcraft (Apache-2.0) | plan | 124 shot recipe cards (camera, type, transitions, UI entrances, effects), beat sync, SFX sourcing |
+| `/blender-mcp` | ahujasid/blender-mcp (GPL-3.0; skill is our own words) | builder | a live Blender driven by Python, `look` after every step, Poly Haven assets; headless bpy in the cloud |
+| `/code-drawing` | cloveric/claude-drawing-skill (MIT) | builder | painted plates in 83 styles from numpy + Pillow (ink wash, watercolour, ukiyo-e, impasto...) |
+| `/lemo-opuscar` | lemomo-ai/lemo-opuscar (code MIT, guides CC BY-NC: read at run time only) | style | 99 film style engines; engines vendored unchanged under reelsmith/vendor/lemo |
+| `/vox-explainer` | charlie947/motion-graphics-skills (MIT) | style | torn paper, halftone, condensed type, motion on twos |
+| `/manim` | adithya-s-k/manim_skill (MIT) | graphic | exact formulas, graphs, vectors and derivations |
+| `/bang-motion` | bangtutorial/bang-motion (MIT) | graphic | HTML + GSAP (+ three.js) kinetic type and motion graphics |
+| `/pixelfx` | patch-gg/pixelfx (MIT) | graphic (feeds rung 09 particles) | 244 pixel-art effects with a character acting them |
+| `/react-three-rapier` | pmndrs/react-three-rapier (MIT; skill is our own words) | motion (feeds rung 09) | real rigid-body physics stepped per video frame; impacts become sound cues |
+| `/librosa` | librosa/librosa (ISC; skill is our own words) | ears | beats, onsets, pauses, loudness and brightness as JSON for cuts and cues |
+
+Audio tools in use (not skills): earshot (Leonxlnx/earshot, MIT; its renders are ours) for making, matching and
+judging sounds, the Clipwing real-sfx listener (YAMNet), and Openverse fetching with back-off.

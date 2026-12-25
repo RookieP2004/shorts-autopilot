@@ -322,6 +322,11 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
 - **Sound**: the voice comes from `style.json` or `character.json` (Ved: bm_lewis, en-us, speed 1.0 since 2026-11-21: the nearest
   built-in voice to the owner's own recording; was bm_george). The music settings (`style`, `key`, `bpm`,
   `progression`, `seed`) are the channel's signature sound, so don't change them per video.
+- **Added skills (owner 2026-12-26)**: `/video-shotcraft` (plan), `/blender-mcp` and `/code-drawing` (builder),
+  `/lemo-opuscar` and `/vox-explainer` (style), `/manim`, `/bang-motion` and `/pixelfx` (graphic), `/react-three-rapier`
+  (motion), `/librosa` (ears). Their seats are `autopilot.process.SKILL_SEATS`; make a stage with `skill_stage(name, run)`
+  so critics route fixes back to the skill. Table and licences: docs/style-skills.md section 4. Demo until the owner
+  approves a test shot; always mixed in with Ved, the house captions and the keyword ladder, never replacing them.
 - **Stereo master and ears (owner, permanent 2026-12-26: "do it dual stereo, not mono... I'm not able to properly listen
   what you are saying")**: every render goes through `autopilot/mixbus.py` (style `stereo_master`, default on): Ved dead
   centre through his voice chain; the score stays in the sampler's real stereo (no fold to mono, bass under 120 Hz kept

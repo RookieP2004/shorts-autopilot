@@ -47,3 +47,14 @@ def test_plan_critic_flags_cheap_defaults():
     b = process.run_plan(_stages([]), [7], b, critics=[process.plan_critic])
     texts = " | ".join(i["text"] for t in b.trace for i in t["issues"])
     assert "linear easing" in texts and "camera never moves" in texts and "stagger" in texts and "no light" in texts
+
+
+def test_every_added_skill_has_a_seat():
+    from autopilot.process import SKILL_SEATS, skill_stage
+    names = {"video-shotcraft", "blender-mcp", "code-drawing", "lemo-opuscar", "vox-explainer", "manim", "bang-motion",
+             "pixelfx", "react-three-rapier", "librosa"}
+    assert names == set(SKILL_SEATS)
+    st = skill_stage("manim", lambda b: None)
+    assert st.kind == "graphic" and "formula" in st.owns
+    for n, seat in SKILL_SEATS.items():
+        assert all(1 <= r <= 10 for r in seat["feeds"]), n

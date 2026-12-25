@@ -85,6 +85,31 @@ class Stage:
         board.done.append(self.name)
 
 
+# Where each added skill sits in the process model (owner 2026-12-26: "integrate them properly where they sit"). A skill
+# stage is made with skill_stage(name, run): it gets its seat's kind, the stages it must follow, and the parameters it
+# owns, so a critic's fix for (say) bloom on a manim clip is sent back to the manim stage. Skills run one at a time
+# like the rungs; `feeds` names the ladder rungs (docs/keyword-ladder.md) whose work the skill can carry.
+SKILL_SEATS = {
+    "video-shotcraft":    dict(kind="plan",    needs=(),            owns=("shot_recipe", "camera_move", "cut_points"),  feeds=()),
+    "blender-mcp":        dict(kind="builder", needs=("plan",),     owns=("set", "props", "camera"),                    feeds=(2, 3, 4, 5)),
+    "code-drawing":       dict(kind="builder", needs=("plan",),     owns=("plate", "paint_style"),                      feeds=(1, 2, 3)),
+    "lemo-opuscar":       dict(kind="style",   needs=("builder",),  owns=("style_engine", "grade"),                     feeds=(4, 8, 10)),
+    "vox-explainer":      dict(kind="style",   needs=("builder",),  owns=("paper", "halftone", "type_style"),           feeds=(10,)),
+    "manim":              dict(kind="graphic", needs=("plan",),     owns=("diagram", "formula"),                        feeds=()),
+    "bang-motion":        dict(kind="graphic", needs=("plan",),     owns=("kinetic_type", "motion_graphic"),            feeds=()),
+    "pixelfx":            dict(kind="graphic", needs=("builder",),  owns=("pixel_fx", "particles"),                     feeds=(9,)),
+    "react-three-rapier": dict(kind="motion",  needs=("builder",),  owns=("physics", "impacts"),                        feeds=(9,)),
+    "librosa":            dict(kind="ears",    needs=(),            owns=("beats", "pauses", "onsets"),                 feeds=()),
+}
+
+
+def skill_stage(name, run, needs=None):
+    """A Stage for one of the added skills, seated where SKILL_SEATS says (kind, owns); `needs` defaults to the stages
+    already on the board whose kind the seat follows."""
+    seat = SKILL_SEATS[name]
+    return Stage(name, run, kind=seat["kind"], needs=needs if needs is not None else (), owns=seat["owns"])
+
+
 class Issue:
     def __init__(self, critic, owner, text, fix=None, red=True):
         self.critic, self.owner, self.text, self.fix, self.red = critic, owner, text, fix or {}, red
