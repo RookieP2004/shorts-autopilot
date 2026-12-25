@@ -33,6 +33,9 @@ def main(argv=None):
     rp.add_argument("--frame", default="polaroid"); rp.add_argument("--caption", default=""); rp.add_argument("--out", required=True)
     rp.add_argument("--job", default=None); rp.add_argument("--seed", type=int, default=0)
     mk = sub.add_parser("makeup"); mk.add_argument("--start")
+    at = sub.add_parser("atlas"); at.add_argument("rest", nargs="*")
+    lx = sub.add_parser("lexicon"); lx.add_argument("rest", nargs="*")
+    pl = sub.add_parser("plan"); pl.add_argument("rest", nargs=argparse.REMAINDER)
     pc = sub.add_parser("postcheck"); pc.add_argument("id", nargs="?"); pc.add_argument("--stale-reels", action="store_true")
     qa = sub.add_parser("qa"); qa.add_argument("job"); qa.add_argument("video")
     sc = sub.add_parser("schedule"); sc.add_argument("--date", default=None); sc.add_argument("--slot", default="a")
@@ -85,6 +88,15 @@ def main(argv=None):
     elif args.cmd == "schedule":
         from .schedule import report
         print(report(args.date, args.slot))
+    elif args.cmd == "atlas":
+        from .atlas import main as am
+        raise SystemExit(am(args.rest))
+    elif args.cmd == "lexicon":
+        from .lexicon import main as lm
+        raise SystemExit(lm(args.rest))
+    elif args.cmd == "plan":
+        from .production import main as prm
+        raise SystemExit(prm(args.rest))
     elif args.cmd == "makeup":
         from .makeup import main as mkm
         raise SystemExit(mkm(["--start", args.start] if args.start else []))

@@ -1,0 +1,3301 @@
+{
+"words": [
+{
+"word": "Clockwork Macro",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:clockwork-macro",
+"cpp:19",
+"cpp:285",
+"cpp:555",
+"cpp:32",
+"cpp:1",
+"cpp:315",
+"cpp:22"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Living Woodblock",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:living-woodblock",
+"lemo:woodcut",
+"lemo:risograph",
+"cpp:291",
+"cpp:305",
+"house:woodcut",
+"cpp:326",
+"cpp:557"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Clay Motion",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:claymation",
+"cpp:370",
+"cpp:363",
+"cpp:419",
+"cpp:4",
+"lemo:swiss-motion",
+"cpp:630",
+"houselook:motion"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Light Painting",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:light-painting",
+"cpp:610",
+"cpp:606",
+"cpp:608",
+"cpp:542",
+"cpp:593",
+"cpp:577",
+"cpp:424"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Tiny World",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:tiny-world",
+"cpp:241",
+"lemo:tilt-shift",
+"house:tiltshift",
+"cpp:271",
+"cpp:480",
+"cpp:612",
+"lemo:isometric-picture-book"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Pop-Up Book",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:pop-up-book",
+"cpp:426",
+"lemo:paper-popup",
+"cpp:300",
+"cpp:152",
+"cpp:3",
+"explainer:schooloflife-vintage-collage",
+"cpp:496"
+],
+"repos": [
+"doorlessai/explainer-video",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Blown Glass",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:blown-glass",
+"cpp:42",
+"cpp:104",
+"cpp:538",
+"cpp:9",
+"cpp:82",
+"cpp:414",
+"lemo:stained-glass"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Flock Art",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:folk-art",
+"cpp:111",
+"cpp:206",
+"cpp:463",
+"cpp:44",
+"cpp:481",
+"cpp:456",
+"cpp:169"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Living Oil Paint",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:living-oil-paint",
+"cpp:8",
+"lemo:impasto",
+"reelsmith:RS-15-ink-brush",
+"cpp:81",
+"lemo:watercolor",
+"cpp:130",
+"cpp:263"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Knitted World",
+"kind": "style",
+"source": "owner",
+"styles": [
+"codeanim:knitted-world",
+"cpp:419",
+"cpp:132",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Displacement mapping",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"lemo:pen-plotter",
+"lemo:map-explainer",
+"codeanim:claymation",
+"cpp:306",
+"lemo:paper-lantern",
+"lemo:bauhaus-shapes",
+"lemo:gilded-illumination",
+"explainer:civic-infra-exploded"
+],
+"repos": [
+"doorlessai/explainer-video",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+],
+"three": "three.js displacementMap",
+"blender": "Displace modifier",
+"gives": "real bumps and ridges: clay, bark, terrain, skin"
+},
+{
+"word": "Fractal trees",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"lemo:map-explainer",
+"lemo:paper-lantern",
+"lemo:bauhaus-shapes",
+"lemo:gilded-illumination",
+"lemo:pen-plotter",
+"explainer:civic-infra-exploded",
+"lemo:dark-documentary",
+"lemo:neon-tubes"
+],
+"repos": [
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar"
+],
+"three": "@dgreenheck/ez-tree",
+"blender": "Sapling / Geometry Nodes",
+"gives": "seeded branching trees and roots, nerves, rivers"
+},
+{
+"word": "Alpha masking",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:163",
+"cpp:225",
+"cpp:52",
+"cpp:338",
+"cpp:251",
+"cpp:55",
+"cpp:185",
+"explainer:epichistory-3d-campaign"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+],
+"three": "alphaMap + alphaTest",
+"blender": "Transparent BSDF + masks",
+"gives": "cut-outs, reveals through shapes, leaves, lace"
+},
+{
+"word": "Procedural textures",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:26",
+"cpp:46",
+"cpp:287",
+"explainer:bio-cellular-micro",
+"cpp:252",
+"cpp:448",
+"explainer:ancient-athens-3d",
+"explainer:science-scale-journeys"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+],
+"three": "stegu/webgl-noise",
+"blender": "noise / voronoi nodes",
+"gives": "endless surfaces: marble, planets, cells, clouds"
+},
+{
+"word": "Soft shadows",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:579",
+"cpp:518",
+"cpp:303",
+"cpp:407",
+"cpp:464",
+"cpp:614",
+"cpp:603",
+"cpp:338"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+],
+"three": "VSMShadowMap + radius",
+"blender": "area lights",
+"gives": "objects sit on the ground; calm, premium light"
+},
+{
+"word": "Ambient occlusion",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:592",
+"cpp:531",
+"cpp:500",
+"cpp:491",
+"cpp:298",
+"cpp:266",
+"lemo:paper-lantern",
+"cpp:91"
+],
+"repos": [
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+],
+"three": "n8ao",
+"blender": "Cycles AO",
+"gives": "contact darkness in creases: weight and depth"
+},
+{
+"word": "Planar reflection",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:311",
+"cpp:503",
+"cpp:318",
+"cpp:130",
+"cpp:186",
+"cpp:243",
+"cpp:168",
+"cpp:349"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+],
+"three": "Reflector / MeshReflectorMaterial",
+"blender": "glossy floor",
+"gives": "wet streets, polished floors, water mirrors"
+},
+{
+"word": "Flow map",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:564",
+"lemo:map-explainer",
+"explainer:bazbattles-war-parchment",
+"explainer:nation-animated-chronicle",
+"explainer:oversimplified-history-stage",
+"explainer:border-microcartography",
+"explainer:empire-rank-timeline",
+"explainer:organ-physiology-anim"
+],
+"repos": [
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+],
+"three": "Water2 flowMap",
+"blender": "vector-mapped UVs",
+"gives": "rivers, currents, blood flow, traffic, money flow"
+},
+{
+"word": "Particle system",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:331",
+"cpp:626",
+"cpp:135",
+"cpp:243",
+"cpp:156",
+"cpp:403",
+"cpp:317",
+"cpp:142"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+],
+"three": "three.quarks",
+"blender": "particles / GN",
+"gives": "sparks, dust, cash bursts, cells, crowds of dots"
+},
+{
+"word": "Volumetric lighting",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"cpp:569",
+"cpp:331",
+"cpp:266",
+"cpp:568",
+"cpp:91",
+"cpp:369",
+"cpp:167",
+"cpp:464"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+],
+"three": "three-good-godrays",
+"blender": "Volume Scatter",
+"gives": "god rays, fog beams, spotlights in haze"
+},
+{
+"word": "Emission + bloom",
+"kind": "technique",
+"source": "owner",
+"styles": [
+"lemo:one-bit-dither",
+"lemo:desktop-flythrough",
+"lemo:hologram-hud",
+"house:dither",
+"cpp:341",
+"cpp:524",
+"lemo:pixel-rpg",
+"lemo:cel-anime-80s"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+],
+"three": "pmndrs/postprocessing",
+"blender": "Emission + Glare",
+"gives": "neon, screens, lava, glowing signals"
+},
+{
+"word": "Reflected",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:431",
+"cpp:296",
+"cpp:325",
+"cpp:351",
+"cpp:270",
+"cpp:432",
+"cpp:446",
+"cpp:159"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Studio",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:508",
+"cpp:253",
+"cpp:22",
+"cpp:2",
+"cpp:3",
+"cpp:41",
+"cpp:63",
+"cpp:111"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Daylight",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:589",
+"cpp:575",
+"cpp:307",
+"cpp:14",
+"cpp:31",
+"cpp:26",
+"cpp:32",
+"cpp:8"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Sunset",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:360",
+"cpp:493",
+"cpp:57",
+"cpp:34",
+"cpp:262",
+"cpp:5",
+"cpp:65",
+"cpp:76"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Emissive",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:7",
+"cpp:67",
+"cpp:75",
+"cpp:42",
+"cpp:71",
+"cpp:48",
+"cpp:481",
+"cpp:33"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Transmitted",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:121",
+"cpp:52",
+"cpp:27",
+"cpp:70",
+"cpp:43",
+"cpp:68",
+"cpp:104",
+"cpp:123"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Backlit",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:614",
+"cpp:12",
+"cpp:23",
+"cpp:24",
+"cpp:11",
+"cpp:49",
+"cpp:58",
+"cpp:66"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Underwater",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:299",
+"cpp:401",
+"cpp:332",
+"cpp:429",
+"cpp:79",
+"cpp:62",
+"cpp:86",
+"cpp:100"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Firelight",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:15",
+"cpp:29",
+"cpp:56",
+"cpp:78",
+"cpp:47",
+"cpp:153",
+"cpp:479",
+"cpp:227"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Chiaroscuro",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:278",
+"cpp:340",
+"cpp:18",
+"cpp:69",
+"cpp:269",
+"cpp:83",
+"cpp:150",
+"cpp:424"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "False colour",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:421",
+"cpp:25",
+"cpp:533",
+"cpp:123",
+"cpp:105",
+"cpp:431",
+"cpp:40",
+"cpp:259"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Night",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:503",
+"cpp:566",
+"explainer:macmave-3d-mystery",
+"cpp:464",
+"codeanim:light-painting",
+"house:thermal",
+"house:nightvision",
+"lemo:firefly-pointillism"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Overcast",
+"kind": "lighting",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:54",
+"cpp:172",
+"cpp:312",
+"cpp:81",
+"cpp:185",
+"cpp:211",
+"cpp:504",
+"cpp:378"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Pull back",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:155",
+"cpp:14",
+"cpp:3",
+"cpp:10",
+"cpp:21",
+"cpp:29",
+"cpp:41",
+"cpp:42"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Track",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:357",
+"cpp:23",
+"cpp:57",
+"cpp:7",
+"cpp:32",
+"cpp:52",
+"cpp:2",
+"cpp:30"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Locked",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:15",
+"cpp:4",
+"cpp:19",
+"cpp:616",
+"cpp:86",
+"cpp:327",
+"cpp:151",
+"cpp:96"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Pan",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:5",
+"cpp:58",
+"cpp:66",
+"cpp:80",
+"reelsmith:RS-03-balance",
+"cpp:158",
+"cpp:418",
+"cpp:143"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Follow",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:8",
+"cpp:11",
+"cpp:18",
+"cpp:6",
+"cpp:45",
+"cpp:111",
+"cpp:262",
+"cpp:443"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Fly through",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:225",
+"cpp:12",
+"cpp:338",
+"cpp:107",
+"cpp:239",
+"cpp:337",
+"cpp:55",
+"cpp:95"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Push in",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:167",
+"cpp:464",
+"cpp:106",
+"cpp:518",
+"cpp:520",
+"cpp:293",
+"cpp:97",
+"cpp:304"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Overhead",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:22",
+"cpp:31",
+"cpp:26",
+"cpp:61",
+"cpp:237",
+"cpp:452",
+"cpp:59",
+"cpp:343"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Tilt",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:27",
+"cpp:70",
+"cpp:401",
+"cpp:206",
+"houselook:night",
+"cpp:146",
+"cpp:294",
+"cpp:36"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Orbit",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"explainer:anatomy-orbit-tutorial",
+"cpp:560",
+"cpp:554",
+"cpp:67",
+"cpp:470",
+"cpp:43",
+"cpp:269",
+"cpp:33"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Change focus",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:582",
+"cpp:241",
+"cpp:69",
+"cpp:73",
+"cpp:437",
+"cpp:467",
+"cpp:446",
+"cpp:441"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Handheld",
+"kind": "camera",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:292",
+"cpp:432",
+"cpp:430",
+"cpp:571",
+"cpp:575",
+"house:newsreel",
+"house:silent",
+"house:dither"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Reveal",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:616",
+"cpp:488",
+"cpp:421",
+"cpp:10",
+"cpp:27",
+"cpp:12",
+"cpp:77",
+"cpp:20"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Rupture",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:52",
+"cpp:67",
+"cpp:2",
+"cpp:30",
+"cpp:68",
+"cpp:76",
+"cpp:28",
+"cpp:47"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Unfold",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:32",
+"cpp:3",
+"cpp:42",
+"cpp:43",
+"cpp:358",
+"cpp:245",
+"cpp:293",
+"cpp:145"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Release",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:69",
+"explainer:github-3d-skyline",
+"cpp:34",
+"cpp:41",
+"cpp:50",
+"cpp:262",
+"cpp:4",
+"cpp:19"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Flight",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"explainer:aviation-blackbox-radar",
+"cpp:128",
+"cpp:91",
+"cpp:8",
+"cpp:11",
+"cpp:71",
+"cpp:111",
+"cpp:5"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Impact",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:446",
+"cpp:175",
+"cpp:496",
+"cpp:7",
+"cpp:18",
+"cpp:6",
+"cpp:45",
+"cpp:54"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Pursuit",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:57",
+"cpp:26",
+"cpp:21",
+"cpp:48",
+"cpp:117",
+"cpp:93",
+"cpp:230",
+"cpp:271"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Assembly",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"lemo:instruction-manual",
+"cpp:14",
+"cpp:22",
+"cpp:63",
+"cpp:16",
+"cpp:127",
+"cpp:237",
+"cpp:427"
+],
+"repos": [
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Gesture",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:416",
+"cpp:15",
+"cpp:256",
+"cpp:65",
+"cpp:470",
+"cpp:129",
+"cpp:417",
+"cpp:481"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Transformation",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:24",
+"cpp:49",
+"cpp:70",
+"cpp:56",
+"cpp:66",
+"cpp:78",
+"cpp:204",
+"cpp:478"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Collision",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:23",
+"cpp:75",
+"cpp:406",
+"cpp:261",
+"cpp:158",
+"cpp:252",
+"cpp:412",
+"cpp:372"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Growth",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"explainer:metro-line-growth",
+"lemo:transit-map",
+"cpp:29",
+"cpp:332",
+"cpp:296",
+"cpp:390",
+"cpp:226",
+"cpp:438"
+],
+"repos": [
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Flow",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:564",
+"cpp:399",
+"cpp:357",
+"houselook:motion",
+"lemo:flow-field",
+"cpp:31",
+"cpp:35",
+"cpp:73"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Turn",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:343",
+"cpp:270",
+"cpp:385",
+"cpp:562",
+"cpp:45",
+"cpp:61",
+"cpp:43",
+"cpp:123"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Balance",
+"kind": "motion",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:246",
+"cpp:443",
+"cpp:64",
+"cpp:170",
+"cpp:459",
+"cpp:490",
+"reelsmith:RS-03-balance",
+"cpp:322"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Room",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:77",
+"cpp:325",
+"cpp:297",
+"cpp:445",
+"cpp:359",
+"cpp:532",
+"cpp:7",
+"cpp:26"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Macro",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:285",
+"codeanim:clockwork-macro",
+"cpp:555",
+"cpp:22",
+"houselook:cutaway",
+"cpp:2",
+"cpp:8",
+"cpp:30"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Intimate",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:31",
+"cpp:24",
+"cpp:67",
+"cpp:3",
+"cpp:15",
+"cpp:18",
+"cpp:75",
+"cpp:256"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Landscape",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:601",
+"cpp:621",
+"cpp:57",
+"cpp:14",
+"cpp:11",
+"cpp:49",
+"cpp:10",
+"cpp:34"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Cosmic",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:6",
+"cpp:66",
+"explainer:cosmos-ambient-odyssey",
+"cpp:25",
+"cpp:583",
+"explainer:science-scale-journeys",
+"cpp:554",
+"cpp:564"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Monumental",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:23",
+"cpp:52",
+"cpp:42",
+"cpp:16",
+"cpp:20",
+"cpp:76",
+"cpp:127",
+"cpp:237"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Street",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:144",
+"cpp:180",
+"cpp:351",
+"cpp:89",
+"cpp:573",
+"cpp:32",
+"cpp:21",
+"cpp:27"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Microscopic",
+"kind": "scale",
+"source": "repo: petergpt/cpp-3d-styles",
+"styles": [
+"cpp:69",
+"cpp:296",
+"cpp:59",
+"cpp:420",
+"cpp:434",
+"cpp:427",
+"explainer:amerra-medical-3d",
+"explainer:cellular-bio-3d"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Paper & Print",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"cpp:300",
+"cpp:426",
+"lemo:risograph",
+"lemo:woodcut",
+"cpp:152",
+"cpp:291",
+"cpp:511",
+"cpp:541"
+],
+"repos": [
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Paint & Ink",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"codeanim:living-oil-paint",
+"cpp:81",
+"cpp:179",
+"lemo:ink-wash",
+"cpp:473",
+"reelsmith:RS-15-ink-brush",
+"cpp:519",
+"explainer:lemmino-noir-dossier"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Craft & Textile",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"cpp:22",
+"cpp:10",
+"cpp:27",
+"cpp:111",
+"cpp:118",
+"cpp:293",
+"cpp:125",
+"cpp:132"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Clay & Miniatures",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"codeanim:claymation",
+"cpp:4",
+"cpp:370",
+"lemo:shadow-puppet",
+"codeanim:tiny-world",
+"lemo:isometric-picture-book",
+"lemo:tilt-shift",
+"house:tiltshift"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Glass, Metal & Matter",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"codeanim:blown-glass",
+"cpp:42",
+"cpp:104",
+"lemo:stained-glass",
+"cpp:538",
+"cpp:9",
+"cpp:82",
+"cpp:414"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Light & Atmosphere",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"codeanim:light-painting",
+"lemo:circuit-board",
+"lemo:archive-lighttable",
+"lemo:firefly-pointillism",
+"cpp:548",
+"cpp:587",
+"lemo:comic-history",
+"lemo:neon-tubes"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Cinema & Archive",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"cpp:439",
+"cpp:481",
+"cpp:250",
+"cpp:292",
+"cpp:278",
+"cpp:348",
+"cpp:425",
+"cpp:341"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Data & Diagrams",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"lemo:data-physical",
+"lemo:dataviz",
+"lemo:white-model",
+"lemo:pen-plotter",
+"lemo:transit-map",
+"lemo:blueprint",
+"lemo:iso-infographic",
+"lemo:spreadsheet"
+],
+"repos": [
+"lemomo-ai/lemo-opuscar"
+]
+},
+{
+"word": "Screens & Tech",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"lemo:desktop-flythrough",
+"lemo:ascii-crt",
+"lemo:game-show",
+"lemo:hologram-hud",
+"lemo:scifi-toon",
+"house:crt",
+"explainer:tool-stack-blueprint",
+"lemo:one-bit-dither"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar"
+]
+},
+{
+"word": "Nature & Science",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"cpp:52",
+"cpp:6",
+"cpp:69",
+"cpp:5",
+"cpp:401",
+"cpp:43",
+"cpp:68",
+"cpp:170"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Places & Architecture",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"cpp:599",
+"cpp:358",
+"cpp:351",
+"cpp:392",
+"cpp:491",
+"cpp:498",
+"cpp:527",
+"lemo:urban-sketch"
+],
+"repos": [
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Type & Motion Graphics",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"lemo:swiss-motion",
+"cpp:630",
+"cpp:628",
+"cpp:372",
+"cpp:85",
+"cpp:386",
+"lemo:pictogram-motion",
+"lemo:art-deco"
+],
+"repos": [
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "Surreal & Dream",
+"kind": "family",
+"source": "atlas",
+"styles": [
+"cpp:14",
+"cpp:49",
+"cpp:75",
+"cpp:48",
+"cpp:269",
+"cpp:150",
+"cpp:283",
+"cpp:157"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "rim light",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"codeanim:light-painting",
+"houselook:night",
+"cpp:424",
+"cpp:91",
+"cpp:614",
+"lemo:circuit-board",
+"lemo:archive-lighttable",
+"lemo:firefly-pointillism"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "key light",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"codeanim:light-painting",
+"cpp:424",
+"cpp:407",
+"cpp:91",
+"lemo:circuit-board",
+"lemo:archive-lighttable",
+"lemo:firefly-pointillism",
+"lemo:comic-history"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "fill light",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"codeanim:light-painting",
+"cpp:424",
+"cpp:91",
+"lemo:circuit-board",
+"lemo:archive-lighttable",
+"lemo:firefly-pointillism",
+"lemo:comic-history",
+"lemo:neon-tubes"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "golden hour",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:412",
+"cpp:257",
+"cpp:396",
+"cpp:519",
+"cpp:317",
+"explainer:anatomy-orbit-tutorial",
+"house:newsreel",
+"house:silent"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "blue hour",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:62",
+"cpp:198",
+"cpp:49",
+"cpp:466",
+"cpp:196",
+"cpp:364",
+"cpp:88",
+"cpp:156"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "practical lights",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:568",
+"reelsmith:RS-08-radar",
+"cpp:42",
+"cpp:338",
+"cpp:425",
+"cpp:415",
+"cpp:564",
+"house:newsreel"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "caustics",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:98",
+"codeanim:blown-glass",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "subsurface scattering",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "god rays",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:562",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "neon glow",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:341",
+"cpp:524",
+"lemo:neon-tubes",
+"cpp:288",
+"reelsmith:RS-12-terminal",
+"cpp:572",
+"cpp:531",
+"house:newsreel"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "candlelight",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:35",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "overcast softbox",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:54",
+"cpp:172",
+"cpp:312",
+"cpp:81",
+"cpp:185",
+"cpp:211",
+"cpp:504",
+"cpp:378"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "backlight halo",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:6",
+"cpp:12",
+"cpp:419",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "window light",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"codeanim:light-painting",
+"cpp:424",
+"cpp:91",
+"lemo:circuit-board",
+"lemo:archive-lighttable",
+"lemo:firefly-pointillism",
+"lemo:comic-history",
+"lemo:neon-tubes"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "under-lighting",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "spotlight",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"explainer:spatial-command-k",
+"explainer:spotlight-map-flyover",
+"houselook:night",
+"explainer:pricing-tier-magnet",
+"cpp:550",
+"house:newsreel",
+"house:silent",
+"house:dither"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "bounce light",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"codeanim:light-painting",
+"cpp:424",
+"cpp:91",
+"lemo:circuit-board",
+"lemo:archive-lighttable",
+"lemo:firefly-pointillism",
+"lemo:comic-history",
+"lemo:neon-tubes"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "colour temperature split",
+"kind": "lighting",
+"source": "ours",
+"styles": [
+"cpp:590",
+"cpp:421",
+"cpp:216",
+"cpp:533",
+"cpp:123",
+"cpp:431",
+"cpp:81",
+"cpp:260"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "dolly zoom",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"cpp:583",
+"lemo:flat-space-explainer",
+"reelsmith:RS-20-scale-zoom",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "crane up",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"reelsmith:RS-01-receipt",
+"cpp:72",
+"cpp:165",
+"cpp:284",
+"cpp:325",
+"cpp:108",
+"cpp:87",
+"cpp:383"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "whip pan",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"cpp:215",
+"cpp:5",
+"cpp:58",
+"cpp:66",
+"cpp:80",
+"reelsmith:RS-03-balance",
+"cpp:158",
+"cpp:418"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "rack focus",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"cpp:582",
+"cpp:241",
+"cpp:69",
+"cpp:73",
+"reelsmith:RS-06-bubbles",
+"cpp:98",
+"cpp:271",
+"cpp:437"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "parallax",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "tilt-shift",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"cpp:271",
+"cpp:612",
+"codeanim:tiny-world",
+"lemo:tilt-shift",
+"house:tiltshift",
+"house:newsreel",
+"house:silent",
+"house:dither"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "dutch tilt",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"houselook:night",
+"cpp:396",
+"cpp:27",
+"cpp:70",
+"cpp:401",
+"cpp:206",
+"cpp:146",
+"cpp:294"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "locked off",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"cpp:15",
+"cpp:4",
+"cpp:19",
+"cpp:616",
+"cpp:86",
+"cpp:327",
+"cpp:458",
+"cpp:151"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "POV",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "over the shoulder",
+"kind": "camera",
+"source": "ours",
+"styles": [
+"cpp:579",
+"cpp:303",
+"cpp:324",
+"cpp:286",
+"cpp:518",
+"cpp:348",
+"cpp:596",
+"cpp:464"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "anticipation",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "overshoot",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "follow-through",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "overlapping action",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"cpp:122",
+"cpp:529",
+"explainer:cellular-bio-3d",
+"cpp:25",
+"cpp:594",
+"cpp:579",
+"cpp:520",
+"house:newsreel"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "stagger",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "spring settle",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"reelsmith:RS-10-bite",
+"cpp:377",
+"cpp:122",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "squash and stretch",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"cpp:482",
+"lemo:paper-lantern",
+"lemo:bauhaus-shapes",
+"lemo:gilded-illumination",
+"lemo:pen-plotter",
+"lemo:map-explainer",
+"explainer:civic-infra-exploded",
+"lemo:dark-documentary"
+],
+"repos": [
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "arcs",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"cpp:275",
+"cpp:301",
+"cpp:450",
+"cpp:394",
+"cpp:560",
+"cpp:564",
+"house:newsreel",
+"house:silent"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "burst and glide",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"lemo:paper-lantern",
+"lemo:bauhaus-shapes",
+"lemo:gilded-illumination",
+"lemo:pen-plotter",
+"lemo:map-explainer",
+"explainer:civic-infra-exploded",
+"lemo:dark-documentary",
+"lemo:neon-tubes"
+],
+"repos": [
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar"
+]
+},
+{
+"word": "secondary motion",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"codeanim:claymation",
+"lemo:swiss-motion",
+"cpp:630",
+"houselook:motion",
+"lemo:pictogram-motion",
+"cpp:388",
+"cpp:290",
+"explainer:infographics-flat-motion"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "hold",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"cpp:64",
+"cpp:92",
+"cpp:119",
+"cpp:504",
+"cpp:396",
+"cpp:529",
+"cpp:580",
+"cpp:591"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "on twos",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"cpp:207",
+"cpp:532",
+"cpp:22",
+"cpp:429",
+"cpp:187",
+"cpp:115",
+"cpp:310",
+"cpp:366"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "ease in out",
+"kind": "motion",
+"source": "ours",
+"styles": [
+"cpp:106",
+"cpp:317",
+"cpp:331",
+"cpp:266",
+"cpp:91",
+"cpp:247",
+"cpp:167",
+"cpp:464"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "match cut",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:558",
+"cpp:63",
+"cpp:424",
+"cpp:221",
+"cpp:415",
+"cpp:578",
+"lemo:telestrator",
+"houselook:cutaway"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "morph",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "luma wipe",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"explainer:before-after-ux-slider",
+"cpp:235",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "whip",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:215",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "smash cut",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:63",
+"cpp:424",
+"cpp:221",
+"cpp:415",
+"cpp:558",
+"cpp:578",
+"houselook:cutaway",
+"reelsmith:RS-09-wordbeat"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "J-cut",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "L-cut",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "iris",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"reelsmith:RS-14-silent-card",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "zoom blur",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:583",
+"lemo:flat-space-explainer",
+"reelsmith:RS-20-scale-zoom",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "push",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:24",
+"cpp:75",
+"cpp:256",
+"cpp:35",
+"cpp:50",
+"cpp:77",
+"cpp:44",
+"cpp:68"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "dip to black",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:511",
+"cpp:414",
+"cpp:36",
+"explainer:nasa-cosmos-sim",
+"cpp:205",
+"cpp:103",
+"cpp:305",
+"explainer:military-toe-cards"
+],
+"repos": [
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "invisible cut",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:63",
+"cpp:424",
+"cpp:221",
+"cpp:415",
+"cpp:486",
+"cpp:558",
+"cpp:578",
+"houselook:cutaway"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "shape match",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:558",
+"lemo:telestrator",
+"cpp:48",
+"cpp:280",
+"cpp:101",
+"cpp:153",
+"cpp:493",
+"reelsmith:RS-24-fireflies"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "sound bridge",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:563",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "freeze frame",
+"kind": "transition",
+"source": "ours",
+"styles": [
+"cpp:122",
+"reelsmith:RS-09-wordbeat",
+"cpp:20",
+"cpp:76",
+"cpp:195",
+"explainer:motorsport-crash-replay",
+"cpp:281",
+"explainer:sports-telestrator"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "riser",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "whoosh",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "foley",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "room tone",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"cpp:77",
+"cpp:325",
+"cpp:297",
+"cpp:445",
+"cpp:359",
+"cpp:532",
+"cpp:7",
+"cpp:26"
+],
+"repos": [
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "sub drop",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"reelsmith:RS-02-pinboard-map",
+"explainer:viral-retention-hook",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video"
+]
+},
+{
+"word": "stinger",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "swell",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"cpp:221",
+"cpp:88",
+"cpp:408",
+"cpp:625",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "tick",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "pop",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"cpp:456",
+"lemo:pop-art",
+"reelsmith:RS-18-trend",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "swoosh",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "braam",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "silence beat",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"houselook:comic",
+"reelsmith:RS-09-wordbeat",
+"house:silent",
+"cpp:109",
+"reelsmith:RS-23-microgame",
+"cpp:433",
+"cpp:529",
+"house:newsreel"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "ducking",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "beat drop",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"houselook:comic",
+"reelsmith:RS-09-wordbeat",
+"house:silent",
+"reelsmith:RS-02-pinboard-map",
+"cpp:109",
+"explainer:viral-retention-hook",
+"reelsmith:RS-23-microgame",
+"cpp:433"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "reverse cymbal",
+"kind": "sound",
+"source": "ours",
+"styles": [
+"cpp:151",
+"cpp:155",
+"cpp:433",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "film grain",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"lemo:silent-film",
+"lemo:scratch-film",
+"cpp:250",
+"cpp:436",
+"reelsmith:RS-14-silent-card",
+"lemo:ascii-crt",
+"lemo:backrooms",
+"lemo:spreadsheet"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "paper grain",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"cpp:300",
+"cpp:426",
+"cpp:152",
+"cpp:3",
+"cpp:620",
+"codeanim:pop-up-book",
+"cpp:559",
+"lemo:paper-popup"
+],
+"repos": [
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "halation",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"cpp:7",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "scanlines",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"house:crt",
+"reelsmith:RS-12-terminal",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "bokeh",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "chromatic aberration",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "vignette",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+},
+{
+"word": "dust",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"cpp:331",
+"cpp:142",
+"house:silent",
+"cpp:80",
+"cpp:74",
+"cpp:383",
+"reelsmith:RS-14-silent-card",
+"house:newsreel"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "brush strokes",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"codeanim:living-oil-paint",
+"reelsmith:RS-15-ink-brush",
+"cpp:81",
+"codeanim:light-painting",
+"lemo:watercolor",
+"cpp:204",
+"cpp:248",
+"cpp:130"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "fingerprints",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"codeanim:claymation",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"krisuuu2/code-animation-skill"
+]
+},
+{
+"word": "fibres",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"cpp:324",
+"cpp:453",
+"cpp:473",
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "ink bleed",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"cpp:81",
+"cpp:179",
+"lemo:ink-wash",
+"cpp:473",
+"reelsmith:RS-15-ink-brush",
+"explainer:lemmino-noir-dossier",
+"cpp:511",
+"explainer:dayone-docu-essay"
+],
+"repos": [
+"RookieP2004/shorts-autopilot",
+"doorlessai/explainer-video",
+"lemomo-ai/lemo-opuscar",
+"petergpt/cpp-3d-styles"
+]
+},
+{
+"word": "wear",
+"kind": "texture",
+"source": "ours",
+"styles": [
+"house:newsreel",
+"house:silent",
+"house:dither",
+"house:riso",
+"house:halftone",
+"house:thermal",
+"house:xray",
+"house:crt"
+],
+"repos": [
+"RookieP2004/shorts-autopilot"
+]
+}
+],
+"light_recipes": {
+"physical-3d": {
+"key": "one warm key from top-left, 45 deg",
+"fill": "cool sky fill at 30%",
+"rim": "thin rim from behind on the hero",
+"shadow": "soft contact shadows + ambient occlusion",
+"extras": "bloom only on the brightest 5%, depth of field on close-ups",
+"ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim"
+},
+"layered-paper": {
+"key": "hard-ish key from top-left",
+"fill": "paper bounce",
+"rim": "none",
+"shadow": "cast drop shadows between paper layers (they make the depth)",
+"extras": "paper grain, slight vignette",
+"ved": "Ved as a cut-paper layer with the same drop shadow"
+},
+"painted": {
+"key": "painted light: warm patches where light falls",
+"fill": "cool shadows in the paint",
+"rim": "a painted halo",
+"shadow": "colour-shifted, never black",
+"extras": "light moves as brushwork, not as a lamp",
+"ved": "Ved re-drawn in the paint style (charstyle / treat), warm-cool split"
+},
+"emissive": {
+"key": "darkness first; the light is the subject (neon, screen, trail)",
+"fill": "almost none",
+"rim": "coloured spill",
+"shadow": "deep, with light leaking",
+"extras": "emission + bloom, light trails, volumetric haze",
+"ved": "Ved lit by the glow's colour from one side, dark side kept"
+},
+"film-archival": {
+"key": "one practical or window light",
+"fill": "low",
+"rim": "none",
+"shadow": "hard, period",
+"extras": "grain, flicker, halation, gate weave",
+"ved": "Ved under the same treatment (newsreel, silent, VHS)"
+},
+"flat-graphic": {
+"key": "no physical light",
+"fill": "gradient fills",
+"rim": "none",
+"shadow": "tinted drop shadow 4-12% of size, never pure black",
+"extras": "2-4% grain, one accent colour",
+"ved": "Ved flat vector with the same tinted drop shadow"
+},
+"dream": {
+"key": "soft, sourceless",
+"fill": "high",
+"rim": "glow",
+"shadow": "faint",
+"extras": "haze, pastel bloom, slow drift",
+"ved": "Ved slightly glowing, colours pushed to the dream palette"
+}
+},
+"mood_light": {
+"Playful": "high-key, bright, saturated",
+"Mischievous": "side light with a sly shadow",
+"Kinetic": "hard light, streaks, motion blur",
+"Elegant": "low-key gold rim, clean reflections",
+"Awe": "backlight, god rays, big sky",
+"Tense": "low-key, hard top light, one colour accent",
+"Tender": "warm soft window light",
+"Dreamlike": "haze, soft bloom",
+"Quiet": "overcast, even, gentle",
+"Eerie": "under-light, cold fill, flicker"
+},
+"techniques": {
+"Displacement mapping": [
+"three.js displacementMap",
+"Displace modifier",
+"real bumps and ridges: clay, bark, terrain, skin"
+],
+"Fractal trees": [
+"@dgreenheck/ez-tree",
+"Sapling / Geometry Nodes",
+"seeded branching trees and roots, nerves, rivers"
+],
+"Alpha masking": [
+"alphaMap + alphaTest",
+"Transparent BSDF + masks",
+"cut-outs, reveals through shapes, leaves, lace"
+],
+"Procedural textures": [
+"stegu/webgl-noise",
+"noise / voronoi nodes",
+"endless surfaces: marble, planets, cells, clouds"
+],
+"Soft shadows": [
+"VSMShadowMap + radius",
+"area lights",
+"objects sit on the ground; calm, premium light"
+],
+"Ambient occlusion": [
+"n8ao",
+"Cycles AO",
+"contact darkness in creases: weight and depth"
+],
+"Planar reflection": [
+"Reflector / MeshReflectorMaterial",
+"glossy floor",
+"wet streets, polished floors, water mirrors"
+],
+"Flow map": [
+"Water2 flowMap",
+"vector-mapped UVs",
+"rivers, currents, blood flow, traffic, money flow"
+],
+"Particle system": [
+"three.quarks",
+"particles / GN",
+"sparks, dust, cash bursts, cells, crowds of dots"
+],
+"Volumetric lighting": [
+"three-good-godrays",
+"Volume Scatter",
+"god rays, fog beams, spotlights in haze"
+],
+"Emission + bloom": [
+"pmndrs/postprocessing",
+"Emission + Glare",
+"neon, screens, lava, glowing signals"
+]
+}
+}

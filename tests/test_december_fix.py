@@ -164,3 +164,41 @@ def test_makeup_finds_a_missing_or_dead_daily_run(tmp_path, monkeypatch):
     assert makeup.check(dt.datetime(2026, 12, 19, 21, 10, tzinfo=ist))[0] == "2026-12-19-a"   # died
     log.write_text("2026-12-19-a | x\n")
     assert makeup.check(dt.datetime(2026, 12, 19, 21, 10, tzinfo=ist))[0] is None
+
+
+def test_atlas_is_one_small_world_and_keeps_sources():
+    import json, os
+    p = "channel/atlas/style_atlas.json"
+    if not os.path.exists(p):
+        return
+    a = json.load(open(p))
+    sw = a["maths"]["small_world"]
+    assert sw["largest_group_with_entangled"] == sw["styles"] == len(a["styles"]) >= 900
+    for s in a["styles"][:50] + a["styles"][-50:]:
+        assert s["source"] in a["sources"] and -90 <= s["lat"] <= 90 and len(s["near"]) >= 3
+
+
+def test_production_plan_keeps_ved_and_the_house_rules():
+    import os
+    if not os.path.exists("channel/atlas/style_atlas.json"):
+        return
+    from autopilot import production
+    p = production.plan("Why does your heart never get tired?")
+    assert p["L1_idea"]["domain"] == "medical"
+    assert all("labcoat" in b["ved"]["wear"] for b in p["beats"])
+    c = p["checks"]
+    assert c["style_families"] >= 3 and c["has_3d"] and c["has_2d"] and c["ved_shot_kinds"] >= 3
+    assert any(b["style"]["id"] == "houselook:town" for b in p["beats"])
+    assert len({b["style"]["id"] for b in p["beats"]}) == len(p["beats"])          # no look repeats
+    kinds = {b["transition_out"]["kind"] for b in p["beats"][:-1]}
+    assert "smooth" in kinds and "abrupt" in kinds
+
+
+def test_ved_has_the_new_role_outfits():
+    import importlib.util
+    sp = importlib.util.spec_from_file_location("ved_rig2", "characters/ved/make.py")
+    v = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(v)
+    plain = v.figure(pose="explain")
+    for w in ("labcoat,stethoscope,badge", "hardhat,hivis", "trench"):
+        assert v.figure(pose="explain", wear=w) != plain

@@ -146,6 +146,13 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   `keys`, a `"view": "back"` over-the-shoulder look at the thing he explains, a `"angle": "low"` hero or `"high"` angle),
   steer his eyes with `"turn"` / `"look_at"` toward what he talks about, and use `"calm"` for serious beats. The gate counts
   the kinds of shot. Keys: docs/job-spec.md "Ved moves like a real person"; demo jobs/2026-12-09-ved-moves.
+- **The production map (owner, permanent, 2026-12-25).** No art style is constant any more; the only constant is Ved
+  (same person; his outfit, manner and the way he is drawn follow the topic and each beat's style). After the script, run
+  `python -m autopilot plan "<idea>" --beats jobs/<id>/beats.json --out jobs/<id>/plan.json` and build the job from it:
+  style per beat from the Style Atlas (920 styles, 7 repos), Ved's outfit and manner, shots (continuous or cut), smooth or
+  abrupt transitions, light recipe and techniques per shot, sound per beat. Every rule above still holds (gate, qa,
+  November quality, our own base in every Short, no country outlines). Full map: docs/production-map.md; atlas:
+  channel/atlas/style_atlas.json; hot words: channel/atlas/lexicon.json.
 - **Style skills and hot words (owner, 2026-12-25).** Two more style skills and a set of rendering techniques are part of
   the setup: the Explainer Video skill (132 three.js/Canvas templates), the C++ 3D Styles library (630 C++ film styles, best
   for one beautiful 2-5 s 3D moment), the ten hot-word film styles (Clockwork Macro,

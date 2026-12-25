@@ -659,12 +659,16 @@ def signature_head(s, sig):
               '<ellipse cx="270" cy="54" rx="6" ry="3" fill="#fff" opacity="0.5"/>')
 
 
-# ---------------- wardrobe: occasional role pieces (owner 2026-11-22) ----------------
-# Ved is always Ved: same face, white shirt, colours and proportions. For a role he may *add* one or two pieces for a
-# scene or two (never a whole video, never by default): rig_args {"wear": "jacket,goggles"}.
-WEAR_ITEMS = ("jacket", "blazer", "goggles", "sunglasses", "hardhat", "headset", "cap", "sash", "scarf", "badge")
+# ---------------- wardrobe: role pieces (owner 2026-11-22, widened 2026-12-25) ----------------
+# Ved is always Ved: same face, quiff, beard, gold pencil and proportions. His outfit follows the topic (owner 2026-12-25:
+# "medical, then doctor style; engineering, then engineering style"): rig_args {"wear": "labcoat,stethoscope"}. The
+# production planner (autopilot/production.py DOMAINS) picks it per video.
+WEAR_ITEMS = ("jacket", "blazer", "labcoat", "trench", "goggles", "sunglasses", "hardhat", "headset", "cap", "sash", "scarf",
+              "badge", "stethoscope", "hivis")
 COATS = {"jacket": ("#3d2a20", "#251812", "#170e09", "#5a4032"),        # leather: base, shadow, deep, sheen
-         "blazer": ("#2b3551", "#1b2238", "#121828", "#3d4a6e")}
+         "blazer": ("#2b3551", "#1b2238", "#121828", "#3d4a6e"),
+         "labcoat": ("#e4ebf2", "#c2cdd8", "#9aabbc", "#f7f9fb"),        # doctor / scientist (cooler than the shirt)
+         "trench": ("#b08a5a", "#8d6b42", "#6e5232", "#c9a674")}         # detective, dark files
 
 
 class _Sleeves:
@@ -694,12 +698,40 @@ def wear_torso(s, wear):
         lapel = "M268,288 L252,332 L234,384 L264,436 L276,330 Z"
         s.add(f'<path d="{lapel}" fill="{sheen}"/><path d="{mirror(lapel)}" fill="{sh}"/>')
         s.add(f'<path d="M190,560 C200,620 204,700 200,820" fill="none" stroke="{sheen}" stroke-width="5" opacity="0.6"/>')
-        if coat == "jacket":                                   # zip line and a pocket welt
+        if coat in ("labcoat", "trench"):                      # long coats: tails over the hips and thighs
+            tail = "M178,836 L264,840 L262,1010 L172,1000 Z"
+            s.add(f'<path d="{tail}" fill="{base}"/><path d="{mirror(tail)}" fill="{sh}"/>'
+                  f'<path d="M262,840 L262,1010" stroke="{deep}" stroke-width="3"/>')
+        if coat == "labcoat":                                  # breast pocket, side pockets, long hem
+            s.add(f'<path d="M188,520 L238,516 L240,560 L190,564 Z" fill="{sh}" opacity="0.8"/>'
+                  f'<path d="M180,700 L240,696 M360,696 L420,700" stroke="{deep}" stroke-width="5" stroke-linecap="round"/>'
+                  f'<path d="M264,500 L264,836" stroke="{deep}" stroke-width="3" opacity="0.8"/>')
+            for y in (540, 620, 700):
+                s.add(f'<circle cx="252" cy="{y}" r="5" fill="{deep}"/>')
+        elif coat == "trench":                                 # belt, buckle, epaulette line
+            s.add(f'<path d="M172,640 L428,640 L428,668 L172,668 Z" fill="{deep}"/>'
+                  f'<rect x="282" y="636" width="36" height="36" rx="5" fill="none" stroke="{GOLD}" stroke-width="5"/>'
+                  f'<path d="M170,312 L244,300" stroke="{sh}" stroke-width="9" stroke-linecap="round"/>')
+            for y in (560, 720):
+                s.add(f'<circle cx="236" cy="{y}" r="7" fill="{deep}"/><circle cx="364" cy="{y}" r="7" fill="{deep}"/>')
+        elif coat == "jacket":                                 # zip line and a pocket welt
             s.add(f'<path d="M262,520 L262,830" stroke="{SILVER}" stroke-width="3" opacity="0.7"/>'
                   f'<path d="M196,640 L246,632" stroke="{deep}" stroke-width="5" stroke-linecap="round"/>')
         else:
             for y in (600, 680):
                 s.add(f'<circle cx="252" cy="{y}" r="6" fill="{deep}"/>')
+    if "hivis" in wear:                                        # engineer's high-visibility vest with reflective bands
+        vest = "M206,320 L270,300 L272,820 L196,820 L190,420 Z"
+        s.add(f'<path d="{vest}" fill="#ff7a1a"/><path d="{mirror(vest)}" fill="#e8650d"/>')
+        for y in (560, 690):
+            s.add(f'<path d="M192,{y} L272,{y} L272,{y + 26} L192,{y + 26} Z" fill="#dfe6ea"/>'
+                  f'<path d="M328,{y} L408,{y} L408,{y + 26} L328,{y + 26} Z" fill="#c9d1d6"/>')
+    if "stethoscope" in wear:                                  # tubing round the neck, chest piece on the right
+        s.add('<path d="M246,292 C238,360 250,430 284,470 M354,292 C362,360 348,420 330,470" fill="none" stroke="#2a2f38" '
+              'stroke-width="8" stroke-linecap="round"/>'
+              '<path d="M284,470 C296,500 318,500 330,470" fill="none" stroke="#2a2f38" stroke-width="8"/>'
+              '<path d="M307,498 C310,540 330,560 352,566" fill="none" stroke="#2a2f38" stroke-width="7"/>'
+              '<circle cx="358" cy="570" r="17" fill="#b9c0c8"/><circle cx="358" cy="570" r="10" fill="#8c949e"/>')
     if "scarf" in wear:
         s.add('<path d="M262,282 C280,300 320,300 338,282 L346,318 C320,334 280,334 254,318 Z" fill="#b8323a"/>'
               '<path d="M318,318 L340,320 L336,452 L310,446 Z" fill="#9c2830"/>'
