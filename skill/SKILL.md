@@ -338,7 +338,9 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   (`match` strong + `realness`) before it joins `assets/sfx/lib/`; a fail is thrown out, never used. Each line must pass the
   voice check THROUGH THE MIX (`voice through the mix:` line, out/voice_mix.json: transcript and voice over background
   >= 12 dB, dying syllables <= 5% a line: `pace.MAX_SYLL_S` and `mixbus.syllable_lift` keep every syllable up, docs/pace.md
-  "Clarity"). After the render read `earshot critique out/final.mp4` (no major issues). Sound-only fixes:
+  "Clarity"), and DNSMOS speech quality >= 3.0 a line in the finished mix, within 0.3 of the voice alone (music bass and
+  centre leave for every whole line; docs/pace.md "Listening like people"). After the render read `earshot critique
+  out/final.mp4` (no major issues). Sound-only fixes:
   `python scripts/remix_audio.py jobs/<id>/job.json jobs/<id>/out/final.mp4` (minutes, no frames redrawn).
 - **Dynamic, story-first sound (owner, permanent 2026-11-22)**: explaining is the main thing, so every word must be easy to
   follow. Levels move with the moment instead of sitting flat: the score dips under the voice and breathes up in the pauses;

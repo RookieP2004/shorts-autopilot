@@ -62,3 +62,16 @@ per line (`weak_syllables`, at most 5% a line).
 
 Run it on any line: `python -m autopilot pace "line" --out test.wav` (`--plan-only` prints the map,
 `--engine chatterbox`, `--strength 0..1`). Turn it off for one video with `"voice": {"pace": false}` in the job.
+
+## Listening like people (2026-12-26, owner: "half of them are right, half of them are missing")
+A transcript can pass while people hear words die: a recogniser guesses through damage. The voice check now also
+scores every line with Microsoft's DNSMOS P.835 (`autopilot/dnsmos.py`, models in assets/models/dnsmos, CC BY 4.0;
+also the /speech-quality skill): SIG >= 3.0 in the finished mix and within 0.3 of the voice alone, scored at -26 dBFS
+speech level in three 9 s windows of real context. What it found:
+- The music's BASS under words was the killer: 10 of 17 lines fell from 3.5 to as low as 1.2. `mixbus.duck_music`
+  now takes the score's low end (under 300 Hz) away 18 dB and its centre 13 dB for each WHOLE line (`line_gate`),
+  and brings it back between lines. Turning the whole score down did not fix it; this did (mix 2.78 -> 3.5).
+- Pitch re-shaping at full strength tore some words ("shocked"): `pace.PITCH_SCALE` 0.5 keeps the intonation with
+  fewer torn words and identical timing.
+- Kokoro swallows a line-opening "And": a comma after it ("And, in July...") doubles how surely it is heard.
+- Dense stacked beds (wind + rain + crowd + music) under one line make DNSMOS cliff: keep beds light under words.

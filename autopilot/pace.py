@@ -58,6 +58,7 @@ FUNCTION = set("a an the of to in on at for and or but is are was were be been i
                "would should has have had just than then there here's".split())
 
 
+PITCH_SCALE = float(os.environ.get("PACE_PITCH_SCALE", "0.5"))   # half the planned pitch moves: same clarity check, fewer torn words (2026-12-26)
 MAX_SYLL_S = 6.0      # owner 2026-12-26: "September" at 10 syllables/s lost its "Sep"; people speak clearly at 4-6
 
 
@@ -279,7 +280,7 @@ def _praat_phrase(seg, sr, rate, lift, stress_spans, end, decl=(0.8, -0.8), last
                 st += end_shift * (0.5 + 0.5 * tail) if t >= ls else 0.0
             else:
                 st += end_shift * tail ** 1.3
-            call(pt, "Add point", t, f * 2 ** (st / 12))
+            call(pt, "Add point", t, f * 2 ** (PITCH_SCALE * st / 12))
         call([pt, man], "Replace pitch tier")
     dt = call(man, "Extract duration tier")
     k = 1.0 / rate

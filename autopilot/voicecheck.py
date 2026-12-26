@@ -37,7 +37,9 @@ def _num(tok):
 
 def words(text):
     """Normalised word list: lowercase, numbers spelled out, %/₹/$ as words, punctuation gone."""
-    t = re.sub(r"\[(?:pause \d*\.?\d+|/?slow|/?fast|up|down)\]", " ", text).replace("*", "").replace("%", " percent").replace("₹", " rupees ").replace("$", " dollars ")
+    t = re.sub(r"\[(?:pause \d*\.?\d+|/?slow|/?fast|up|down)\]", " ", text).replace("*", "").replace("%", " percent").replace("₹", " rupees ")
+    t = re.sub(r"\$\s*(\d[\d.,]*)(\s*(?:thousand|million|billion|trillion))?", r"\1\2 dollars", t)   # $2.6 trillion -> 2.6 trillion dollars
+    t = t.replace("$", " dollars ")
     t = re.sub(r"(\d),(\d)", r"\1\2", t)
     out = []
     for tok in re.findall(r"[A-Za-z']+|\d+(?:\.\d+)?", t):
@@ -146,16 +148,29 @@ def check_mix(ctx, mix, stems, out_dir, log=print, sr=None, min_vbr=12.0, max_we
         vbr = 10 * np.log10((pv + 1e-12) / (pb + 1e-12))
         vbr = float(vbr)
         weak = weak_syllables(v[a:e], sr)
-        ok = bool(acc >= 0.85 and len(miss) <= 1 and vbr >= min_vbr and weak <= max_weak)
+        from . import dnsmos                                   # Microsoft's listening-panel model (owner 2026-12-26)
+        # a 9 s window of the REAL film around the line (DNSMOS loops shorter clips, and a looped music bed jumps at
+        # every seam, which the model hears as damage): the line's own context, voice alone vs the full mix
+        # three overlapping 9 s windows (line centred, and 2 s either side), middle score: DNSMOS can jump on one window
+        c = (a + e) // 2; w = int(9.01 * sr); sm, sd = [], []
+        for off in (-2.0, 0.0, 2.0):
+            a9 = int(max(0, min(len(mono) - w, c - w // 2 + off * sr))); e9 = a9 + w
+            sm.append(dnsmos.score(mono[a9:e9], sr)["SIG"]); sd.append(dnsmos.score(v[a9:e9], sr)["SIG"])
+        sig_mix, sig_dry = float(np.median(sm)), float(np.median(sd))
+        ok = bool(acc >= 0.85 and len(miss) <= 1 and vbr >= min_vbr and weak <= max_weak
+                  and sig_mix >= 3.0 and sig_dry - sig_mix <= 0.3)
         bad += not ok
         rep.append({"scene": i, "heard": heard, "accuracy": round(acc, 2), "missing": miss,
-                    "voice_over_background_db": round(vbr, 1), "weak_syllables": round(weak, 3), "ok": ok})
+                    "voice_over_background_db": round(vbr, 1), "weak_syllables": round(weak, 3),
+                    "speech_quality": round(sig_mix, 2), "speech_quality_alone": round(sig_dry, 2), "ok": ok})
     with open(os.path.join(out_dir, "voice_mix.json"), "w") as f:
         json.dump(rep, f, indent=1, ensure_ascii=False)
     lo = min(rep, key=lambda r: r["voice_over_background_db"]) if rep else None
     log(f"voice through the mix: {len(rep) - bad}/{len(rep)} lines clear; voice over background "
         f"min {lo['voice_over_background_db']} dB (scene {lo['scene']}), median "
         f"{float(np.median([r['voice_over_background_db'] for r in rep])):.1f} dB (want >= {min_vbr:g}); dying syllables "
-        f"{100 * float(np.mean([r['weak_syllables'] for r in rep])):.1f}% (want <= {100 * max_weak:g}% a line)"
+        f"{100 * float(np.mean([r['weak_syllables'] for r in rep])):.1f}% (want <= {100 * max_weak:g}% a line); "
+        f"speech quality (DNSMOS SIG) min {min(r['speech_quality'] for r in rep):.2f}, mean "
+        f"{float(np.mean([r['speech_quality'] for r in rep])):.2f} (want >= 3.0, within 0.3 of the voice alone)"
         if rep else "voice through the mix: no lines")
     return rep

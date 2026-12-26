@@ -10,3 +10,4 @@ faster-whisper>=1.0
 num2words>=0.5
 praat-parselmouth>=0.4
 pyloudnorm
+onnxruntime>=1.17

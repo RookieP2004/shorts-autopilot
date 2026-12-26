@@ -128,17 +128,37 @@ def widen(m, width=0.35):
     return np.stack([m + width * side, m - width * side], 1).astype(np.float32)
 
 
-def duck_music(mst, speech, mid_db=7.0, edge_db=2.5, side_db=1.5):
-    """Under speech the music makes room for the voice where the voice lives: the CENTRE of the 250 Hz-5 kHz band ducks
-    mid_db, the rest of the centre edge_db, and the sides only side_db, so the score stays wide while Ved is clear."""
-    M = (mst[:, 0] + mst[:, 1]) * .5; S = (mst[:, 0] - mst[:, 1]) * .5
-    lo = signal.sosfilt(_sos('lowpass', 250), M)
+def line_gate(vo, pre=0.15, hold=0.6):
+    """1 from just before a line starts until just after it ends (short breaths inside a line stay 1), 0 between
+    lines, with ~120 ms slopes: the music steps aside for the WHOLE line, not word by word (word-by-word ducking let
+    the bass swell back in every little gap and still buried the words)."""
+    e = envelope(vo, attack=0.02, release=0.25, hold=hold)
+    g = np.clip(e * 4.0, 0, 1)
+    k = int(pre * SR)
+    g = np.maximum(g, np.concatenate([g[k:], np.zeros(k, np.float32)]))      # start before the first word
+    sos = signal.butter(1, 4, fs=SR, output="sos")                            # ~120 ms slopes
+    return np.clip(signal.sosfiltfilt(sos, g), 0, 1).astype(np.float32)
+
+
+def duck_music(mst, speech, low_db=18.0, mid_db=13.0, edge_db=6.0, side_db=6.0, split=300.0):
+    """Under speech the music gets out of the voice's way (owner 2026-12-26: "his words are just dying... like he's
+    speaking on low air"). Measured with DNSMOS: the score's BASS under a word - cellos, basses, low drones, sitting on
+    the 85-180 Hz body of Ved's voice - is what killed the words (speech quality 3.4 -> 1.5 on those lines); turning
+    the whole score down 10 dB did not fix it, taking its bass away under words did. So, while a word is said: the bass
+    under `split` Hz ducks low_db (both channels), the centre of the 200 Hz-5 kHz band ducks mid_db, the highs edge_db,
+    the sides side_db. Between lines the score comes back whole."""
+    lo = signal.sosfilt(_sos('lowpass', split), mst, axis=0)
+    rest = mst - lo
+    M = (rest[:, 0] + rest[:, 1]) * .5; S = (rest[:, 0] - rest[:, 1]) * .5
     hi = signal.sosfilt(_sos('highpass', 5000), M)
-    band = M - lo - hi
-    gm = 10 ** (-mid_db * speech / 20); ge = 10 ** (-edge_db * speech / 20); gs = 10 ** (-side_db * speech / 20)
-    M2 = lo * ge + band * gm + hi * ge
+    band = M - hi
+    gl = 10 ** (-low_db * speech / 20); gm = 10 ** (-mid_db * speech / 20)
+    ge = 10 ** (-edge_db * speech / 20); gs = 10 ** (-side_db * speech / 20)
+    M2 = band * gm + hi * ge
     S2 = S * gs
-    return np.stack([M2 + S2, M2 - S2], 1).astype(np.float32)
+    return (np.stack([M2 + S2, M2 - S2], 1) + lo * gl[:, None]).astype(np.float32)
+
+
 
 
 TEXTURE = {"tick", "click", "pop", "type", "paper", "marker", "tape", "footsteps", "vibrate", "scratch", "telegraph"}
@@ -218,7 +238,7 @@ def master(vo, items, mus, music_gain, lufs=-14.0, log=print):
     mst = None
     if mus is not None:
         m2 = mus.astype(np.float32) if mus.ndim == 2 else widen(mus.astype(np.float32), .35)
-        mst = duck_music(m2, speech) * music_gain[:, None]
+        mst = duck_music(m2, line_gate(vo)) * music_gain[:, None]
         out = out + mst
     out = limiter(out, -1.0)
     try:
