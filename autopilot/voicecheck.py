@@ -58,8 +58,9 @@ def _same(ws):                                                     # a word that
 
 
 def score(said, heard):
-    """Word accuracy 0-1 and the words of the script that were not heard (homophones count as heard)."""
-    a, b = _same(words(said)), _same(words(heard))
+    """Word accuracy 0-1 and the words of the script that were not heard (homophones count as heard; an apostrophe
+    is spelling, not sound: "Lloyd's" = "Lloyds")."""
+    a, b = _same([w.replace("'", "") for w in words(said)]), _same([w.replace("'", "") for w in words(heard)])
     sm = difflib.SequenceMatcher(a=a, b=b, autojunk=False)
     hit = sum(m.size for m in sm.get_matching_blocks())
     missing = [a[i] for tag, i1, i2, _, _ in sm.get_opcodes() if tag in ("replace", "delete") for i in range(i1, i2)]

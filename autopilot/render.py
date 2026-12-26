@@ -601,7 +601,8 @@ def mix(ctx):
         its = [dict(x=it.get("x_final", it["x"]), at=it["at"], nm=it["nm"], prio=it["prio"]) for it in items]
         mb = getattr(ctx, "music_bed", None)
         mg = getattr(ctx, "music_gain", np.ones(n, np.float32))
-        light = all(s.get("voice_file") for s in ctx.job["scenes"] if s.get("say"))   # recorded voice: light chain
+        light = (ctx.job.get("voice_chain") != "full"                                  # recorded voice: light chain
+                 and all(s.get("voice_file") for s in ctx.job["scenes"] if s.get("say")))   # Kokoro-made files: full
         st_out, stems = mixbus.master(vo, its, mb, mg, lufs=st["loudness_lufs"], log=getattr(ctx, "log", print), light=light)
         ctx.fx_stem = stems["fx"].mean(axis=1)
         ctx.stems, ctx.mix_out = stems, st_out

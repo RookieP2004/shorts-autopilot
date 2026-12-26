@@ -102,16 +102,15 @@ What made it sound like talking instead of reading (`autopilot/direct.py`, `jobs
 - speed and pitch in ONE resynthesis per phrase; any change that costs more than 0.1 SIG or a word is undone (a 1.22x
   speed turned "desks" into "disks": that phrase plays at 1.10x).
 
-## Ved's voice with a real delivery (2026-12-27, owner: "keep the Ved voice... learn how he pronounced every word")
-The owner's own voice is too young for Ved, so the film keeps Ved's timbre and takes only the delivery from the
-directed real take, by voice conversion (Chatterbox VC, `scripts/cbx_vc.py`, Ved's reference channel/voice/ved_ref.wav):
-pronunciation, timing and phrasing come from the take, the voice is Ved's (likeness 0.76, pitch 90 Hz; Ved speaks at
-86 Hz, the take at 128 Hz). Lengths are kept exactly, so the shots drawn for the directed take still fit.
-- The converter samples noise, so it smudges different words on different seeds: make 3+ takes and keep, PHRASE by
-  phrase, the take heard best (all words, then DNSMOS); listen to each pick three times (beam 5/3/1) and inside its
-  full line - a phrase clean on its own can still read wrong in context ("shocked" -> "shot", "nine days" -> "90s").
-- A phrase that smudges in every take: convert the UNTOUCHED take and direct it afterwards (heavy pitch/speed moves
-  before conversion confused it on "blood red" and "It hit").
-- A word the take itself says loosely ("paper" ~ "people") cannot be fixed by conversion: have Ved's Kokoro voice say
-  the phrase fresh, fit it to the slot, and convert it like the rest so the voice matches.
-Result in the mix: 17/17 lines clear, 100% of words heard, speech quality 3.56 (min 3.41), earshot realness 0.95.
+## Ved's voice with a real delivery (2026-12-27): transfer the TIMING, never the audio
+First attempt, wrong: voice conversion (Chatterbox VC) of the guide read into Ved's timbre. Conversion keeps every
+sound of the source - vowels, consonants, rhythm - so Ved came out with the guide's accent (the owner's own; owner:
+"sounds like a stereotypical Indian man... learn how he speaks, not the accent"). Never convert a guide read into Ved.
+
+Right way (`autopilot/prosody.py`, `jobs/2026-12-25-standard/ved_delivery.py`): Ved's own Kokoro voice says every phrase
+himself, and only the guide's delivery is transferred - each word warped (one Praat resynthesis per phrase) to the
+guide's word length, phrases placed where the guide's phrases start (so its pauses come with them), a +1.5 st lift on
+the guide's stressed words, Kokoro's full clarity chain after. Result in the mix: 17/17 lines clear, 100% of words,
+dying syllables 0.0% (Kokoro alone 12.4%: the room the read gives each syllable is half of clarity), DNSMOS 3.56,
+likeness to Ved 0.92 and to the guide 0.00. When Kokoro slurs a word in one phrase, write the phrase another way that
+keeps its words ("Sparks!" for "Sparks", "Earth's... orbit") and keep the version clean in three listens.
