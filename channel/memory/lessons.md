@@ -324,3 +324,17 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   the last log line have no Short, so a silent gap is never found only by the owner. Also learned: exec'ing an old job's
   helpers inside a shot script can overwrite the shot's globals (11-11-b defines `H(x, y)`, which replaced the frame
   height): save and restore `W`, `H`, `FPS`, `DUR`, `SAMPLES` around such an exec (jobs/2026-12-25-a/shots/sofakit.py).
+
+## 2026-12-26: caught before posting (12-26-a, "Your gift card can be emptied before you open it")
+- **What:** (1) every render came out at -22.9 LUFS: `pyloudnorm` wasn't installed, so the stereo master printed "loudness
+  meter unavailable; peak limited only" and skipped its -14 LUFS gain (ears showed "? LUFS"); (2) the first render failed
+  the gate at 2.36 words/s: `min_dur` holds on plain scenes, 0.14 s pads and comma-heavy lines ("Stand-up, team.") added
+  ~4 s of air; (3) the voice check heard the first word of several lines swallowed ("Texas" -> "Hexis", "drained" ->
+  "rained", "Thieves" -> "leaves"); (4) graphcheck reds came from the plan, not the picture: 6 plan beats spread over 16
+  scenes gave shots styles/hot words (tilt-shift, Tiny World) that the build never used; pixel/nightvision/vhs failed
+  banding, bloom and vignette; Ved's white shirt clipped (>3% of frame) in close-ups.
+- **Rule:** `pyloudnorm` is now in requirements.txt; after every render check the `master:` line shows "-> -14 LUFS" (fix a
+  finished video with `scripts/remix_audio.py`). Use `min_dur` only on moving-3D scenes; keep pads ~0.1 s and avoid commas
+  that add pauses. Start each line on a clear word (not a soft t/d/th onset after a cut). Once the build is final, rewrite
+  plan.json one beat per scene with the styles actually built (and why), then run graphcheck. Prefer newsreel / blueprint /
+  woodcut over pixel and vhs for treated Blender plates; turn on the house grade (contrast ~0.96) when Ved is close.

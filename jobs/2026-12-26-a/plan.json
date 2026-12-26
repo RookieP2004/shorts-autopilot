@@ -1,0 +1,949 @@
+{
+ "L1_idea": {
+  "idea": "gift card draining: the card was empty before anyone opened it",
+  "domain": "everyday",
+  "format": "explainer",
+  "mood": "Playful",
+  "alt_mood": "Mischievous"
+ },
+ "L2_concept": {
+  "angle": "one concrete analogy that makes the hard part easy",
+  "hook_question": "Why does nobody tell you this about gift card draining: the card was empty before anyone opened it?"
+ },
+ "home_style": {
+  "id": "house:tiltshift",
+  "name": "Treatment: tiltshift"
+ },
+ "beats": [
+  {
+   "role": "hook",
+   "purpose": "a sealed gift card on a store rack that is already empty",
+   "line": "This gift card was *empty* before anyone opened it.",
+   "mood": "mystery",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "a sealed gift card on a store rack that is already empty",
+   "line": "Team, today's ticket is the *empty* card.",
+   "mood": "mystery",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "a sealed gift card on a store rack that is already empty",
+   "line": "Investigators in Texas say one crew",
+   "mood": "mystery",
+   "style": {
+    "id": "house:night",
+    "name": "House night set (after hours, one hard spot, blue rim)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "stand-up: today's ticket, the empty card; Texas police estimate one crew took $14M",
+   "line": "emptied an estimated *fourteen million*.",
+   "mood": "tension",
+   "style": {
+    "id": "house:night",
+    "name": "House night set (after hours, one hard spot, blue rim)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "smile"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": "tiltshift",
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "wide",
+    "camera": "slow push in",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 5.7
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "stand-up: today's ticket, the empty card; Texas police estimate one crew took $14M",
+   "line": "Someone takes cards off the *rack*,",
+   "mood": "tension",
+   "style": {
+    "id": "house:newsreel",
+    "name": "Treatment: newsreel",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "smile"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": "tiltshift",
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "wide",
+    "camera": "slow push in",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "film-archival",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 5.7
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "stand-up: today's ticket, the empty card; Texas police estimate one crew took $14M",
+   "line": "They copy the *number*, then quietly put them all back.",
+   "mood": "tension",
+   "style": {
+    "id": "house:night",
+    "name": "House night set (after hours, one hard spot, blue rim)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "smile"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": "tiltshift",
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "wide",
+    "camera": "slow push in",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 5.7
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "cards taken off the rack, numbers copied, cards put back (CCTV look, no how-to detail)",
+   "line": "The pack looks *untouched*.",
+   "mood": "dark",
+   "style": {
+    "id": "house:blueprint",
+    "name": "Treatment: blueprint",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "neutral"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "walk",
+    "camera": "track with Ved",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 17.4
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "cards taken off the rack, numbers copied, cards put back (CCTV look, no how-to detail)",
+   "line": "Then the cashier loads *fifty* dollars.",
+   "mood": "dark",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "neutral"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "walk",
+    "camera": "track with Ved",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 17.4
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "the shopper pays, the cashier loads $50, the balance belongs to whoever has the number",
+   "line": "Now that fifty belongs to whoever holds that *number*.",
+   "mood": "tension",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "neutral"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "back",
+    "camera": "over the shoulder, rack focus to the subject",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 16.2
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "the shopper pays, the cashier loads $50, the balance belongs to whoever has the number",
+   "line": "Often it's drained before it's even *unwrapped*.",
+   "mood": "tension",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "neutral"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "back",
+    "camera": "over the shoulder, rack focus to the subject",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 16.2
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "twist",
+   "purpose": "the shopper pays, the cashier loads $50, the balance belongs to whoever has the number",
+   "line": "(comic beat)",
+   "mood": "tension",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "neutral"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "back",
+    "camera": "over the shoulder, rack focus to the subject",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 16.2
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "twist",
+   "purpose": "about one in three US adults has given or received an empty card (AARP)",
+   "line": "One in *three* American adults has given or got an empty card.",
+   "mood": "surprise",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "close",
+    "camera": "punch in",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 110.8
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "boom",
+    "transition_in": "boom",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "payoff",
+   "purpose": "about one in three US adults has given or received an empty card (AARP)",
+   "line": "A torn pack? A sticker over the *code*?",
+   "mood": "surprise",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "close",
+    "camera": "punch in",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 110.8
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "boom",
+    "transition_in": "boom",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "payoff",
+   "purpose": "about one in three US adults has given or received an empty card (AARP)",
+   "line": "Pick *another* one.",
+   "mood": "surprise",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "close",
+    "camera": "punch in",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 110.8
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "boom",
+    "transition_in": "boom",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "payoff",
+   "purpose": "check the pack, then check the balance today, before someone else does",
+   "line": "And check the balance *today*,",
+   "mood": "warm",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "smirk"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "medium",
+    "camera": "drift and parallax",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": null,
+   "hot_words": [],
+   "sound": {
+    "small": "footsteps",
+    "major": "riser",
+    "transition_in": "boom",
+    "silence_before": 0.4
+   }
+  },
+  {
+   "role": "payoff",
+   "purpose": "check the pack, then check the balance today, before someone else does",
+   "line": "before someone else does.",
+   "mood": "warm",
+   "style": {
+    "id": "house:town",
+    "name": "CORNER MART Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-26-a): the plan's tilt-shift / Tiny World picks were swapped for newsreel and blueprint (lesson 12-17: no hud/text on tiltshift; graphcheck reds on vhs/pixel/nightvision)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "smirk"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "medium",
+    "camera": "drift and parallax",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": null,
+   "hot_words": [],
+   "sound": {
+    "small": "footsteps",
+    "major": "riser",
+    "transition_in": "boom",
+    "silence_before": 0.4
+   }
+  }
+ ],
+ "sound": {
+  "voice": "Ved, bm_lewis (never changes)",
+  "music": {
+   "palette": "lofi",
+   "note": "the channel's key and tempo family stay; the palette follows the topic and mood",
+   "duck_under_voice_db": -10
+  },
+  "mix": "voice first (~-14 LUFS), music ducked 8-12 dB, small sounds just audible, major sounds on stressed words"
+ },
+ "checks": {
+  "style_families": 2,
+  "has_3d": true,
+  "has_2d": false,
+  "ved_shot_kinds": 6,
+  "gates": [
+   "director gate (world, style mix, Ved angles)",
+   "autopilot qa sheets",
+   "ears / loudness",
+   "voice check",
+   "postcheck after upload"
+  ]
+ },
+ "publish": "autopilot schedule (heatmap time), thumbnail 10 min after publishedAt, Reel at the YouTube time",
+ "note": "beats rewritten one per scene to record the styles actually built (2026-12-26-a)"
+}

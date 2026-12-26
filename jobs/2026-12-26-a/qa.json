@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-26-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "graphics_red": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "graphics_red": "Run `python -m autopilot graphcheck jobs/<id>/job.json <video>` and open out/graphcheck.jpg: is any check still red, or does any shot miss its style's light, texture or hot words (the eye lines)?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "fixed": [
+  "round 1, 3-7 s / 8-9.5 s / 10-11.5 s: hud chips ($14M, CAM 2) sat on the GIFT CARDS sign (text on text): moved onto the card wall at y 0.46",
+  "round 1, 10-11.5 s and 28.5-31.5 s: Ved placed off-screen in the rack plate (x 1.3-1.4): floor spots re-searched with Stage.place; the tamper-check line moved to the till plate so Ved never stands in front of the GIFT CARDS sign",
+  "round 1, 16.5-18.5 s: shopper Dee filled half the frame and her raised arms touched the $50.00 chip: placed further back, pose hold",
+  "round 1, 25-28.5 s: the 1 IN 3 chip rode up into the channel handle with the camera push and the crowd filled the whole floor: camera focus centred, crowd smaller and further back",
+  "round 1, 31.5-33 s: Ved stood in front of the GIFT CARDS sign in the low shot: moved right to the counter",
+  "round 1, 18-21 s: the gold $50 / red $0 in the checkout shot read as soft blobs: deeper focus, no motion blur, plus a GONE chip that carries the meaning",
+  "round 2 (graphcheck): pixel treatment banding/compression and nightvision bloom/grade reds -> blueprint; vhs vignette red -> newsreel; Ved's white shirt clipping in close-ups -> house grade on (contrast 0.96); back-view framing re-staged; plan.json rewritten one beat per scene to record the styles actually built",
+  "round 2 (audio): pyloudnorm was missing, so the master stayed at -22.9 LUFS: installed, now -14.6 LUFS, peak -1.2 dBFS",
+  "voice check: lines whose first word was swallowed ('Texas', 'drained', 'Thieves', 'Torn', 'copy') reworded so each line starts on a clear word"
+ ],
+ "notes": "Checked all 5 sheets against november_bar.jpg: dressed Blender convenience store (gift-card wall, checkout, aisles, cooler, tree, string lights) by day and after hours, soft light and depth, townspeople Dee, Sam and Lee in 5 scenes, clean chips. Single-frame blurs only inside morph transitions (14.5, 16.0, 21.5, 24.0, 25.5, 29.0 s). graphcheck PASS (0 red), gate PASS. Still soft: the 3D $50/$0 text in the checkout shot (~1 s), carried by the GONE chip. pace check WEAK on rate-follow (0.07 vs 0.3), not a gate item."
+}

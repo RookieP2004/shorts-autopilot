@@ -1,0 +1,1580 @@
+{
+ "id": "2026-12-26-a",
+ "title": "Your gift card can be emptied before you open it 🎁",
+ "description": "A sealed gift card off a store rack can be empty before anyone opens it. It's called card draining: thieves take cards off the rack, record the numbers and put them back. When a shopper buys one and the cashier loads it, the money belongs to whoever has the number, and it is often drained before the gift is even unwrapped. In Texas, investigators charged three men in a scheme they estimated took about $14 million from shoppers. In an AARP survey, 35% of US adults said they had given or received a gift card with no money on it this year. Look for torn or re-glued packs and stickers over the code, buy cards kept behind the counter, keep the receipt, and check the balance soon. If a card was drained, call the card's issuer right away and report it at ReportFraud.ftc.gov.\n\nSources: Fortune, 'Gift card scams hit record losses' (Dec 22, 2026, FTC and AARP data); Money Talks News, 'Gift card scheme took an estimated $14 million from shoppers in Texas'; AARP, gift card scams; ABC7 New York, gift card draining.\nAll art is our own original illustration; every store and card shown is fictional.",
+ "tags": [
+  "gift card scam",
+  "gift card draining",
+  "gift card fraud",
+  "scam awareness",
+  "christmas gift cards",
+  "consumer tips",
+  "money",
+  "explained",
+  "true crime",
+  "shopping"
+ ],
+ "hashtags": [
+  "#scamawareness",
+  "#giftcards"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#money",
+   "#giftcards",
+   "#scamawareness",
+   "#fraudprevention",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "myth-bust",
+  "topic": "gift card draining: thieves take cards off store racks, record the numbers and put them back; when the cashier loads the card, the money belongs to whoever has the number, often drained before the gift is unwrapped (FTC via Fortune); Texas investigators estimated one crew took $14M (Dec 2025); AARP 2026: 35% of US adults gave or got an empty card; signs: torn or re-glued pack, sticker over the code; payoff 'check the balance today, before someone else does'",
+  "hook": "myth-bust",
+  "idea_source": "trending (the day after Christmas: millions of gift cards just opened; Fortune 22 Dec on record gift-card scam losses) + a thing in the viewer's own hand (insights 12-20); lane dark side of the real world, told as consumer documentary, no method beyond the FTC's public description",
+  "lane": "dark side of the real world",
+  "role": "project lead",
+  "explain": "case file as a stand-up ticket (the empty card -> how it happens -> how often -> what to check)",
+  "role_visual": "Project-lead Ved wears a lanyard badge and runs the morning stand-up at CORNER MART: he walks in, names 'ticket #1226: the empty card' on a hud chip, and assigns the checks to shopper Dee and cashier Sam",
+  "styles": [
+   "blender-3d",
+   "mart-plates",
+   "mart-night-plates",
+   "treat:newsreel",
+   "treat:blueprint",
+   "RS-04",
+   "crowd",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "Ved speaks at 1.3x (job voice speed) to meet the 2.6 words/s bar; the house teal/amber grade switched on for this video (contrast 0.96) so Ved's white shirt doesn't clip in close-ups",
+  "sources": [
+   "https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/",
+   "https://www.moneytalksnews.com/gift-card-scheme-took-an-estimated-million-from-shoppers-in-texas-in-protect-yourself-this-holiday-season/",
+   "https://www.aarp.org/money/scams-fraud/gift-card/",
+   "https://abc7ny.com/post/gift-card-draining-scams-how-protect-during-holidays-7-side/20190158/"
+  ],
+  "humour": {
+   "trend": "the 2026 SpongeBob caption 'she had no idea they was gonna play in her face' (CNN's memes of the year, 19 Dec 2026), redrawn as our own text card about the drained card (no screenshot)",
+   "beat": "deadpan",
+   "scene": 10
+  },
+  "claims": [
+   {
+    "claim": "card draining: numbers recorded off rack cards, drained after the shopper loads them",
+    "tag": "PROVEN",
+    "source": "https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/"
+   },
+   {
+    "claim": "Texas investigators estimated one scheme took $14M (charges, Dec 2025)",
+    "tag": "PROVEN",
+    "source": "https://www.moneytalksnews.com/gift-card-scheme-took-an-estimated-million-from-shoppers-in-texas-in-protect-yourself-this-holiday-season/"
+   },
+   {
+    "claim": "35% of US adults gave or received a gift card with no money on it in 2026 (AARP)",
+    "tag": "PROVEN",
+    "source": "https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/"
+   },
+   {
+    "claim": "tampering signs: torn, re-glued packs, stickers over the PIN",
+    "tag": "PROVEN",
+    "source": "https://www.moneytalksnews.com/gift-card-scheme-took-an-estimated-million-from-shoppers-in-texas-in-protect-yourself-this-holiday-season/"
+   },
+   {
+    "claim": "the store, cards and glowing-number shot are illustrations",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "ALREADY *EMPTY*",
+  "title_y": 0.2,
+  "title_size": 150,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffd7a0",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#3a1c5a",
+   "#ff8a4a"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-26-a/assets/plate_mart_rack.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.66,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   },
+   {
+    "type": "image",
+    "path": "jobs/2026-12-26-a/assets/back0.png",
+    "x": 0.3,
+    "y": 0.6,
+    "w": 0.48,
+    "enter": "none"
+   }
+  ]
+ },
+ "style_override": {
+  "grade": {
+   "enabled": true,
+   "strength": 0.12,
+   "contrast": 0.96
+  }
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.3
+ },
+ "assets_script": "jobs/2026-12-26-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "This gift card was *empty* before anyone opened it.",
+   "caption_y": 0.8,
+   "min_dur": 3.0,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-26-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "SEALED. *EMPTY.*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 120,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "myth: a sealed card is safe",
+     "x": 0.5,
+     "y": 0.27,
+     "at": 1.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "MYTH"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Team, today's ticket is the *empty* card.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.56
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.545
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2368,
+     "y": 0.5713,
+     "h": 0.2133,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#2f8a52"
+       ],
+       "top": [
+        "#d23a34",
+        "jacket"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "bag": "#c98a4e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7643,
+     "y": 0.5762,
+     "h": 0.2264,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "regular",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#d23a34"
+       ],
+       "top": [
+        "#2f8a72",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#d23a34"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.5119,
+     "y": 0.6192,
+     "h": 0.353,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.3
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.2712,
+       "y": 0.653,
+       "scale": 1.2652
+      },
+      {
+       "t": 1.1,
+       "x": 0.5119,
+       "y": 0.6192,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.3,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "hud",
+     "label": "ticket #1226",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "THE EMPTY CARD",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Investigators in Texas say one crew",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_night_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.6943,
+     "y": 0.5918,
+     "h": 0.3507,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "explain",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "calm": 0.6,
+     "look_at": 0.35
+    },
+    {
+     "type": "hud",
+     "label": "Texas, Dec 2025",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "CASE FILE"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "emptied an estimated *fourteen million*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 1.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_night_rack.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "hud",
+     "label": "estimate, Texas investigators",
+     "x": 0.5,
+     "y": 0.46,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "$14M"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Someone takes cards off the *rack*,",
+   "treat": "newsreel",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_rack.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.6313,
+     "y": 0.6224,
+     "h": 0.5834,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "point",
+       0.7
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back"
+    },
+    {
+     "type": "hud",
+     "label": "how it starts",
+     "x": 0.36,
+     "y": 0.46,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "STEP 1"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "They copy the *number*, then quietly put them all back.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-26-a/shots/b_copy.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "what they keep",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "THE NUMBER"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "The pack looks *untouched*.",
+   "treat": "blueprint",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_night_rack.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.72,
+     "y": 0.98,
+     "h": 1.02,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.15,
+     "look_at": 0.3
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Then the cashier loads *fifty* dollars.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_till.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "give",
+     "x": 0.2099,
+     "y": 0.5691,
+     "h": 0.6053,
+     "enter": "none",
+     "acting": [
+      [
+       "give",
+       0
+      ],
+      [
+       "hold",
+       1.1
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#2f8a52"
+       ],
+       "top": [
+        "#d23a34",
+        "jacket"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "bag": "#c98a4e"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "take",
+     "x": 0.7293,
+     "y": 0.5604,
+     "h": 0.5776,
+     "enter": "none",
+     "acting": [
+      [
+       "take",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "regular",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#d23a34"
+       ],
+       "top": [
+        "#2f8a72",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#d23a34"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "loaded at the till",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "indian": false,
+     "text": "$50.00"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Now that fifty belongs to whoever holds that *number*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "min_dur": 2.7,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-26-a/shots/c_load.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "the $50 on the card",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 1.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "GONE"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.05,
+   "say": "Often it's drained before it's even *unwrapped*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_till.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 3.5,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-04",
+     "x": 0.5,
+     "y": 0.4,
+     "w": 0.86,
+     "h": 0.36,
+     "at": 0.0,
+     "backdrop": "dim",
+     "props": {
+      "from": 50,
+      "to": 0,
+      "prefix": "$",
+      "suffix": ".00",
+      "label": "BALANCE",
+      "tone": "red"
+     }
+    }
+   ]
+  },
+  {
+   "dur": 1.0,
+   "captions": false,
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_till.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.12
+      },
+      {
+       "t": 1.8,
+       "scale": 1.25
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "deadpan",
+     "x": 0.5,
+     "y": 0.98,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "deadpan",
+    "at": 0.1,
+    "dur": 0.9,
+    "who": "ved",
+    "text": "my $50 card: had no idea they was gonna *play in its face*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "One in *three* American adults has given or got an empty card.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.82,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "crowd",
+     "plate": "jobs/2026-12-26-a/assets/plate_mart_wide.json",
+     "area": [
+      -1.3,
+      1.3,
+      -1.9,
+      -0.5
+     ],
+     "n": 700,
+     "fig_h": 0.22,
+     "seed": 4,
+     "color": "#b9c2d3",
+     "shadow": 0.3,
+     "aisle": [
+      0.0,
+      0.0
+     ],
+     "steps": [
+      {
+       "at": 0.8,
+       "split": "x",
+       "colors": [
+        "blue",
+        "blue",
+        "red"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2296,
+     "y": 0.5857,
+     "h": 0.2518,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "sad",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c68a5e",
+       "build": "round",
+       "hair": [
+        "#2a1d17",
+        "short"
+       ],
+       "top": [
+        "#3f8fe0",
+        "jacket"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "AARP survey, 2026",
+     "x": 0.5,
+     "y": 0.24,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "1 IN 3"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "A torn pack? A sticker over the *code*?",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_till.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6083,
+     "y": 0.6447,
+     "h": 0.9293,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/pack.png",
+     "x": 0.22,
+     "y": 0.36,
+     "w": 0.27,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "pop",
+     "keys": [
+      {
+       "t": 0,
+       "rot": -6
+      },
+      {
+       "t": 2.0,
+       "rot": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Pick *another* one.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 1.5,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "point",
+     "x": 0.7393,
+     "y": 0.5678,
+     "h": 0.5967,
+     "enter": "none",
+     "acting": [
+      [
+       "point",
+       0
+      ],
+      [
+       "crossed",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.12
+    },
+    {
+     "type": "stamp",
+     "text": "PICK ANOTHER",
+     "tone": "green",
+     "angle": -6,
+     "size": 80,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.4,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "And check the balance *today*,",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 1.6,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.5
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.38,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_till.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.68,
+     "y": 0.98,
+     "h": 1.02,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.5
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.3,
+     "rig_args": {
+      "wear": "badge"
+     }
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/back0.png",
+     "x": 0.3,
+     "y": 0.32,
+     "w": 0.36,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "pop",
+     "keys": [
+      {
+       "t": 0,
+       "rot": -4
+      },
+      {
+       "t": 2.0,
+       "rot": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.05,
+   "say": "before someone else does.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 1.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-26-a/assets/plate_mart_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "hold",
+     "x": 0.2368,
+     "y": 0.5713,
+     "h": 0.2133,
+     "enter": "none",
+     "acting": [
+      [
+       "hold",
+       0
+      ],
+      [
+       "cheer",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "hat": [
+        "beret",
+        "#2f8a52"
+       ],
+       "top": [
+        "#d23a34",
+        "jacket"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "bag": "#c98a4e"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.1,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.7643,
+     "y": 0.5762,
+     "h": 0.2264,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "wave",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "regular",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#d23a34"
+       ],
+       "top": [
+        "#2f8a72",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#d23a34"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "warm",
+     "x": 0.5119,
+     "y": 0.6192,
+     "h": 0.353,
+     "enter": "none",
+     "acting": [
+      [
+       "warm",
+       0
+      ],
+      [
+       "smirk",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.5
+    }
+   ]
+  }
+ ]
+}

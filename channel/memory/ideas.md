@@ -31,6 +31,9 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 - [scale-shock | everyday mechanisms] How fast would Santa have to fly? · a classic number shock over one night of homes, US calendar · verify with fresh sources
 - [big-question | cosmos and physics] Why is the earliest sunset ~2 weeks BEFORE the shortest day? · the equation of time (orbit speed + tilt), early-December sunsets, January sunrises · runner-up 2026-12-15 · verify (timeanddate)
 - [big-question | cosmos and physics] The Geminids come from a rock, not a comet · 3200 Phaethon, a 'rock comet' baked by the Sun; mid-December tie-in · runner-up 2026-12-15 · verify (NASA)
+- [myth-bust | dark side of the real world] "Casinos have no clocks so you lose track of time" · what casino design research actually found (Friedman's maze vs the newer 'playground' layouts); gambling as documentary; runner-up 2026-12-26 · verify
+- [big-question | dark side of the real world] Where do stolen porch packages end up? · holiday tie-in, resale markets, what the data says on how often it happens; runner-up 2026-12-26 · verify
+- [scale-shock | money and power] The $233M gift-card scam year · FTC 2025 record losses, average $7,560 per victim (H1 2026), who asks to be paid in gift cards and why; runner-up 2026-12-26 · https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/
 - [myth-bust | the body] "You lose most heat through your head" · roughly its share of skin; winter tie-in · verify (BMJ "Medical myths", 2008)
 
 - [scale-shock] How many atoms are in one grain of sand? · physics niche, counter-up hook · https://en.wikipedia.org/wiki/Avogadro_constant

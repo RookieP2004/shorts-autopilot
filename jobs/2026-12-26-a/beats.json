@@ -1,0 +1,8 @@
+[
+ {"role": "hook", "purpose": "a sealed gift card on a store rack that is already empty", "line": "This gift card was empty before anyone opened it.", "mood": "mystery"},
+ {"role": "setup", "purpose": "stand-up: today's ticket, the empty card; Texas police estimate one crew took $14M", "line": "In Texas, police say one crew took an estimated fourteen million.", "mood": "tension"},
+ {"role": "mechanism", "purpose": "cards taken off the rack, numbers copied, cards put back (CCTV look, no how-to detail)", "line": "They take cards off the rack, copy the number and put them back.", "mood": "dark"},
+ {"role": "mechanism", "purpose": "the shopper pays, the cashier loads $50, the balance belongs to whoever has the number", "line": "You pay, the cashier loads fifty dollars, and the money belongs to whoever has the number.", "mood": "tension"},
+ {"role": "twist", "purpose": "about one in three US adults has given or received an empty card (AARP)", "line": "About one in three American adults has given or got an empty one.", "mood": "surprise"},
+ {"role": "payoff", "purpose": "check the pack, then check the balance today, before someone else does", "line": "Check the balance today, before someone else does.", "mood": "warm"}
+]
