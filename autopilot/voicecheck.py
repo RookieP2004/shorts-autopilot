@@ -157,7 +157,10 @@ def check_mix(ctx, mix, stems, out_dir, log=print, sr=None, min_vbr=12.0, max_we
             a9 = int(max(0, min(len(mono) - w, c - w // 2 + off * sr))); e9 = a9 + w
             sm.append(dnsmos.score(mono[a9:e9], sr)["SIG"]); sd.append(dnsmos.score(v[a9:e9], sr)["SIG"])
         sig_mix, sig_dry = float(np.median(sm)), float(np.median(sd))
-        ok = bool(acc >= 0.85 and len(miss) <= 1 and vbr >= min_vbr and weak <= max_weak
+        # dying syllables is a Kokoro check: a real recorded voice has its unstressed syllables 12 dB+ down by nature
+        # (the owner's own take scores 9.6%), so for a recorded line it is reported, not gated
+        recorded = bool(ctx.job["scenes"][i].get("voice_file"))
+        ok = bool(acc >= 0.85 and len(miss) <= 1 and vbr >= min_vbr and (recorded or weak <= max_weak)
                   and sig_mix >= 3.0 and sig_dry - sig_mix <= 0.3)
         bad += not ok
         rep.append({"scene": i, "heard": heard, "accuracy": round(acc, 2), "missing": miss,

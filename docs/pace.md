@@ -75,3 +75,29 @@ speech level in three 9 s windows of real context. What it found:
   fewer torn words and identical timing.
 - Kokoro swallows a line-opening "And": a comma after it ("And, in July...") doubles how surely it is heard.
 - Dense stacked beds (wind + rain + crowd + music) under one line make DNSMOS cliff: keep beds light under words.
+
+## What a real narration does (2026-12-26, learned from the owner's cloned voice)
+The owner recorded his own voice into Higgsfield's voice cloning and had ElevenLabs read this script once (the one
+allowed paid generation; 40 credits for the clone, 3.75 for the read). Measured against our Kokoro voice:
+
+| | Kokoro bm_lewis | owner's clone (raw take) | directed for the film |
+|---|---|---|---|
+| speech quality, DNSMOS SIG | 3.47 | 3.57-3.62 | 3.56 |
+| breathiness (HNR) | about 6 dB (breathy) | clean | clean |
+| speed while speaking | 155 wpm, even | 130 wpm, even | 103-209 wpm by line |
+| pitch range (5-95%) | 12.1 st (wide but torn by PSOLA) | 7.3 st (flat) | about 11 st |
+| pauses | planned | 0.26-0.84 s after every phrase, all alike | 0.08 s in a list, 0.3-0.5 s before a payoff |
+
+What made the words clear: a clean source voice. Nothing we did to Kokoro afterwards could put back what its
+breathy synthesis lost; the clone needed NO processing (even a 70 Hz low cut cost DNSMOS 0.04), so recorded voices
+skip the voice chain (`mixbus.voice_chain_light`, picked when every spoken scene has a `voice_file`).
+
+What made it sound like talking instead of reading (`autopilot/direct.py`, `jobs/2026-12-25-standard/voice_plan.py`):
+- speed per phrase, not per video: set-ups and lists fast (1.22-1.30x), reveals slower (1.10-1.15x), the hook and
+  the landing as spoken (1.0-1.1x);
+- pitch widened about 1.3x around each phrase's own median, plus +2 st and +1.5 dB on the one or two words a person
+  leans on ("by itself", "blood red", "breakfast", "first", "unplugged", "trillion", "nine days");
+- pauses short inside a thought, held before a payoff ("tapping... [0.5 s] by itself", "Nine days. [0.45 s] That's how
+  close we came.");
+- speed and pitch in ONE resynthesis per phrase; any change that costs more than 0.1 SIG or a word is undone (a 1.22x
+  speed turned "desks" into "disks": that phrase plays at 1.10x).

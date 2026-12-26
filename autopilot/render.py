@@ -227,6 +227,14 @@ def _speak_all(ctx, log=print):
     scenes = ctx.job["scenes"]
     said = [i for i, s in enumerate(scenes) if s.get("say")]
     out, groups = {}, {}
+    for i in list(said):
+        vf = scenes[i].get("voice_file")                 # a recorded / directed line: used as it is, no TTS, no pace map
+        if vf:
+            import soundfile as sf
+            y, ysr = sf.read(vf if os.path.isabs(vf) else os.path.join(ctx.root, vf), dtype="float32")
+            y = y.mean(1) if y.ndim == 2 else y
+            out[i] = (audio.resample(y, ysr, audio.SR) if ysr != audio.SR else y, {})
+            said.remove(i)
     for i in said:
         v = voice_for(ctx, scenes[i])
         groups.setdefault(json.dumps(v, sort_keys=True), (v, []))[1].append(i)
@@ -593,7 +601,8 @@ def mix(ctx):
         its = [dict(x=it.get("x_final", it["x"]), at=it["at"], nm=it["nm"], prio=it["prio"]) for it in items]
         mb = getattr(ctx, "music_bed", None)
         mg = getattr(ctx, "music_gain", np.ones(n, np.float32))
-        st_out, stems = mixbus.master(vo, its, mb, mg, lufs=st["loudness_lufs"], log=getattr(ctx, "log", print))
+        light = all(s.get("voice_file") for s in ctx.job["scenes"] if s.get("say"))   # recorded voice: light chain
+        st_out, stems = mixbus.master(vo, its, mb, mg, lufs=st["loudness_lufs"], log=getattr(ctx, "log", print), light=light)
         ctx.fx_stem = stems["fx"].mean(axis=1)
         ctx.stems, ctx.mix_out = stems, st_out
         ctx.mastered = True

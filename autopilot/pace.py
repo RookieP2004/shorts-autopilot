@@ -379,21 +379,42 @@ def shape(x, sr, clean_text, phrases, strength=1.0, timed=None, norm=None):
 
 # ---------------------------------------------------------------- engines
 
-def _chatterbox(lines, ref, model="turbo"):
-    """Say several lines with Chatterbox in its own environment (one model load for the whole video)."""
+def _chatterbox(lines, ref, model="turbo", takes=3, log=print):
+    """Say several lines with Chatterbox in its own environment (one model load for the whole video). Each line is
+    said `takes` times (different seeds) and the take a listener hears best is kept: every word (Whisper small.en),
+    then speech quality (DNSMOS SIG). Owner 2026-12-26: a cloned voice sometimes slurs ("close we came" -> "kills
+    became"); of three takes one is clean, like a director keeping the best take."""
     py = os.environ.get("CBX_PYTHON", "/root/cbx/bin/python")
     worker = os.path.join(os.path.dirname(__file__), "..", "scripts", "cbx_worker.py")
     d = tempfile.mkdtemp(prefix="cbx-")
+    takes = max(1, int(takes))
     job = {"ref": os.path.abspath(ref), "out": d, "model": model,
-           "lines": [{"text": t, "exaggeration": e, "cfg": c} for t, e, c in lines]}
+           "lines": [{"text": t, "exaggeration": e, "cfg": c, "seed": 1000 + 7919 * k + i}
+                     for k in range(takes) for i, (t, e, c) in enumerate(lines)]}
     with open(os.path.join(d, "job.json"), "w") as f:
         json.dump(job, f)
     subprocess.run([py, os.path.abspath(worker), os.path.join(d, "job.json")], check=True)
     import soundfile as sf
     res = []
-    for i in range(len(lines)):
-        y, s = sf.read(os.path.join(d, f"{i:03d}.wav"), dtype="float32")
-        res.append(audio.resample(y, s, SR))
+    for i, (t, _, _) in enumerate(lines):
+        cands = []
+        for k in range(takes):
+            y, s = sf.read(os.path.join(d, f"{k * len(lines) + i:03d}.wav"), dtype="float32")
+            cands.append(audio.resample(y, s, SR))
+        if takes == 1:
+            res.append(cands[0]); continue
+        from . import voicecheck, dnsmos
+        best = None
+        for k, y in enumerate(cands):
+            pad = np.zeros(int(0.2 * SR), np.float32)
+            segs, _ = voicecheck.model().transcribe(audio.resample(np.concatenate([pad, y, pad]), SR, 16000),
+                                                    language="en", beam_size=5, condition_on_previous_text=False)
+            acc, miss = voicecheck.score(t, " ".join(g.text for g in segs))
+            key = (round(acc, 3), dnsmos.score(y, SR)["SIG"])
+            if best is None or key > best[0]:
+                best = (key, k, y)
+        log(f"  voice: line {i} take {best[1] + 1}/{takes} (words {best[0][0]:.2f}, quality {best[0][1]:.2f})")
+        res.append(best[2])
     return res
 
 
@@ -412,7 +433,7 @@ def speak_lines(items, vcfg, log=print):
     if engine == "chatterbox":
         ref = vcfg.get("reference", "channel/voice/ved_ref.wav")
         raw = _chatterbox([(c, 0.35 + 0.5 * it.get("energy", 0.5), 0.45) for (c, _), it in zip(plans, items)], ref,
-                          vcfg.get("chatterbox_model", "turbo"))
+                          vcfg.get("chatterbox_model", "turbo"), vcfg.get("takes", 3), log)
         strength *= float(vcfg.get("chatterbox_pace_strength", 0.6))   # it already sounds human; nudge, don't push
     else:
         raw = [audio.narrator(c, vcfg.get("voice"), vcfg.get("speed", 1.0), vcfg.get("lang", "en-us"),

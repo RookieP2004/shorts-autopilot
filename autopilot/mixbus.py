@@ -94,6 +94,13 @@ def syllable_lift(x, floor_db=-6.0, max_db=14.0):
     return (x * gs).astype(np.float32)
 
 
+def voice_chain_light(vo):
+    """For a recorded / real voice (owner's clone): left as it is. Measured with DNSMOS on the directed clips: as
+    directed 3.56, with only a 70 Hz low cut 3.52, with a gentle 2:1 3.51 - every touch costs a little, and the voice
+    is already clean and even. Only the master's limiter acts on it."""
+    return np.asarray(vo, np.float32)
+
+
 def voice_chain(vo):
     if not np.any(vo): return vo
     x = signal.sosfilt(_sos('highpass', 80), vo)
@@ -226,12 +233,12 @@ def limiter(x, ceiling_db=-1.5, look=0.005, release=0.08):
     return (x * g[:, None]).astype(np.float32)
 
 
-def master(vo, items, mus, music_gain, lufs=-14.0, log=print):
+def master(vo, items, mus, music_gain, lufs=-14.0, log=print, light=False):
     """vo: mono voice; items: effect dicts (x, at, nm, prio); mus: mono music bed already scaled (or None);
     music_gain: per-sample gain (beats that cut the music). Returns stereo float32 (n, 2) and the stems."""
     n = len(vo)
     speech = envelope(vo)
-    v = voice_chain(vo)
+    v = voice_chain_light(vo) if light else voice_chain(vo)
     vst = np.stack([v, v], 1)                                         # dead centre: the same signal in both channels
     fx = place(n, items, speech, word_guard(vo))
     out = vst + fx
