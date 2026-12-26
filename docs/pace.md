@@ -34,6 +34,24 @@ to take pitch up, where to take pitch down." Code: `autopilot/pace.py`; used by 
    as planned (>= 70%), pauses within 0.12 s. On the 2026-12-25 script: the old voice WEAK (speed -0.10, stressed words
    +1.1), the new pace PASS (speed +0.39, stressed words +3.4, pauses within 0.06 s), same clarity (94%), same voice.
 
+## Clarity: no dying syllables (owner 2026-12-26)
+
+"His Sep is dying... tele is pure but graph dies down... like he's speaking on low air." Measured: Kokoro's bm_lewis
+(Ved's voice, the nearest to the owner's own) is a breathy voice (harmonics-to-noise about 6 dB) that lets about 12% of
+syllables sink 12 dB or more under the line. A denoiser (DeepFilterNet) does not help (the breath is in the voice, not
+noise), other voices are clearer but are not Ved (speaker likeness 0.25 for bm_george, 0.61-0.83 for blends), and a
+Chatterbox clone copies the breath. So Ved keeps his voice and two fixes run on every line:
+- `pace.MAX_SYLL_S` (6 syllables/s): a phrase is never sped past what a person says clearly ("September," was 10/s).
+- `mixbus.syllable_lift`: a syllable more than 6 dB under the line's loud level is raised whole, up to +10 dB; pauses
+  untouched. Dying syllables 12.7% -> 1.9% (bm_george 3.4%), likeness to Ved 0.93.
+- Word starts: `pace._refine` puts a word's start where its sound starts, also earlier than Whisper said (a late
+  Whisper start made the phrase cut chop the "To" off "Today" and 120 ms before "by itself"). The aligner is its own
+  fixed model (`pace.model()`, base.en), so changing the check never moves the cuts.
+- Effects never sit on words: `mixbus.word_guard` (fast, 80 ms ahead of each word) ducks every non-bed effect by tier
+  (-15/-12/-8 dB); beds step back 13 dB under words (fire crackle and rain clicks read as k, t, p).
+The `voice through the mix:` check listens with Whisper small.en (base.en invents misses) and reports dying syllables
+per line (`weak_syllables`, at most 5% a line).
+
 ## Engines
 
 - `kokoro` (default): Ved's own voice (bm_lewis) plus the pace map. Voice match to his reference 0.96.

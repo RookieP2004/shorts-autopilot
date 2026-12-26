@@ -56,6 +56,44 @@ def envelope(x, attack=0.06, release=0.7, hold=0.25):
     return out
 
 
+def syllable_lift(x, floor_db=-6.0, max_db=14.0):
+    """Owner 2026-12-26: "Sep... is dying... tele is pure but graph dies down... like he's speaking on low air".
+    Kokoro (and a fast compressor after a loud syllable) can leave a syllable 10-20 dB under its neighbours. Each
+    syllable is found on its own (a loudness peak in the 250 Hz-4 kHz band, from the valley before it to the valley
+    after it); one whose peak sits more than -floor_db under the loud level of the speech around it (+-1.5 s) is raised
+    WHOLE by the missing dB (at most max_db), with soft 10 ms edges. Loud syllables, the dips between syllables and the
+    pauses are not touched, so the rhythm of the speech stays and nothing pumps."""
+    if not np.any(x): return x
+    hop = int(0.01 * SR); n = len(x) // hop
+    if n < 10: return x
+    band = signal.sosfilt(signal.butter(2, [250, 4000], btype="band", fs=SR, output="sos"), x)
+    db = 20 * np.log10(np.sqrt(np.mean(band[:n * hop].reshape(n, hop) ** 2, 1)) + 1e-9)
+    sm = np.convolve(db, np.ones(5) / 5, "same")
+    W = 150                                                  # +-1.5 s of context for "loud"
+    live = sm > np.percentile(sm, 90) - 40
+    idx = np.arange(0, n, 10)
+    ref = np.array([np.percentile(sm[max(0, k - W):k + W + 1][live[max(0, k - W):k + W + 1]], 90)
+                    if live[max(0, k - W):k + W + 1].any() else sm.max() for k in idx])
+    ref = np.interp(np.arange(n), idx, ref)
+    pk, _ = signal.find_peaks(sm, prominence=3, distance=8)
+    pk = pk[sm[pk] > ref[pk] - 30]                           # syllables, not noise in a pause
+    if not len(pk): return x
+    gain = np.zeros(n)
+    for k, p in enumerate(pk):
+        d = min(max_db, (ref[p] + floor_db) - sm[p])
+        if d <= 0: continue
+        a = pk[k - 1] + int(np.argmin(sm[pk[k - 1]:p])) if k else max(0, p - 15)
+        b = p + int(np.argmin(sm[p:pk[k + 1]])) if k + 1 < len(pk) else min(n - 1, p + 15)
+        seg = np.full(b - a + 1, d)
+        e = min(2, len(seg) // 3)                            # 10-20 ms soft edges
+        if e: seg[:e] *= np.linspace(.3, 1, e); seg[-e:] *= np.linspace(1, .3, e)
+        gain[a:b + 1] = np.maximum(gain[a:b + 1], seg)
+    g = 10 ** (gain / 20)
+    gs = np.interp(np.arange(len(x)), np.arange(n) * hop + hop / 2, g)
+    gs = signal.sosfiltfilt(signal.butter(1, 60, fs=SR, output="sos"), gs)   # ~3 ms smoothing: no clicks
+    return (x * gs).astype(np.float32)
+
+
 def voice_chain(vo):
     if not np.any(vo): return vo
     x = signal.sosfilt(_sos('highpass', 80), vo)
@@ -79,7 +117,8 @@ def voice_chain(vo):
     thr = np.percentile(lvl[lvl > 1e-4], 70) if np.any(lvl > 1e-4) else 1
     over = np.maximum(lvl / thr, 1.0)
     gain = over ** (1 / 3 - 1)
-    return (x * gain).astype(np.float32)
+    # last: lift any syllable the voice or the compressor left sunken (a loud "TE" must not take "graph" down with it)
+    return syllable_lift((x * gain).astype(np.float32))
 
 
 def widen(m, width=0.35):
@@ -117,16 +156,27 @@ def pan_for(item, k):
     return 0.3 * (1 if k % 2 else -1)
 
 
-def place(n, items, speech):
-    """effects -> stereo stem with pans; each steps back under speech by its tier (smooth envelope)."""
+def word_guard(vo, lookahead=0.08):
+    """Where a word is being said, on a fast envelope that starts lookahead seconds BEFORE the word (owner
+    2026-12-26: a whoosh on the cut ate the "And" of "And in July"; telegraph taps ate the "-ged" of "unplugged")."""
+    g = envelope(vo, attack=0.005, release=0.12, hold=0.06)
+    k = int(lookahead * SR)
+    return np.maximum(g, np.concatenate([g[k:], np.zeros(k, np.float32)]))
+
+
+def place(n, items, speech, guard=None):
+    """effects -> stereo stem with pans. Beds step back on the smooth speech envelope; every other effect steps back by
+    its tier on the word guard (fast, ahead of each word), so no effect sits on top of a word."""
     st = np.zeros((n, 2), np.float32)
-    tier_db = {1: -9.0, 2: -7.0, 3: -5.0}       # even a story hit steps back 5 dB while a word is being said
+    tier_db = {1: -15.0, 2: -12.0, 3: -8.0}     # under a word: textures nearly gone, even a story hit 8 dB down
+    guard = speech if guard is None else guard
     for k, it in enumerate(items):
         x = it["x"].astype(np.float32); a0 = int(it["at"] * SR)
         if a0 >= n: continue
         x = x[:n - a0]
-        sp = speech[a0:a0 + len(x)]
-        x = x * 10 ** (tier_db.get(it.get("prio", 2), -6.0) * sp / 20)
+        bed = it["nm"] in WIDE
+        sp = (speech if bed else guard)[a0:a0 + len(x)]
+        x = x * 10 ** ((-13.0 if bed else tier_db.get(it.get("prio", 2), -12.0)) * sp / 20)   # beds -13 dB under words: crackle and rain clicks read as k, t, p
         p = pan_for(it, k)
         if p is None:
             seg = widen(x, .8)
@@ -163,7 +213,7 @@ def master(vo, items, mus, music_gain, lufs=-14.0, log=print):
     speech = envelope(vo)
     v = voice_chain(vo)
     vst = np.stack([v, v], 1)                                         # dead centre: the same signal in both channels
-    fx = place(n, items, speech)
+    fx = place(n, items, speech, word_guard(vo))
     out = vst + fx
     mst = None
     if mus is not None:

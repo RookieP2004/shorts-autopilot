@@ -10,7 +10,7 @@ import re
 
 import numpy as np
 
-MODEL = os.environ.get("VOICE_CHECK_MODEL", "base.en")
+MODEL = os.environ.get("VOICE_CHECK_MODEL", "small.en")   # small.en hears like a person; base.en invents misses
 _M = None
 
 
@@ -91,7 +91,23 @@ def check(ctx, out_dir, log=print, sr=None):
     return rep
 
 
-def check_mix(ctx, mix, stems, out_dir, log=print, sr=None, min_vbr=12.0):
+def weak_syllables(x, sr):
+    """Share of syllables (loudness peaks in the 250 Hz-4 kHz band) that sink more than 12 dB under the line's loud
+    level - the words that die on low air. Clear speech sits under 4%."""
+    from scipy import signal
+    hop = int(0.01 * sr); n = len(x) // hop
+    if n < 10:
+        return 0.0
+    band = signal.sosfilt(signal.butter(2, [250, 4000], btype="band", fs=sr, output="sos"), x)
+    db = 20 * np.log10(np.sqrt(np.mean(band[:n * hop].reshape(n, hop) ** 2, 1)) + 1e-9)
+    sm = np.convolve(db, np.ones(5) / 5, "same")
+    ref = np.percentile(sm, 90)
+    pk, _ = signal.find_peaks(sm, prominence=3, distance=8)
+    pk = pk[sm[pk] > ref - 30]
+    return float(np.mean(sm[pk] < ref - 12)) if len(pk) else 0.0
+
+
+def check_mix(ctx, mix, stems, out_dir, log=print, sr=None, min_vbr=12.0, max_weak=0.05):
     """The voice check THROUGH THE MIX (owner 2026-12-26: "I'm not able to properly listen what you are saying"): every
     line is cut from the finished soundtrack (music, effects and all), folded to mono like a phone speaker, transcribed
     and compared with the script. It also measures the voice-to-background ratio in the speech band (300 Hz-4 kHz)
@@ -128,14 +144,18 @@ def check_mix(ctx, mix, stems, out_dir, log=print, sr=None, min_vbr=12.0):
         w = np.abs(vb[a:e]) > np.percentile(np.abs(vb[a:e]), 60) if e > a else np.zeros(0, bool)
         pv, pb = float(np.mean(vb[a:e][w] ** 2)) if w.any() else 0, float(np.mean(bb[a:e][w] ** 2)) if w.any() else 0
         vbr = 10 * np.log10((pv + 1e-12) / (pb + 1e-12))
-        vbr = float(vbr); ok = bool(acc >= 0.85 and len(miss) <= 1 and vbr >= min_vbr)
+        vbr = float(vbr)
+        weak = weak_syllables(v[a:e], sr)
+        ok = bool(acc >= 0.85 and len(miss) <= 1 and vbr >= min_vbr and weak <= max_weak)
         bad += not ok
         rep.append({"scene": i, "heard": heard, "accuracy": round(acc, 2), "missing": miss,
-                    "voice_over_background_db": round(vbr, 1), "ok": ok})
+                    "voice_over_background_db": round(vbr, 1), "weak_syllables": round(weak, 3), "ok": ok})
     with open(os.path.join(out_dir, "voice_mix.json"), "w") as f:
         json.dump(rep, f, indent=1, ensure_ascii=False)
     lo = min(rep, key=lambda r: r["voice_over_background_db"]) if rep else None
     log(f"voice through the mix: {len(rep) - bad}/{len(rep)} lines clear; voice over background "
         f"min {lo['voice_over_background_db']} dB (scene {lo['scene']}), median "
-        f"{float(np.median([r['voice_over_background_db'] for r in rep])):.1f} dB (want >= {min_vbr:g})" if rep else "voice through the mix: no lines")
+        f"{float(np.median([r['voice_over_background_db'] for r in rep])):.1f} dB (want >= {min_vbr:g}); dying syllables "
+        f"{100 * float(np.mean([r['weak_syllables'] for r in rep])):.1f}% (want <= {100 * max_weak:g}% a line)"
+        if rep else "voice through the mix: no lines")
     return rep

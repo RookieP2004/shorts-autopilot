@@ -16,7 +16,8 @@ else:                                                 # the original: has emotio
     from chatterbox.tts import ChatterboxTTS as M
 
 m = M.from_pretrained(device="cpu")
-m.prepare_conditionals(job["ref"], exaggeration=0.5)
+if job.get("ref"):                                    # no ref: the model's own built-in voice
+    m.prepare_conditionals(job["ref"], exaggeration=0.5)
 for i, ln in enumerate(job["lines"]):
     torch.manual_seed(1000 + i)                       # the same script gives the same take
     if turbo:

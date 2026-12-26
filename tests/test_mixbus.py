@@ -48,3 +48,33 @@ def test_new_ambience_names_are_valid():
     from autopilot.spec import SFX
     for n in ("crackle", "rain", "spark", "crowd", "wind", "sizzle", "telegraph"):
         assert n in SFX and audio.lib_takes(n), n
+
+
+def test_syllable_lift_raises_a_sunken_syllable_and_leaves_pauses():
+    t = np.arange(int(1.2 * SR)) / SR
+    tone = np.sin(2 * np.pi * 600 * t).astype(np.float32)
+    env = np.zeros_like(tone)
+    env[(t > .1) & (t < .3)] = 1.0          # a loud syllable
+    env[(t > .35) & (t < .5)] = 0.1         # a syllable 20 dB down ("graph" dying)
+    x = tone * env
+    y = mixbus.syllable_lift(x)
+    weak = lambda z: np.sqrt(np.mean(z[int(.38 * SR):int(.47 * SR)] ** 2))
+    assert 20 * np.log10(weak(y) / weak(x)) > 6                     # lifted
+    assert np.abs(y[int(.8 * SR):]).max() == 0                        # silence stays silent
+    assert voicecheck.weak_syllables(y, SR) <= voicecheck.weak_syllables(x, SR)
+
+
+def test_pace_never_rushes_past_a_human_speed():
+    from autopilot import pace
+    assert pace.MAX_SYLL_S <= 6.5
+
+
+def test_a_late_whisper_start_does_not_chop_the_next_word():
+    from autopilot import pace
+    sr = 100 * int(SR / 100)
+    x = np.zeros(int(1.5 * SR), np.float32)
+    t = np.arange(len(x)) / SR
+    x[(t > .1) & (t < .5)] = np.sin(2 * np.pi * 300 * t[(t > .1) & (t < .5)])     # word 1
+    x[(t > .9) & (t < 1.3)] = np.sin(2 * np.pi * 300 * t[(t > .9) & (t < 1.3)])    # word 2 really starts at 0.90
+    times = pace._refine(x, SR, [(.1, .5), (1.05, 1.3)])                             # Whisper said 1.05
+    assert abs(times[1][0] - .9) <= .02

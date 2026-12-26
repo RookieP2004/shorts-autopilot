@@ -58,6 +58,9 @@ FUNCTION = set("a an the of to in on at for and or but is are was were be been i
                "would should has have had just than then there here's".split())
 
 
+MAX_SYLL_S = 6.0      # owner 2026-12-26: "September" at 10 syllables/s lost its "Sep"; people speak clearly at 4-6
+
+
 def _clean(text):
     return re.sub(r"\s+", " ", text.replace("*", "")).strip()
 
@@ -153,8 +156,20 @@ def plan_line(text, role=None, energy=0.5, first=False, last=False):
 
 # ---------------------------------------------------------------- word timing (Whisper)
 
+_TM = None
+
+
+def model():
+    """The aligner for word times: base.en, fixed (the voice check listens with a bigger model; the cut points must not
+    move when the check changes)."""
+    global _TM
+    if _TM is None:
+        from faster_whisper import WhisperModel
+        _TM = WhisperModel(os.environ.get("PACE_ALIGN_MODEL", "base.en"), device="cpu", compute_type="int8")
+    return _TM
+
+
 def word_times(x, sr=SR):
-    from .voicecheck import model
     y = np.asarray(x, dtype=np.float32)
     if sr != 16000:
         y = audio.resample(y, sr, 16000)
@@ -211,7 +226,9 @@ def _refine(x, sr, times):
                 run = 0
         if best[1] >= 5:                                     # a real pause of 50 ms or more
             out[i][1] = best[0] / 100
-            out[i + 1][0] = max(out[i + 1][0], (best[0] + best[1]) / 100)
+            # the next word starts where its sound starts - earlier than Whisper said, too (owner 2026-12-26: a late
+            # Whisper start made the phrase cut chop the "To" off "Today")
+            out[i + 1][0] = (best[0] + best[1]) / 100
     return [tuple(t) for t in out]
 
 
@@ -336,6 +353,8 @@ def shape(x, sr, clean_text, phrases, strength=1.0, timed=None, norm=None):
         else:
             rate = p["rate"]
         rate = 1 + (rate - 1) * strength
+        if raw[i] * rate > MAX_SYLL_S:                       # never faster than a person can say it clearly
+            rate = MAX_SYLL_S / raw[i]
         ls = times[b - 1][0] - s0
         if p["n_words"] - 1 in p["stress"] and p["end"] == "fall":    # H* then the fall: accent, then drop late
             la, lb = times[b - 1][0] - s0, times[b - 1][1] - s0
