@@ -128,7 +128,7 @@ def widen(m, width=0.35):
     return np.stack([m + width * side, m - width * side], 1).astype(np.float32)
 
 
-def line_gate(vo, pre=0.15, hold=0.6):
+def line_gate(vo, pre=0.2, hold=1.2):
     """1 from just before a line starts until just after it ends (short breaths inside a line stay 1), 0 between
     lines, with ~120 ms slopes: the music steps aside for the WHOLE line, not word by word (word-by-word ducking let
     the bass swell back in every little gap and still buried the words)."""
@@ -136,7 +136,7 @@ def line_gate(vo, pre=0.15, hold=0.6):
     g = np.clip(e * 4.0, 0, 1)
     k = int(pre * SR)
     g = np.maximum(g, np.concatenate([g[k:], np.zeros(k, np.float32)]))      # start before the first word
-    sos = signal.butter(1, 4, fs=SR, output="sos")                            # ~120 ms slopes
+    sos = signal.butter(1, 2, fs=SR, output="sos")                            # ~250 ms slopes: no pumping
     return np.clip(signal.sosfiltfilt(sos, g), 0, 1).astype(np.float32)
 
 
