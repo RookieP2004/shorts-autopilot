@@ -14,7 +14,8 @@ def _norm(w):
     return "".join(c for c in w.lower() if c.isalnum() or c == "'")
 
 
-def warp_phrase(x, sr, src_words, dst_words, stress=(), lift_st=1.5, widen=1.0, clamp=(0.55, 1.8)):
+def warp_phrase(  # word-level dst timings must come from a reliable source; never from Whisper (docs/pace.md)
+x, sr, src_words, dst_words, stress=(), lift_st=1.5, widen=1.0, clamp=(0.55, 1.8)):
     """x: Kokoro's phrase audio. src_words / dst_words: [(start, end)] of the same words in x and in the guide (both
     relative to their phrase start). Returns x warped so word k lasts as long as the guide's word k, and the gaps
     between words as long as the guide's gaps; total length = guide phrase length."""

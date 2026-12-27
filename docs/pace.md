@@ -114,3 +114,13 @@ the guide's stressed words, Kokoro's full clarity chain after. Result in the mix
 dying syllables 0.0% (Kokoro alone 12.4%: the room the read gives each syllable is half of clarity), DNSMOS 3.56,
 likeness to Ved 0.92 and to the guide 0.00. When Kokoro slurs a word in one phrase, write the phrase another way that
 keeps its words ("Sparks!" for "Sparks", "Earth's... orbit") and keep the version clean in three listens.
+
+### Never warp word by word from a recogniser's timings (2026-12-27)
+Whisper's word times are wrong for exactly the hard words: soft onsets and the first word of a phrase often get its
+minimum length (0.06 s) when the real word lasts 0.3-0.5 s. Stretching each word to those lengths squeezed "Operators",
+"Lloyd's", "every", "Eighteen" and "Sun" to as little as x0.12 while the rest of the line played normally, so only those
+words were rushed. Delivery transfer now takes only phrase-level timing from a guide read: where each phrase starts, its
+length, and the pauses. Inside a phrase the voice keeps its own rhythm: the TTS speed setting (which scales every sound
+evenly) matches the read's pace, capped at 0.85-1.2, plus one even stretch of at most +-8%. Check pace with DTW on the
+audio itself (MFCC alignment of the natural take against the new one), never with recogniser word times: 95% of speech
+should sit within about 0.85-1.15 of its phrase's pace.
