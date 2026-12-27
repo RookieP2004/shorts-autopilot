@@ -13,6 +13,10 @@ slug=${REPO_SLUG:-$(echo "$remote" | sed -E 's#\.git$##' | awk -F'[/:]' '{print 
 tmp=$(mktemp -d)
 if git clone -q --depth 1 --branch "$branch" "$remote" "$tmp" 2>/dev/null; then :; else
   git init -q -b "$branch" "$tmp"; git -C "$tmp" remote add origin "$remote"; fi
+if [ -e "$tmp/$name.$ext" ] && [ -z "$OVERWRITE" ] && ! cmp -s "$src" "$tmp/$name.$ext"; then
+  echo "push_media: $name.$ext is already on $branch with different content (another run's file?)." >&2
+  echo "Re-run with OVERWRITE=1 only if it is this run's own earlier file (lesson 2026-12-27)." >&2
+  rm -rf "$tmp"; exit 3; fi
 cp "$src" "$tmp/$name.$ext"
 cd "$tmp"
 { ls -t -- *.mp4 *.jpg 2>/dev/null || true; } | tail -n +$((keep + 1)) | xargs -r rm -f --

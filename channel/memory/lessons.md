@@ -376,3 +376,7 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Also caught in that run:** `"turn": -0.4` (a bare number) crashed the edit; `validate` now refuses a `turn` that isn't a
   list of [t, value] pairs. Short names that blur into nearby words ("Mo") fail the voice check; a whole-scene `thermal`
   treatment on a bright set fails graphcheck as an emissive look; a camera focus shifted off-centre pushes edge chips out.
+- **And:** the duplicate's `push_media.sh` reused the name `2026-12-27-a` and replaced the slot-a run's video and cover on
+  the media branch, 30 minutes before that run's queued Reel would read them. Restored byte for byte from the temporary
+  clone at 19:36. **Fix:** `push_media.sh` now refuses (exit 3) to replace a file of the same name with different content
+  unless `OVERWRITE=1` (only for this run's own earlier file).
