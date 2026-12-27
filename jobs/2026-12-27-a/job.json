@@ -1,0 +1,1484 @@
+{
+ "id": "2026-12-27-a",
+ "title": "Your fridge doesn't make cold. It's a heater 🧊",
+ "description": "A fridge doesn't make cold: it moves heat. Inside the walls a refrigerant (in many home fridges, isobutane, which boils at about 11 F / -12 C) evaporates and soaks up the heat from your food. A compressor squeezes the gas until it's hot, and the coils on the back release that heat into your kitchen. That's why the back of a fridge feels warm. So leaving the door open to cool a hot kitchen backfires: the fridge just moves the room's heat in a circle, and its motor adds heat of its own, so the room gets warmer.\n\nSources: Danfoss, 'How a refrigerator works'; Refrigerant HQ, R-600a fact sheet; University of Illinois Physics Van, 'Open Refrigerator'; US DOE / ORNL, isobutane domestic refrigerators.\nAll art is our own original illustration; the diner is fictional.",
+ "tags": [
+  "how a fridge works",
+  "refrigerator",
+  "physics",
+  "thermodynamics",
+  "science explained",
+  "everyday science",
+  "refrigerant",
+  "kitchen hacks",
+  "explained",
+  "heat pump"
+ ],
+ "hashtags": [
+  "#science",
+  "#physics"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#physics",
+   "#howthingswork",
+   "#thermodynamics",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "how a fridge works and why an open fridge heats the kitchen: a refrigerant (R-600a, boils ~11 F / -12 C) evaporates inside and soaks up the food's heat; the compressor squeezes it hot; the back coils release the heat into the room; it moves heat, it doesn't make cold; with the door open it moves kitchen heat back into the kitchen plus the motor's own heat, so the room warms; payoff 'close the door, your fridge is a heater'",
+  "hook": "contradiction",
+  "idea_source": "viral-shaped (an everyday machine with a counter-intuitive truth: 'your fridge is a heater') + unique angle (the open-door debate settled with the evidence) + timely (the fridge stuffed with Christmas leftovers); runner-up in ideas.md since 2026-12-12; lane everyday mechanisms",
+  "lane": "everyday mechanisms",
+  "role": "diner cook",
+  "explain": "debate (cook Sam: an open fridge cools the kitchen; waitress Dee: it makes it hotter; Ved settles it inside the machine)",
+  "role_visual": "Ved works the BLUE PLATE diner's back kitchen in a white cap (in 3 scenes), walks in on his crew's argument at the steel fridge and settles it",
+  "styles": [
+   "blender-3d",
+   "diner-plates",
+   "cutaway-plates",
+   "treat:woodcut",
+   "treat:blueprint",
+   "RS-09",
+   "hud",
+   "stamp",
+   "props",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "overrides": "Ved speaks at 1.3x (job voice speed) to meet the 2.6 words/s bar; the house teal/amber grade switched on (contrast 0.96) so Ved's white shirt doesn't clip in close-ups; music at 0.11 (house 0.14) so every line stays clear through the mix",
+  "sources": [
+   "https://www.danfoss.com/en/about-danfoss/our-businesses/cooling/the-fridge-how-it-works",
+   "https://refrigeranthq.com/r-600a-isobutane-refrigerant-fact-info-sheet/",
+   "https://van.physics.illinois.edu/ask/listing/1790",
+   "https://www.energy.gov/node/4830883"
+  ],
+  "humour": {
+   "trend": "the '2027 bird' meme (Dec 2026: an image you'll 'get' in 2027; the joke is the endless wait), redrawn as our own text card: the kitchen cooling down from the open fridge, 'you'll get it in 2027'",
+   "beat": "deadpan",
+   "scene": 13
+  },
+  "claims": [
+   {
+    "claim": "a fridge moves heat from inside to outside; the back feels warm",
+    "tag": "PROVEN",
+    "source": "https://www.danfoss.com/en/about-danfoss/our-businesses/cooling/the-fridge-how-it-works"
+   },
+   {
+    "claim": "evaporator cools, compressor makes it hot, condenser on the back releases heat",
+    "tag": "PROVEN",
+    "source": "https://www.danfoss.com/en/about-danfoss/our-businesses/cooling/the-fridge-how-it-works"
+   },
+   {
+    "claim": "R-600a, used in household fridges, boils at -11.7 C (10.9 F)",
+    "tag": "PROVEN",
+    "source": "https://refrigeranthq.com/r-600a-isobutane-refrigerant-fact-info-sheet/"
+   },
+   {
+    "claim": "an open fridge warms the room (moves heat in a circle + motor heat)",
+    "tag": "PROVEN",
+    "source": "https://van.physics.illinois.edu/ask/listing/1790"
+   },
+   {
+    "claim": "the diner, the cutaway fridge and its glowing drops are illustrations",
+    "tag": "ILLUSTRATIVE",
+    "source": ""
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "IT'S A *HEATER*",
+  "title_y": 0.2,
+  "title_size": 150,
+  "max_w": 0.95,
+  "blur": 4,
+  "glow": "#ffb070",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#123a6a",
+   "#ff7a30"
+  ],
+  "tint_amount": 0.18,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-27-a/assets/plate_kit_open.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.15,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.66,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   },
+   {
+    "type": "image",
+    "path": "jobs/2026-12-27-a/assets/minifridge.png",
+    "x": 0.28,
+    "y": 0.6,
+    "w": 0.46,
+    "enter": "none"
+   }
+  ]
+ },
+ "style_override": {
+  "grade": {
+   "enabled": true,
+   "strength": 0.12,
+   "contrast": 0.96
+  }
+ },
+ "music": {
+  "volume": 0.11
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "voice": {
+  "speed": 1.3
+ },
+ "assets_script": "jobs/2026-12-27-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Your fridge doesn't make *cold*. It's a *heater*.",
+   "caption_y": 0.8,
+   "min_dur": 3.0,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-27-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "NOT COLD. *HEAT.*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 120,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "It's ninety degrees back here, so Sam *opens* the fridge.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.55,
+       0.56
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.55,
+       0.55
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.55,
+       0.545
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "explain",
+     "x": 0.7546,
+     "y": 0.5597,
+     "h": 0.2158,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "round",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f4f1ea"
+       ],
+       "top": [
+        "#f4f1ea",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#2f6a8a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2336,
+     "y": 0.568,
+     "h": 0.2365,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "top": [
+        "#e2313b",
+        "shirt"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "apron": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.4845,
+     "y": 0.6437,
+     "h": 0.4409,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.6929,
+       "y": 0.6904,
+       "scale": 1.2765
+      },
+      {
+       "t": 1.2,
+       "x": 0.4845,
+       "y": 0.6437,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.7,
+     "rig_args": {
+      "wear": "cap"
+     }
+    },
+    {
+     "type": "hud",
+     "label": "the back kitchen",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "90 DEGREES"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Cool the whole kitchen, *right*?",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_open.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.3594,
+     "y": 0.5978,
+     "h": 0.51,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       0.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "round",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f4f1ea"
+       ],
+       "top": [
+        "#f4f1ea",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#2f6a8a"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.7,
+       0.04
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "But Dee says that makes it *warmer*.",
+   "treat": "woodcut",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "shrug",
+     "x": 0.4346,
+     "y": 0.5542,
+     "h": 0.497,
+     "enter": "none",
+     "acting": [
+      [
+       "shrug",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "top": [
+        "#e2313b",
+        "shirt"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "apron": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "the debate",
+     "x": 0.5,
+     "y": 0.22,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "SAM vs DEE"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Let's settle it. Look *inside*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_fridge.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.08
+      },
+      {
+       "t": 2.5,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.62,
+     "y": 0.98,
+     "h": 1.04,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.2
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Inside the walls, a cold liquid is *boiling*",
+   "transition": "zoomblur",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-27-a/shots/b_loop.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "the evaporator",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "indian": false,
+     "text": "INSIDE"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Yes, at *eleven* degrees Fahrenheit.",
+   "treat": "blueprint",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_cut_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.72,
+     "y": 0.99,
+     "h": 0.86,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "point",
+       0.7
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "view": "back"
+    },
+    {
+     "type": "hud",
+     "label": "R-600a boils at",
+     "x": 0.5,
+     "y": 0.22,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "indian": false,
+     "text": "11 F / -12 C"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Boiling soaks up heat from your food, like *sweat* on skin.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.05,
+      "focus": [
+       0.42,
+       0.52
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.2,
+      "focus": [
+       0.42,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.275,
+      "focus": [
+       0.42,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_cut_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/therm.png",
+     "x": 0.78,
+     "y": 0.36,
+     "w": 0.16,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "pop",
+     "keys": [
+      {
+       "t": 0,
+       "rot": -6
+      },
+      {
+       "t": 2.0,
+       "rot": 4
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "heat goes",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "indian": false,
+     "text": "INTO THE COIL"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "A pump squeezes and *heats* it, and the back coils",
+   "transition": "zoomblur",
+   "sfx": "whoosh",
+   "sfx_gain": 0.5,
+   "caption_y": 0.82,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-27-a/shots/c_coils.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "compressor + condenser",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.2,
+     "tone": "red",
+     "indian": false,
+     "text": "HOT"
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "dump that heat into your *kitchen*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_cut_back.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.62,
+     "y": 0.99,
+     "h": 1.0,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.0,
+     "angle": "low",
+     "angle_amount": 0.12
+    },
+    {
+     "type": "hud",
+     "label": "out the back",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.2,
+     "tone": "red",
+     "indian": false,
+     "text": "HEAT OUT"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.05,
+   "say": "It doesn't make cold. It *moves* heat.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "look",
+     "look": "RS-09",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "at": 0.0,
+     "sfx_gain": 0.3,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.0,
+       "rot": -1.5
+      },
+      {
+       "t": 3.0,
+       "scale": 1.12,
+       "rot": 1.5
+      }
+     ],
+     "props": {
+      "words": [
+       "MAKE",
+       "COLD?",
+       "NO.",
+       "MOVES",
+       "HEAT"
+      ],
+      "key": "HEAT",
+      "palette": "house"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "So with the door open,",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.55,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5750000000000001,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_open.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.2283,
+     "y": 0.6375,
+     "h": 0.6749,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": -0.7484,
+       "y": 0.743,
+       "scale": 1.575
+      },
+      {
+       "t": 1.1,
+       "x": 0.2283,
+       "y": 0.6375,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.8
+    }
+   ]
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "it moves the kitchen's heat right back into the *kitchen*.",
+   "transition": "auto",
+   "caption_y": 0.82,
+   "min_dur": 2.7,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-27-a/shots/d_open.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "going up",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 1.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.2,
+     "tone": "red",
+     "indian": false,
+     "text": "HOTTER"
+    }
+   ]
+  },
+  {
+   "dur": 1.0,
+   "captions": false,
+   "transition": "auto",
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_fridge.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.12
+      },
+      {
+       "t": 1.8,
+       "scale": 1.25
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "deadpan",
+     "x": 0.5,
+     "y": 0.98,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "cap"
+     }
+    }
+   ],
+   "beat": {
+    "kind": "deadpan",
+    "at": 0.1,
+    "dur": 0.9,
+    "who": "ved",
+    "text": "open fridge cooling the kitchen: you'll get it in *2027*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.1,
+   "lead": 0.05,
+   "say": "Plus the motor's own heat. So Dee *wins*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_prep.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.4005,
+     "y": 0.6502,
+     "h": 0.5217,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       0.7
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "top": [
+        "#e2313b",
+        "shirt"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "apron": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       0.8,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.7523,
+     "y": 0.6804,
+     "h": 0.6286,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "DEE WINS",
+     "tone": "green",
+     "angle": -6,
+     "size": 80,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.9,
+     "sfx": "thud"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.05,
+   "say": "Close the door. Your fridge is a *heater*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "min_dur": 2.0,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.55,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.55,
+       0.55
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.55,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-27-a/assets/plate_kit_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "sad",
+     "x": 0.7546,
+     "y": 0.5597,
+     "h": 0.2158,
+     "enter": "none",
+     "acting": [
+      [
+       "sad",
+       0
+      ],
+      [
+       "shrug",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "round",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#f4f1ea"
+       ],
+       "top": [
+        "#f4f1ea",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a4a5a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#2f6a8a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "cheer",
+     "x": 0.2336,
+     "y": 0.568,
+     "h": 0.2365,
+     "enter": "none",
+     "acting": [
+      [
+       "cheer",
+       0
+      ],
+      [
+       "wave",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#a86b46",
+       "build": "slim",
+       "hair": [
+        "#1d1612",
+        "bun"
+       ],
+       "top": [
+        "#e2313b",
+        "shirt"
+       ],
+       "bottom": [
+        "#34383f",
+        "trousers"
+       ],
+       "shoes": "#2b2b30",
+       "apron": "#f4f1ea"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "warm",
+     "x": 0.4845,
+     "y": 0.631,
+     "h": 0.4079,
+     "enter": "none",
+     "acting": [
+      [
+       "warm",
+       0
+      ],
+      [
+       "smirk",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.6,
+     "rig_args": {
+      "wear": "cap"
+     }
+    }
+   ]
+  }
+ ]
+}

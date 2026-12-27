@@ -1,0 +1,98 @@
+[
+ {
+  "role": "hook",
+  "purpose": "both fridge doors swing open on the leftovers",
+  "line": "Your fridge doesn't make cold. It's a heater.",
+  "mood": "mystery"
+ },
+ {
+  "role": "setup",
+  "purpose": "a 90-degree diner kitchen; cook Sam opens the fridge",
+  "line": "It's ninety degrees back here, so Sam opens the fridge.",
+  "mood": "warm"
+ },
+ {
+  "role": "setup",
+  "purpose": "Sam cools off in the open fridge doorway",
+  "line": "Cool the whole kitchen, right?",
+  "mood": "playful"
+ },
+ {
+  "role": "compare",
+  "purpose": "waitress Dee disagrees: it makes it hotter",
+  "line": "Dee says that makes it hotter.",
+  "mood": "tension"
+ },
+ {
+  "role": "setup",
+  "purpose": "Ved, the cook, decides to settle it",
+  "line": "Let's settle it. Look inside.",
+  "mood": "curious"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "blue refrigerant races through the evaporator and boils",
+  "line": "A liquid in the walls boils",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "the cut-open fridge on a blueprint stage; 11 F boiling point",
+  "line": "at about eleven degrees Fahrenheit.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "boiling soaks up the food's heat, like sweat",
+  "line": "Boiling soaks up heat from your food, like sweat on skin.",
+  "mood": "calm"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "the compressor squeezes the gas hot; the condenser glows",
+  "line": "A pump squeezes it hot, and the back coils",
+  "mood": "energy"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "heat leaves out the back into the kitchen",
+  "line": "dump that heat into your kitchen.",
+  "mood": "energy"
+ },
+ {
+  "role": "twist",
+  "purpose": "the big idea: it moves heat",
+  "line": "It doesn't make cold. It moves heat.",
+  "mood": "punch"
+ },
+ {
+  "role": "setup",
+  "purpose": "Ved walks to the open fridge",
+  "line": "So with the door open,",
+  "mood": "curious"
+ },
+ {
+  "role": "twist",
+  "purpose": "the thermometer climbs as heat comes back round",
+  "line": "it moves the kitchen's heat... right back into the kitchen.",
+  "mood": "tension"
+ },
+ {
+  "role": "comedy",
+  "purpose": "deadpan reaction",
+  "line": "(beat)",
+  "mood": "dry"
+ },
+ {
+  "role": "payoff",
+  "purpose": "plus the motor's heat: Dee wins",
+  "line": "Plus the motor's own heat. Dee wins.",
+  "mood": "triumph"
+ },
+ {
+  "role": "payoff",
+  "purpose": "close the door; loop to the hook",
+  "line": "Close the door. Your fridge is a heater.",
+  "mood": "warm"
+ }
+]

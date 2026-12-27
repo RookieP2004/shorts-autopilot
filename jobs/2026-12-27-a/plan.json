@@ -1,0 +1,952 @@
+{
+ "L1_idea": {
+  "idea": "Your fridge doesn't make cold, it's a heater",
+  "domain": "everyday",
+  "format": "explainer",
+  "mood": "Playful",
+  "alt_mood": "Mischievous"
+ },
+ "L2_concept": {
+  "angle": "one concrete analogy that makes the hard part easy",
+  "hook_question": "Why does nobody tell you this about Your fridge doesn't make cold, it's a heater?"
+ },
+ "home_style": {
+  "id": "house:tiltshift",
+  "name": "Treatment: tiltshift"
+ },
+ "beats": [
+  {
+   "role": "hook",
+   "purpose": "both fridge doors swing open on the leftovers",
+   "line": "Your fridge doesn't make cold. It's a heater.",
+   "mood": "mystery",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "a 90-degree diner kitchen; cook Sam opens the fridge",
+   "line": "It's ninety degrees back here, so Sam opens the fridge.",
+   "mood": "warm",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 5.7
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "Sam cools off in the open fridge doorway",
+   "line": "Cool the whole kitchen, right?",
+   "mood": "playful",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 84.0
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "compare",
+   "purpose": "waitress Dee disagrees: it makes it hotter",
+   "line": "Dee says that makes it hotter.",
+   "mood": "tension",
+   "style": {
+    "id": "house:woodcut",
+    "name": "Treatment: woodcut",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 27.4
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "slide",
+    "major": null,
+    "transition_in": "whoosh",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "Ved, the cook, decides to settle it",
+   "line": "Let's settle it. Look inside.",
+   "mood": "curious",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "zoomblur",
+    "name": "luma wipe / zoom blur",
+    "sound": "whoosh",
+    "globe_distance": 73.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "slide",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "blue refrigerant races through the evaporator and boils",
+   "line": "A liquid in the walls boils",
+   "mood": "wonder",
+   "style": {
+    "id": "house:town",
+    "name": "Cutaway stage Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 7.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "whoosh",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "science",
+   "purpose": "the cut-open fridge on a blueprint stage; 11 F boiling point",
+   "line": "at about eleven degrees Fahrenheit.",
+   "mood": "wonder",
+   "style": {
+    "id": "house:blueprint",
+    "name": "Treatment: blueprint",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.6,
+     "calm": 0.4,
+     "expr": "neutral"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "walk",
+    "camera": "track with Ved",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 22.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "boiling soaks up the food's heat, like sweat",
+   "line": "Boiling soaks up heat from your food, like sweat on skin.",
+   "mood": "calm",
+   "style": {
+    "id": "house:town",
+    "name": "Cutaway stage Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 9.3
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "the compressor squeezes the gas hot; the condenser glows",
+   "line": "A pump squeezes it hot, and the back coils",
+   "mood": "energy",
+   "style": {
+    "id": "house:town",
+    "name": "Cutaway stage, hot condenser glow (emissive look)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built); the hot-coil beats are lit by the coils' own glow on the dark stage, judged as an emissive look"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 16.2
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "mechanism",
+   "purpose": "heat leaves out the back into the kitchen",
+   "line": "dump that heat into your kitchen.",
+   "mood": "energy",
+   "style": {
+    "id": "house:town",
+    "name": "Cutaway stage, hot condenser glow (emissive look)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built); the hot-coil beats are lit by the coils' own glow on the dark stage, judged as an emissive look"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 17.4
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "twist",
+   "purpose": "the big idea: it moves heat",
+   "line": "It doesn't make cold. It moves heat.",
+   "mood": "punch",
+   "style": {
+    "id": "house:RS-09",
+    "name": "Reelsmith RS-09 Word Beat",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 5.7
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "boom",
+    "transition_in": "boom",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "setup",
+   "purpose": "Ved walks to the open fridge",
+   "line": "So with the door open,",
+   "mood": "curious",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 59.5
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": null,
+    "transition_in": "swoosh_soft",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "twist",
+   "purpose": "the thermometer climbs as heat comes back round",
+   "line": "it moves the kitchen's heat... right back into the kitchen.",
+   "mood": "tension",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "luma",
+    "name": "luma wipe / zoom blur",
+    "sound": "whoosh",
+    "globe_distance": 44.3
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "slide",
+    "major": "boom",
+    "transition_in": "boom",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "comedy",
+   "purpose": "deadpan reaction",
+   "line": "(beat)",
+   "mood": "dry",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 148.3
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "tick",
+    "major": null,
+    "transition_in": "whoosh",
+    "silence_before": 0.0
+   }
+  },
+  {
+   "role": "payoff",
+   "purpose": "plus the motor's heat: Dee wins",
+   "line": "Plus the motor's own heat. Dee wins.",
+   "mood": "triumph",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "cut",
+    "name": "smash cut",
+    "sound": "boom",
+    "gap": 0.25,
+    "globe_distance": 134.4
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "footsteps",
+    "major": "riser",
+    "transition_in": "boom",
+    "silence_before": 0.4
+   }
+  },
+  {
+   "role": "payoff",
+   "purpose": "close the door; loop to the hook",
+   "line": "Close the door. Your fridge is a heater.",
+   "mood": "warm",
+   "style": {
+    "id": "house:town",
+    "name": "BLUE PLATE kitchen Blender set (house base)",
+    "source": "RookieP2004/shorts-autopilot",
+    "status": "house",
+    "why": "as built (run 2026-12-27-a): the plan's Atlas picks were swapped for the house Blender sets (BLUE PLATE kitchen, cutaway stage) plus woodcut/blueprint treatments and RS-09 (lessons 12-17, 12-26: plan = what was built)"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": true
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": null,
+   "hot_words": [],
+   "sound": {
+    "small": "paper",
+    "major": "riser",
+    "transition_in": "boom",
+    "silence_before": 0.4
+   }
+  }
+ ],
+ "sound": {
+  "voice": "Ved, bm_lewis (never changes)",
+  "music": {
+   "palette": "lofi",
+   "note": "the channel's key and tempo family stay; the palette follows the topic and mood",
+   "duck_under_voice_db": -10
+  },
+  "mix": "voice first (~-14 LUFS), music ducked 8-12 dB, small sounds just audible, major sounds on stressed words"
+ },
+ "checks": {
+  "style_families": 5,
+  "has_3d": true,
+  "has_2d": true,
+  "ved_shot_kinds": 7,
+  "gates": [
+   "director gate (world, style mix, Ved angles)",
+   "autopilot qa sheets",
+   "ears / loudness",
+   "voice check",
+   "postcheck after upload"
+  ]
+ },
+ "publish": "autopilot schedule (heatmap time), thumbnail 10 min after publishedAt, Reel at the YouTube time"
+}

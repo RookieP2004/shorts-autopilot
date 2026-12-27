@@ -347,3 +347,17 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   sharp subject on a soft background still passes) and writes `soft_runs` to qa.json; `qa.passed` (and so
   `autopilot zapier`) refuses while any whole-frame blur lasts 2+ frames. On this week's videos it flags only 12-20's
   17.5-20.0 s. Rule: keep a sharp subject in every shot; a defocus is for a transition, never a whole shot.
+
+## 2026-12-27: caught before posting (12-27-a, "Your fridge doesn't make cold. It's a heater")
+- **What:** (1) the first render failed the gate on a still stretch: RS-09 Word Beat holds its key word still for ~0.6 s;
+  (2) the voice check heard Kokoro's "hotter" / "hot" as "harder" / "hard" and "boils" as "biles"; (3) a job
+  `"music": {"volume": 0.8}` meant as "80%" drowned every line (0/15 clear): the job value is absolute (house 0.14);
+  (4) RS-09 with `palette: "night"` is mostly black and failed the gate's dark-frames check; (5) graphcheck flagged grade
+  jumps because plan.json gave every beat the town light kind, including the full-frame look and the glowing-coil shots;
+  (6) a cut-out prop popped in over the set's sign in the wide payoff, and Ved's cap sat on the sign's words in the wide.
+- **Rule:** give a full-frame RS-09 layer slow `keys` (scale/rot) so it never holds still; swap words Kokoro blurs
+  ("warmer", "heats", "is boiling"); job `music.volume` is an absolute level (~0.11-0.14), never a multiplier; RS-09 uses
+  the house palette; when rewriting plan.json as built, set each beat's `light.kind` to the look actually on screen
+  (flat-graphic for looks, emissive for glow-lit shots); hide set signs in a wide where Ved stands under them, and never pop
+  a cut-out into a plate's sky/sign area. `scripts/remix_audio.py` re-rolls the effect takes in ~3 min when the mix check
+  varies run to run.

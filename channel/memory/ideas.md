@@ -239,7 +239,6 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [myth-bust | history's wild stories] "Repeal ended Prohibition everywhere" · Mississippi stayed dry until 1966; dry counties still exist; runner-up 2026-12-09 · https://www.history.com/this-day-in-history/december-5/prohibition-ends
 - [big-question | human upgrades] The skier whose blood was naturally 'doped' · Eero Mantyranta's EPOR mutation gave him ~50% more red blood cells (verify); runner-up 2026-12-10 · verify
 - [myth-bust | the body] "Lactic acid makes your muscles burn" · lactate is fuel, the burn is more about acid/ions; runner-up 2026-12-10 · verify
-- [big-question | everyday mechanisms] How does a fridge make cold? · it moves heat out, the back is warm, evaporation; winter-proof angle 'your fridge is a heater'; runner-up 2026-12-12 · verify
 - [myth-bust | the body] "You lose most heat through your head" · ~its share of skin; winter tie-in; runner-up 2026-12-12 · verify (BMJ 2008)
 - [big-question | everyday mechanisms] Why do reusable gel hand warmers click? · supercooled sodium acetate crystallises, a follow-up to the rust warmer; runner-up 2026-12-12 · verify
 - [big-question | tech and the internet] Why does Photoshop refuse to open a scan of money? · the Counterfeit Deterrence System built into image software (separate from the copier ring pattern); runner-up 2026-12-14 · verify
@@ -252,3 +251,6 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | the body] Why do your teeth chatter when you're cold? · shivering as a heater you can feel; winter tie-in · verify
 - [what-if | cosmos and physics] What if Earth suddenly stopped spinning? · you'd keep going at up to ~1,000 mph (sofa Short follow-up) · runner-up 2026-12-25 · verify
 - [big-question | cosmos and physics] Why don't astronauts feel 17,500 mph? · free fall + steady orbit, the ISS as Galileo's ship · runner-up 2026-12-25 · verify (NASA)
+
+- [big-question | everyday mechanisms] Why does a microwave heat the soup but not the bowl? · water molecules spin with the waves, most glass/ceramic has no water; runner-up 2026-12-27 · verify
+- [big-question | everyday mechanisms] How does a pin-tumbler lock know your key? · pins split at the shear line; picturable cutaway; runner-up 2026-12-27 · verify
