@@ -631,7 +631,9 @@ was learned.
    `python -m autopilot makeup`. If its last line is `MAKEUP <id>`, today's regular Short is missing (its run never started
    or died): make THAT Short now instead of a bonus one, with id `<id>` (the `-a` id) and every slot-a rule (November standard,
    gate, qa, thumbnail, Reel at the YouTube time), upload it at this slot's time (`autopilot schedule --slot b`, or `--slot c`
-   in slot c), and tell Sujal in the report that the regular run failed and this is its make-up. Only if it prints
+   in slot c), and tell Sujal in the report that the regular run failed and this is its make-up. Run `python -m autopilot makeup`
+   again right before the upload (it reads log.md from GitHub): if it now prints `MAKEUP none`, the slot-a run was alive,
+   so upload nothing (lesson 12-27). Only if it prints
    `MAKEUP none`, run `python -m autopilot budget --bonus`; if the last line is `BONUS 0`, stop at once and don't message the
    owner.
 2. Otherwise make **one** Short for this slot with the full Produce flow (sections 3a–3i, same quality bar, different topic and

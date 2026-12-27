@@ -248,6 +248,10 @@ def validate_job(job, style, chars, root=ROOT):
                     for hp in L.get("hops", []) or []:
                         if not (isinstance(hp, (list, tuple)) and len(hp) >= 2):
                             errs.append(f"{w}: each hop must be [t, height] or [t, height, dur], got {hp!r}")
+                    # lesson 2026-12-27: "turn": -0.4 (a bare number) crashed the edit in acting.life
+                    if "turn" in L and not (isinstance(L["turn"], (list, tuple)) and all(
+                            isinstance(k, (list, tuple)) and len(k) == 2 for k in L["turn"])):
+                        errs.append(f"{w}: 'turn' must be a list of [t, value] pairs, got {L['turn']!r}")
             elif t == "text" and not L.get("text"):
                 errs.append(f"{w}: text layer needs 'text'")
             elif t == "shape" and L.get("shape") not in SHAPES:

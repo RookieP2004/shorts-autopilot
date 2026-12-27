@@ -361,3 +361,18 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   (flat-graphic for looks, emissive for glow-lit shots); hide set signs in a wide where Ved stands under them, and never pop
   a cut-out into a plate's sky/sign area. `scripts/remix_audio.py` re-rolls the effect takes in ~3 min when the mix check
   varies run to run.
+
+## 2026-12-27: a "make-up" doubled a Short that was still being made (slot b, kept private)
+- **What:** at 16:37 the slot-b run's `budget --bonus` said `MAKEUP 2026-12-27-a` (the slot-a run had started 3.5 h earlier
+  and had no log line), so slot b made the regular Short again. The slot-a run was alive: it posted "Your fridge doesn't make
+  cold. It's a heater" at 17:09. Slot b, reading the same lane and ideas list, picked the same topic and uploaded "Your fridge
+  is secretly a heater" (fYgsIowg7Xs) at 19:32, scheduled for 23:00. Caught at the push (the repo already had 12-27-a): the
+  duplicate's schedule was removed and it stays **private** (2 extra Zapier calls; 3 calls spent in all). Nothing went public twice.
+- **Cause (mine):** `makeup.MAX_HOURS` was 3 h, but a slot-a run may work 4 h or more by the skill's own rules (12-27-a took
+  ~4 h); and the check read only the local clone, never GitHub, and was not repeated before the upload.
+- **Fix:** `MAX_HOURS` is now 6 h (slot b at 16:36 never treats a live 13:06 run as dead; slot c at 21:06 still catches a
+  dead one), and `makeup` reads log.md from origin/main too. **Rule:** a make-up run runs `python -m autopilot makeup` again
+  (it fetches GitHub) right before the upload; if it prints `MAKEUP none`, stop and upload nothing.
+- **Also caught in that run:** `"turn": -0.4` (a bare number) crashed the edit; `validate` now refuses a `turn` that isn't a
+  list of [t, value] pairs. Short names that blur into nearby words ("Mo") fail the voice check; a whole-scene `thermal`
+  treatment on a bright set fails graphcheck as an emissive look; a camera focus shifted off-centre pushes edge chips out.
