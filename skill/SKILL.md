@@ -453,6 +453,8 @@ townspeople) because each run copied the previous job. Never again:
   people, graphics merging or half-faded leftovers, anything in YouTube's button zone, blocky/cheap shots, matches the
   reference), list every problem with its time, fix, re-render and run qa again. Set `"pass": true` only when all answers are
   "no" and matches_reference is "yes". `python -m autopilot zapier` refuses to give upload fields until it passes. Commit qa.json.
+  qa also measures sharpness every 0.5 s and lists `soft_runs` (the whole frame out of focus on 2+ frames, lesson 12-27);
+  it cannot pass while any is listed: keep a sharp subject in every shot.
 
 **The bar (owner, 2026-11-23: "compare this with what we created yesterday... is it really the improved version?").** Every
 Short must match `jobs/2026-11-22-m1` (the Wi-Fi Short), not the old house Shorts: real **moving 3D** (at least 8 s of

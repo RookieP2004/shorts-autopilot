@@ -2,6 +2,43 @@
 
 The weekly review writes a new entry at the top: date · data window · findings with numbers · decisions · next week's experiment.
 
+## 2026-12-27 · window 2026-11-29 to 2026-12-26 (28 days; YouTube API via Zapier, 1 call; 21 public Shorts)
+- Totals (21 Shorts): 10,023 views, 136 likes. 19 Shorts older than 48 h: median 357 views (12-20: 370).
+  This week only 3 Shorts went out: Titanic 827 (12-20, 7 days, 13.3 likes per 1k), sofa speed 625 (12-25, ~37 h,
+  6.4 per 1k), gift-card draining 108 (12-26, ~15 h, 18.5 per 1k). **No Short on 12-21, 12-22, 12-23 or 12-24** (no
+  start marker, job, commit or log line; see lessons 12-25). Narnia (j_jrJIh1gyk) is still at 3 views after 9 days.
+- **November standard check (by eye, 1 fps sheets of the three final videos against channel/reference/november_bar.jpg,
+  plus a new whole-frame sharpness measure every 0.5 s):** none fell below the standard. All three are on dressed Blender
+  sets (ship workshop + glass compartment tank; Christmas living room + airliner cabin; convenience store by day and after
+  hours) with townspeople acting, soft light and depth. Slips:
+  - **12-20 Titanic (the weakest of the three):** 17.5-20.0 s is 3 s of a pale, fully out-of-focus ice-tray close-up with
+    no subject, person or label (sharpness ~20 vs ~1,500-2,000 for the rest) - that stretch is below the bar; heavy blur on
+    the tank at ~13-16 s and ~24 s; the "TALL WALLS" chip sits right on Ved's head in the back view at ~26-28 s.
+  - **12-25 sofa speed:** the three "CLUE 3" navy cards at ~12-14 s end on an almost empty dark frame with one small dot;
+    one-frame full blurs at ~15.5, 17.5 and 21 s (inside transitions, short); the "YOU FEEL THESE" stamp half off the top
+    edge at ~29 s.
+  - **12-26 gift card:** "THE NUMBER" chip blurred over a blurred wall at ~14.5 s; ~19-20 s and ~22-23.5 s soft frames
+    (depth of field with sharp text, acceptable); single blurred frames at ~24 and ~25.5 s.
+  - All three qa.json files passed; the Titanic blur stretch is exactly the lesson-12-20 slip (blur on 2+ consecutive
+    frames), so the eye check missed it again. `autopilot qa` now measures it (see lessons 12-27).
+- **What wins (28 d, median views):** number-shock hook 494.5 (n=8; 3 of the top 5), contradiction 171.5 (4), question 180 (2).
+  Top 5 (827-1,325): hand warmer, breath hold, cells/Ship of Theseus, Yellowstone wolves, Titanic - a famous, picturable
+  thing or your own body. Bottom 5 (3-127): fake shops, printer dots, battery myth, Starbucks gift cards, Narnia - abstract
+  systems again, and the gift-card draining Short (108 in 15 h) follows that pattern. Formats: big-question 346 (8),
+  myth-bust 312.5 (4); every other format n=1, so no weight moves (all within the ~1.5x noise band).
+- Length: the 30-36 s rule (12-20) was not kept: this week's three ran 37-38 s. 40-42 s Shorts median 103 (n=5) vs 434 for
+  30-40 s (n=13).
+- Last week's experiment (a deep-question pointing a famous puzzle at the viewer's own body or mind) was not run: no
+  deep-question in the 3 Shorts made. Carried over.
+- Humour (provisional): timeless 'ice tray: unpaid naval engineer' (Titanic 13.3/1k), 'me explaining this at Christmas
+  dinner: nobody asked' (sofa 6.4/1k, low), the SpongeBob 'play in her face' caption (gift card 18.5/1k, few views).
+- Decisions (Bible §6, §7, §11): number-shock hook preferred again (with a famous, picturable subject); 30-36 s restated
+  (37-38 s this week). No format weight changes, no 🔒 changes. Google Docs not synced (owner, 12-09: 1 call only).
+- Next week's experiment (carried over): one deep-question that points a famous puzzle at the viewer's own body or mind,
+  every Short 30-36 s; compare 48 h views with this window's 357 median.
+- For the owner: please check the Narnia Short in YouTube Studio (3 views in 9 days: any restriction notice?) and why no
+  scheduled run left a trace on 12-21 to 12-24 (the Sunday-to-Thursday daily task may be paused or failing).
+
 ## 2026-12-20 · window 2026-11-22 to 2026-12-20 (28 days; YouTube API via Zapier, 1 call; 25 public Shorts + 1 public long)
 - Totals (26 videos): 12,634 views. 24 Shorts older than 48 h: median 370 views (12-13: 877 over 11-15..12-13).
   This week (12-13..12-17, all >= 64 h old): battery 86, printer 103, winter Earth 240, cells/Ship of Theseus 1,125,

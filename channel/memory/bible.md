@@ -191,6 +191,9 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
 - Review 2026-12-20: in 28 days the 40-42 s Shorts had a median of 219 views vs 394 for 30-40 s (battery 42 s 86,
   printer 40 s 103, Narnia 41 s 3). Keep every Short at 30-36 s whatever the format's range above says; over 38 s only
   when a story beat truly needs it.
+- Review 2026-12-27: this week's three Shorts all ran 37-38 s, so the rule above wasn't kept; write ~85-95 words and check
+  `out/render.json` duration <= 36 s before the visual check. No weight changes: every format but big-question (346, n=8)
+  and myth-bust (312.5, n=4) had one Short in the window.
 
 **Added 2026-11-13 by the owner (additions only; nothing above changes):** what-if thought experiments, frontier
 "how could it really work" explainers, wild true stories from science and philosophy, and occasional philosophy questions.
@@ -306,6 +309,9 @@ question · myth-bust · number-shock · "you've been told X" · countdown. The 
   holds or feels (a warm pouch, a router, their own body), not the hook shape. Use it only for an object in the hand.
   Best of the week: "Your body swaps 330 billion cells a day. Are you still you?" (1,125): a famous puzzle (Ship of
   Theseus) pointed at the viewer's own body.
+- Review 2026-12-27: number-shock is preferred again (median 494.5 over 8 Shorts, 3 of the top 5: breath hold 1,134,
+  cells 1,124, Titanic 827) when the number belongs to a famous, picturable thing or the viewer's own body; contradiction
+  fell to 171.5 (n=4).
 - A myth-bust needs a myth the viewer actually believes and can picture (blood, brain, Great Wall: 1,284-1,466). Straw-man
   premises ("Skyscrapers stand still?", 354) don't hook.
 
@@ -374,6 +380,9 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
   December: it was March yesterday' (9.9/1k) and 'me paying $2 to hold rust' (12.3/1k) did not lift likes, and three 'me ...'
   captions ran in a row: treat a caption shape like a meme, at most twice a week. Timeless status card ('status: the ban is
   shipping beer', 14.4/1k) average; 'Skill issue' (emus) had 52/1k on few views.
+- Review 2026-12-27 (provisional): 'ice tray: unpaid naval engineer' (Titanic, 13.3/1k) average; 'me explaining this at
+  Christmas dinner: nobody asked' (sofa, 6.4/1k) low - another 'me ...' self-own that didn't lift likes; the SpongeBob
+  'play in her face' caption (gift card, 18.5/1k) too few views to judge.
 
 ## 12. Change log
 | date | section | change | evidence |
@@ -445,3 +454,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-26 | 3 | 🔒 stereo master + ears: real stereo score (no mono fold), voice centre, centre-only music ducking, period-correct real effects ear-checked with earshot, beds that end with their shot, voice check through the finished mix (>= 12 dB over background), `scripts/remix_audio.py` for sound-only fixes | owner: "do it dual stereo, not mono... effects destroy the voice" |
 | 2026-12-26 | 3 | 🔒 no dying syllables: Ved never faster than 6 syllables/s (pace.MAX_SYLL_S) and every sunken syllable lifted whole (mixbus.syllable_lift); voice check reports dying syllables per line (<= 5%) | owner: "his words are still dying... like he's speaking on low air" |
 | 2026-12-26 | 3 | 🔒 listen like people: DNSMOS speech quality gate per line (>= 3.0, within 0.3 of the voice alone); music bass and centre leave for every whole line; pitch shaping at half strength; light beds under words | owner: "half of them are right, half of them are missing" |
+| 2026-12-27 | 6, 7, 11 | number-shock hook preferred again (famous, picturable subject); 30-36 s restated (this week ran 37-38 s); humour notes; no weight changes | review 2026-12-27 |

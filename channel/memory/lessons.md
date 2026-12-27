@@ -338,3 +338,12 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   that add pauses. Start each line on a clear word (not a soft t/d/th onset after a cut). Once the build is final, rewrite
   plan.json one beat per scene with the styles actually built (and why), then run graphcheck. Prefer newsreel / blueprint /
   woodcut over pixel and vhs for treated Blender plates; turn on the house grade (contrast ~0.96) when Ved is close.
+
+## 2026-12-27: the eye check passed a 3 s full-frame blur again (12-20-a, found by the weekly review)
+- **What:** 12-20-a's qa.json passed, but 17.5-20.0 s is a pale, fully out-of-focus ice-tray close-up with no subject -
+  the exact slip lesson 12-20 said to fix (blur on 2+ consecutive 0.5 s frames).
+- **Cause:** the rule lived only in the by-eye answers; small contact-sheet thumbnails make a soft frame look like style.
+- **Fix:** `autopilot qa` now measures sharpness on every 0.5 s frame (sharpest 20% of tiles outside the caption band, so a
+  sharp subject on a soft background still passes) and writes `soft_runs` to qa.json; `qa.passed` (and so
+  `autopilot zapier`) refuses while any whole-frame blur lasts 2+ frames. On this week's videos it flags only 12-20's
+  17.5-20.0 s. Rule: keep a sharp subject in every shot; a defocus is for a transition, never a whole shot.

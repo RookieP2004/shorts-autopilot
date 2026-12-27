@@ -29,6 +29,36 @@ QUESTIONS = {
                          "(dressed set, soft light, depth, clean cards)? Answer yes or no.",
 }
 REFERENCE = "channel/reference/november_bar.jpg"
+SOFT_MAX = 100      # sharpest-tiles Laplacian variance below this = the whole frame is out of focus (review 2026-12-27)
+
+
+def soft_runs(video, step=0.5, min_frames=2):
+    """Stretches where the WHOLE frame is blurred on >= min_frames consecutive samples (lesson 2026-12-20: a blur that
+    lasts a second is not a transition). Measured on the sharpest 20% of tiles outside the caption band, so a sharp
+    subject on a soft background (depth of field) still counts as sharp. Returns [[start, end], ...] in seconds."""
+    import cv2
+    import numpy as np
+    cap = cv2.VideoCapture(video)
+    vals, k = [], 0
+    while True:
+        cap.set(cv2.CAP_PROP_POS_MSEC, k * step * 1000)
+        ok, f = cap.read()
+        if not ok:
+            break
+        g = cv2.cvtColor(cv2.resize(f, (540, 960)), cv2.COLOR_BGR2GRAY)
+        tiles = sorted(cv2.Laplacian(g[y:y + 120, x:x + 90], cv2.CV_32F).var()
+                       for y in range(0, 960, 120) if not 600 <= y <= 760 for x in range(0, 540, 90))
+        vals.append(float(np.mean(tiles[-max(1, len(tiles) // 5):])))
+        k += 1
+    runs, start = [], None
+    for i, v in enumerate(vals + [1e9]):
+        if v < SOFT_MAX and start is None:
+            start = i
+        elif v >= SOFT_MAX and start is not None:
+            if i - start >= min_frames:
+                runs.append([round(start * step, 1), round((i - 1) * step, 1)])
+            start = None
+    return runs
 
 
 def sheets(video, out_dir, step=0.5, cols=4, rows=4, w=270):
@@ -76,6 +106,8 @@ def passed(job_path):
     bad = [k for k in QUESTIONS if k != "matches_reference" and str(a.get(k, "")).lower() != "no"]
     if str(a.get("matches_reference", "")).lower() != "yes":
         bad.append("matches_reference")
+    if q.get("soft_runs"):
+        bad.append("whole frame blurred at " + ", ".join(f"{a}-{b} s" for a, b in q["soft_runs"]))
     if bad or q.get("problems") or not q.get("pass"):
         return False, "qa.json not passed: " + ", ".join(bad or ["problems listed" if q.get("problems") else "pass is false"])
     return True, "qa passed"
@@ -93,6 +125,10 @@ def main(job_path, video):
         q["answers"] = {k: None for k in QUESTIONS}
     else:
         q = template(jid)
+    q["soft_runs"] = soft_runs(video)
     json.dump(q, open(qp, "w"), indent=1)
+    if q["soft_runs"]:
+        print("SOFT: whole frame out of focus for 1 s or more at " + ", ".join(f"{a}-{b} s" for a, b in q["soft_runs"])
+              + " (fix: keep a sharp subject or shorten the blur; qa cannot pass while this is listed)")
     print("QA sheets (open each with Read):\n  " + "\n  ".join(ps) + f"\nreference: {REFERENCE}\nchecklist: {qp}")
     return 0

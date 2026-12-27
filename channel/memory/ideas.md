@@ -7,9 +7,12 @@ different topic lane than the last 4 (`python -m autopilot variety` picks the la
 galaxies flying apart the next, then "is God real?", then a Narnia-style portal, then the perfect fighter. Lines are tagged
 `[format | lane]`; verify every fact before use (Bible section 9).
 
-**Steer (review 2026-12-20):** pick topics the viewer can feel or picture in their own life or body (hand warmer 1,329,
+**Steer (review 2026-12-27):** number-shock hooks on famous, picturable things or your own body (breath hold 1,134,
+cells 1,124, Titanic 827, sofa speed 625 in 37 h); a deep-question that points a famous puzzle at "you" is the open
+experiment; keep away from abstract money/scam systems (gift-card draining 108, Starbucks 70). 30-36 s.
+(Previous steer 2026-12-20: pick topics the viewer can feel or picture in their own life or body (hand warmer 1,329,
 cells/Ship of Theseus 1,125, breath hold 1,133) and famous animals (turkeys, wolves); avoid abstract systems (gift-card
-accounting 68, printer dots 103, fake shops 127). Famous puzzles pointed at "you" work. 30-36 s.
+accounting 68, printer dots 103, fake shops 127). Famous puzzles pointed at "you" work. 30-36 s.)
 (Previous steer 2026-12-13: when the lane allows, "a thing you own secretly does X" (Wi-Fi 967, hand warmer 1,215 in
 15 h): objects in the viewer's hand, home or winter coat. Animals stay strong. Mind and psychology and history only with a
 concrete, picturable object at the centre (the doorway, not "memory"). Winter and end-of-year US tie-ins until Jan.)
@@ -21,6 +24,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 (no "drug lord" / "cartel" in it). Try the countdown hook on 2 Shorts; keep every Short at 25-35 s.)
 (Previous steer 2026-11-15: myth-busts and picturable physics/body questions; "you've been told X" on 2 Shorts — done.)
 
+- [deep-question | philosophy and God] If you were teleported, would the person who arrives be you? · the teleporter puzzle (Parfit) pointed at the viewer's own body, same shape as the Ship of Theseus Short (1,124); review 2026-12-27 experiment · verify
+- [big-question | the body] You breathe out a glass or two of water every day · number-shock on your own body, winter "see your breath" tie-in · verify
 - [big-question | everyday mechanisms] Your fridge is secretly a heater · it moves heat out of the box into your kitchen (the warm coils at the back); contradiction hook, winter angle; steer 2026-12-13 · verify
 - [big-question | the body] Your fingers wrinkle on purpose in the bath · nerve-controlled, not soaking; wrinkled fingers grip wet things better (Kareklas 2013, debated by later studies) · verify
 - [myth-bust | tech and the internet] Your phone charger "uses power" when nothing is plugged in · how tiny standby draw really is (cents a year) · verify
