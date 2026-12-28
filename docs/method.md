@@ -112,3 +112,33 @@ special films as planned), and every line has its facts.
 - 3.3.4 A line that fails is fixed in the words or the marks, then voiced again. Never by warping one word.
 
 Check before step 4: timing.json exists, and every line passes 3.3.
+
+---
+
+## Step 4. Storyboard
+
+### 4.1 Plan the worlds
+- 4.1.1 Group the scenes into 3-6 worlds (in the reference: the night telegraph office, the street under the aurora,
+  the observatory, space, the data beats). A world is one set, one light and one style family.
+- 4.1.2 Give each world its style from the Style Atlas and the production map (layers L4-L8). Shots without Ved take
+  a blended artist's look; shots with Ved keep him as his approved 2D rig. House data formats (/globe, /versus, big
+  number, bar race) carry the numbers.
+- 4.1.3 Light tells time and mood: lamp and aurora at night, a daylight shaft for the past, cold grid light for today.
+
+### 4.2 Plan Ved
+- 4.2.1 Ved plays a role in the story (operator, astronomer, miner, engineer), with an outfit by domain, drawn only by
+  `characters/ved/make.py`, lit by each set, with a contact shadow on its floor.
+- 4.2.2 At least 3 kinds of Ved shot (wide, medium, close-up; a profile walk; a back view looking at the thing).
+  He acts like a person in a film (anticipation, turns to us, deadpan), never just stands and talks.
+
+### 4.3 Plan the camera and the cuts
+- 4.3.1 Open cold on the mystery in a moving shot, before any explaining.
+- 4.3.2 Every shot moves (push, crane, pull back, orbit, follow); nothing on screen is still for over 1.2 s.
+- 4.3.3 Cuts carry meaning: a match or morph inside one thought, a whip or zoom blur for travel, a hard cut with a
+  boom and a beat of silence into the twist, a dip to black at the end. End where it began, so the video loops.
+
+### 4.4 Checkpoint 1: the storyboard sheet
+- 4.4.1 `render_all.py sheet`: one still per shot at its key moment, on one page.
+- 4.4.2 Look at every still yourself (Read it). Fix anything that breaks the graphics checklist before step 5.
+- 4.4.3 For special films, send the sheet to the owner and wait. For daily Shorts, keep the sheet in the job folder
+  and go on.
