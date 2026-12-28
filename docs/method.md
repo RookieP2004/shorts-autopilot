@@ -142,3 +142,30 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 - 4.4.2 Look at every still yourself (Read it). Fix anything that breaks the graphics checklist before step 5.
 - 4.4.3 For special films, send the sheet to the owner and wait. For daily Shorts, keep the sheet in the job folder
   and go on.
+
+---
+
+## Step 5. Shots
+
+### 5.1 Build each world in code
+- 5.1.1 One module per world in `jobs/<id>/shots/` (sets, props, figures), one function per shot. Everything is drawn
+  in code: no stock footage, no AI images or video, no real logos, no country borders, real photos only PD/CC0/CC BY
+  and never with faces.
+- 5.1.2 Build each shot on the process model (`autopilot/process.py`) with the keyword ladder
+  (`docs/keyword-ladder.md`), one rung at a time: noise displacement, procedural modeling, instanced detail, PBR
+  materials, shadow, water shader, volumetric light, sky lighting, particles, bloom and grade. Skip the rungs that have
+  nothing to do; run the rungs that depend on each other as one bundle; critics check after every rung and route the
+  fix to the part that owns it.
+- 5.1.3 Things move with weight: arcs, overshoot and settle, follow-through.
+
+### 5.2 Check the picture
+- 5.2.1 Stills first (`render_all.py stills sNN t1 t2 ...`), and look at them.
+- 5.2.2 The graphics checklist (`docs/graphics-checklist.md`): the style's light kind, the hot words, and picture
+  quality (highlights, shadows, saturation, cast, harmony, grade, sharpness, noise, banding, texture, motion, Ved in
+  the set) through `autopilot/graphcheck.py`.
+
+### 5.3 Render to the voice
+- 5.3.1 Render each shot to its scene length in timing.json plus 0.5 s of handle for the cut into the next shot.
+- 5.3.2 Ved's mouth follows the visemes in timing.json; his gestures land on the stressed words.
+- 5.3.3 Check every shot's frame count against timing.json. If the voice changes, the shots are rendered again to the
+  new timing; never stretch a finished shot to fit.
