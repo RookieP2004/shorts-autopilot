@@ -52,7 +52,9 @@ def test_plan_critic_flags_cheap_defaults():
 def test_every_added_skill_has_a_seat():
     from autopilot.process import SKILL_SEATS, skill_stage
     names = {"video-shotcraft", "blender-mcp", "code-drawing", "lemo-opuscar", "vox-explainer", "manim", "bang-motion",
-             "pixelfx", "react-three-rapier", "librosa"}
+             "pixelfx", "react-three-rapier", "librosa", "code-animation", "code-to-video-cpp", "motion-director", "earshot",
+             "real-sound", "title-sequence-3d", "milestone-reveal", "animated-chart", "motion-effects",
+             "reference-to-motion", "motion-brief-writer", "reel-export", "brand-intake"}
     assert names == set(SKILL_SEATS)
     st = skill_stage("manim", lambda b: None)
     assert st.kind == "graphic" and "formula" in st.owns

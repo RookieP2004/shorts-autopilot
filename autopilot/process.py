@@ -100,6 +100,20 @@ SKILL_SEATS = {
     "pixelfx":            dict(kind="graphic", needs=("builder",),  owns=("pixel_fx", "particles"),                     feeds=(9,)),
     "react-three-rapier": dict(kind="motion",  needs=("builder",),  owns=("physics", "impacts"),                        feeds=(9,)),
     "librosa":            dict(kind="ears",    needs=(),            owns=("beats", "pauses", "onsets"),                 feeds=()),
+    # added 2026-12-28 (owner: "pull out the most of every repo"; docs/style-skills.md section 5)
+    "code-animation":     dict(kind="style",   needs=("builder",),  owns=("film_style", "self_review"),                 feeds=(2, 4, 10)),
+    "code-to-video-cpp":  dict(kind="builder", needs=("plan",),     owns=("hero_3d", "cpp_style"),                      feeds=(1, 2, 3, 4, 5, 7, 8, 10)),
+    "motion-director":    dict(kind="plan",    needs=(),            owns=("beat_plan", "easing", "stagger"),            feeds=()),
+    "earshot":            dict(kind="ears",    needs=(),            owns=("sfx_kit", "realness", "ab"),                 feeds=()),
+    "real-sound":         dict(kind="ears",    needs=("plan",),     owns=("cue_list", "licence_audit", "sound_critique"), feeds=()),
+    "title-sequence-3d":  dict(kind="graphic", needs=("plan",),     owns=("cold_open_3d", "title_card"),                feeds=(7, 8, 10)),
+    "milestone-reveal":   dict(kind="graphic", needs=("plan",),     owns=("number_particles",),                         feeds=(3, 9)),
+    "animated-chart":     dict(kind="graphic", needs=("plan",),     owns=("chart_morph",),                              feeds=()),
+    "motion-effects":     dict(kind="graphic", needs=("plan",),     owns=("ui_effect", "type_effect", "data_effect"),   feeds=()),
+    "reference-to-motion": dict(kind="plan",   needs=(),            owns=("reference_breakdown",),                      feeds=()),
+    "motion-brief-writer": dict(kind="plan",   needs=(),            owns=("motion_brief",),                             feeds=()),
+    "reel-export":        dict(kind="ears",    needs=(),            owns=("reel_safe_zone", "reel_encode_check"),       feeds=()),
+    "brand-intake":       dict(kind="plan",    needs=(),            owns=("motion_rules",),                             feeds=()),
 }
 
 

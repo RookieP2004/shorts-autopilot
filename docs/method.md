@@ -134,6 +134,8 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ### 4.3 Plan the camera and the cuts
 - 4.3.1 Open cold on the mystery in a moving shot, before any explaining.
 - 4.3.2 Every shot moves (push, crane, pull back, orbit, follow); nothing on screen is still for over 1.2 s.
+- 4.3.0 Plan the beats with /motion-director, and break any reference reel down with /reference-to-motion (moves
+  only; never its look, words or logos). A cold open can be a /title-sequence-3d world that lands on the hook.
 - 4.3.3 Cuts carry meaning: a match or morph inside one thought, a whip or zoom blur for travel, a hard cut with a
   boom and a beat of silence into the twist, a dip to black at the end. End where it began, so the video loops.
 
@@ -156,6 +158,10 @@ Check before step 4: timing.json exists, and every line passes 3.3.
   materials, shadow, water shader, volumetric light, sky lighting, particles, bloom and grade. Skip the rungs that have
   nothing to do; run the rungs that depend on each other as one bundle; critics check after every rung and route the
   fix to the part that owns it.
+- 5.1.2b Pick the skill for the beat: /code-to-video-cpp or /blender-mcp for hero 3D, /code-animation or
+  /lemo-opuscar for an art-style film, /milestone-reveal for one big number, /animated-chart or /motion-effects
+  for data, /manim for an exact formula (docs/style-skills.md). Use /code-animation's self-review: three rounds of
+  contact sheet, the three weakest things, fix.
 - 5.1.3 Things move with weight: arcs, overshoot and settle, follow-through.
 
 ### 5.2 Check the picture
@@ -197,6 +203,9 @@ Check before step 4: timing.json exists, and every line passes 3.3.
   word. A big reveal gets a low boom under the voice band, not a bright braam.
 - 7.1.3 Beds (rain, fire, wind, crowd) live under their place and stop 0.1 s before their shot ends. Rhythms
   (telegraph key, pen marks) are placed whole, as a pattern, and never start over the first words of a scene.
+- 7.1.3b Make the cue list from the picture and audit every licence (/real-sound); a missing sound is built
+  with /earshot (a film kit from its bank, `kit check` before use), never a stand-in. A stop of 0.15-0.5 s in the
+  music before a reveal, then the hit.
 - 7.1.4 Every effect is ducked ahead of each word (word guard): tiers -15 / -12 / -8 dB by how much it covers, beds
   -13 dB under words.
 
@@ -228,7 +237,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ### 8.2 Ears and sync
 - 8.2.1 Loudness -14 LUFS (within 1 LU), true peak at most -1 dBTP.
 - 8.2.2 Effects in sync with their picture (median under 20 ms), and the effects-vs-voice level from the ears report.
-- 8.2.3 The speech-quality skill and earshot realness on the master; read their notes and fix what they flag.
+- 8.2.3 The speech-quality skill and /earshot realness, critique and A/B on the master; read their notes and fix what they flag.
 
 ### 8.3 Picture and story
 - 8.3.1 Director's checks: hook, reading time, pace, camera, silences, Ved's shot kinds.
@@ -246,6 +255,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ### 9.2 Daily and bonus Shorts (SKILL.md, Produce mode)
 - 9.2.1 Budget first (`python -m autopilot budget --need upload`); upload only through the pinned Zapier YouTube
   connection and check the response's channelId.
+- 9.2.1b The Reel passes /reel-export's checks (safe zone, H.264, yuv420p, bt709, limited range).
 - 9.2.2 Publish the file with `scripts/push_media.sh`, then the thumbnail, then the Instagram Reel, on schedule.
 - 9.2.3 Write the run into `log.md`, and anything learned into `lessons.md`.
 

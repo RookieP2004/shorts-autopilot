@@ -132,3 +132,31 @@ approved. Each keeps its upstream licence; media files were left out of the pack
 
 Audio tools in use (not skills): earshot (Leonxlnx/earshot, MIT; its renders are ours) for making, matching and
 judging sounds, the Clipwing real-sfx listener (YAMNet), and Openverse fetching with back-off.
+
+## 5. Skills added 2026-12-28 (owner: "find every bit of those repos and pull the most out of them")
+
+An audit of every repo the owner gave found skills that never reached his Claude, or were taken only in part. Each
+was checked for hidden scripts (none found), packaged with a short channel note, and seated in
+`autopilot.process.SKILL_SEATS`. Licences: MIT unless said.
+
+| Skill | Upstream | Where it sits (docs/method.md) | What we pull out of it |
+|---|---|---|---|
+| `/code-animation` | krisuuu2/code-animation-skill | step 5 style | the ten hot-word films (4 with full source: woodblock, light painting, folk art, oil paint; 6 Blender recipes) and its three-round self-review: contact sheet, the three weakest things, fix, again; motion check around the fastest moment |
+| `/code-to-video-cpp` | petergpt/cpp-3d-styles | step 5 builder | 630 styles by material, light or motion (`find`, `show`, `code`, `extract`, `sample`); the craft guides on direction, performance, motion, photography, printing a film from source, sound and blind screening tests |
+| `/motion-director` | the owner's own copy (by Pawan Joshi, no licence: kept private, never copied into the repo) | step 4 plan | the beat-by-beat shot plan (what moves, easing, light, camera, sound) and its checks |
+| `/earshot` | Leonxlnx/earshot | step 7 sound, step 8 checks | film sound kits from its bank with a lock file and `kit check`; the measured scoring rules for motion video (a stop before a reveal, a 50 ms thump for a card, hits 80 ms before the cut); A/B of a mix; realness and critique of a master; the forge loop to build a missing sound |
+| `/real-sound` | Leonxlnx/earshot (skills/real-sound) | step 7 sound | the soundtrack process: cue list from the picture, sourcing per category, licence audit, music supervision, critique and fix, master and credits |
+| `/title-sequence-3d` | charlie947/motion-graphics-skills | step 4-5, the cold open | a moving 3D world that ends on the hook line; review rules (sound always, cards not lines, stunning in 3 s) |
+| `/milestone-reveal` | same | step 5, number beats | thousands of points that gather into the exact number (crowds-as-data for big figures) |
+| `/animated-chart` | same | step 5, data beats | a chart that morphs, every value exact, "Illustrative data" on samples |
+| `/motion-effects` | same | step 5, graphics | 16 effects (chart morph, dashboard zoom, masked and elastic type, perspective shift, glass focus, flowing paths...) as frame-exact HTML |
+| `/reference-to-motion` | same | step 4 plan | turns the owner's reference reels into a scene plan: pace, change, type, colour, the one idea; never copies a reel |
+| `/motion-brief-writer` | same | step 4 plan | a precise build brief that never invents a figure |
+| `/reel-export` | same | step 9, Instagram | Reel safe zone, H.264 yuv420p bt709 limited range, ffprobe check before upload |
+| `/brand-intake` | same | setup | writes the channel's motion rules file from our style (run once; channel/style.json stays the source) |
+
+Left out on purpose: apple-launch-film (rebuilds another company's launch films), launch-video, newsletter-promo,
+model-showdown (real company logos), loop-cover and motion-prompt-writer (for other products and formats);
+video-talkcraft (PolyForm Noncommercial: a monetised channel may not use it); vibe-motion/sound (no licence, and
+Freesound is blocked here). Already complete: lemo-opuscar (same setup as LemoLab's own plugin, plus our licence
+rules), manim (all three upstream skills), video-shotcraft (clones the repo for its 226 runnable demos and template).
