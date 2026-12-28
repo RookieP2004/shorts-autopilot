@@ -71,3 +71,44 @@ Check before step 2: every claim in the plan has a source written down.
 
 Check before step 3: the whole script read aloud at a natural pace lands near the target length (Shorts 25-60 s;
 special films as planned), and every line has its facts.
+
+---
+
+## Step 3. Voice first: it sets the timing of everything
+
+### 3.1 Make Ved's voice by rule (`autopilot/delivery.py`; Ved's character.json has `"engine": "delivery"`)
+- 3.1.1 The voice is old Ved: Kokoro `bm_lewis`, en-us. It never changes. It is never converted into another
+  speaker's audio (conversion carries that speaker's accent). The owner's own recording is never used as Ved.
+- 3.1.2 Each sentence is one Kokoro take at one speed, so every word in it keeps its natural length. Words are never
+  stretched or squeezed one by one (a recogniser's word times are wrong exactly on the hard words).
+- 3.1.3 The speed of each sentence (learned from the approved film):
+  | Sentence | Speed |
+  |---|---|
+  | the first sentence of the video (hook) | x1.10 |
+  | 11+ words of context | x1.20 |
+  | 6-10 words | x1.05 |
+  | up to 5 words | x1.00 |
+  | marked `[slow]` or in a scene with `"role": "reveal"` | x0.88 |
+  | marked `[fast]` | x1.25 |
+  | the last two spoken lines (landing) | x0.80 |
+  Limits x0.78-x1.30, and never over 5.8 syllables a second.
+- 3.1.4 The pause after each sentence: 0.25 s after a full stop; 0.55 s after "..."; 0.45 s before a turn ("Today",
+  "But", "Then"...); 0.14 s after a 3-word punch that runs on; 0.95 s before the last repeat in the landing; plus any
+  `[pause x]`. Commas stay inside the take. Every scene starts with 0.04 s of air and ends with 0.15 s.
+- 3.1.5 Stress is a small pitch lift (+1.2 semitones) on the stressed words, with no change in length.
+- 3.1.6 No paid voice service. The Higgsfield/ElevenLabs read was a one-time lesson (owner, 2026-12-26 and 12-28).
+
+### 3.2 Time the video from the voice
+- 3.2.1 Build the job without pictures (`build_job.py --timing`) and run the voice pass (`timing.py`).
+- 3.2.2 Save `timing.json`: each scene's start, length, voice lead, speech length, Ved's mouth shape per frame, the
+  loudness envelope and the caption times. Pictures and sound cues are made to this file; it is the master clock.
+
+### 3.3 Check the dry voice before any picture is made
+- 3.3.1 Words: Whisper small.en hears each line back; at least 85% of words and at most one missing word per line
+  (sound-alikes and apostrophes count as heard).
+- 3.3.2 Pace: measured on the audio itself (DTW against a natural take), never from recogniser word times; 95% of
+  speech within about 0.85-1.15 of its sentence's pace.
+- 3.3.3 Quality: DNSMOS SIG at least 3.0 in 9 s windows.
+- 3.3.4 A line that fails is fixed in the words or the marks, then voiced again. Never by warping one word.
+
+Check before step 4: timing.json exists, and every line passes 3.3.
