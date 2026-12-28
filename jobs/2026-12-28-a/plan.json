@@ -1,0 +1,361 @@
+{
+ "L1_idea": {
+  "idea": "why walking through a doorway makes you forget",
+  "domain": "everyday",
+  "format": "question",
+  "mood": "Playful",
+  "alt_mood": "Mischievous"
+ },
+ "L2_concept": {
+  "angle": "one concrete analogy that makes the hard part easy",
+  "hook_question": "Why does nobody tell you this about why walking through a doorway makes you forget?"
+ },
+ "home_style": {
+  "id": "house:tiltshift",
+  "name": "Treatment: tiltshift"
+ },
+ "beats": [
+  {
+   "role": "scene",
+   "purpose": "scene 0",
+   "line": "Walking through a *door* makes you *forget*. Scientists *tested* it.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot (house/workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "moving 3D camera through the doorway"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 1",
+   "line": "Maya gets up for one thing: a *spoon*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 2",
+   "line": "One step into the kitchen: *gone*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 3",
+   "line": "",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 4",
+   "line": "You're not losing it. It's the *doorway*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 5",
+   "line": "In 2011, scientists ran a *test*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "treat:newsreel over the workshop plate",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "whole-scene treatment with Ved in it"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "film-archival",
+    "techniques": []
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 6",
+   "line": "People *carried* boxes between rooms.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "treat:newsreel over the workshop plate",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "whole-scene treatment with Ved in it"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "film-archival",
+    "techniques": []
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 7",
+   "line": "After a door, they forgot *more*,",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot (house/workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "moving 3D camera through the doorway"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 8",
+   "line": "than walking the same distance in *one room*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 9",
+   "line": "Why? Your brain saves life in *chapters*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "RS-13 Whiteboard over a blurred workshop plate",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "memory in chapters as a marker diagram"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "flat-graphic",
+    "techniques": []
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 10",
+   "line": "A doorway says: *new chapter*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "treat:blueprint over the workshop plate",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "whole-scene treatment with Ved in it"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "flat-graphic",
+    "techniques": []
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 11",
+   "line": "And it files the old one *away*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot (house/workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "moving 3D camera through the doorway"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 12",
+   "line": "But a 2021 test found a *catch*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 13",
+   "line": "It shows up when your mind is *busy*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 14",
+   "line": "So carry *one* thought through the door. Not five.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Maya (house or workshop)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "light": {
+    "key": "one warm key from top-left",
+    "kind": "physical-3d",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "hot_words": [],
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  }
+ ],
+ "sound": {
+  "voice": "Ved, bm_lewis (never changes)",
+  "music": {
+   "palette": "lofi",
+   "note": "the channel's key and tempo family stay; the palette follows the topic and mood",
+   "duck_under_voice_db": -10
+  },
+  "mix": "voice first (~-14 LUFS), music ducked 8-12 dB, small sounds just audible, major sounds on stressed words"
+ },
+ "checks": {
+  "style_families": 5,
+  "has_3d": true,
+  "has_2d": false,
+  "ved_shot_kinds": 7,
+  "gates": [
+   "director gate (world, style mix, Ved angles)",
+   "autopilot qa sheets",
+   "ears / loudness",
+   "voice check",
+   "postcheck after upload"
+  ]
+ },
+ "publish": "autopilot schedule (heatmap time), thumbnail 10 min after publishedAt, Reel at the YouTube time",
+ "hot_words": []
+}

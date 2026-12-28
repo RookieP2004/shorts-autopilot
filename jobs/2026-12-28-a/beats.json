@@ -1,0 +1,86 @@
+[
+ {
+  "role": "hook",
+  "purpose": "open on the mystery",
+  "line": "Walking through a door makes you forget. Scientists tested it.",
+  "mood": "curious"
+ },
+ {
+  "role": "story",
+  "purpose": "the clue: Maya's spoon",
+  "line": "Maya gets up for one thing: a spoon.",
+  "mood": "light"
+ },
+ {
+  "role": "story",
+  "purpose": "the clue lands",
+  "line": "One step into the kitchen: gone.",
+  "mood": "light"
+ },
+ {
+  "role": "comedy",
+  "purpose": "dry reaction",
+  "line": "standing in the kitchen like a loading screen",
+  "mood": "dry"
+ },
+ {
+  "role": "twist",
+  "purpose": "name the suspect",
+  "line": "You're not losing it. It's the doorway.",
+  "mood": "confident"
+ },
+ {
+  "role": "history",
+  "purpose": "the 2011 experiment",
+  "line": "In 2011, scientists made people carry boxes between rooms.",
+  "mood": "documentary"
+ },
+ {
+  "role": "process",
+  "purpose": "through the test door",
+  "line": "After a door, they forgot more,",
+  "mood": "tense"
+ },
+ {
+  "role": "compare",
+  "purpose": "same distance, one room",
+  "line": "than walking the same distance in one room.",
+  "mood": "clear"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "memory in chapters",
+  "line": "Why? Your brain saves life in chapters.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "new chapter",
+  "line": "A doorway says: new chapter.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "files the old one away",
+  "line": "And it files the old one away.",
+  "mood": "quiet"
+ },
+ {
+  "role": "twist",
+  "purpose": "the 2021 catch",
+  "line": "But a 2021 test found a catch.",
+  "mood": "turn"
+ },
+ {
+  "role": "science",
+  "purpose": "busy mind",
+  "line": "It hits hardest when your mind is busy.",
+  "mood": "clear"
+ },
+ {
+  "role": "payoff",
+  "purpose": "one thought",
+  "line": "So carry one thought through the door. Not five.",
+  "mood": "warm"
+ }
+]

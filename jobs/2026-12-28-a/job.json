@@ -1,0 +1,1384 @@
+{
+ "id": "2026-12-28-a",
+ "title": "Walking through a door makes you forget. Scientists tested it 🚪",
+ "description": "Ever walked into the kitchen and forgotten why? It may be the door. In 2011, psychologist Gabriel Radvansky's team at the University of Notre Dame had people carry objects between tables, in virtual rooms and in real ones. After walking through a doorway they forgot more (slower, less accurate answers) than after walking the same distance inside one room. The idea: your mind keeps life in 'event models', like chapters, and a doorway is a boundary where the old chapter gets filed away. In 2021 a team from UCL and Bond University found a catch: in virtual reality, doorways alone didn't cause forgetting, but when people also had a hard counting task, the doorway effect came back. So it hits hardest when your mind is busy: carry one thought through the door.\n\nSources: Radvansky, Krawietz & Tamplin, Quarterly Journal of Experimental Psychology (2011), via Scientific American and the BPS Research Digest; McFadyen et al., BMC Psychology (2021), via UCL News.",
+ "tags": [
+  "doorway effect",
+  "why do I forget why I walked into a room",
+  "memory",
+  "psychology",
+  "brain",
+  "forgetfulness",
+  "event boundary",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#psychology",
+  "#memory"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#psychology",
+   "#memory",
+   "#brain",
+   "#psychologyfacts",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "the doorway effect: why you forget why you walked into a room; Radvansky et al. 2011 (Notre Dame, QJEP): more forgetting after a doorway than the same distance in one room, virtual and real rooms; event models / event boundaries; McFadyen et al. 2021 (BMC Psychology): in VR the effect appeared only with a busy mind (counting task); payoff 'carry one thought through the door'",
+  "hook": "contradiction",
+  "idea_source": "viral-shaped (everyone has done it, one clear cause) + unique angle (the 2021 'busy mind' catch few Shorts mention); ideas.md runner-up 2026-12-11; lane mind and psychology with a concrete object at the centre (the doorway), review steer 2026-12-13",
+  "lane": "mind and psychology",
+  "role": "inventor",
+  "explain": "case file",
+  "role_visual": "Inventor Ved (goggles) in his workshop: pegboard of tools, a workbench with door blueprints, a whiteboard, and his test rig, a free-standing red door between two tables with boxes",
+  "overrides": "house teal/amber grade on for this video (contrast 0.96) so Ved's white shirt doesn't clip in close-ups (lesson 12-26)",
+  "styles": [
+   "blender-3d",
+   "house-plates",
+   "workshop-plates",
+   "treat:newsreel",
+   "treat:woodcut",
+   "RS-13",
+   "hud",
+   "stamp",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/",
+   "https://www.bps.org.uk/research-digest/how-walking-through-doorway-increases-forgetting",
+   "https://www.ucl.ac.uk/news/2021/mar/analysis-its-not-just-doorways-make-us-forget-what-we-came-next-room",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7938580"
+  ],
+  "humour": {
+   "trend": "timeless dry reaction (no current US trend fit naturally): 'standing in the kitchen like a loading screen'",
+   "beat": "side_eye",
+   "scene": 3
+  },
+  "claims": [
+   {
+    "claim": "people forgot more after walking through a doorway than the same distance in one room (Notre Dame, 2011), in virtual and real rooms",
+    "tag": "PROVEN",
+    "source": "https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/"
+   },
+   {
+    "claim": "explanation: the mind keeps event models and a doorway is an event boundary that files the old one away",
+    "tag": "THEORY",
+    "source": "https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/"
+   },
+   {
+    "claim": "2021 VR study: doorways alone didn't cause forgetting; with a hard counting task added, they did",
+    "tag": "PROVEN",
+    "source": "https://www.ucl.ac.uk/news/2021/mar/analysis-its-not-just-doorways-make-us-forget-what-we-came-next-room"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "DOORS *DELETE*",
+  "title_y": 0.2,
+  "title_size": 160,
+  "max_w": 0.95,
+  "blur": 14,
+  "glow": "#ffd27a",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.2,
+  "bg_saturation": 1.25,
+  "tint": [
+   "#2f4a6a",
+   "#d9a27a"
+  ],
+  "tint_amount": 0.2,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-28-a/assets/plate_lr_wide.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.0,
+    "enter": "none",
+    "blur": 0
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-28-a/assets/door.png",
+    "x": 0.27,
+    "y": 0.6,
+    "w": 0.42,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.64,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "style_override": {
+  "grade": {
+   "enabled": true,
+   "strength": 0.12,
+   "contrast": 0.96
+  }
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-12-28-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Walk through a *door*, and you *forget*. Scientists *tested* it.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "dur": 4.6,
+     "type": "blender",
+     "script": "jobs/2026-12-28-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "DOORS MAKE YOU *FORGET*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 116,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Maya gets up for one thing: a *spoon*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.4,
+       0.55
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.375,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_lr_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "explain",
+     "x": 0.5997,
+     "y": 0.5511,
+     "h": 0.2083,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "top": [
+        "#7a4fa0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f4a6a",
+        "trousers"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.5997,
+       "y": 0.5511,
+       "scale": 1.0
+      },
+      {
+       "t": 1.8,
+       "x": 0.419,
+       "y": 0.535,
+       "scale": 0.806,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "Maya's mission",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "ONE SPOON",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "In the kitchen, the spoon is *gone*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.3,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.6,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_kit_back.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.4655,
+     "y": 0.5637,
+     "h": 0.3252,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "top": [
+        "#7a4fa0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f4a6a",
+        "trousers"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.4655,
+       "y": 0.5637,
+       "scale": 1.0
+      },
+      {
+       "t": 0.9,
+       "x": 0.4353,
+       "y": 0.6412,
+       "scale": 1.7091,
+       "walk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "dur": 1.2,
+   "transition": "cut",
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_lr_door.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.2
+      },
+      {
+       "t": 1.6,
+       "scale": 1.26
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.98,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.05,
+    "who": "ved",
+    "text": "standing in the kitchen like a *loading screen*",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "You're not losing it. It's the *doorway*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_ws_rig.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.08
+      },
+      {
+       "t": 2.5,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.6,
+     "y": 0.98,
+     "h": 1.04,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "point",
+       0.9
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.25,
+     "rig_args": {
+      "wear": "goggles"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "In 2011, scientists ran a *test*.",
+   "treat": "newsreel",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.55,
+       0.56
+      ]
+     },
+     {
+      "t": 1.2,
+      "zoom": 1.13,
+      "focus": [
+       0.58,
+       0.54
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.195,
+      "focus": [
+       0.595,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_ws_rig.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "hud",
+     "label": "Notre Dame",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "2011 STUDY",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "People *carried* boxes between rooms.",
+   "treat": "newsreel",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.56
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.54
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_ws_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "hold",
+     "x": 0.1915,
+     "y": 0.6116,
+     "h": 0.3644,
+     "enter": "none",
+     "acting": [
+      [
+       "hold",
+       0
+      ],
+      [
+       "give",
+       2.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "regular",
+       "hair": [
+        "#7a4a2a",
+        "short"
+       ],
+       "hat": [
+        "cap",
+        "#2f8a52"
+       ],
+       "top": [
+        "#f2b04a",
+        "shirt"
+       ],
+       "bottom": [
+        "#3a3530",
+        "trousers"
+       ],
+       "shoes": "#3a2a20",
+       "apron": "#5e3f2a"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.7654,
+     "y": 0.644,
+     "h": 0.4682,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.1298,
+       "y": 0.6462,
+       "scale": 1.0135
+      },
+      {
+       "t": 1.3,
+       "x": 0.7654,
+       "y": 0.644,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.35,
+     "rig_args": {
+      "wear": "goggles"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "After a door, they forgot *more*,",
+   "transition": "zoomblur",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.5,
+   "layers": [
+    {
+     "dur": 4.4,
+     "type": "blender",
+     "script": "jobs/2026-12-28-a/shots/b_test.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "walk 1",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "text": "THROUGH A DOOR",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "than walking the same distance in *one room*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_ws_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.7255,
+     "y": 0.6408,
+     "h": 0.5298,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "angle": "low",
+     "angle_amount": 0.15,
+     "look_at": 0.4
+    },
+    {
+     "type": "hud",
+     "label": "walk 2",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "green",
+     "text": "SAME DISTANCE",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.3,
+   "lead": 0.03,
+   "say": "Why? Your brain saves life in *chapters*.",
+   "transition": "zoom",
+   "caption_y": 0.84,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_ws_rig.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 14,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.1
+      },
+      {
+       "t": 4.0,
+       "scale": 1.18
+      }
+     ]
+    },
+    {
+     "type": "look",
+     "look": "RS-13",
+     "x": 0.5,
+     "y": 0.42,
+     "w": 0.74,
+     "h": 0.52,
+     "at": 0.0,
+     "sfx_gain": 0.5,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.0,
+       "rot": -1.0
+      },
+      {
+       "t": 4.0,
+       "scale": 1.05,
+       "rot": 0.5
+      }
+     ],
+     "props": {
+      "title": "YOUR MEMORY",
+      "steps": [
+       "LIVING ROOM",
+       "DOOR",
+       "KITCHEN"
+      ],
+      "key": 1
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "A doorway says: *new chapter*.",
+   "treat": "woodcut",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.5
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.49
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_ws_rig.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.3948,
+     "y": 0.6708,
+     "h": 0.8358,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.7
+      ]
+     ],
+     "allow_outside_safe": true,
+     "view": "back",
+     "turn": [
+      [
+       0,
+       -20
+      ],
+      [
+       1.0,
+       15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "And it files the old one *away*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.5,
+   "layers": [
+    {
+     "dur": 4.0,
+     "type": "blender",
+     "script": "jobs/2026-12-28-a/shots/c_shut.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "the old chapter",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.15,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "FILED AWAY",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "But a 2021 test found a *catch*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_lr_door.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.3007,
+     "y": 0.5687,
+     "h": 0.3622,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "surprised",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "top": [
+        "#7a4fa0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f4a6a",
+        "trousers"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.6758,
+     "y": 0.6973,
+     "h": 0.7829,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "explain",
+       0.9
+      ]
+     ],
+     "allow_outside_safe": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "hud",
+     "label": "UCL + Bond, VR",
+     "x": 0.5,
+     "y": 0.24,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "2021 STUDY",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "It shows up when your mind is *busy*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.505
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_kit_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "explain",
+     "x": 0.4142,
+     "y": 0.5643,
+     "h": 0.4043,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "shrug",
+       1.2
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "top": [
+        "#7a4fa0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f4a6a",
+        "trousers"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true
+    },
+    {
+     "type": "hud",
+     "label": "doorway + busy mind",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.1,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "text": "FORGET MORE",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.03,
+   "say": "So carry *one* thought through the door. Not five.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.55
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-28-a/assets/plate_lr_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.4462,
+     "y": 0.5418,
+     "h": 0.185,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       1.6
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#c98e62",
+       "build": "slim",
+       "hair": [
+        "#2a1d17",
+        "bun"
+       ],
+       "top": [
+        "#7a4fa0",
+        "tshirt"
+       ],
+       "bottom": [
+        "#2f4a6a",
+        "trousers"
+       ],
+       "shoes": "#f6efe2"
+      }
+     },
+     "allow_outside_safe": true,
+     "hops": [
+      [
+       1.7,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.5659,
+     "y": 0.5817,
+     "h": 0.2946,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.2
+      ],
+      [
+       "warm",
+       2.2
+      ]
+     ],
+     "allow_outside_safe": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.0596,
+       "y": 0.6062,
+       "scale": 1.2159
+      },
+      {
+       "t": 1.2,
+       "x": 0.5659,
+       "y": 0.5817,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "ONE THOUGHT",
+     "tone": "green",
+     "angle": -6,
+     "size": 78,
+     "x": 0.5,
+     "y": 0.27,
+     "at": 1.1,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}

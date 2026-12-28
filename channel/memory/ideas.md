@@ -29,8 +29,6 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 - [big-question | everyday mechanisms] Your fridge is secretly a heater · it moves heat out of the box into your kitchen (the warm coils at the back); contradiction hook, winter angle; steer 2026-12-13 · verify
 - [big-question | the body] Your fingers wrinkle on purpose in the bath · nerve-controlled, not soaking; wrinkled fingers grip wet things better (Kareklas 2013, debated by later studies) · verify
 - [myth-bust | tech and the internet] Your phone charger "uses power" when nothing is plugged in · how tiny standby draw really is (cents a year) · verify
-- [big-question | mind and psychology] Why do you forget why you walked into a room? · the doorway effect: walking through a doorway is an "event boundary" that files the old scene away (Radvansky, Notre Dame, 2011); runner-up 2026-12-11 · https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/
-- [myth-bust | mind and psychology] "Most New Year's resolutions fail by February" · what the studies actually measured; January tie-in; runner-up 2026-12-11 · verify
 - [big-question | the body] Why can't you see colours in the dark? · rods vs cones, the Purkinje shift at dusk; follow-up angle on reindeer eyes; runner-up 2026-12-04 · verify
 - [myth-bust | cosmos and physics] "Snow is white" · each crystal is clear ice; white comes from light scattering off countless faces; runner-up 2026-12-04 · verify
 - [scale-shock | everyday mechanisms] How fast would Santa have to fly? · a classic number shock over one night of homes, US calendar · verify with fresh sources
@@ -39,6 +37,9 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 - [myth-bust | dark side of the real world] "Casinos have no clocks so you lose track of time" · what casino design research actually found (Friedman's maze vs the newer 'playground' layouts); gambling as documentary; runner-up 2026-12-26 · verify
 - [big-question | dark side of the real world] Where do stolen porch packages end up? · holiday tie-in, resale markets, what the data says on how often it happens; runner-up 2026-12-26 · verify
 - [scale-shock | money and power] The $233M gift-card scam year · FTC 2025 record losses, average $7,560 per victim (H1 2026), who asks to be paid in gift cards and why; runner-up 2026-12-26 · https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/
+- [myth-bust | mind and psychology] "Most New Year's resolutions fail by February" · what the studies actually measured (Norcross: resolvers did better than non-resolvers at 6 months); January tie-in; runner-up 2026-12-28 · verify
+- [big-question | mind and psychology] Why does a song get stuck in your head? · earworms and the brain's unfinished-loop habit; picturable with a looping record; runner-up 2026-12-28 · verify
+- [big-question | mind and psychology] Why do you remember the start and end of a list best? · serial-position effect shown as a shopping list; runner-up 2026-12-28 · verify
 - [myth-bust | the body] "You lose most heat through your head" · roughly its share of skin; winter tie-in · verify (BMJ "Medical myths", 2008)
 
 - [scale-shock] How many atoms are in one grain of sand? · physics niche, counter-up hook · https://en.wikipedia.org/wiki/Avogadro_constant

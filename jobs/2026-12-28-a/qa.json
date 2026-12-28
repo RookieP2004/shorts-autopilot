@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-28-a",
+ "pass": true,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "graphics_red": "no",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "graphics_red": "Run `python -m autopilot graphcheck jobs/<id>/job.json <video>` and open out/graphcheck.jpg: is any check still red, or does any shot miss its style's light, texture or hot words (the eye lines)?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "soft_runs": [],
+ "fixed": [
+  "round 1 gate FAIL: 14 shots in 39.6 s, 2.45 words/s: split the 2011 line into two scenes, min_dur 3.0-3.2 -> 2.5, pads trimmed, beat 1.6 -> 1.2 s",
+  "round 2 voice through the mix: weak syllables on 'One step into the kitchen' and 'hits hardest': reworded ('In the kitchen, the spoon is gone', 'It shows up when your mind is busy')",
+  "round 2 director reading: RS-13 note, FORGET MORE chip and ONE THOUGHT stamp shown too briefly: note dropped, chip/stamp in earlier",
+  "round 3 qa soft run 27.5-30.0 s: the closing door filled the frame with a flat surface: FILED AWAY chip added",
+  "round 3, 31.5-32 s: Ved's raised hand touched Maya in the doorway shot: Maya moved left; 2021 chip lowered to y 0.24",
+  "round 3, 36-37 s: ONE THOUGHT stamp rode up into the channel handle with the camera push: y 0.21 -> 0.27",
+  "round 4 graphcheck reds: comic beat on the pale kitchen (low saturation) -> warm doorway plate, Ved y 0.98; whiteboard narrower; Ved's payoff spot off the rug ring; grade jumps warm living room <-> teal kitchen -> kitchen walls and tiles re-coloured warm and re-rendered (plates + 2 shots); whiteboard -> blueprint jump -> woodcut treatment; house grade 0.12 (0.3 blew highlights)"
+ ],
+ "notes": "Checked all 5 sheets against november_bar.jpg: dressed Blender house (Christmas living room with a real doorway onto a warm tiled kitchen) and inventor Ved's workshop (pegboard, workbench with blueprints, whiteboard, the red test door between two tables), soft light and depth; Maya in 6 scenes and Leo in 1; clean chips. Single-frame blurs only inside transitions (3.5, 6.0, 12.5, 27.5, 30.0 s), never 2 frames. soft_runs none. gate PASS; graphcheck PASS (0 red). Voice 14/14 heard back; through the mix 13/14 (one line with a slightly soft syllable, heard word for word)."
+}

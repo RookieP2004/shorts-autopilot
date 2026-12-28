@@ -380,3 +380,18 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   the media branch, 30 minutes before that run's queued Reel would read them. Restored byte for byte from the temporary
   clone at 19:36. **Fix:** `push_media.sh` now refuses (exit 3) to replace a file of the same name with different content
   unless `OVERWRITE=1` (only for this run's own earlier file).
+
+## 2026-12-28: caught before posting (12-28-a, "Walking through a door makes you forget")
+- **What:** (1) the first render failed the gate at 39.6 s: 14 shots (need 15) and 2.45 words/s; `min_dur` 3.0-3.2 on the
+  three moving-3D scenes, a 1.0 s pad on the whiteboard look and a 4.6 s line with "2011" ("twenty eleven") added the air;
+  (2) Blender shots ran ~15-20 s a frame at res 0.42 on this machine (not ~7 s): three 4-4.6 s shots took ~50 min;
+  (3) `qa` flagged a 2.5 s soft run: the closing-door shot ended on a flat, textureless door filling the frame;
+  (4) graphcheck reds for grade jumps came from the set design itself (warm living room cut against a teal kitchen) and
+  a whiteboard look followed by a blueprint treatment; raising the house grade to 0.3 only added blown highlights;
+  (5) a new name of mine (`house()`) clashed with a frozen legacy helper loaded by sofakit; (6) changing a kit file
+  left `assets/.done` (keyed on assets.py only) so the plates were "cached": delete `.done` too.
+- **Rule:** keep `min_dur` to the 8 s moving-3D minimum (~2.5 s a shot) and pads <= 0.3 s; split any line over ~3.5 s;
+  budget ~20 s a frame for Blender shots; give a shot that ends on a big flat surface a sharp chip (or end before it
+  fills the frame); colour-plan neighbouring sets in one temperature (two rooms cut together share wall and floor warmth)
+  and never put two flat-graphic looks back to back; prefix new kit helpers (`home_set`) so they never shadow frozen
+  ones; after editing an exec'd kit, delete the affected plates, `tex_*.png`, `assets/.done` and `out/shots/sNN_lMM`.
