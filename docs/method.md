@@ -214,3 +214,51 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 - 7.3.3 Limiter ceiling -2 dBFS, then one linear gain to -14 LUFS (true peak at most -1 dBTP after AAC).
 - 7.3.4 To change only the sound of a finished video: `scripts/remix_audio.py <job.json> <picture.mp4> <out.mp4>`
   (the picture must match the job's length within 0.2 s).
+
+---
+
+## Step 8. Checks (every gate must pass before delivery)
+
+### 8.1 The voice through the finished mix (`voicecheck.check_mix`)
+- 8.1.1 Every line heard clearly by Whisper small.en (as in 3.3.1).
+- 8.1.2 Voice over background in the speech band at least 12 dB on every line.
+- 8.1.3 Dying syllables at most 5% on any line (the approved film: 0.5%).
+- 8.1.4 DNSMOS SIG at least 3.0 per line in 9 s context windows (3 windows, median), and within 0.3 of the voice alone.
+
+### 8.2 Ears and sync
+- 8.2.1 Loudness -14 LUFS (within 1 LU), true peak at most -1 dBTP.
+- 8.2.2 Effects in sync with their picture (median under 20 ms), and the effects-vs-voice level from the ears report.
+- 8.2.3 The speech-quality skill and earshot realness on the master; read their notes and fix what they flag.
+
+### 8.3 Picture and story
+- 8.3.1 Director's checks: hook, reading time, pace, camera, silences, Ved's shot kinds.
+- 8.3.2 qa sheets, graphcheck and postcheck on the final file.
+- 8.3.3 Look at stills from the final video, and listen to every word a check flagged. Measure before believing a
+  complaint or a pass: find the cause in numbers, then fix it at its source.
+
+---
+
+## Step 9. Deliver
+
+### 9.1 Special films and owner-requested videos
+- 9.1.1 Send the finished video to the owner. It stays private until the owner says to post it.
+
+### 9.2 Daily and bonus Shorts (SKILL.md, Produce mode)
+- 9.2.1 Budget first (`python -m autopilot budget --need upload`); upload only through the pinned Zapier YouTube
+  connection and check the response's channelId.
+- 9.2.2 Publish the file with `scripts/push_media.sh`, then the thumbnail, then the Instagram Reel, on schedule.
+- 9.2.3 Write the run into `log.md`, and anything learned into `lessons.md`.
+
+### 9.3 When the owner corrects something
+- 9.3.1 Find the real cause by measuring (as in 8.3.3) and tell the owner plainly why it happened.
+- 9.3.2 Fix it at the source, prove the fix with numbers, then update this file and the rule it touches in the same
+  commit, so the mistake cannot come back.
+
+---
+
+## Never (from the owner's corrections)
+- Never warp words one by one to a recogniser's timings (they rushed "Operators", "Lloyd's", "every"; 2026-12-27).
+- Never convert another voice into Ved (it carried the guide's accent; 2026-12-27). Never use the owner's voice as Ved.
+- Never let effects pile into noise over the voice (2026-11-22, 2026-12-26).
+- Never spend paid generation credits on the voice (2026-12-28: delivery by rule).
+- Never commit voice recordings, the owner's voice data, secrets or tokens to the public repo.
