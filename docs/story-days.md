@@ -7,7 +7,7 @@ sharing the story with us (like Roblox story mode: "I was betrayed by my own tea
 other, or both, with full sound (owner, 2026-12-28 14:08: "there will be words, there will be sound, there will be
 communication"). If a story does well, Saturday makes its next episode, until the series is finished (2-8 episodes).
 Owner's choices: story films take the Wednesday and Saturday slots (the explainer runs the other five days); each story
-has its own characters and voices; Ved is not needed (a cameo at most); facts only when they serve the story (2.6);
+has its own characters and voices; Ved appears only as a Stan Lee-style background cameo in every episode; facts only when they serve the story (2.6);
 episodes are 45-60 s.
 
 `python -m autopilot.story today` says what the slot makes: `PILOT` (Wednesday), `EPISODE <series> <n>` or
@@ -40,9 +40,11 @@ Everything in `docs/method.md` applies, with the changes below.
   the end card "PART 2 · SATURDAY" when the series continues.
 - 2.4 Faces, hands, eyes and silhouettes act the lines: one clear hero, read at phone size, the same design in every
   shot (a character sheet for the series in `channel/story/<series>/`, drawn in code). Mouths move with the voice.
-- 2.5 Ved is not needed in story films (owner, 2026-12-28 14:10: "do not need to add Ved or Ved's words"). A quiet
-  cameo is allowed when it fits the world (a face in a crowd, a statue, a portrait), drawn in that episode's style;
-  never the hero, never a speaking part, and never the narrator.
+- 2.5 Ved's cameo, like Stan Lee in the Marvel films (owner, 2026-12-28 14:14): he appears in every story episode, once,
+  for 1-2 s, in the background, drawn in that shot's style and dressed for that world (a merchant in the crowd, a
+  guard at a gate, a face in a painting, a statue, a passer-by). Fans should enjoy spotting him. He is never in the
+  main frame, never the hero or a side character, never speaks, and never talks to or touches the story's characters.
+
 - 2.6 Facts are welcome when they belong to the story, never as a lecture (owner, 2026-12-28 14:10): out-of-the-box,
   "how could this really work" ideas about the story's own creature, power or world. A phoenix: where its fire could
   be stored (heat-making cells, brown fat, a fuel organ, something in its DNA); a hydra: how its body could regrow
