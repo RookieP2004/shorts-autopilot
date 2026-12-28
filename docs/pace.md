@@ -1,5 +1,8 @@
 # Ved's pace: a person talking, not a computer reading
 
+> Since 2026-12-28 Ved's voice is made by `autopilot/delivery.py` (docs/method.md step 3). The pace map below is kept for
+> other voices and for reference; its word-level shaping is not used for Ved.
+
 Owner, 2026-12-25: "Pace should look like a human speaking ... where to make pace faster, where to make it slower, where
 to take pitch up, where to take pitch down." Code: `autopilot/pace.py`; used by the renderer for every spoken line.
 

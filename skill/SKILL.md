@@ -176,13 +176,19 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   in a film (anticipation, walks, back views, low/high angles, deadpan) in the role and outfit the story needs, objects
   moving with weight, cuts that carry meaning, an ending that loops to the start. Full grammar: docs/production-map.md
   "Cinematic motion"; reference build jobs/2026-12-25-best.
-- **Ved's pace (owner, permanent, 2026-12-25: "pace should look like a human speaking, not a computer narrating").**
-  Every line goes through the pace map (autopilot/pace.py, docs/pace.md): phrases get their own speed (numbers and
-  punch lines slower, asides and lists quicker), planned pauses, stressed words lifted, statements falling and yes/no
-  questions rising. Mark the words that matter with `*word*` in the script; use `[slow]`, `[fast]`, `[pause 0.4]`,
-  `[up]`, `[down]` where a line needs a special delivery. Read the `pace:` line after rendering; WEAK means re-mark
-  the script (stress, punctuation) and render again. Engine: Kokoro (Ved's own voice) unless the owner switches
-  voice.engine to "chatterbox".
+- **The method (owner, permanent, 2026-12-28: "this is the way you create a video ... make videos like this").** Every
+  video follows `docs/method.md` step by step, sub-step by sub-step: 1 idea and facts, 2 script for the ear, 3 voice
+  first (it sets timing.json, the master clock), 4 storyboard (checkpoint 1), 5 shots rendered to the voice, 6 edit
+  (checkpoint 2), 7 sound, 8 checks, 9 deliver. Never start a step before the one before it has passed its check. A
+  lasting change to a step is written into docs/method.md and the rule it touches in the same commit. Reference build:
+  jobs/2026-12-25-standard (the Carrington film).
+- **Ved's delivery by rule (owner, permanent, 2026-12-28).** Ved's voice is Kokoro bm_lewis through
+  `autopilot/delivery.py` (character.json `"engine": "delivery"`): each sentence is one take at a learned speed (hook
+  x1.10, long x1.20, mid x1.05, short x1.00, `[slow]` reveal x0.88, `[fast]` x1.25, last two lines x0.80; max 5.8
+  syllables/s), learned pauses (0.25 s full stop, 0.55 s after "...", 0.45 s before a turn, 0.14 s after a 3-word punch,
+  0.95 s before the final repeat) and a pitch-only stress lift. Mark `*word*`, `[slow]`, `[fast]`, `[pause 0.4]` in the
+  script. Never warp single words to a recogniser's timings, never convert another voice into Ved, never use the owner's
+  voice or a paid voice service. Details: docs/method.md step 3, docs/pace.md.
 - **Graphics checklist (owner, permanent, 2026-12-25: "adding it properly is the best thing").** After the render, run
   `python -m autopilot graphcheck jobs/<id>/job.json jobs/<id>/out/final.mp4` and open out/graphcheck.jpg: each shot is
   checked against its style's light kind (exposure, contrast, saturation, texture, grain, bloom, vignette, warm/cool
@@ -410,6 +416,9 @@ Leave it null until they have read it off the billing page; never guess it. If t
 (Zapier may pro-rate it), lower `zapier.plan_tasks` for that cycle or run `budget --sync`, and tell the owner.
 
 ## 3. Produce mode (unattended, one video)
+Make every video by `docs/method.md`, one step at a time (owner, permanent, 2026-12-28). The slot, budget and posting
+rules below still apply.
+
 Slots (owner's YouTube Studio data, 2026-11-27: "When your viewers are on YouTube" shows the peak at 18:00-23:59 IST every
 day, strongest Sat 19:00-22:00 and Sun evening, and the quietest hours 12:00-17:59; 56.6% of views are from the US, then
 the Philippines 5.7%, India 4.7%, Indonesia 3.7%). Runs start at 13:06 / 16:36 / 21:06 IST and post as soon as they pass

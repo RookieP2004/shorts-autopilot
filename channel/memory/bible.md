@@ -4,6 +4,9 @@ Only the owner (Sujal) changes sections marked 🔒. The weekly review may tune 
 The repo copy (`channel/memory/bible.md`) is the working copy; the Google Doc "The Explainer - Channel Bible" is synced from it
 every week, and edits the owner makes in the Google Doc are pulled back in by the weekly review.
 
+## 0. The method 🔒
+Every video is made by `docs/method.md`, one step, sub-step and sub-sub-step at a time: idea and facts, script for the ear, voice first (the master clock), storyboard, shots rendered to the voice, edit, sound, checks, deliver. Reference: the Carrington film (jobs/2026-12-25-standard), approved by the owner 2026-12-28.
+
 ## 1. Identity 🔒
 - Channel: **The Explainer** · @the_explainer-n3d · YouTube Shorts (Instagram Reels later)
 - Niche: **complex ideas made simple.** Economics and money, philosophy, quantum physics and big science, the human body and
@@ -159,7 +162,7 @@ every week, and edits the owner makes in the Google Doc are pulled back in by th
 ## 4. Cast 🔒
 | id | name | role | personality | voice | poses |
 |---|---|---|---|---|---|
-| ved | Professor Ved | host and explainer | about 25, sharp, calm, quietly funny; white shirt, top button open, sleeves rolled | Kokoro bm_lewis, speed 1.0, en-us (owner's nearest voice, since 2026-11-21; was bm_george) | idle, warm, serious, explain, point, think, welcome, surprised, crossed + reaction faces deadpan, side_eye, smirk |
+| ved | Professor Ved | host and explainer | about 25, sharp, calm, quietly funny; white shirt, top button open, sleeves rolled | Kokoro bm_lewis, en-us, delivery by rule (autopilot/delivery.py, since 2026-12-28; owner's nearest voice since 2026-11-21; was bm_george) | idle, warm, serious, explain, point, think, welcome, surprised, crossed + reaction faces deadpan, side_eye, smirk |
 
 Rule: characters are made only by `characters/<id>/make.py`. Colours, proportions and voice never change. Exception: Ved's
 occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of him, for a scene or two only.
@@ -170,7 +173,8 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
   The listener must always follow the explanation. Levels move with the moment: the score dips under the voice and rises in
   pauses; small texture sounds nearly vanish under speech; story hits keep their punch, ideally in a pause. One effect at a
   time, at most 3 in any 2 s, fewer is better. Any level can go up or down per video when the story needs it.
-- Voice: bm_lewis, en-us, speed 1.0 (style.json / character.json). Owner, 2026-11-21: "use my audio... similar sound of my audio to create my videos". Chosen offline as the nearest of the 54 Kokoro voices to the owner's own recording (speaker likeness 0.876 vs 0.815 for the old bm_george; `scripts/voice_match.py`). Ved speaks in this voice in every video from now on.
+- 🔒 **Delivery by rule (owner, 2026-12-28: "this is the way").** Each sentence is one Kokoro take at a learned speed with learned pauses and a pitch-only stress lift; never single words warped, never another voice converted into Ved, no paid voice service (docs/method.md step 3).
+- Voice: bm_lewis, en-us (style.json / character.json). Owner, 2026-11-21: "use my audio... similar sound of my audio to create my videos". Chosen offline as the nearest of the 54 Kokoro voices to the owner's own recording (speaker likeness 0.876 vs 0.815 for the old bm_george; `scripts/voice_match.py`). Ved speaks in this voice in every video from now on.
 - Music signature: ambient, D dorian, 78 bpm, seed 21, ducked under the voice, loudness -14 LUFS.
 - SFX meanings: pop = new item, whoosh = scene change, ding = payoff/CTA, boom = big reveal, scratch/crickets/wah = comedy beats only.
 
@@ -455,3 +459,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-26 | 3 | 🔒 no dying syllables: Ved never faster than 6 syllables/s (pace.MAX_SYLL_S) and every sunken syllable lifted whole (mixbus.syllable_lift); voice check reports dying syllables per line (<= 5%) | owner: "his words are still dying... like he's speaking on low air" |
 | 2026-12-26 | 3 | 🔒 listen like people: DNSMOS speech quality gate per line (>= 3.0, within 0.3 of the voice alone); music bass and centre leave for every whole line; pitch shaping at half strength; light beds under words | owner: "half of them are right, half of them are missing" |
 | 2026-12-27 | 6, 7, 11 | number-shock hook preferred again (famous, picturable subject); 30-36 s restated (this week ran 37-38 s); humour notes; no weight changes | review 2026-12-27 |
+| 2026-12-28 | 0, 4, 5 | 🔒 the method (docs/method.md, 9 steps with sub-steps) is how every video is made; Ved's delivery by rule (one Kokoro take per sentence at learned speeds, learned pauses, pitch-only stress; no word warps, no voice conversion, no paid voice) | owner on the Carrington film: "this is the one, this is the way you create a video" |
