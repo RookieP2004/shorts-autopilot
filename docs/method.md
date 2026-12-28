@@ -185,3 +185,32 @@ Check before step 4: timing.json exists, and every line passes 3.3.
   of every text, the pace, the camera always moving, no dead air.
 - 6.2.2 Read the director's checks (`director:` line). Fix and re-render only the shots that need it.
 - 6.2.3 For special films, send the rough cut to the owner and wait.
+
+---
+
+## Step 7. Sound (the explanation always comes first)
+
+### 7.1 Effects (`jobs/<id>/shots/cues.py` writes each shot's `sNN.mp4.cues.json`)
+- 7.1.1 Every effect is a real recording from the library or Openverse, checked by ear (earshot) before use, and fits
+  the time and place (no glitches or UI beeps in 1859).
+- 7.1.2 Fewer is better: one effect at a time, at most 3 in any 2 s. A story hit sits in a pause, never on a stressed
+  word. A big reveal gets a low boom under the voice band, not a bright braam.
+- 7.1.3 Beds (rain, fire, wind, crowd) live under their place and stop 0.1 s before their shot ends. Rhythms
+  (telegraph key, pen marks) are placed whole, as a pattern, and never start over the first words of a scene.
+- 7.1.4 Every effect is ducked ahead of each word (word guard): tiers -15 / -12 / -8 dB by how much it covers, beds
+  -13 dB under words.
+
+### 7.2 Music
+- 7.2.1 The channel's signature score (real-instrument samples; the palette follows the topic in the channel's key
+  family), never changed per video without the Bible.
+- 7.2.2 The music ducks for every whole line: low end -18 dB, mids -13 dB, edges and sides -6 dB, split at 300 Hz,
+  with a gate that opens 0.2 s before a line, holds 1.2 s through short gaps (no pumping) and moves over about 250 ms.
+  It rises again in the pauses.
+
+### 7.3 The mix
+- 7.3.1 A stereo master: voice in the centre, beds and music wide.
+- 7.3.2 Ved's voice chain: high-pass, EQ, level ride, compressor, then the syllable lift at the end (each syllable
+  lifted towards its neighbours' level, floor -6 dB, at most +14 dB, judged over 1.5 s), so no syllable dies.
+- 7.3.3 Limiter ceiling -2 dBFS, then one linear gain to -14 LUFS (true peak at most -1 dBTP after AAC).
+- 7.3.4 To change only the sound of a finished video: `scripts/remix_audio.py <job.json> <picture.mp4> <out.mp4>`
+  (the picture must match the job's length within 0.2 s).
