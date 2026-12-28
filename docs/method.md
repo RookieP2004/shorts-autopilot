@@ -169,3 +169,19 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 - 5.3.2 Ved's mouth follows the visemes in timing.json; his gestures land on the stressed words.
 - 5.3.3 Check every shot's frame count against timing.json. If the voice changes, the shots are rendered again to the
   new timing; never stretch a finished shot to fit.
+
+---
+
+## Step 6. Edit
+
+### 6.1 Assemble
+- 6.1.1 `build_job.py` (without `--timing`): every scene keeps its line and gets its shot as a full-frame video layer
+  (`"enter": "none"`), with `pad` 0.12 and `lead` 0.04, so the cut lands just after the last word.
+- 6.1.2 House captions on top, timed per sentence from the voice step.
+- 6.1.3 Transitions as planned in 4.3.3; a twist gets a beat of silence before it.
+
+### 6.2 Checkpoint 2: the rough cut
+- 6.2.1 Render the rough cut (picture with the dry voice) and watch it: the hook in the first 2 s, the reading time
+  of every text, the pace, the camera always moving, no dead air.
+- 6.2.2 Read the director's checks (`director:` line). Fix and re-render only the shots that need it.
+- 6.2.3 For special films, send the rough cut to the owner and wait.
