@@ -707,7 +707,7 @@ def render(job_path, out_dir, root=ROOT, workers=None, log=print):
         try:                                             # did Ved's delivery follow the pace map? (measured, never blocking)
             from . import pace
             rows = [(np.asarray(ctx.vo[i], np.float32), inf, pace.plan_line(ctx.job["scenes"][i]["say"])[0])
-                    for i, inf in ctx.pace_info.items() if inf.get("layout")]
+                    for i, inf in ctx.pace_info.items() if inf.get("layout") and inf.get("engine") != "delivery"]
             if rows:
                 pr = pace.analyze(rows)
                 with open(os.path.join(out_dir, "pace.json"), "w") as f:

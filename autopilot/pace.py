@@ -425,6 +425,9 @@ def chatterbox_ready():
 def speak_lines(items, vcfg, log=print):
     """items: [{"text", "role", "energy", "first", "last"}] -> list of (audio, info). One call per video."""
     engine = vcfg.get("engine", "kokoro")
+    if engine == "delivery":                              # Ved's approved way (autopilot/delivery.py, docs/method.md)
+        from . import delivery
+        return delivery.speak_lines(items, vcfg, log)
     strength = float(vcfg.get("pace_strength", 1.0))
     plans = [plan_line(it["text"], it.get("role"), it.get("energy", 0.5), it.get("first"), it.get("last")) for it in items]
     if engine == "chatterbox" and not chatterbox_ready():
