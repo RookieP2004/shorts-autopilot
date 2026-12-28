@@ -7,7 +7,8 @@ sharing the story with us (like Roblox story mode: "I was betrayed by my own tea
 other, or both, with full sound (owner, 2026-12-28 14:08: "there will be words, there will be sound, there will be
 communication"). If a story does well, Saturday makes its next episode, until the series is finished (2-8 episodes).
 Owner's choices: story films take the Wednesday and Saturday slots (the explainer runs the other five days); each story
-has its own characters and voices, and Ved appears only as a cameo; episodes are 45-60 s.
+has its own characters and voices; Ved is not needed (a cameo at most); facts only when they serve the story (2.6);
+episodes are 45-60 s.
 
 `python -m autopilot.story today` says what the slot makes: `PILOT` (Wednesday), `EPISODE <series> <n>` or
 `START <series>` (Saturday), or `EXPLAINER` (any other day, or a Saturday when no story has qualified yet).
@@ -39,8 +40,15 @@ Everything in `docs/method.md` applies, with the changes below.
   the end card "PART 2 · SATURDAY" when the series continues.
 - 2.4 Faces, hands, eyes and silhouettes act the lines: one clear hero, read at phone size, the same design in every
   shot (a character sheet for the series in `channel/story/<series>/`, drawn in code). Mouths move with the voice.
-- 2.5 Ved's cameo: once per episode, drawn in that episode's style (a face in a crowd, a statue, a portrait, a figure
-  on a poster). Never the hero, never a speaking part.
+- 2.5 Ved is not needed in story films (owner, 2026-12-28 14:10: "do not need to add Ved or Ved's words"). A quiet
+  cameo is allowed when it fits the world (a face in a crowd, a statue, a portrait), drawn in that episode's style;
+  never the hero, never a speaking part, and never the narrator.
+- 2.6 Facts are welcome when they belong to the story, never as a lecture (owner, 2026-12-28 14:10): out-of-the-box,
+  "how could this really work" ideas about the story's own creature, power or world. A phoenix: where its fire could
+  be stored (heat-making cells, brown fat, a fuel organ, something in its DNA); a hydra: how its body could regrow
+  heads, from real regenerators (axolotls, planarians, lizards that regrow tails, salamander limbs). Real science is
+  stated correctly and checked like any fact (method 1.2); the leap beyond it is the story's own speculation, said in
+  the story's voice ("maybe", "legend says", a character's theory), never presented as proven.
 
 ### 3. Voices first (they set the timing, as in the method)
 - 3.1 Every series gets a new narrator: an open-source Kokoro voice (28 English voices, US and UK, men and women) or a

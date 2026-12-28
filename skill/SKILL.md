@@ -422,7 +422,8 @@ rules below still apply.
 **Story days (owner, permanent, 2026-12-28).** For slot `a`, first run `python -m autopilot.story today`. On `PILOT`
 (Wednesday) or `EPISODE` / `START` (Saturday), make a 45-60 s story film (narration and/or dialogue, full sound) by `docs/story-days.md` instead
 of an explainer: at least 2 never-used art styles in a pilot, new characters with their own voices, a new narrator
-for every series (the same one in all its episodes), Ved only as a cameo. On those days the
+for every series (the same one in all its episodes); Ved is not needed (a quiet cameo at most); facts only
+when they belong to the story (a phoenix's fire, a hydra's regrowth), never a lecture. On those days the
 explainer-only parts of a scheduled prompt (the November-standard town build, the reference builds, research, Ved's
 voice as the narrator) do not apply; the gate, the visual check, the budget, the upload and the Reel rules still do. On `EXPLAINER`,
 make the normal explainer.

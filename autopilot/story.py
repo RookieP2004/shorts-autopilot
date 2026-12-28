@@ -167,7 +167,7 @@ def today(date=None):
     wd = d.weekday()                                       # Mon 0 ... Wed 2 ... Sat 5
     db = series_db()
     if wd == 2:
-        return "PILOT", "a new wordless story with >= 2 never-used art styles (docs/story-days.md)"
+        return "PILOT", "a new story pilot (narration and/or dialogue) with >= 2 never-used art styles (docs/story-days.md)"
     if wd != 5:
         return "EXPLAINER", "a normal explainer Short"
     run = db.get("running")

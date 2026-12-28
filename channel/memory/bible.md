@@ -179,7 +179,7 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
 - SFX meanings: pop = new item, whoosh = scene change, ding = payoff/CTA, boom = big reveal, scratch/crickets/wah = comedy beats only.
 
 ## 5b. Story days 🔒
-Owner, 2026-12-28: Wednesday is a story pilot (45-60 s; history, myth or fiction; told by a storyteller, by characters talking, or both, with full sound; at least 2 art styles the channel has never used; new characters, a new narrator voice for every series kept the same in all its episodes, Ved in a cameo). Saturday makes the next episode of the running series, or episode 2 of the best pilot that beat the channel median, else a normal explainer. Series run 2-8 episodes; qualified pilots wait in reserve while a series runs. Rules: docs/story-days.md; tracker: `python -m autopilot.story`.
+Owner, 2026-12-28: Wednesday is a story pilot (45-60 s; history, myth or fiction; told by a storyteller, by characters talking, or both, with full sound; at least 2 art styles the channel has never used; new characters, a new narrator voice for every series kept the same in all its episodes; Ved not needed, a cameo at most; facts only when they serve the story, like how a phoenix could store fire or a hydra regrow heads). Saturday makes the next episode of the running series, or episode 2 of the best pilot that beat the channel median, else a normal explainer. Series run 2-8 episodes; qualified pilots wait in reserve while a series runs. Rules: docs/story-days.md; tracker: `python -m autopilot.story`.
 
 ## 6. Formats 🔄
 | format | weight | length | structure | hooks |
