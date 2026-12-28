@@ -11,6 +11,8 @@ commit (Bible, SKILL.md and docs it links to) before doing more work.
 Reference build: `jobs/2026-12-25-standard` (build_job.py, timing.py, shots/*.py, shots/cues.py). The film is
 private; its voice files stay out of the repo.
 
+Story days (Wednesday pilots, Saturday episodes) follow this method with the changes in `docs/story-days.md`.
+
 Order: 1 Idea and facts -> 2 Script -> 3 Voice (it sets the timing) -> 4 Storyboard -> 5 Shots -> 6 Edit -> 7 Sound ->
 8 Checks -> 9 Deliver.
 

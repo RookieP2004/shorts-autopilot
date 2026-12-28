@@ -419,6 +419,13 @@ Leave it null until they have read it off the billing page; never guess it. If t
 Make every video by `docs/method.md`, one step at a time (owner, permanent, 2026-12-28). The slot, budget and posting
 rules below still apply.
 
+**Story days (owner, permanent, 2026-12-28).** For slot `a`, first run `python -m autopilot.story today`. On `PILOT`
+(Wednesday) or `EPISODE` / `START` (Saturday), make a wordless 45-60 s story film by `docs/story-days.md` instead of
+an explainer: at least 2 never-used art styles in a pilot, new characters, Ved only as a cameo. On those days the
+explainer-only parts of a scheduled prompt (the November-standard town build, the reference builds, research, Ved's
+voice) do not apply; the gate, the visual check, the budget, the upload and the Reel rules still do. On `EXPLAINER`,
+make the normal explainer.
+
 Slots (owner's YouTube Studio data, 2026-11-27: "When your viewers are on YouTube" shows the peak at 18:00-23:59 IST every
 day, strongest Sat 19:00-22:00 and Sun evening, and the quietest hours 12:00-17:59; 56.6% of views are from the US, then
 the Philippines 5.7%, India 4.7%, Indonesia 3.7%). Runs start at 13:06 / 16:36 / 21:06 IST and post as soon as they pass

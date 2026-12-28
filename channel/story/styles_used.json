@@ -1,0 +1,179 @@
+{
+ "lemo:microscope": {
+  "first_used": "2026-11-10-b"
+ },
+ "lemo:chalkboard": {
+  "first_used": "2026-11-11-c"
+ },
+ "lemo:engraving": {
+  "first_used": "2026-11-16-c"
+ },
+ "houselook:night": {
+  "first_used": "2026-11-16-demo"
+ },
+ "lemo:countdown": {
+  "first_used": "2026-11-16-n"
+ },
+ "houselook:town": {
+  "first_used": "2026-11-18-dossier"
+ },
+ "lemo:visual-investigation": {
+  "first_used": "2026-11-21-L"
+ },
+ "reelsmith:RS-01-receipt": {
+  "first_used": "2026-11-21-looks"
+ },
+ "reelsmith:RS-04-flipboard": {
+  "first_used": "2026-11-21-looks"
+ },
+ "reelsmith:RS-07-chalk": {
+  "first_used": "2026-11-21-looks"
+ },
+ "reelsmith:RS-09-wordbeat": {
+  "first_used": "2026-11-21-looks"
+ },
+ "reelsmith:RS-03-balance": {
+  "first_used": "2026-11-21-m1"
+ },
+ "reelsmith:RS-13-whiteboard": {
+  "first_used": "2026-11-21-m1"
+ },
+ "lemo:whiteboard": {
+  "first_used": "2026-11-21-m1"
+ },
+ "reelsmith:RS-12-terminal": {
+  "first_used": "2026-11-24-a"
+ },
+ "cpp:1": {
+  "first_used": "2026-11-24-a"
+ },
+ "reelsmith:RS-05-blueprint": {
+  "first_used": "2026-11-25-a"
+ },
+ "lemo:blueprint": {
+  "first_used": "2026-11-25-a"
+ },
+ "reelsmith:RS-14-silent-card": {
+  "first_used": "2026-11-28-b"
+ },
+ "reelsmith:RS-06-bubbles": {
+  "first_used": "2026-11-29-a"
+ },
+ "reelsmith:RS-08-radar": {
+  "first_used": "2026-11-29-c"
+ },
+ "lemo:game-show": {
+  "first_used": "2026-11-29-c"
+ },
+ "reelsmith:RS-15-ink-brush": {
+  "first_used": "2026-12-04-a"
+ },
+ "house:newsreel": {
+  "first_used": "2026-12-09-styles"
+ },
+ "house:thermal": {
+  "first_used": "2026-12-09-styles"
+ },
+ "house:woodcut": {
+  "first_used": "2026-12-09-styles"
+ },
+ "house:pixel": {
+  "first_used": "2026-12-09-styles"
+ },
+ "house:watercolor": {
+  "first_used": "2026-12-09-styles"
+ },
+ "lemo:newsreel": {
+  "first_used": "2026-12-09-styles"
+ },
+ "lemo:watercolor": {
+  "first_used": "2026-12-09-styles"
+ },
+ "lemo:woodcut": {
+  "first_used": "2026-12-09-styles"
+ },
+ "house:xray": {
+  "first_used": "2026-12-11-a"
+ },
+ "house:toon": {
+  "first_used": "2026-12-11-a"
+ },
+ "house:blueprint": {
+  "first_used": "2026-12-12-a"
+ },
+ "house:silent": {
+  "first_used": "2026-12-13-a"
+ },
+ "house:crt": {
+  "first_used": "2026-12-13-a"
+ },
+ "reelsmith:RS-16-transit": {
+  "first_used": "2026-12-13-a"
+ },
+ "lemo:silent-film": {
+  "first_used": "2026-12-13-a"
+ },
+ "house:halftone": {
+  "first_used": "2026-12-14-a"
+ },
+ "house:riso": {
+  "first_used": "2026-12-16-a"
+ },
+ "house:dither": {
+  "first_used": "2026-12-17-a"
+ },
+ "house:vhs": {
+  "first_used": "2026-12-17-a"
+ },
+ "reelsmith:RS-20-scale-zoom": {
+  "first_used": "2026-12-25-a"
+ },
+ "reelsmith:RS-02-pinboard-map": {
+  "first_used": "2026-12-25-best"
+ },
+ "explainer:cosmos-ambient-odyssey": {
+  "first_used": "2026-12-25-best"
+ },
+ "codeanim:light-painting": {
+  "first_used": "2026-12-25-best"
+ },
+ "codeanim:living-oil-paint": {
+  "first_used": "2026-12-25-best"
+ },
+ "cpp:6": {
+  "first_used": "2026-12-25-best"
+ },
+ "cpp:25": {
+  "first_used": "2026-12-25-best"
+ },
+ "cpp:221": {
+  "first_used": "2026-12-25-best"
+ },
+ "skill:zack-d-films": {
+  "first_used": "2026-12-25-best"
+ },
+ "house:tiltshift": {
+  "first_used": "2026-12-26-a"
+ },
+ "lemo:tilt-shift": {
+  "first_used": "2026-12-26-a"
+ },
+ "codeanim:tiny-world": {
+  "first_used": "2026-12-26-a"
+ },
+ "lemo:ascii-crt": {
+  "first_used": "seen as RS-12 Terminal"
+ },
+ "lemo:risograph": {
+  "first_used": "seen as RS-11 Riso engine"
+ },
+ "lemo:ink-wash": {
+  "first_used": "seen as RS-15 Ink Brush"
+ },
+ "lemo:thermal-camera": {
+  "first_used": "seen as treat thermal"
+ },
+ "lemo:pixel-rpg": {
+  "first_used": "seen as treat pixel"
+ }
+}

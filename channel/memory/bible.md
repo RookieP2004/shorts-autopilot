@@ -178,6 +178,9 @@ occasional wardrobe accents (section 3, Versatility), drawn by make.py on top of
 - Music signature: ambient, D dorian, 78 bpm, seed 21, ducked under the voice, loudness -14 LUFS.
 - SFX meanings: pop = new item, whoosh = scene change, ding = payoff/CTA, boom = big reveal, scratch/crickets/wah = comedy beats only.
 
+## 5b. Story days 🔒
+Owner, 2026-12-28: Wednesday is a wordless story pilot (45-60 s; history, myth or fiction; at least 2 art styles the channel has never used; new characters, Ved in a cameo). Saturday makes the next episode of the running series, or episode 2 of the best pilot that beat the channel median, else a normal explainer. Series run 2-8 episodes; qualified pilots wait in reserve while a series runs. Rules: docs/story-days.md; tracker: `python -m autopilot.story`.
+
 ## 6. Formats 🔄
 | format | weight | length | structure | hooks |
 |---|---|---|---|---|
@@ -460,3 +463,4 @@ tragedy, crude jokes, real people's photos, copied meme images or audio.
 | 2026-12-26 | 3 | 🔒 listen like people: DNSMOS speech quality gate per line (>= 3.0, within 0.3 of the voice alone); music bass and centre leave for every whole line; pitch shaping at half strength; light beds under words | owner: "half of them are right, half of them are missing" |
 | 2026-12-27 | 6, 7, 11 | number-shock hook preferred again (famous, picturable subject); 30-36 s restated (this week ran 37-38 s); humour notes; no weight changes | review 2026-12-27 |
 | 2026-12-28 | 0, 4, 5 | 🔒 the method (docs/method.md, 9 steps with sub-steps) is how every video is made; Ved's delivery by rule (one Kokoro take per sentence at learned speeds, learned pauses, pitch-only stress; no word warps, no voice conversion, no paid voice) | owner on the Carrington film: "this is the one, this is the way you create a video" |
+| 2026-12-28 | 5b | 🔒 story days: Wednesday wordless story pilots with never-used art styles, Saturday episodes of the best one, series of 2-8 | owner: "every Wednesday... a story one... no limitation... people should engage a lot" |
