@@ -40,3 +40,34 @@ Order: 1 Idea and facts -> 2 Script -> 3 Voice (it sets the timing) -> 4 Storybo
   line that ties back to the open, so the video loops).
 
 Check before step 2: every claim in the plan has a source written down.
+
+---
+
+## Step 2. Script (written for the ear)
+
+### 2.1 Beats
+- 2.1.1 Cold open: the mystery happening, in 1-3 short sentences, with the date or place first ("September, eighteen
+  fifty-nine.").
+- 2.1.2 Escalate: a quick run of what people saw (short sentences in a row).
+- 2.1.3 Cause: the flashback or the mechanism, one idea per scene.
+- 2.1.4 Turn: then vs now, or the near miss.
+- 2.1.5 Landing: the last two lines are short and slow, and the last line echoes the open ("Nine days. That's how
+  close we came.").
+
+### 2.2 Lines
+- 2.2.1 One scene = one line = one shot. A sentence has at most about 19 words; long context sentences are fine in the
+  middle, never in the open or the landing.
+- 2.2.2 Write numbers and years the way Ved says them ("eighteen fifty-nine", "two point six trillion dollars").
+- 2.2.3 Avoid sound-alikes and clusters that blur at speed. If a word blurs in the voice check, fix the wording or the
+  punctuation, never the speed of that one word.
+- 2.2.4 Mark the delivery in the text (it is stripped before speaking and from captions):
+  `*word*` the stressed word; `[slow]` on the line the video turns on (the reveal); `...` for the held beat before a
+  twist; `[fast]` for a quick list item; `[pause 0.4]` for extra air.
+
+### 2.3 Captions
+- 2.3.1 Captions show the same words as the voice (two words per chunk in the house style), timed per sentence from the
+  voice step.
+- 2.3.2 Keep them clear of anything they would cover (`caption_y`) and of the YouTube UI zones.
+
+Check before step 3: the whole script read aloud at a natural pace lands near the target length (Shorts 25-60 s;
+special films as planned), and every line has its facts.
