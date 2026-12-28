@@ -420,10 +420,11 @@ Make every video by `docs/method.md`, one step at a time (owner, permanent, 2026
 rules below still apply.
 
 **Story days (owner, permanent, 2026-12-28).** For slot `a`, first run `python -m autopilot.story today`. On `PILOT`
-(Wednesday) or `EPISODE` / `START` (Saturday), make a wordless 45-60 s story film by `docs/story-days.md` instead of
-an explainer: at least 2 never-used art styles in a pilot, new characters, Ved only as a cameo. On those days the
+(Wednesday) or `EPISODE` / `START` (Saturday), make a 45-60 s story film (narration and/or dialogue, full sound) by `docs/story-days.md` instead
+of an explainer: at least 2 never-used art styles in a pilot, new characters with their own voices, a new narrator
+for every series (the same one in all its episodes), Ved only as a cameo. On those days the
 explainer-only parts of a scheduled prompt (the November-standard town build, the reference builds, research, Ved's
-voice) do not apply; the gate, the visual check, the budget, the upload and the Reel rules still do. On `EXPLAINER`,
+voice as the narrator) do not apply; the gate, the visual check, the budget, the upload and the Reel rules still do. On `EXPLAINER`,
 make the normal explainer.
 
 Slots (owner's YouTube Studio data, 2026-11-27: "When your viewers are on YouTube" shows the peak at 18:00-23:59 IST every

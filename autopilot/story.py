@@ -1,13 +1,18 @@
 """Story days (owner, permanent, 2026-12-28; rules in docs/story-days.md).
 
-Wednesday: a new wordless story pilot (45-60 s) that mixes at least 2 art styles the channel has never used.
+Wednesday: a new story pilot (45-60 s) with narration and/or dialogue, mixing at least 2 art styles the channel has
+never used. Every series has its own narrator voice (never Ved's, never another series' narrator) and its own cast
+voices, kept the same in every episode.
 Saturday: the next episode of the running series; when no series is running, episode 2 of the best pilot (or reserve)
 whose engagement beat the channel's median; when none qualifies, the normal explainer. Series run 2-8 episodes.
 
     python -m autopilot.story today [--date YYYY-MM-DD]       what this slot makes
     python -m autopilot.story styles [--n 30] [--find words]  art styles never used yet (atlas + skill styles)
     python -m autopilot.story seed                            rebuild the used-style ledger from every job
-    python -m autopilot.story pilot <job> --title T --logline L --styles a,b[,c] --planned N
+    python -m autopilot.story voices [<series>]               free narrator voices, or a series' locked voices
+    python -m autopilot.story likeness <voice>                how close a voice sounds to Ved and the other narrators
+    python -m autopilot.story pilot <job> --title T --logline L --styles a,b[,c] --planned N --narrator V
+                                    [--cast "Name=voice,Name=voice"]
     python -m autopilot.story episode <series> <job>
     python -m autopilot.story posted <job> <youtube_id>
     python -m autopilot.story judge <series> --views V --likes L [--avg-pct P] --median-views M --median-lpk K
@@ -37,6 +42,19 @@ SKILL_STYLES = {
     "bang-motion": "kinetic type and GSAP motion graphics", "title-sequence-3d": "cinematic 3D title world, neon and rain",
     "milestone-reveal": "thousands of points gathering into a shape",
 }
+
+
+VED_VOICE = "bm_lewis"
+EN_VOICES = ["af_alloy", "af_aoede", "af_bella", "af_heart", "af_jessica", "af_kore", "af_nicole", "af_nova", "af_river",
+             "af_sarah", "af_sky", "am_adam", "am_echo", "am_eric", "am_fenrir", "am_liam", "am_michael", "am_onyx",
+             "am_puck", "am_santa", "bf_alice", "bf_emma", "bf_isabella", "bf_lily", "bm_daniel", "bm_fable",
+             "bm_george", "bm_lewis"]          # Kokoro v1.0 (Apache-2.0); blends "a:0.6,b:0.4" make new voices
+MAX_LIKENESS = 0.60   # calibrated 2026-12-28: same voice ~0.87, a 70% Ved blend 0.82, two Kokoro voices ~0.2
+
+
+def _voice_ok(v):
+    parts = [p.split(":")[0] for p in v.split(",")]
+    return all(p in EN_VOICES for p in parts) and VED_VOICE not in parts
 
 
 def _load(p, default):
@@ -164,7 +182,29 @@ def today(date=None):
     return "EXPLAINER", "no story beat the channel median yet: make a normal explainer"
 
 
-def add_pilot(job, title, logline, styles, planned):
+def taken_narrators(db=None):
+    db = db or series_db()
+    return {s["narrator"]: s["id"] for s in db["series"] if s.get("narrator")}
+
+
+def likeness(voice):
+    """Speaker likeness (sherpa-onnx embeddings, scripts/voice_match.py) of a voice to Ved and every taken narrator."""
+    import numpy as np
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import voice_match
+    from . import audio
+    line = "The gates closed behind me, and for the first time, I was alone in the dark."
+    emb = lambda v: voice_match.embed(audio.tts(line, v, 1.0), audio.SR)
+    me = emb(voice)
+    cos = lambda a, b: float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b) + 1e-9))
+    out = {"ved": round(cos(me, emb(VED_VOICE)), 3)}
+    for v, sid in taken_narrators().items():
+        if v != voice:
+            out[sid] = round(cos(me, emb(v)), 3)
+    return out
+
+
+def add_pilot(job, title, logline, styles, planned, narrator=None, cast=None):
     if not MIN_EPS <= planned <= MAX_EPS:
         raise SystemExit(f"a series has {MIN_EPS}-{MAX_EPS} episodes")
     if len(styles) < 2:
@@ -174,8 +214,19 @@ def add_pilot(job, title, logline, styles, planned):
     if old:
         raise SystemExit(f"already used before: {', '.join(old)} (a pilot's styles must be new)")
     db = series_db()
+    cast = cast or {}
+    if not narrator and not cast:
+        raise SystemExit("a story has a narrator, a cast with voices, or both")
+    for who, v in ([("narrator", narrator)] if narrator else []) + list(cast.items()):
+        if not _voice_ok(v):
+            raise SystemExit(f"{who}: '{v}' is not a free English Kokoro voice (or blend); Ved's {VED_VOICE} is his alone")
+    if narrator and narrator in taken_narrators(db):
+        raise SystemExit(f"narrator {narrator} belongs to series {taken_narrators(db)[narrator]}: every series gets a new one")
+    if len(set(cast.values())) < len(cast):
+        raise SystemExit("two characters share a voice")
     sid = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40] or job
     db["series"].append({"id": sid, "title": title, "logline": logline, "styles": styles, "planned": planned,
+                         "narrator": narrator, "cast": cast,
                          "status": "pilot", "pilot_job": job, "episodes": [{"n": 1, "job": job}],
                          "qualified": None, "score": 0.0})
     _save(SERIES, db)
@@ -239,7 +290,10 @@ def main(argv=None):
     sub.add_parser("seed"); sub.add_parser("status")
     p = sub.add_parser("pilot"); p.add_argument("job"); p.add_argument("--title", required=True)
     p.add_argument("--logline", required=True); p.add_argument("--styles", required=True)
-    p.add_argument("--planned", type=int, required=True)
+    p.add_argument("--planned", type=int, required=True); p.add_argument("--narrator")
+    p.add_argument("--cast", help='"Name=voice,Name=voice"')
+    vo = sub.add_parser("voices"); vo.add_argument("series", nargs="?")
+    lk = sub.add_parser("likeness"); lk.add_argument("voice")
     e = sub.add_parser("episode"); e.add_argument("series"); e.add_argument("job")
     po = sub.add_parser("posted"); po.add_argument("job"); po.add_argument("youtube_id")
     j = sub.add_parser("judge"); j.add_argument("series"); j.add_argument("--views", type=int, required=True)
@@ -264,7 +318,22 @@ def main(argv=None):
             print(f"  {s['id']:30s} {s['status']:8s} eps {len(s['episodes'])}/{s['planned']} "
                   f"qualified={s.get('qualified')} score={s.get('score')} styles={','.join(s['styles'])}")
     elif a.cmd == "pilot":
-        print(add_pilot(a.job, a.title, a.logline, [x.strip() for x in a.styles.split(",") if x.strip()], a.planned))
+        cast = dict(x.split("=", 1) for x in (a.cast or "").split(",") if "=" in x)
+        print(add_pilot(a.job, a.title, a.logline, [x.strip() for x in a.styles.split(",") if x.strip()], a.planned,
+                        a.narrator, {k.strip(): v.strip() for k, v in cast.items()}))
+    elif a.cmd == "voices":
+        db = series_db()
+        if a.series:
+            s = _find(db, a.series)
+            print(json.dumps({"narrator": s.get("narrator"), "cast": s.get("cast", {})}, indent=1))
+        else:
+            t = taken_narrators(db)
+            print("free narrators:", " ".join(v for v in EN_VOICES if v != VED_VOICE and v not in t))
+            print("taken:", ", ".join(f"{v} ({sid})" for v, sid in t.items()) or "none", "| Ved:", VED_VOICE)
+    elif a.cmd == "likeness":
+        r = likeness(a.voice)
+        bad = {k: v for k, v in r.items() if v >= MAX_LIKENESS}
+        print(json.dumps(r), "->", "TOO CLOSE to " + ", ".join(bad) if bad else "distinct")
     elif a.cmd == "episode":
         s = add_episode(a.series, a.job)
         print(f"{s['id']}: episode {len(s['episodes'])}/{s['planned']} ({s['status']})")

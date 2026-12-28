@@ -1,11 +1,13 @@
 # Story days: Wednesday pilots, Saturday episodes (owner, permanent, 2026-12-28)
 
 The owner: "every Wednesday ... mix every new art style, minimum 2 different art styles that we have not used up to now,
-and create a story with them, not an informing video ... no words, just storytelling: historical, mythical, fictional,
-anything ... no limitation on Wednesday, only that it should be good and people should engage a lot." If a story does
-well, Saturday makes its next episode, until the series is finished (2-8 episodes). Owner's choices, the same day: the
-story films take the Wednesday and Saturday slots (the explainer runs the other five days); each story has its own
-characters, and Ved appears only as a cameo; episodes are 45-60 s.
+and create a story with them, not an informing video ... historical, mythical, fictional, anything ... no limitation
+on Wednesday, only that it should be good and people should engage a lot." Story films have words: a storyteller
+sharing the story with us (like Roblox story mode: "I was betrayed by my own team..."), characters talking to each
+other, or both, with full sound (owner, 2026-12-28 14:08: "there will be words, there will be sound, there will be
+communication"). If a story does well, Saturday makes its next episode, until the series is finished (2-8 episodes).
+Owner's choices: story films take the Wednesday and Saturday slots (the explainer runs the other five days); each story
+has its own characters and voices, and Ved appears only as a cameo; episodes are 45-60 s.
 
 `python -m autopilot.story today` says what the slot makes: `PILOT` (Wednesday), `EPISODE <series> <n>` or
 `START <series>` (Saturday), or `EXPLAINER` (any other day, or a Saturday when no story has qualified yet).
@@ -27,23 +29,33 @@ Everything in `docs/method.md` applies, with the changes below.
   told with respect for the culture it comes from.
 - 1.4 YouTube-safe: violence is shown through staging, shadow and cuts, never gore. No real living people.
 
-### 2. Story beats (instead of a script)
-- 2.1 A 45-60 s micro arc: the hook in the first second (motion and danger, not a title), the fall or the betrayal,
-  the struggle, the turn, and the last shot as a cliffhanger.
-- 2.2 No narration and no speech captions. The only words on screen: a short title card, "PART 1" (or the part
-  number) and the end card "PART 2 · SATURDAY" when the series can continue. A sign or a carved word inside the world
-  is fine when the story needs it.
-- 2.3 Faces, hands, eyes and silhouettes carry the story: one clear hero, read at phone size, the same design in every
-  shot (a character sheet for the series in `channel/story/<series>/`, drawn in code).
-- 2.4 Ved's cameo: once per episode, drawn in that episode's style (a face in a crowd, a statue, a portrait, a figure
+### 2. Script: story, narration and dialogue
+- 2.1 A 45-60 s micro arc: the hook in the first second (danger or a striking line, not a title), the fall or the
+  betrayal, the struggle, the turn, and the last shot as a cliffhanger.
+- 2.2 Pick the telling, with no limits: a storyteller in the first person ("I was the weakest one down there...");
+  a narrator in the third person; two or three characters talking, with a little narration between; or a mix.
+  Lines are short and spoken to be heard (method step 2.2): a line of dialogue is one sentence, mostly under 12 words.
+- 2.3 Captions on, in the house style, for every spoken line. On screen too: a short title card, the part number, and
+  the end card "PART 2 · SATURDAY" when the series continues.
+- 2.4 Faces, hands, eyes and silhouettes act the lines: one clear hero, read at phone size, the same design in every
+  shot (a character sheet for the series in `channel/story/<series>/`, drawn in code). Mouths move with the voice.
+- 2.5 Ved's cameo: once per episode, drawn in that episode's style (a face in a crowd, a statue, a portrait, a figure
   on a poster). Never the hero, never a speaking part.
 
-### 3. Score and beat sheet first (they set the timing instead of a voice)
-- 3.1 Write the beat sheet: every shot with its time, what happens, and the music moment it sits on.
-- 3.2 Make the score first (the channel's real-instrument sampler; mood from the genre: drums and low strings for
-  battle, a lone flute for loss, a choir for a myth). Its bars and hits are the master clock: save `timing.json` from
-  the beat sheet locked to the score.
-- 3.3 No voice, so the voice checks are skipped; the ears checks still run.
+### 3. Voices first (they set the timing, as in the method)
+- 3.1 Every series gets a new narrator: an open-source Kokoro voice (28 English voices, US and UK, men and women) or a
+  blend of two ("af_heart:0.6,af_bella:0.4"). Never Ved's bm_lewis or a blend with it, and never another series'
+  narrator: `python -m autopilot.story voices` lists the free ones, and `python -m autopilot.story likeness <voice>`
+  must say "distinct" (under 0.60 against Ved and every other narrator; the same voice scores about 0.87).
+- 3.2 Each speaking character gets a voice of their own that fits them (age, weight, accent, warmth); no two
+  characters in a series share one. The narrator and the cast are locked in the series' record when the pilot is
+  registered, and every later episode uses exactly those voices.
+- 3.3 Every voice goes through the delivery rules (`autopilot/delivery.py`, method step 3.1) with the scene's voice
+  set (`"voice": {"voice": "<id>", "engine": "delivery"}`): one take per sentence, learned pauses, pitch-only stress.
+  A character can be given more drama with `[slow]`, `[fast]`, `...` and `[pause]`. No voice conversion, no cloning of
+  anyone's real voice, no paid voice service.
+- 3.4 All voice checks run (method 3.3 and 8.1): every line heard, no dying syllables, speech quality, and through
+  the mix the voice stays at least 12 dB over the music and effects. The score and effects are cut around the lines.
 
 ### 4. Art styles: at least 2 that the channel has never used
 - 4.1 `python -m autopilot.story styles` lists every style that no job has used (Style Atlas: Lemo-Opuscar, C++ 3D
@@ -53,13 +65,15 @@ Everything in `docs/method.md` applies, with the changes below.
   a memory or flashback in a third. A style change happens on a story change (a fall, a door, a memory), never at
   random. Mix them with the method's motion rules and the keyword ladder, one rung at a time.
 - 4.3 Register the pilot once its styles are chosen:
-  `python -m autopilot.story pilot <job id> --title "..." --logline "..." --styles <id>,<id> --planned <2-8>`.
-  It refuses a style that has been used before.
+  `python -m autopilot.story pilot <job id> --title "..." --logline "..." --styles <id>,<id> --planned <2-8>
+  --narrator <voice> --cast "Name=voice,Name=voice"`. It refuses a style used before, Ved's voice, a narrator that
+  belongs to another series, and two characters with one voice.
 
 ### 5-8. Shots, edit, sound, checks
-As in the method. Sound carries the story (footsteps, chains, wind, a sword drawn, a door), all from the library or
-built with /earshot, ducked under nothing because there is no voice, with silences used on purpose before a hit.
-The director's checks, qa sheets, graphcheck and ears must pass.
+As in the method. Sound builds the world (footsteps, chains, wind, a sword drawn, a door), all from the library or
+built with /earshot, ducked under every line like the explainer's, with silences used on purpose before a hit. The
+score follows the genre (drums and low strings for battle, a lone flute for loss, a choir for a myth). The director's
+checks, qa sheets, graphcheck, voice checks and ears must pass.
 
 ### 9. Deliver
 - 9.1 Title: the hook as a line people want to finish ("They left him to die in the dungeon."), no clickbait the video
@@ -85,7 +99,7 @@ The director's checks, qa sheets, graphcheck and ears must pass.
 
 ### 2. Make the episode
 - 2.1 Follow `arc.md`. Open with a 2-3 s "previously" of the last episode's key image, then carry on.
-- 2.2 Keep the series' characters and its styles; one new never-used style may join when the story goes somewhere
+- 2.2 Keep the series' characters, voices (`python -m autopilot.story voices <series>`) and styles; one new never-used style may join when the story goes somewhere
   new (record it in arc.md).
 - 2.3 The last episode ends the story for real; every other one ends on a hook and "PART N · SATURDAY".
 - 2.4 After the upload: `python -m autopilot.story episode <series> <job id>` and `posted`. When the last episode is
