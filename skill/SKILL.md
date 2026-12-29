@@ -184,11 +184,12 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
   (checkpoint 2), 7 sound, 8 checks, 9 deliver. Never start a step before the one before it has passed its check. A
   lasting change to a step is written into docs/method.md and the rule it touches in the same commit. Reference build:
   jobs/2026-12-25-standard (the Carrington film).
-- **The look = the Carrington film (owner, permanent, 2026-12-29: "like the solar storm one").** Every video's shots
-  follow jobs/2026-12-25-standard: illustrated 2D made in code, painted worlds per beat from the Style Atlas, Ved as his
-  2D drawing acting in each set, house data formats for numbers, every shot moving. Never soft rounded 3D people,
-  mannequins, scene3d boxes or smooth Blender sculpture sets (rejected 2026-12-25); 3D only as a painted or hard-surface
-  hero element inside an illustrated shot. This replaces the November-standard town build as the starting point.
+- **Styles: new for every video (owner, permanent, 2026-12-29: "You have 900 plus styles... select according to the
+  video").** The Carrington film (jobs/2026-12-25-standard) is the bar for quality and the method, never a look to copy.
+  Each video picks its own several styles fresh from the whole Style Atlas (every source, formats like /globe included)
+  to fit its topic, place, era and mood, mixed per beat; it never repeats the main styles or formats of the last 7 jobs
+  (read their plan.json), and the report names the styles and why. Ved stays his 2D drawing, restyled per shot. Never
+  soft rounded 3D people, mannequins, scene3d boxes or smooth Blender sculpture sets (rejected 2026-12-25).
 - **Ved's delivery by rule (owner, permanent, 2026-12-28).** Ved's voice is Kokoro bm_lewis through
   `autopilot/delivery.py` (character.json `"engine": "delivery"`): each sentence is one take at a learned speed (hook
   x1.10, long x1.20, mid x1.05, short x1.00, `[slow]` reveal x0.88, `[fast]` x1.25, last two lines x0.80; max 5.8

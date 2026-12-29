@@ -122,7 +122,8 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ### 4.1 Plan the worlds
 - 4.1.1 Group the scenes into 3-6 worlds (in the reference: the night telegraph office, the street under the aurora,
   the observatory, space, the data beats). A world is one set, one light and one style family.
-- 4.1.2 Give each world its style from the Style Atlas and the production map (layers L4-L8). Shots without Ved take
+- 4.1.2 Give each world its style from the whole Style Atlas and the production map (layers L4-L8), chosen for this
+  video (5.1.0), never copied from the last videos. Shots without Ved take
   a blended artist's look; shots with Ved keep him as his approved 2D rig. House data formats (/globe, /versus, big
   number, bar race) carry the numbers.
 - 4.1.3 Light tells time and mood: lamp and aurora at night, a daylight shaft for the past, cold grid light for today.
@@ -152,9 +153,9 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ## Step 5. Shots
 
 ### 5.1 Build each world in code
-- 5.1.0 The look is the Carrington film's (owner, 2026-12-29): illustrated 2D in code, painted worlds, Ved's 2D drawing
-  in the set. Never soft rounded 3D people or smooth Blender sculpture sets; 3D only as a painted or hard-surface hero
-  element inside an illustrated shot.
+- 5.1.0 Styles are new for every video (owner, 2026-12-29): chosen fresh from the whole Style Atlas to fit this
+  topic, never the main styles or formats of the last 7 jobs. The Carrington film sets the quality bar, not the look.
+  Never soft rounded 3D people or smooth Blender sculpture sets.
 - 5.1.1 One module per world in `jobs/<id>/shots/` (sets, props, figures), one function per shot. Everything is drawn
   in code: no stock footage, no AI images or video, no real logos, no country borders, real photos only PD/CC0/CC BY
   and never with faces.
