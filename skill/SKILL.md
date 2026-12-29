@@ -428,7 +428,11 @@ day until the series ends, a running series pausing on Wednesdays for the new pi
 the bonus budget as before). Rules: `docs/story-days.md`. On story films the explainer-only parts of a scheduled prompt
 (the November-standard town build, reference builds, research, Ved narrating) do not apply; the gate, the visual check,
 the budget, the upload and the Reel rules still do. Slot `c`: if `--bonus` says `(story)`, that bonus is slot b's:
-stop quietly.
+stop quietly. Uploads (owner, 2026-12-29): the daily explainer always has its upload reserved until the reset; a story
+film uploads through Zapier only when `budget --need upload --ref <id>-b` says OK (what is left after the explainers,
+the Sunday reviews and the Thursday pilot checks). On `MANUAL`, send the owner the video file, the thumbnail, the title,
+description and tags ready to copy, and the exact IST time to publish it, and log `| YT manual (owner)`. Every pilot
+gets its Thursday check (one stats call), always.
 
 Slots (owner's YouTube Studio data, 2026-11-27: "When your viewers are on YouTube" shows the peak at 18:00-23:59 IST every
 day, strongest Sat 19:00-22:00 and Sun evening, and the quietest hours 12:00-17:59; 56.6% of views are from the US, then

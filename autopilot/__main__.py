@@ -181,6 +181,11 @@ def main(argv=None):
             sys.exit(4)
         if args.need:
             ok = budget.allowed(args.need, st)
+            if ok and args.need == "upload" and (args.ref or "").endswith("-b"):
+                ok = budget.story_upload_ok(st)   # the story slot never takes an upload the daily explainer needs
+                if not ok:
+                    print("MANUAL: the owner uploads this story film himself (send the video, thumbnail, title, "
+                          "description, tags and the exact time to publish; skill 3h manual path)")
             print(("OK: " if ok else "NO BUDGET: ") + args.need)
             if not ok:
                 sys.exit(3)
