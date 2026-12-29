@@ -583,8 +583,9 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
    more, then notify the owner with the video link and the ready-to-paste title and description.
    Never upload twice: before a retry, check `log.md`. Use *YouTube: Find Video* (2 tasks) only if the first call timed out with no clear result.
 4. **Thumbnail: the owner sets it (owner, 2026-12-29: "you just do uploading and I'll do the thumbnail part";
-   style.json `zapier.thumbnails: "owner"`).** Render it and host it as below, but make NO Zapier thumbnail call: put the
-   thumbnail link in the report with "set this in YouTube Studio", then `budget --add thumb_owner --ref <slot id>` (free).
+   style.json `zapier.thumbnails: "owner"`).** Render it and host it as below, but make NO Zapier thumbnail call: send the
+   owner out/thumbnail.jpg itself in the chat (SendUserFile, so he can download it) plus its link, with "set this in
+   YouTube Studio", then `budget --add thumb_owner --ref <slot id>` (free).
    The rest of this step applies only if `zapier.thumbnails` is changed back. Old rule: **Thumbnail** (Shorts too: it shows in search, on the channel page and in suggestions, not in the swipe feed). Do this step
    **last**, after steps 5-6 and at least 10 minutes after the upload (`sleep 600` if needed): a thumbnail set while YouTube is
    still processing the video gets replaced by its auto frame (seen 2026-11-13). Every post gets one (the budget reserved

@@ -1,4 +1,4 @@
-# Story days: Wednesday pilots, Saturday episodes (owner, permanent, 2026-12-28)
+# Story films: Wednesday pilots, daily episodes (owner, permanent, 2026-12-28)
 
 The owner: "every Wednesday ... mix every new art style, minimum 2 different art styles that we have not used up to now,
 and create a story with them, not an informing video ... historical, mythical, fictional, anything ... no limitation
@@ -91,7 +91,7 @@ checks, qa sheets, graphcheck, voice checks and ears must pass.
 - 9.1 Title: the hook as a line people want to finish ("They left him to die in the dungeon."), no clickbait the video
   does not keep. The description ends with a question for the comments ("Should he forgive them?") and the series name
   with "Part 1".
-- 9.2 Thumbnail: the most striking frame of the hero plus 2-4 words.
+- 9.2 Thumbnail: the most striking frame of the hero plus 2-4 words, sent to the owner in the chat to set in Studio.
 - 9.3 Upload and Reel as usual (budget first, pinned connection, the day's heatmap time), then
   `python -m autopilot.story posted <job id> <youtube id>`, and log it in `log.md` with "story pilot".
 
