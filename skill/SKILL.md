@@ -419,15 +419,16 @@ Leave it null until they have read it off the billing page; never guess it. If t
 Make every video by `docs/method.md`, one step at a time (owner, permanent, 2026-12-28). The slot, budget and posting
 rules below still apply.
 
-**Story days (owner, permanent, 2026-12-28).** For slot `a`, first run `python -m autopilot.story today`. On `PILOT`
-(Wednesday) or `EPISODE` / `START` (Saturday), make a 45-60 s story film (narration and/or dialogue, full sound) by `docs/story-days.md` instead
-of an explainer: at least 2 never-used art styles in a pilot, new characters with their own voices, a new narrator
-for every series (the same one in all its episodes); Ved appears in every episode only as a Stan Lee-style
-background cameo (1-2 s, never in the main frame, never speaking); facts only
-when they belong to the story (a phoenix's fire, a hydra's regrowth), never a lecture. On those days the
-explainer-only parts of a scheduled prompt (the November-standard town build, the reference builds, research, Ved's
-voice as the narrator) do not apply; the gate, the visual check, the budget, the upload and the Reel rules still do. On `EXPLAINER`,
-make the normal explainer.
+**Story films (owner, permanent, 2026-12-28; schedule 2026-12-29).** Slot `a` is always the daily explainer. Slot `b`
+is the story slot: `python -m autopilot budget --bonus` prints `STORY <kind>` and `BONUS 1 (story)` on story days, and
+`python -m autopilot.story today` says what to make: `PILOT` every Wednesday (a new 45-60 s story with narration
+and/or dialogue, at least 2 never-used art styles, a new narrator voice, Ved only as a Stan Lee-style background cameo);
+`JUDGE` (judge yesterday's pilot with one stats call, then ask again); `EPISODE` / `START` (the next episode, every
+day until the series ends, a running series pausing on Wednesdays for the new pilot); `NONE` (no story; slot b follows
+the bonus budget as before). Rules: `docs/story-days.md`. On story films the explainer-only parts of a scheduled prompt
+(the November-standard town build, reference builds, research, Ved narrating) do not apply; the gate, the visual check,
+the budget, the upload and the Reel rules still do. Slot `c`: if `--bonus` says `(story)`, that bonus is slot b's:
+stop quietly.
 
 Slots (owner's YouTube Studio data, 2026-11-27: "When your viewers are on YouTube" shows the peak at 18:00-23:59 IST every
 day, strongest Sat 19:00-22:00 and Sun evening, and the quietest hours 12:00-17:59; 56.6% of views are from the US, then
@@ -581,7 +582,10 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
    prints it as `ALT`); that posted on 2026-11-26 at once. If that fails too, wait 5 minutes and try the second address once
    more, then notify the owner with the video link and the ready-to-paste title and description.
    Never upload twice: before a retry, check `log.md`. Use *YouTube: Find Video* (2 tasks) only if the first call timed out with no clear result.
-4. **Thumbnail** (Shorts too: it shows in search, on the channel page and in suggestions, not in the swipe feed). Do this step
+4. **Thumbnail: the owner sets it (owner, 2026-12-29: "you just do uploading and I'll do the thumbnail part";
+   style.json `zapier.thumbnails: "owner"`).** Render it and host it as below, but make NO Zapier thumbnail call: put the
+   thumbnail link in the report with "set this in YouTube Studio", then `budget --add thumb_owner --ref <slot id>` (free).
+   The rest of this step applies only if `zapier.thumbnails` is changed back. Old rule: **Thumbnail** (Shorts too: it shows in search, on the channel page and in suggestions, not in the swipe feed). Do this step
    **last**, after steps 5-6 and at least 10 minutes after the upload (`sleep 600` if needed): a thumbnail set while YouTube is
    still processing the video gets replaced by its auto frame (seen 2026-11-13). Every post gets one (the budget reserved
    its call with the upload, lessons.md 12-01): add a `thumbnail` to job.json in the house look (the long-video

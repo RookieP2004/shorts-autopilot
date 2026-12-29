@@ -162,7 +162,13 @@ def main(argv=None):
                       "upload it at this slot's time and tell Sujal it is the make-up.")
                 print("BONUS 1 (make-up)")
             else:
-                print(f"BONUS {budget.bonus_today(st)}")
+                from . import story as _story   # owner 2026-12-29: the story video is slot b's extra video every day it has one
+                _k, _d = _story.today()
+                if _k != "NONE":
+                    print(f"STORY {_k}: {_d}. Slot b makes it by docs/story-days.md, whatever the bonus budget says; slot c: this BONUS is slot b's, so stop quietly.")
+                    print("BONUS 1 (story)")
+                else:
+                    print(f"BONUS {budget.bonus_today(st)}")
         if args.spare:
             print(f"SPARE {budget.spare(st)}")
         if args.need == "upload" and budget.replaced_by_long(args.ref, st):

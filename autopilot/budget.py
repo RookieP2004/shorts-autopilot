@@ -29,6 +29,13 @@ DEFAULTS = {"plan_tasks": 100, "tasks_per_call": 2, "reserve_tasks": 4, "window_
             "trial_until": None, "trial_tasks": 1000}
 NEED = {"upload": 1, "stats": 1, "docs": 1, "thumb": 1, "other": 1}
 POST_CALLS = 2   # every post = upload + its thumbnail (owner 2026-11-26/12-01: a post without its thumbnail is not done)
+try:             # owner 2026-12-29: "you just do uploading and I'll do the thumbnail part" -> zapier.thumbnails = "owner"
+    import json as _j, os as _o
+    if _j.load(open(_o.path.join(_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__))), "channel", "style.json")))\
+            .get("zapier", {}).get("thumbnails") == "owner":
+        POST_CALLS = 1
+except Exception:
+    pass
 
 
 def settings(style=None):
@@ -122,7 +129,7 @@ def status(now=None, path=LEDGER, style=None):
     regular_done = any(e.get("ref", "").endswith("-a") for e in todays) or (
         (long_today or deep_dive_day) and s["cycle_day"] not in (None, "trial"))   # slot a = the daily regular Short
     thumbed = {e.get("ref") for e in seen if e["kind"] in ("thumb", "thumb_owner")}
-    owed_thumbs = sum(1 for e in used if e["kind"] == "upload" and e.get("ref") not in thumbed and e.get("ref") not in tests)
+    owed_thumbs = 0 if POST_CALLS == 1 else sum(1 for e in used if e["kind"] == "upload" and e.get("ref") not in thumbed and e.get("ref") not in tests)
     return {"owed_thumbs": owed_thumbs, "calls_used": len(used), "tasks_used": len(used) * s["tasks_per_call"], "cap_calls": cap,
             "calls_left": cap - len(used), "plan_calls": s["plan_tasks"] // s["tasks_per_call"], "plan_tasks": s["plan_tasks"], "keep_for_review": s["keep_for_review"],
             "window_days": s["window_days"], "cycle_day": s["cycle_day"], "reset": reset, "days_left": days_left,

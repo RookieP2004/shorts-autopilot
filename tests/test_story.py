@@ -13,8 +13,8 @@ def tmp_story(tmp_path, monkeypatch):
 
 def test_days(tmp_story):
     assert story.today(dt.date(2026, 12, 30))[0] == "PILOT"           # Wednesday
-    assert story.today(dt.date(2027, 1, 2))[0] == "EXPLAINER"         # Saturday, nothing qualified yet
-    assert story.today(dt.date(2026, 12, 29))[0] == "EXPLAINER"
+    assert story.today(dt.date(2027, 1, 2))[0] == "NONE"              # nothing qualified yet
+    assert story.today(dt.date(2026, 12, 31))[0] == "NONE"
 
 
 def test_pilot_rules(tmp_story):
@@ -47,7 +47,12 @@ def test_series_flow(tmp_story):
 def test_weak_pilot_dropped(tmp_story):
     a = story.add_pilot("w1", "Quiet One", "x", ["s:5", "s:6"], 2, None, {"Mira": "af_nova", "Old man": "bm_daniel"})
     s = story.judge(a, views=100, likes=1, median_views=300, median_lpk=20)
-    assert s["status"] == "dropped" and story.today(dt.date(2027, 1, 2))[0] == "EXPLAINER"
+    assert s["status"] == "dropped" and story.today(dt.date(2027, 1, 2))[0] == "NONE"
+
+
+def test_judge_first(tmp_story):
+    story.add_pilot("w1", "Ash", "x", ["s:7", "s:8"], 3, "am_onyx")
+    assert story.today(dt.date(2026, 12, 31))[0] == "JUDGE"           # Thursday: judge Wednesday's pilot first
 
 
 def test_voices(tmp_story):

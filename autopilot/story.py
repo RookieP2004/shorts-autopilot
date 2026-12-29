@@ -3,8 +3,9 @@
 Wednesday: a new story pilot (45-60 s) with narration and/or dialogue, mixing at least 2 art styles the channel has
 never used. Every series has its own narrator voice (never Ved's, never another series' narrator) and its own cast
 voices, kept the same in every episode.
-Saturday: the next episode of the running series; when no series is running, episode 2 of the best pilot (or reserve)
-whose engagement beat the channel's median; when none qualifies, the normal explainer. Series run 2-8 episodes.
+Every other day (owner 2026-12-29): the next episode of the running series, as an EXTRA video beside the daily
+explainer; when none is running, episode 2 of the best pilot (or reserve) that beat the channel's median, judged the
+day after it posts; else no story video. Series run 2-8 episodes.
 
     python -m autopilot.story today [--date YYYY-MM-DD]       what this slot makes
     python -m autopilot.story styles [--n 30] [--find words]  art styles never used yet (atlas + skill styles)
@@ -162,14 +163,14 @@ def _find(db, sid):
 
 
 def today(date=None):
-    """-> (kind, detail). kind: PILOT | EPISODE | START | EXPLAINER."""
+    """The story slot (slot b, an extra video on top of the daily explainer; owner 2026-12-29).
+    -> (kind, detail). kind: PILOT | EPISODE | START | NONE.
+    Wednesday: a new pilot (a running series pauses that day). Other days: the running series' next episode; else
+    episode 2 of the best qualified pilot or reserve (judged the day after it posts); else NONE (no story video)."""
     d = date or dt.datetime.now(IST).date()
-    wd = d.weekday()                                       # Mon 0 ... Wed 2 ... Sat 5
     db = series_db()
-    if wd == 2:
+    if d.weekday() == 2:
         return "PILOT", "a new story pilot (narration and/or dialogue) with >= 2 never-used art styles (docs/story-days.md)"
-    if wd != 5:
-        return "EXPLAINER", "a normal explainer Short"
     run = db.get("running")
     if run:
         s = _find(db, run)
@@ -179,7 +180,10 @@ def today(date=None):
     if cands:
         best = max(cands, key=lambda s: s.get("score", 0))
         return "START", f"{best['id']} episode 2 of {best['planned']} (best qualified: score {best.get('score', 0):.2f})"
-    return "EXPLAINER", "no story beat the channel median yet: make a normal explainer"
+    pend = [s for s in db["series"] if s["status"] == "pilot" and s.get("qualified") is None]
+    if pend:
+        return "JUDGE", f"judge {', '.join(s['id'] for s in pend)} first (one stats call), then run `story today` again"
+    return "NONE", "no story video today (only the daily explainer)"
 
 
 def taken_narrators(db=None):

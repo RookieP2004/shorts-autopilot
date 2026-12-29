@@ -5,13 +5,15 @@ and create a story with them, not an informing video ... historical, mythical, f
 on Wednesday, only that it should be good and people should engage a lot." Story films have words: a storyteller
 sharing the story with us (like Roblox story mode: "I was betrayed by my own team..."), characters talking to each
 other, or both, with full sound (owner, 2026-12-28 14:08: "there will be words, there will be sound, there will be
-communication"). If a story does well, Saturday makes its next episode, until the series is finished (2-8 episodes).
-Owner's choices: story films take the Wednesday and Saturday slots (the explainer runs the other five days); each story
+communication"). Schedule (owner, 2026-12-29): the daily explainer always goes out (slot a). The story film is an EXTRA video (slot b):
+a new pilot every Wednesday; if it does well, its next episodes go out every day from Thursday (part 2 Thursday, part 3
+Friday, ...) until the series ends; when it ends before the next Wednesday, that Wednesday brings a new pilot. A series
+still running on a Wednesday pauses that day for the new pilot and goes on Thursday. Owner's choices: each story
 has its own characters and voices; Ved appears only as a Stan Lee-style background cameo in every episode; facts only when they serve the story (2.6);
 episodes are 45-60 s.
 
-`python -m autopilot.story today` says what the slot makes: `PILOT` (Wednesday), `EPISODE <series> <n>` or
-`START <series>` (Saturday), or `EXPLAINER` (any other day, or a Saturday when no story has qualified yet).
+`python -m autopilot.story today` says what slot b makes: `PILOT` (Wednesday), `JUDGE` (judge the last pilot first),
+`EPISODE <series> <n>` or `START <series>` (any other day), or `NONE` (no story film that day).
 
 Everything in `docs/method.md` applies, with the changes below.
 
@@ -37,7 +39,7 @@ Everything in `docs/method.md` applies, with the changes below.
   a narrator in the third person; two or three characters talking, with a little narration between; or a mix.
   Lines are short and spoken to be heard (method step 2.2): a line of dialogue is one sentence, mostly under 12 words.
 - 2.3 Captions on, in the house style, for every spoken line. On screen too: a short title card, the part number, and
-  the end card "PART 2 · SATURDAY" when the series continues.
+  the end card "PART 2 · TOMORROW" when the series continues.
 - 2.4 Faces, hands, eyes and silhouettes act the lines: one clear hero, read at phone size, the same design in every
   shot (a character sheet for the series in `channel/story/<series>/`, drawn in code). Mouths move with the voice.
 - 2.5 Ved's cameo, like Stan Lee in the Marvel films (owner, 2026-12-28 14:14): he appears in every story episode, once,
@@ -95,25 +97,25 @@ checks, qa sheets, graphcheck, voice checks and ears must pass.
 
 ---
 
-## The Saturday episode
+## The episodes (every day after a pilot qualifies)
 
-### 1. Decide (Saturday's run, before anything else)
+### 1. Decide (slot b's run, before anything else)
 - 1.1 If a series is running and has episodes left: make its next episode.
-- 1.2 Otherwise judge every pilot that has not been judged and is at least 2 days old. Get its numbers and the
+- 1.2 Otherwise judge every pilot that has not been judged (the day after it posts, about 20 hours in). Get its numbers and the
   channel's numbers in ONE Zapier stats call (YouTube videos list, statistics part, the pilots and the last 14 Shorts),
   then for each pilot: `python -m autopilot.story judge <series> --views V --likes L --median-views M --median-lpk K`.
   A pilot qualifies when it beats the median Short on both views and likes per 1,000 views, or gets 1.5x the median
   views.
-- 1.3 `python -m autopilot.story today` then names the best qualified pilot or reserve (START), or says EXPLAINER
-  when none qualified (make a normal explainer).
+- 1.3 `python -m autopilot.story today` then names the best qualified pilot or reserve (START), or says NONE when none
+  qualified (no story film that day).
 
 ### 2. Make the episode
 - 2.1 Follow `arc.md`. Open with a 2-3 s "previously" of the last episode's key image, then carry on.
 - 2.2 Keep the series' characters, voices (`python -m autopilot.story voices <series>`) and styles; one new never-used style may join when the story goes somewhere
   new (record it in arc.md).
-- 2.3 The last episode ends the story for real; every other one ends on a hook and "PART N · SATURDAY".
+- 2.3 The last episode ends the story for real; every other one ends on a hook and "PART N · TOMORROW".
 - 2.4 After the upload: `python -m autopilot.story episode <series> <job id>` and `posted`. When the last episode is
-  made the series ends, and the next Saturday starts the best qualified story waiting in reserve.
+  made the series ends, and the next day starts the best qualified story waiting in reserve (or the next Wednesday brings a new pilot).
 
 ### While a series runs
 Wednesday pilots keep coming. A pilot that qualifies while another series is running waits in reserve; one that does
