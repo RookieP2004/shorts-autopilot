@@ -256,5 +256,8 @@
       "c": 300
     },
     "min_lead_min": 20
+  },
+  "instagram": {
+    "paused": true
   }
 }

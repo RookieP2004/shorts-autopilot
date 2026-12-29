@@ -129,6 +129,11 @@ def main(argv=None):
         from .render import thumbnail
         print(thumbnail(args.job, args.out))
     elif args.cmd == "instagram":
+        import json as _json, os as _os
+        _st = _json.load(open(_os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "channel", "style.json")))
+        if _st.get("instagram", {}).get("paused"):
+            print("INSTAGRAM PAUSED (owner 2026-12-29: focus on YouTube): no Reel, no notification; log nothing for IG.")
+            sys.exit(0)
         from .instagram import caption, manual_window, post_reel
         if args.caption_only:
             print(caption(load_json(args.job)))
