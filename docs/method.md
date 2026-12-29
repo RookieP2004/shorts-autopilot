@@ -152,6 +152,9 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ## Step 5. Shots
 
 ### 5.1 Build each world in code
+- 5.1.0 The look is the Carrington film's (owner, 2026-12-29): illustrated 2D in code, painted worlds, Ved's 2D drawing
+  in the set. Never soft rounded 3D people or smooth Blender sculpture sets; 3D only as a painted or hard-surface hero
+  element inside an illustrated shot.
 - 5.1.1 One module per world in `jobs/<id>/shots/` (sets, props, figures), one function per shot. Everything is drawn
   in code: no stock footage, no AI images or video, no real logos, no country borders, real photos only PD/CC0/CC BY
   and never with faces.
