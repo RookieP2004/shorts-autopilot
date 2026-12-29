@@ -1,0 +1,92 @@
+[
+ {
+  "role": "hook",
+  "purpose": "open on the mystery",
+  "line": "Every winter, a reindeer's eyes turn blue.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "the number",
+  "line": "And they get a thousand times more sensitive to light.",
+  "mood": "shock"
+ },
+ {
+  "role": "compare",
+  "purpose": "summer: gold",
+  "line": "In summer, the sun barely sets. Their eyes shine gold.",
+  "mood": "warm"
+ },
+ {
+  "role": "story",
+  "purpose": "polar night",
+  "line": "Then winter brings weeks with no sunrise at all.",
+  "mood": "quiet"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "pupils wide",
+  "line": "So their pupils stay wide open for months.",
+  "mood": "clear"
+ },
+ {
+  "role": "science",
+  "purpose": "pressure theory",
+  "line": "Scientists think that builds pressure in the eye,",
+  "mood": "curious"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "mirror squeezes",
+  "line": "squeezing the mirror at the back much tighter.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "gold bounce",
+  "line": "A gold mirror bounces light straight back out.",
+  "mood": "clear"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "blue scatter",
+  "line": "A blue one scatters it, so more gets caught.",
+  "mood": "wonder"
+ },
+ {
+  "role": "comedy",
+  "purpose": "dry reaction",
+  "line": "Rudolph's nose got a song. The eyes did the work.",
+  "mood": "dry"
+ },
+ {
+  "role": "science",
+  "purpose": "UV vision",
+  "line": "They can also see ultraviolet.",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "snow reflects",
+  "line": "Snow reflects it back.",
+  "mood": "clear"
+ },
+ {
+  "role": "twist",
+  "purpose": "lichen black",
+  "line": "Lichen, their food, shows up black.",
+  "mood": "reveal"
+ },
+ {
+  "role": "compare",
+  "purpose": "the cost",
+  "line": "The cost? A blurrier picture.",
+  "mood": "turn"
+ },
+ {
+  "role": "payoff",
+  "purpose": "loop to the open",
+  "line": "Blurry, but bright. That's why their eyes turn blue.",
+  "mood": "warm"
+ }
+]

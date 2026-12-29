@@ -11,3 +11,4 @@ num2words>=0.5
 praat-parselmouth>=0.4
 pyloudnorm
 onnxruntime>=1.17
+librosa

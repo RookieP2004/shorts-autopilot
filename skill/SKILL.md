@@ -63,6 +63,8 @@ When the backbone does change, update `skill/SKILL.md` in the repo too, so the G
    Then `pip install -q -r requirements.txt --break-system-packages`, `bash scripts/fetch_models.sh` (~350 MB, about 1 minute),
    `bash scripts/fetch_blender.sh` (Blender from the repo's `deps` branch, about 10 s) and `sh scripts/fetch_instruments.sh`
    (the score's instrument samples and two HDRIs, ~1.4 GB, about 20 s; if it fails the music falls back to the synth).
+   Then `bash scripts/fetch_whisper.sh` (the voice check's Whisper models by direct download, ~630 MB) and run every
+   render with `HF_HUB_OFFLINE=1` (lesson 12-29: the Hugging Face API rate-limited the container's IP).
    Reelsmith looks install their own Node packages the first time a job uses one (`npm install` in `reelsmith/`, ~5 s).
 2. **Connectors**: load the Zapier tools with ToolSearch ("zapier"). Check *YouTube: Upload Video* is enabled (in a review, also
    *YouTube: Make API GET Request* and the Google Docs actions *Get Document Content* and *Append Text to Document*);

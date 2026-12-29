@@ -1,0 +1,1434 @@
+{
+ "id": "2026-12-29-a",
+ "title": "Reindeer eyes turn BLUE every winter 🦌",
+ "description": "Reindeer eyes change colour with the seasons. Behind the retina sits a mirror, the tapetum lucidum. In the Arctic summer, when the sun barely sets, it shines gold and bounces most light straight back out. In winter, with weeks of no sunrise, it turns deep blue. Scientists think months of wide-open pupils raise the pressure inside the eye, squeezing the mirror's collagen fibres closer together, and tighter fibres reflect blue. The blue mirror scatters light around the light-sensitive cells, so more of it gets caught: winter retinas were measured at least 1,000 times more sensitive than summer ones (some scientists think the retina itself changes too). The price is a blurrier picture. Reindeer also see ultraviolet: snow reflects it, while lichen (reindeer moss), their winter food, absorbs it and shows up dark. The UV view and the inside of the eye are illustrations.\n\nSources: Stokkan et al., Proceedings of the Royal Society B (2013); National Geographic (2013); UCL News (2022); Hogg et al., Journal of Experimental Biology (2011), via the American Museum of Natural History.",
+ "tags": [
+  "reindeer",
+  "reindeer eyes",
+  "reindeer eyes blue in winter",
+  "tapetum lucidum",
+  "animal facts",
+  "arctic animals",
+  "eyeshine",
+  "christmas",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#animals",
+  "#reindeer"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#animals",
+   "#reindeer",
+   "#animalfacts",
+   "#arctic",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "scale-shock",
+  "topic": "reindeer eyes turn blue in winter: the tapetum lucidum is gold in summer (bounces light straight back) and deep blue in winter (scatters it, more photons caught, blurrier); months of dilated pupils raise eye pressure and squeeze the collagen fibres tighter (THEORY, Stokkan 2013); winter retinas at least 1,000x more sensitive (measured; mechanism debated); UV vision: lichen shows up dark on snow (Hogg 2011)",
+  "hook": "number-shock",
+  "idea_source": "viral-shaped (a famous Christmas animal with a hidden superpower, one clear cause) + trending (Christmas week, Rudolph) + unique angle (the colour change and its pressure mechanism, few Shorts show it); lane animals and nature, review steer: famous animals",
+  "lane": "animals and nature",
+  "role": "reindeer herder",
+  "explain": "analogy demo",
+  "role_visual": "Herder Ved (scarf and cap) at the herders' camp: log hut, corral, sled, lantern, his herd of reindeer, with herder Aila",
+  "styles": [
+   "blender-3d",
+   "camp-plates",
+   "eye-interior",
+   "treat:woodcut",
+   "uv-view",
+   "counter",
+   "hud",
+   "stamp",
+   "comic"
+  ],
+  "characters": [
+   "ved",
+   "extra"
+  ],
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/24174115/",
+   "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter",
+   "https://www.ucl.ac.uk/news/2022/jul/opinion-how-reindeer-eyes-transform-winter-give-them-twilight-vision",
+   "https://www.amnh.org/explore/news-blogs/caribou-uv-vision-food"
+  ],
+  "humour": {
+   "trend": "timeless dry reaction, Christmas-week tie-in (no current US trend fit naturally): 'Rudolph's nose got a song. The eyes did the work.'",
+   "beat": "side_eye",
+   "scene": 11
+  },
+  "claims": [
+   {
+    "claim": "the reindeer tapetum is golden in summer and deep blue in winter",
+    "tag": "PROVEN",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24174115/"
+   },
+   {
+    "claim": "winter retinas measured at least 1,000 times more sensitive to light than summer ones",
+    "tag": "PROVEN",
+    "source": "https://www.nationalgeographic.com/science/article/why-are-reindeer-eyes-golden-in-summer-but-blue-in-winter"
+   },
+   {
+    "claim": "dilated pupils raise eye pressure, which squeezes the collagen fibres and turns the mirror blue; scattering catches more light",
+    "tag": "THEORY",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24174115/"
+   },
+   {
+    "claim": "reindeer see UV; lichen absorbs UV and looks dark on snow",
+    "tag": "PROVEN",
+    "source": "https://www.amnh.org/explore/news-blogs/caribou-uv-vision-food"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "BLUE *EYES?*",
+  "title_y": 0.2,
+  "title_size": 160,
+  "max_w": 0.95,
+  "blur": 14,
+  "glow": "#6fb0ff",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.2,
+  "bg_saturation": 1.2,
+  "tint": [
+   "#1d3466",
+   "#d9a27a"
+  ],
+  "tint_amount": 0.2,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-29-a/assets/plate_tw_herd.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.0,
+    "enter": "none",
+    "blur": 0
+   }
+  ],
+  "fg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-29-a/assets/rd_blue.png",
+    "x": 0.3,
+    "y": 0.6,
+    "w": 0.5,
+    "enter": "none"
+   },
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.66,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true
+   }
+  ]
+ },
+ "style_override": {
+  "grade": {
+   "enabled": true,
+   "strength": 0.12,
+   "contrast": 0.96
+  }
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "assets_script": "jobs/2026-12-29-a/assets.py",
+ "scenes": [
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Every winter, a reindeer's eyes turn *blue*.",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 3.6,
+     "type": "blender",
+     "script": "jobs/2026-12-29-a/shots/a_hook.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "text",
+     "text": "THEIR EYES TURN *BLUE*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.17,
+     "size": 112,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "And they get at least a *thousand* times",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_herd.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "counter",
+     "from": 1,
+     "to": 1000,
+     "count_dur": 1.2,
+     "prefix": "",
+     "suffix": "x",
+     "size": 190,
+     "x": 0.5,
+     "y": 0.2,
+     "at": 0.15,
+     "color": "#6fb0ff",
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "more sensitive to *light*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.0,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.0,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 9,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.08
+      },
+      {
+       "t": 2.0,
+       "scale": 1.14
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/rd_blue.png",
+     "x": 0.5,
+     "y": 0.52,
+     "w": 0.48,
+     "enter": "none",
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.0
+      },
+      {
+       "t": 2.0,
+       "scale": 1.06
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "winter retina, measured",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "MORE SENSITIVE",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "In summer, the sun barely goes down.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.56
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.55,
+       0.54
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5750000000000001,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_ts_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.2907,
+     "y": 0.5944,
+     "h": 0.2813,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a4a2a",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#f2b04a",
+        "shirt"
+       ],
+       "bottom": [
+        "#2a2f3a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20"
+      }
+     },
+     "allow_outside_safe": true,
+     "ground": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 0.115,
+       "y": 0.5912,
+       "scale": 0.9669
+      },
+      {
+       "t": 1.0,
+       "x": 0.2907,
+       "y": 0.5944,
+       "scale": 1.0,
+       "walk": true
+      }
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "midnight sun",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "SUMMER",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Their eyes shine *gold*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.2,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.53
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_ts_herd.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/rd_gold.png",
+     "x": 0.6225,
+     "y": 0.5413,
+     "w": 0.3539,
+     "enter": "pop",
+     "at": 0.25,
+     "sfx": "pop"
+    },
+    {
+     "type": "hud",
+     "label": "summer eyes",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "GOLD MIRROR",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Winter brings weeks with no *sunrise*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.48,
+       0.53
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.47,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.5681,
+     "y": 0.6122,
+     "h": 0.3441,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       1.4
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": true,
+     "keys": [
+      {
+       "t": 0.0,
+       "x": 1.1552,
+       "y": 0.6327,
+       "scale": 1.1779
+      },
+      {
+       "t": 1.3,
+       "x": 0.5681,
+       "y": 0.6122,
+       "scale": 1.0,
+       "walk": true
+      }
+     ],
+     "look_at": 0.35,
+     "rig_args": {
+      "wear": "scarf,cap"
+     }
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "So their pupils stay wide open for *months*, day and night.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.17,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.235,
+      "focus": [
+       0.5,
+       0.45499999999999996
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_herd.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.08
+      },
+      {
+       "t": 2.5,
+       "scale": 1.16
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "serious",
+     "x": 0.6,
+     "y": 0.98,
+     "h": 1.04,
+     "enter": "none",
+     "acting": [
+      [
+       "serious",
+       0
+      ],
+      [
+       "explain",
+       0.9
+      ]
+     ],
+     "ground": false,
+     "allow_outside_safe": true,
+     "look_at": 0.25,
+     "rig_args": {
+      "wear": "scarf,cap"
+     }
+    },
+    {
+     "type": "hud",
+     "label": "dark all day",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "PUPILS WIDE",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Scientists think that builds *pressure* in the eye,",
+   "treat": "woodcut",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.6,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_low.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "think",
+     "x": 0.5091,
+     "y": 0.5458,
+     "h": 0.3348,
+     "enter": "none",
+     "acting": [
+      [
+       "think",
+       0
+      ],
+      [
+       "explain",
+       1.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": true,
+     "angle": "low",
+     "angle_amount": 0.15,
+     "look_at": 0.4
+    },
+    {
+     "type": "hud",
+     "label": "THEORY",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "PRESSURE BUILDS",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "squeezing the mirror at the back much *tighter*.",
+   "transition": "zoomblur",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 3.3,
+     "type": "blender",
+     "script": "jobs/2026-12-29-a/shots/b_squeeze.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "inside the eye, illustrated",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "THE MIRROR",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "A gold mirror bounces the light straight back out of the *eye*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 3.2,
+     "type": "blender",
+     "script": "jobs/2026-12-29-a/shots/c_bounce.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "summer",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "STRAIGHT BACK",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "A blue one *scatters* it around, so more of it gets caught.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "min_dur": 2.6,
+   "layers": [
+    {
+     "dur": 3.2,
+     "type": "blender",
+     "script": "jobs/2026-12-29-a/shots/d_scatter.py",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none",
+     "fps": 15,
+     "res": 0.42,
+     "samples": 10
+    },
+    {
+     "type": "hud",
+     "label": "winter",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "SCATTERED",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "dur": 1.1,
+   "transition": "auto",
+   "captions": false,
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_herd.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 10,
+     "keys": [
+      {
+       "t": 0,
+       "scale": 1.2
+      },
+      {
+       "t": 1.6,
+       "scale": 1.26
+      }
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.98,
+     "h": 1.06,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true,
+     "rig_args": {
+      "wear": "scarf,cap"
+     }
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 0.95,
+    "who": "ved",
+    "text": "Rudolph's nose got a song. The *eyes* did the work.",
+    "text_y": 0.2,
+    "sfx": "scratch"
+   }
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "They can also see *ultraviolet*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_lichen.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "hud",
+     "label": "measured, 2011",
+     "x": 0.5,
+     "y": 0.24,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "UV VISION",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Snow reflects it *all*.",
+   "transition": "auto",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.2,
+      "zoom": 1.13,
+      "focus": [
+       0.46,
+       0.53
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.195,
+      "focus": [
+       0.44000000000000006,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_herd.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.7047,
+     "y": 0.6045,
+     "h": 0.6038,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.6
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": true,
+     "view": "back",
+     "turn": [
+      [
+       0,
+       -15
+      ],
+      [
+       1.0,
+       10
+      ]
+     ]
+    },
+    {
+     "type": "hud",
+     "label": "snow",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "blue",
+     "text": "REFLECTS UV",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "Reindeer moss, the food they dig for, looks *black*.",
+   "transition": "morph",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.5,
+       0.53
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_lichen_uv.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "hud",
+     "label": "lichen, UV view, illustrated",
+     "x": 0.5,
+     "y": 0.24,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "gold",
+     "text": "DINNER",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.05,
+   "lead": 0.03,
+   "say": "*Blurrier*, but brighter.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.55
+      ]
+     },
+     {
+      "t": 1.4,
+      "zoom": 1.13,
+      "focus": [
+       0.52,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.195,
+      "focus": [
+       0.53,
+       0.52
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_wide.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "idle",
+     "x": 0.2597,
+     "y": 0.5868,
+     "h": 0.2594,
+     "enter": "none",
+     "acting": [
+      [
+       "idle",
+       0
+      ],
+      [
+       "shrug",
+       1.0
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a4a2a",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#2f5aa0",
+        "jacket"
+       ],
+       "bottom": [
+        "#2a2f3a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20"
+      }
+     },
+     "allow_outside_safe": true,
+     "ground": true
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.6058,
+     "y": 0.6206,
+     "h": 0.3691,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "shrug",
+       0.8
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "hud",
+     "label": "the cost",
+     "x": 0.5,
+     "y": 0.21,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.5,
+     "tone": "red",
+     "text": "LESS SHARP",
+     "indian": false
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.03,
+   "say": "That's why their eyes turn *blue*.",
+   "transition": "auto",
+   "sfx": "whoosh",
+   "caption_y": 0.8,
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.45,
+       0.55
+      ]
+     },
+     {
+      "t": 1.8,
+      "zoom": 1.13,
+      "focus": [
+       0.42,
+       0.55
+      ]
+     },
+     {
+      "t": 3.6,
+      "zoom": 1.195,
+      "focus": [
+       0.40499999999999997,
+       0.55
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "image",
+     "path": "jobs/2026-12-29-a/assets/plate_tw_herd.png",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "enter": "none",
+     "blur": 0
+    },
+    {
+     "type": "character",
+     "id": "extra",
+     "pose": "happy",
+     "x": 0.3208,
+     "y": 0.5318,
+     "h": 0.2604,
+     "enter": "none",
+     "acting": [
+      [
+       "happy",
+       0
+      ],
+      [
+       "cheer",
+       1.4
+      ]
+     ],
+     "talk": false,
+     "rig_args": {
+      "outfit": {
+       "skin": "#e3b48e",
+       "build": "slim",
+       "hair": [
+        "#7a4a2a",
+        "bun"
+       ],
+       "hat": [
+        "headscarf",
+        "#c0392b"
+       ],
+       "top": [
+        "#2f5aa0",
+        "jacket"
+       ],
+       "bottom": [
+        "#2a2f3a",
+        "trousers"
+       ],
+       "shoes": "#3a2a20"
+      }
+     },
+     "allow_outside_safe": true,
+     "ground": true,
+     "hops": [
+      [
+       1.5,
+       0.05
+      ]
+     ]
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "welcome",
+     "x": 0.6268,
+     "y": 0.5814,
+     "h": 0.4979,
+     "enter": "none",
+     "acting": [
+      [
+       "welcome",
+       0
+      ],
+      [
+       "point",
+       1.0
+      ],
+      [
+       "warm",
+       2.0
+      ]
+     ],
+     "allow_outside_safe": true,
+     "ground": true,
+     "look_at": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "WINTER MODE",
+     "tone": "blue",
+     "angle": -6,
+     "size": 78,
+     "x": 0.5,
+     "y": 0.27,
+     "at": 1.2,
+     "sfx": "thud"
+    }
+   ]
+  }
+ ]
+}

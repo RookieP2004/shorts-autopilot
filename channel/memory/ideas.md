@@ -216,6 +216,8 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [big-question | engineering and megaprojects] Why did a bridge twist itself apart in 1940? · Tacoma Narrows, wind and flutter, why decks are now aerodynamic; runner-up 2026-12-20 · verify
 - [scale-shock | engineering and megaprojects] The deepest hole humans ever dug · Kola Superdeep, 12 km, rock flowed like plastic · verify
 - [big-question | animals and nature] How does a mantis shrimp punch faster than a bullet? · cavitation bubbles boil the water · verify
+- [big-question | animals and nature] Why do reindeer noses look red? · dense capillaries in the nose (Ince et al., BMJ 2012, 25% more vessel density than human noses); runner-up 2026-12-29 · verify
+- [scale-shock | animals and nature] An Arctic fox hears a lemming under 1 m of snow and dives in · magnetic-field pouncing idea (Červený 2011, THEORY); runner-up 2026-12-29 · verify
 - [big-question | animals and nature] Do trees talk to each other? · fungal networks, what is proven and what is hype · verify
 - [big-question | animals and nature] Why can't you outrun a volcano's ash cloud? · pyroclastic flows at 100+ km/h · verify
 - [myth-bust | tech and the internet] "Charging overnight ruins your battery" · optimized/adaptive charging holds at ~80% then tops off; heat is the real enemy; runner-up 2026-12-13 · verify

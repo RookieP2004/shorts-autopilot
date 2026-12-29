@@ -1,0 +1,1008 @@
+{
+ "L1_idea": {
+  "idea": "why reindeer eyes turn blue in winter",
+  "domain": "everyday",
+  "format": "question",
+  "mood": "Playful",
+  "alt_mood": "Mischievous"
+ },
+ "L2_concept": {
+  "angle": "one concrete analogy that makes the hard part easy",
+  "hook_question": "Why does nobody tell you this about why reindeer eyes turn blue in winter?"
+ },
+ "home_style": {
+  "id": "house:tiltshift",
+  "name": "Treatment: tiltshift"
+ },
+ "beats": [
+  {
+   "role": "scene",
+   "purpose": "scene 0",
+   "line": "Every winter, a reindeer's eyes turn *blue*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot (herders' camp, polar night)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "moving 3D camera onto the hero reindeer"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 1",
+   "line": "And they get at least a *thousand* times",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 2",
+   "line": "more sensitive to *light*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender reindeer cut-out over a blurred camp plate",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "the hero's blue eyes close"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 3",
+   "line": "In summer, the sun barely goes down.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 4",
+   "line": "Their eyes shine *gold*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 5",
+   "line": "Winter brings weeks with no *sunrise*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 6",
+   "line": "So their pupils stay wide open for *months*, day and night.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 7",
+   "line": "Scientists think that builds *pressure* in the eye,",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "treat:woodcut over the camp low plate",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "the theory as an old printed engraving"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "layered-paper",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 8",
+   "line": "squeezing the mirror at the back much *tighter*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot inside the eye (illustrative, glow-lit)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "the mirror squeezing gold -> blue"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 9",
+   "line": "A gold mirror bounces the light straight back out of the *eye*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot inside the eye (illustrative, glow-lit)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "gold bounce"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 10",
+   "line": "A blue one *scatters* it around, so more of it gets caught.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "animated Blender shot inside the eye (illustrative, glow-lit)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "blue scatter"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 11",
+   "line": "Rudolph's nose got a song. The *eyes* did the work.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 12",
+   "line": "They can also see *ultraviolet*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 13",
+   "line": "Snow reflects it *all*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 14",
+   "line": "Reindeer moss, the food they dig for, looks *black*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "illustrated UV view of the camp (Blender plate)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "lichen black on UV snow"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 15",
+   "line": "*Blurrier*, but brighter.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 16",
+   "line": "That's why their eyes turn *blue*.",
+   "mood": "",
+   "style": {
+    "id": "built",
+    "name": "Blender plate with Ved / Aila (herders' camp)",
+    "source": "RookieP2004/shorts-autopilot",
+    "why": "our own dressed set, home base"
+   },
+   "ved": {
+    "wear": "",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "physical-3d",
+    "mood": "",
+    "techniques": [
+     "Soft shadows",
+     "Ambient occlusion"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 20.1
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "pop",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  }
+ ],
+ "sound": {
+  "voice": "Ved, bm_lewis (never changes)",
+  "music": {
+   "palette": "lofi",
+   "note": "the channel's key and tempo family stay; the palette follows the topic and mood",
+   "duck_under_voice_db": -10
+  },
+  "mix": "voice first (~-14 LUFS), music ducked 8-12 dB, small sounds just audible, major sounds on stressed words"
+ },
+ "checks": {
+  "style_families": 3,
+  "has_3d": true,
+  "has_2d": false,
+  "ved_shot_kinds": 7,
+  "gates": [
+   "director gate (world, style mix, Ved angles)",
+   "autopilot qa sheets",
+   "ears / loudness",
+   "voice check",
+   "postcheck after upload"
+  ]
+ },
+ "publish": "autopilot schedule (heatmap time), thumbnail 10 min after publishedAt, Reel at the YouTube time"
+}

@@ -395,3 +395,12 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   fills the frame); colour-plan neighbouring sets in one temperature (two rooms cut together share wall and floor warmth)
   and never put two flat-graphic looks back to back; prefix new kit helpers (`home_set`) so they never shadow frozen
   ones; after editing an exec'd kit, delete the affected plates, `tex_*.png`, `assets/.done` and `out/shots/sNN_lMM`.
+
+## 2026-12-29: Hugging Face rate-limited the Whisper models (12-29-a, caught before posting)
+- **What:** the first voice pass logged "delivery: stress skipped (HfHubHTTPError)" on every line, and a direct
+  `snapshot_download` answered 429 "We had to rate limit your IP". Without Whisper there is no stress lift, no word times
+  and no voice check, so the gate's voice checks could never pass.
+- **Cause:** faster-whisper fetches `Systran/faster-whisper-*` through the Hub API on first use; nothing in section 0
+  downloaded it, and the shared egress IP had used up the anonymous API quota. Plain `resolve/main/<file>` downloads still worked.
+- **Rule:** section 0 runs `bash scripts/fetch_whisper.sh` (direct file downloads into the HF cache, with retries) and every
+  render runs with `HF_HUB_OFFLINE=1`, so the API is never asked again in the run.
