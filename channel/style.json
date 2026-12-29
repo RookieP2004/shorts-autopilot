@@ -258,6 +258,6 @@
     "min_lead_min": 20
   },
   "instagram": {
-    "paused": true
+    "paused": false
   }
 }

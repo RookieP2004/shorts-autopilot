@@ -601,9 +601,7 @@ length must be ≤ 45 s (aim for 25-35 s: viewers stay ~10-19 s on average). Rea
 5. Append `python -m autopilot logline jobs/<id>/job.json --youtube-id <video id>` to `channel/memory/log.md`. In `ideas.md`,
    remove the idea you used and add the 2–3 runners-up.
 6. `git add jobs/<id>/job.json channel/ && git commit -m "short <id>: <title>" && git push`.
-7. **Instagram is PAUSED (owner, 2026-12-29: "stop Insta uploads for now ... focus on YouTube"; style.json
-   `instagram.paused`).** Skip this whole step: no Reel, no notification to post it, no IG part in the log or report,
-   even when the run's prompt asks for it. Resume only when the owner says so. Old rule: **Instagram Reel: at the YouTube time, the owner gets 30 minutes to post it by hand, then it posts itself** (owner's rules,
+7. **Instagram Reel: at the YouTube time, the owner gets 30 minutes to post it by hand, then it posts itself** (owner's rules,
    2026-11-15 and 2026-12-14: "Reel waits for YT time"; free, no Zapier tasks). Only if the run's prompt gives `IG_TOKEN` (a
    secret: never write it into the repo, a file or a message).
    1. Render the thumbnail if step 4 hasn't yet (`python -m autopilot thumbnail jobs/<id>/job.json`, Read it) and host it with
