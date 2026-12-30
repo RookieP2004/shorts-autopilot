@@ -1,0 +1,755 @@
+{
+ "id": "2026-12-30-a",
+ "title": "A day used to be 30 minutes shorter. The Moon took it 🌙",
+ "description": "Seventy million years ago, when dinosaurs walked the coasts, a day on Earth lasted about 23.5 hours. We know from a fossil rudist clam (Torreites sanchezi) that grew one thin layer of shell a day: counting its layers shows 372 days in a year back then. Where did the time go? The Moon. Its gravity raises a bulge in the oceans; Earth spins faster than the Moon orbits, so the bulge is carried ahead of the Moon; the Moon's pull on that bulge acts like a brake on Earth's spin, and the bulge's pull hands that energy to the Moon, lifting it into a higher orbit. Apollo astronauts left mirrors on the Moon, and lasers bounced off them show it drifting about 3.8 cm (1.5 inches) farther away every year. Further back, about 1.4 billion years ago, a day was just under 19 hours. The space scenes are illustrations; the bulge is exaggerated.\n\nSources: de Winter et al., Paleoceanography and Paleoclimatology (2020), via AGU; NASA Goddard and JPL on Apollo laser ranging; Meyers & Malinverno, PNAS (2018), via UW-Madison.",
+ "tags": [
+  "moon",
+  "earth rotation",
+  "length of a day",
+  "tides",
+  "tidal bulge",
+  "dinosaurs",
+  "fossil",
+  "lunar laser ranging",
+  "apollo",
+  "space",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#space",
+  "#moon"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#space",
+   "#moon",
+   "#dinosaurs",
+   "#astronomy",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "big-question",
+  "topic": "why days were shorter: 70 million years ago a day lasted ~23.5 h (rudist clam with daily growth layers, 372 days a year, de Winter 2020); the Moon's tidal bulge is carried ahead by Earth's faster spin, the Moon's pull on it brakes the spin and pushes the Moon outward; Apollo retroreflectors + lasers measure ~3.8 cm (1.5 in) a year; 1.4 billion years ago ~18.7 h (Meyers & Malinverno 2018); payoff 'the Moon is still taking it'",
+  "hook": "number-shock",
+  "idea_source": "viral-shaped (dinosaurs had shorter days: a famous 'impossible' fact made easy with one clam and one brake) + unique angle (the clam's daily layers as the proof, the laser as the measurement); New Year's Eve week: the length of a day; lane cosmos and physics",
+  "lane": "cosmos and physics",
+  "role": "field geologist",
+  "explain": "timeline",
+  "role_visual": "Field-geologist Ved (field cap) at his coloured-pencil field journal with the fossil clam he is studying; then his sly side-eye at the drifting Moon",
+  "styles": [
+   "living-oil-paint",
+   "colored-pencil-journal",
+   "kurzgesagt-flat-cosmos",
+   "light-painting",
+   "graph",
+   "treat:halftone",
+   "counter",
+   "hud",
+   "comic"
+  ],
+  "characters": [
+   "ved"
+  ],
+  "no_cast": "a lone-scientist timeline across 70 million years and space: no town or townspeople in this story (owner 2026-12-29: styles and worlds chosen fresh for each video)",
+  "sources": [
+   "https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/",
+   "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html",
+   "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/",
+   "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day",
+   "https://farside.ph.utexas.edu/teaching/celestial/Celestial/node54.html"
+  ],
+  "humour": {
+   "trend": "long-running US internet phrase 'leaving the group chat', bent to the Moon drifting away (no fresh trend fit naturally; dry and on-topic)",
+   "beat": "side_eye",
+   "scene": 14
+  },
+  "claims": [
+   {
+    "claim": "70 million years ago a day lasted about 23.5 hours; a year had 372 days (daily growth layers in a rudist clam)",
+    "tag": "PROVEN",
+    "source": "https://news.agu.org/press-release/ancient-shell-shows-days-were-half-hour-shorter-70-million-years-ago/"
+   },
+   {
+    "claim": "the Moon recedes about 3.8 cm (1.5 in) a year, measured with lasers bounced off Apollo retroreflectors",
+    "tag": "PROVEN",
+    "source": "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+   },
+   {
+    "claim": "1.4 billion years ago a day lasted just over 18 hours",
+    "tag": "PROVEN",
+    "source": "https://news.wisc.edu/thank-the-moon-for-earths-lengthening-day"
+   },
+   {
+    "claim": "tidal friction: the bulge carried ahead of the Moon brakes Earth's spin and pushes the Moon outward",
+    "tag": "PROVEN",
+    "source": "https://farside.ph.utexas.edu/teaching/celestial/Celestial/node54.html"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "SHORTER *DAYS?*",
+  "title_y": 0.2,
+  "title_size": 160,
+  "max_w": 0.95,
+  "blur": 10,
+  "glow": "#ffd08a",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 1.0,
+  "bg_saturation": 1.15,
+  "tint": [
+   "#3b2c6b",
+   "#ff9e6a"
+  ],
+  "tint_amount": 0.15,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2026-12-30-a/assets/thumb_bg.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.0,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.62,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "cap"
+    }
+   }
+  ]
+ },
+ "music": {
+  "volume": 0.11
+ },
+ "style_override": {
+  "grade": {
+   "enabled": true,
+   "strength": 0.12,
+   "contrast": 0.96
+  }
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "scenes": [
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Seventy million years ago, a day was half an hour *shorter*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s00.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "A DAY WAS HALF AN HOUR *SHORTER*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.15,
+     "size": 100,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Dinosaurs got twenty-three and a half *hours*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s01.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "Late Cretaceous, measured",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.35,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "gold",
+     "text": "23.5-HOUR DAYS",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "We know because of a fossil *clam*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s02.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "the clue",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "gold",
+     "text": "A FOSSIL CLAM",
+     "indian": false
+    }
+   ],
+   "transition": "auto",
+   "sfx": "whoosh",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.4,
+      "zoom": 1.06,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "It grew a new layer every *day*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s03.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.19,
+     "y": 0.97,
+     "h": 0.68,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.7
+      ]
+     ],
+     "look_at": 0.62,
+     "allow_outside_safe": true,
+     "ground": false,
+     "rig_args": {
+      "wear": "cap"
+     }
+    }
+   ],
+   "transition": "auto",
+   "treat": {
+    "type": "halftone",
+    "amount": 0.55
+   }
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "A year held three hundred seventy-two.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s04.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "counter",
+     "from": 1,
+     "to": 372,
+     "count_dur": 1.7,
+     "prefix": "",
+     "suffix": " DAYS",
+     "size": 150,
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.25,
+     "color": "#c0392b",
+     "sfx": "tick"
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "So where did the time go?",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s05.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "zoomblur",
+   "sfx": "whoosh"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "[slow] The *Moon* took it.",
+   "role": "reveal",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s06.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Its pull lifts the oceans into a *bulge*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s07.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "illustrated, bulge exaggerated",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "blue",
+     "text": "OCEAN BULGE",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Earth spins faster, and drags it *ahead*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s08.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "Earth turns in 24 h, the Moon in 27 days",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "blue",
+     "text": "PULLED AHEAD",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "The Moon pulls it back, like a *brake*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s09.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "the Moon's pull on the bulge",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "red",
+     "text": "A BRAKE",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "And that shoves the Moon *away*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s10.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "the spin's energy goes to the Moon",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.15,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "gold",
+     "text": "HIGHER ORBIT",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Astronauts left mirrors up there.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s11.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "Apollo 11, 14 and 15",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.3,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "gold",
+     "text": "APOLLO MIRRORS",
+     "indian": false
+    }
+   ],
+   "transition": "whip",
+   "sfx": "whoosh",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.53
+      ]
+     },
+     {
+      "t": 2.5,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "We bounce *lasers* off them.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s12.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "It drifts an inch and a half every *year*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s13.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "lunar laser ranging",
+     "x": 0.5,
+     "y": 0.13,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "blue",
+     "text": "+3.8 CM A YEAR",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "dur": 1.4,
+   "transition": "auto",
+   "captions": false,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s14.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.86,
+     "h": 0.8,
+     "enter": "none",
+     "rim": [
+      "#8a7ad0",
+      "#9aa0ff"
+     ],
+     "rim_dim": 0.8,
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 1.0,
+    "who": "ved",
+    "text": "The Moon, slowly leaving the *group chat*.",
+    "text_y": 0.2,
+    "sfx": "none"
+   }
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Further back, a day was just *eighteen* and a half hours long.",
+   "caption_y": 0.76,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s15.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto",
+   "sfx": "whoosh",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.03,
+      "focus": [
+       0.53,
+       0.5
+      ]
+     },
+     {
+      "t": 3.2,
+      "zoom": 1.05,
+      "focus": [
+       0.47,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Half an hour, *gone*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s16.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "warm",
+     "x": 0.24,
+     "y": 0.62,
+     "h": 0.5,
+     "enter": "none",
+     "acting": [
+      [
+       "warm",
+       0
+      ]
+     ],
+     "calm": true,
+     "allow_outside_safe": true,
+     "ground": true,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.24,
+       "y": 0.62,
+       "scale": 1.0
+      },
+      {
+       "t": 2.2,
+       "x": 0.36,
+       "y": 0.61,
+       "scale": 0.97,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "transition": "morph",
+   "sfx": "whoosh"
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "And the Moon is still *taking* it.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2026-12-30-a/assets/shot_s17.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto"
+  }
+ ]
+}

@@ -404,3 +404,17 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   downloaded it, and the shared egress IP had used up the anonymous API quota. Plain `resolve/main/<file>` downloads still worked.
 - **Rule:** section 0 runs `bash scripts/fetch_whisper.sh` (direct file downloads into the HF cache, with retries) and every
   render runs with `HF_HUB_OFFLINE=1`, so the API is never asked again in the run.
+
+## 2026-12-30: caught before posting (12-30-a, "A day used to be 30 minutes shorter. The Moon took it")
+- **What:** (1) the voice check heard "dragging that bulge ahead" as "bulger head" (dry voice, step 3.3): reworded to
+  "and drags it ahead"; (2) sentences ending on "...nineteen hours." left the final syllable 15-20 dB under the line in the
+  dry take (weak-syllable 7-9% through the mix): "...eighteen and a half hours long." measured 0%; (3) the master measured
+  +1.8 dBTP after AAC (`ears:` printed "? LUFS, true peak ?", so nothing flagged it): fixed with `volume=0.6dB,alimiter=
+  limit=0.72` on out/scenes/mix.wav before the mux (-14.5 LUFS, -2 dBTP); (4) graphcheck's Ved box treated a character's
+  `y` as his feet, but the renderer places characters by their centre (feet at y + 0.485 h): the contact-shadow check was
+  reading his waist; fixed in autopilot/graphcheck.py `_ved_box`; (5) a hud chip "MIRRORS ON THE MOON" ran past both frame
+  edges (keep hud text to ~14 characters); (6) laser bloom at full resolution in float64 took 3.6 s a frame: blur at 1/4
+  size (0.3 s).
+- **Rule:** end lines on a strong open syllable, not a fading "-ours."; measure true peak with
+  `ffmpeg -af ebur128=peak=true` on every final.mp4 when `ears:` shows "?"; hud chips <= ~14 characters; blur glow
+  layers at quarter size in float32.

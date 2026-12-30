@@ -1,0 +1,155 @@
+{
+ "lines": [
+  {
+   "scene": 0,
+   "say": "Seventy million years ago, a day was half an hour *shorter*.",
+   "heard": "70 million years ago, a day was half an hour shorter.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 1,
+   "say": "Dinosaurs got twenty-three and a half *hours*.",
+   "heard": "Dinosaurs got 23 and a half hours.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 2,
+   "say": "We know because of a fossil *clam*.",
+   "heard": "We know because of a fossil clam.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 3,
+   "say": "It grew a new layer every *day*.",
+   "heard": "It grew a new layer, every day.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 4,
+   "say": "A year held three hundred seventy-two.",
+   "heard": "A year held, 372.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 5,
+   "say": "So where did the time go?",
+   "heard": "So where did the time go?",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 6,
+   "say": "[slow] The *Moon* took it.",
+   "heard": "The moon took it.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 7,
+   "say": "Its pull lifts the oceans into a *bulge*.",
+   "heard": "its pull lifts the oceans into a bulge.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 8,
+   "say": "Earth spins faster, and drags it *ahead*.",
+   "heard": "Earth spins faster and drags it ahead.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 9,
+   "say": "The Moon pulls it back, like a *brake*.",
+   "heard": "The moon pulls it back, like a brake.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 10,
+   "say": "And that shoves the Moon *away*.",
+   "heard": "and that shoves the moon away.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 11,
+   "say": "Astronauts left mirrors up there.",
+   "heard": "Astronauts left mirrors up there.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 12,
+   "say": "We bounce *lasers* off them.",
+   "heard": "We bounce lasers off them.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 13,
+   "say": "It drifts an inch and a half every *year*.",
+   "heard": "It drifts an inch and a half every year.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 15,
+   "say": "Further back, a day was just *eighteen* and a half hours long.",
+   "heard": "Further back, a day was just 18 and a half hours long.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 16,
+   "say": "Half an hour, *gone*.",
+   "heard": "Half an hour gone.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 17,
+   "say": "And the Moon is still *taking* it.",
+   "heard": "and the moon is still taking it.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "sig_windows": [
+  3.687,
+  3.674,
+  3.582,
+  3.507,
+  3.418,
+  3.498,
+  3.535,
+  3.568,
+  3.494,
+  3.518,
+  3.546,
+  3.56
+ ],
+ "pass": true
+}

@@ -1,0 +1,1042 @@
+{
+ "L1_idea": {
+  "idea": "why a day used to be half an hour shorter: the Moon is braking Earth's spin",
+  "domain": "space",
+  "format": "question",
+  "mood": "Awe",
+  "alt_mood": "Dreamlike"
+ },
+ "L2_concept": {
+  "angle": "one concrete analogy that makes the hard part easy",
+  "hook_question": "Why does nobody tell you this about why a day used to be half an hour shorter: the Moon is braking Earth's spin?"
+ },
+ "home_style": {
+  "id": "explainer:cosmos-ambient-odyssey",
+  "name": "Ambient Cosmos Odyssey"
+ },
+ "beats": [
+  {
+   "role": "scene",
+   "purpose": "scene 0",
+   "line": "Seventy million years ago, a day was half an hour *shorter*.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:living-oil-paint",
+    "name": "Living Oil Paint: the coast in oriented strokes with impasto light",
+    "source": "Style Atlas",
+    "why": "70 million years ago and today, the same coast: a painted past reads as deep time, the loop returns to it"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "painted",
+    "mood": "",
+    "techniques": [
+     "Impasto relief light"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 1",
+   "line": "Dinosaurs got twenty-three and a half *hours*.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:living-oil-paint",
+    "name": "Living Oil Paint: the coast in oriented strokes with impasto light",
+    "source": "Style Atlas",
+    "why": "70 million years ago and today, the same coast: a painted past reads as deep time, the loop returns to it"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "painted",
+    "mood": "",
+    "techniques": [
+     "Impasto relief light"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 2",
+   "line": "We know because of a fossil *clam*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:colored-pencil",
+    "name": "Coloured-pencil naturalist's field journal",
+    "source": "Style Atlas",
+    "why": "a fossil studied by a field scientist: hatching, graphite outline, handwritten notes"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "layered-paper",
+    "mood": "",
+    "techniques": [
+     "Paper tooth, hatching"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 3",
+   "line": "It grew a new layer every *day*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:colored-pencil",
+    "name": "Coloured-pencil naturalist's field journal + treat:halftone with Ved",
+    "source": "Style Atlas",
+    "why": "Ved changes style with the journal"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "layered-paper",
+    "mood": "",
+    "techniques": [
+     "Paper tooth, hatching"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 4",
+   "line": "A year held three hundred seventy-two.",
+   "mood": "",
+   "style": {
+    "id": "lemo:colored-pencil",
+    "name": "Coloured-pencil naturalist's field journal",
+    "source": "Style Atlas",
+    "why": "a fossil studied by a field scientist: hatching, graphite outline, handwritten notes"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "layered-paper",
+    "mood": "",
+    "techniques": [
+     "Paper tooth, hatching"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 5",
+   "line": "So where did the time go?",
+   "mood": "",
+   "style": {
+    "id": "explainer:kurzgesagt-cosmos",
+    "name": "Flat-vector space (Kurzgesagt-style grammar, our own drawing)",
+    "source": "Style Atlas",
+    "why": "the mechanism needs a clean diagram from above the pole: flat bodies, one light, arrows"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 6",
+   "line": "[slow] The *Moon* took it.",
+   "mood": "",
+   "style": {
+    "id": "explainer:kurzgesagt-cosmos",
+    "name": "Flat-vector space (Kurzgesagt-style grammar, our own drawing)",
+    "source": "Style Atlas",
+    "why": "the mechanism needs a clean diagram from above the pole: flat bodies, one light, arrows"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 7",
+   "line": "Its pull lifts the oceans into a *bulge*.",
+   "mood": "",
+   "style": {
+    "id": "explainer:kurzgesagt-cosmos",
+    "name": "Flat-vector space (Kurzgesagt-style grammar, our own drawing)",
+    "source": "Style Atlas",
+    "why": "the mechanism needs a clean diagram from above the pole: flat bodies, one light, arrows"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 8",
+   "line": "Earth spins faster, and drags it *ahead*.",
+   "mood": "",
+   "style": {
+    "id": "explainer:kurzgesagt-cosmos",
+    "name": "Flat-vector space (Kurzgesagt-style grammar, our own drawing)",
+    "source": "Style Atlas",
+    "why": "the mechanism needs a clean diagram from above the pole: flat bodies, one light, arrows"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 9",
+   "line": "The Moon pulls it back, like a *brake*.",
+   "mood": "",
+   "style": {
+    "id": "explainer:kurzgesagt-cosmos",
+    "name": "Flat-vector space (Kurzgesagt-style grammar, our own drawing)",
+    "source": "Style Atlas",
+    "why": "the mechanism needs a clean diagram from above the pole: flat bodies, one light, arrows"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 10",
+   "line": "And that shoves the Moon *away*.",
+   "mood": "",
+   "style": {
+    "id": "explainer:kurzgesagt-cosmos",
+    "name": "Flat-vector space (Kurzgesagt-style grammar, our own drawing)",
+    "source": "Style Atlas",
+    "why": "the mechanism needs a clean diagram from above the pole: flat bodies, one light, arrows"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 11",
+   "line": "Astronauts left mirrors up there.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:light-painting",
+    "name": "Light painting: a long exposure at a mountain observatory",
+    "source": "Style Atlas",
+    "why": "the measurement is light itself: star trails and a laser drawn as glowing strokes"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Emission + bloom"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 12",
+   "line": "We bounce *lasers* off them.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:light-painting",
+    "name": "Light painting: a long exposure at a mountain observatory",
+    "source": "Style Atlas",
+    "why": "the measurement is light itself: star trails and a laser drawn as glowing strokes"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Emission + bloom"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 13",
+   "line": "It drifts an inch and a half every *year*.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:light-painting",
+    "name": "Light painting: a long exposure at a mountain observatory",
+    "source": "Style Atlas",
+    "why": "the measurement is light itself: star trails and a laser drawn as glowing strokes"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Emission + bloom"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 14",
+   "line": "comic beat: side-eye",
+   "mood": "",
+   "style": {
+    "id": "codeanim:light-painting",
+    "name": "Ved's flat 2D side-eye over the defocused light-painting plate",
+    "source": "Style Atlas",
+    "why": "comic beat: a character cut-away, lit flat"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 15",
+   "line": "Further back, a day was just *eighteen* and a half hours long.",
+   "mood": "",
+   "style": {
+    "id": "house:graph",
+    "name": "/graph minimal line graph",
+    "source": "Style Atlas",
+    "why": "one number through deep time"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 16",
+   "line": "Half an hour, *gone*.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:living-oil-paint",
+    "name": "Living Oil Paint: the coast in oriented strokes with impasto light",
+    "source": "Style Atlas",
+    "why": "70 million years ago and today, the same coast: a painted past reads as deep time, the loop returns to it"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "painted",
+    "mood": "",
+    "techniques": [
+     "Impasto relief light"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 17",
+   "line": "And the Moon is still *taking* it.",
+   "mood": "",
+   "style": {
+    "id": "codeanim:living-oil-paint",
+    "name": "Living Oil Paint: the coast in oriented strokes with impasto light",
+    "source": "Style Atlas",
+    "why": "70 million years ago and today, the same coast: a painted past reads as deep time, the loop returns to it"
+   },
+   "ved": {
+    "wear": "headset",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "painted",
+    "mood": "",
+    "techniques": [
+     "Impasto relief light"
+    ]
+   },
+   "transition_out": {
+    "kind": "smooth",
+    "engine": "morph",
+    "name": "morph / match cut",
+    "sound": "swoosh_soft",
+    "globe_distance": 19.9
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  }
+ ],
+ "sound": {
+  "voice": "Ved, bm_lewis (never changes)",
+  "music": {
+   "palette": "wonder",
+   "note": "the channel's key and tempo family stay; the palette follows the topic and mood",
+   "duck_under_voice_db": -10
+  },
+  "mix": "voice first (~-14 LUFS), music ducked 8-12 dB, small sounds just audible, major sounds on stressed words"
+ },
+ "checks": {
+  "style_families": 4,
+  "has_3d": true,
+  "has_2d": true,
+  "ved_shot_kinds": 7,
+  "gates": [
+   "director gate (world, style mix, Ved angles)",
+   "autopilot qa sheets",
+   "ears / loudness",
+   "voice check",
+   "postcheck after upload"
+  ]
+ },
+ "publish": "autopilot schedule (heatmap time), thumbnail 10 min after publishedAt, Reel at the YouTube time",
+ "styles_chosen": {
+  "oil": "codeanim:living-oil-paint",
+  "pencil": "lemo:colored-pencil",
+  "cosmos": "explainer:kurzgesagt-cosmos",
+  "laser": "codeanim:light-painting",
+  "graph": "house:graph",
+  "beat": "codeanim:light-painting"
+ }
+}

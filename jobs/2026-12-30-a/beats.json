@@ -1,0 +1,110 @@
+[
+ {
+  "role": "hook",
+  "purpose": "oil",
+  "line": "Seventy million years ago, a day was half an hour *shorter*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "history",
+  "purpose": "oil",
+  "line": "Dinosaurs got twenty-three and a half *hours*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "pencil",
+  "line": "We know because of a fossil *clam*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "process",
+  "purpose": "pencil",
+  "line": "It grew a new layer every *day*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "pencil",
+  "line": "A year held three hundred seventy-two.",
+  "mood": "wonder"
+ },
+ {
+  "role": "twist",
+  "purpose": "cosmos",
+  "line": "So where did the time go?",
+  "mood": "wonder"
+ },
+ {
+  "role": "twist",
+  "purpose": "cosmos",
+  "line": "[slow] The *Moon* took it.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "cosmos",
+  "line": "Its pull lifts the oceans into a *bulge*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "cosmos",
+  "line": "Earth spins faster, and drags it *ahead*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "cosmos",
+  "line": "The Moon pulls it back, like a *brake*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "space",
+  "purpose": "cosmos",
+  "line": "And that shoves the Moon *away*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "laser",
+  "line": "Astronauts left mirrors up there.",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "laser",
+  "line": "We bounce *lasers* off them.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "laser",
+  "line": "It drifts an inch and a half every *year*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "comedy",
+  "purpose": "beat",
+  "line": "comic beat",
+  "mood": "wonder"
+ },
+ {
+  "role": "history",
+  "purpose": "graph",
+  "line": "Further back, a day was under *nineteen* hours.",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "oil",
+  "line": "Half an hour, *gone*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "oil",
+  "line": "And the Moon is still *taking* it.",
+  "mood": "wonder"
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "source": "2026-12-30-a shots/cues.py (library takes)",
+ "from": null,
+ "to": null,
+ "cues": [
+  {
+   "t": 0.95,
+   "sfx": "chime",
+   "gain": 0.3
+  }
+ ]
+}

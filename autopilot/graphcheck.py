@@ -255,7 +255,8 @@ def _ved_box(scene):
         if l.get("type") == "character" and l.get("id") == "ved":
             h = float(l.get("h", 0.4))
             x, y = float(l.get("x", 0.5)), float(l.get("y", 0.68))
-            return (x - h * 0.22, y - h, x + h * 0.22, min(1.0, y))
+            # the renderer places a character by its centre: feet at y + 0.485 h (scene.py ground shadow), head at y - 0.5 h
+            return (x - h * 0.22, max(0.0, y - h * 0.5), x + h * 0.22, min(1.0, y + h * 0.485))
     return None
 
 

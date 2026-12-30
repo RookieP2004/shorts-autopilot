@@ -162,6 +162,9 @@ fresh topics of the same kind; pick one only if it wins on the topic rule (uniqu
 - [scale-shock] A hippo can weigh as much as 3 cars · scale-shock companion to the Escobar hippos Short, runner-up 2026-11-20 · https://en.wikipedia.org/wiki/Hippopotamus
 
 ## Wide-spread backlog (owner, 2026-11-22): pick across lanes
+- [scale-shock | cosmos and physics] One day the Moon will look smaller than today: total solar eclipses run out in ~600 million years (Moon drifting 3.8 cm/yr) · runner-up 2026-12-30 · verify
+- [wild-story | history's wild stories] The leap second nobody wants: Earth's spin wobbles, 2029 may need the first ever negative leap second (Agnew, Nature 2024) · runner-up 2026-12-30 · verify
+- [big-question | animals and nature] Corals and clams are calendars: daily growth bands that record ancient days · runner-up 2026-12-30 · verify
 - [build-it | human upgrades] How to build the perfect soldier · training, sleep, genetics, exoskeletons, the limits; documentary, never a doping how-to · verify
 - [build-it | human upgrades] How to build the perfect fighter · reach, fast-twitch fibres, chin, cardio, reaction time; what each costs · verify
 - [build-it | human upgrades] How to build the perfect sprinter · Bolt's stride maths, tendon springs, why taller isn't always faster · verify

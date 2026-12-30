@@ -1,0 +1,85 @@
+{
+  "hook": {
+    "voice_s": 0.04,
+    "first_sound_s": 3.95,
+    "ok": true
+  },
+  "pace": {
+    "scene_cv": 0.22,
+    "breath_s": 3.6,
+    "ok": false
+  },
+  "camera": {
+    "moves": [],
+    "ok": false
+  },
+  "sound_transitions": {
+    "cuts": 17,
+    "carried_by_sound": 5,
+    "ok": true
+  },
+  "silences": {
+    "at": [
+      [
+        3.3,
+        0.4
+      ],
+      [
+        8.4,
+        0.4
+      ],
+      [
+        16.5,
+        0.35
+      ],
+      [
+        22.3,
+        0.35
+      ],
+      [
+        24.85,
+        0.35
+      ],
+      [
+        33.85,
+        1.4
+      ],
+      [
+        40.35,
+        0.4
+      ]
+    ],
+    "ok": true
+  },
+  "reading": {
+    "too_short": [
+      {
+        "scene": 2,
+        "type": "hud",
+        "text": "A FOSSIL CLAM",
+        "seen": 1.32,
+        "need": 1.41
+      },
+      {
+        "scene": 10,
+        "type": "hud",
+        "text": "HIGHER ORBIT",
+        "seen": 1.22,
+        "need": 1.41
+      }
+    ],
+    "ok": false
+  },
+  "black_frames": {
+    "spans": [],
+    "ok": true
+  },
+  "motion": {
+    "frozen": [],
+    "ok": true
+  },
+  "stings": [],
+  "score": 5,
+  "of": 8,
+  "gate": []
+}
