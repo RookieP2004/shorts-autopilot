@@ -322,7 +322,8 @@ def main(argv=None):
             print(f"  {s['id']:30s} {s['status']:8s} eps {len(s['episodes'])}/{s['planned']} "
                   f"qualified={s.get('qualified')} score={s.get('score')} styles={','.join(s['styles'])}")
     elif a.cmd == "pilot":
-        cast = dict(x.split("=", 1) for x in (a.cast or "").split(",") if "=" in x)
+        # split only at a comma that starts a new "Name=" (a blended voice "a:0.5,b:0.5" keeps its comma)
+        cast = dict(x.split("=", 1) for x in re.split(r",\s*(?=[^,=:]+=)", a.cast or "") if "=" in x)
         print(add_pilot(a.job, a.title, a.logline, [x.strip() for x in a.styles.split(",") if x.strip()], a.planned,
                         a.narrator, {k.strip(): v.strip() for k, v in cast.items()}))
     elif a.cmd == "voices":

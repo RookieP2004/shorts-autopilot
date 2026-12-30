@@ -1,0 +1,30 @@
+{
+ "running": null,
+ "series": [
+  {
+   "id": "the-drowned-light",
+   "title": "The Drowned Light",
+   "logline": "A pearl diver whose crew cut her rope sinks into a deep that lights up, remembers her face, and has waited a hundred years for her.",
+   "styles": [
+    "lemo:shadow-puppet",
+    "lemo:firefly-pointillism"
+   ],
+   "planned": 5,
+   "narrator": "bf_lily:0.6,af_nova:0.4",
+   "cast": {
+    "Brannoc": "am_onyx",
+    "The Deep": "bf_emma:0.5,af_river:0.5"
+   },
+   "status": "pilot",
+   "pilot_job": "2026-12-30-b",
+   "episodes": [
+    {
+     "n": 1,
+     "job": "2026-12-30-b"
+    }
+   ],
+   "qualified": null,
+   "score": 0.0
+  }
+ ]
+}

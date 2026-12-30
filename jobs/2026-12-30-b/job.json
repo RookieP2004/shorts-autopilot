@@ -1,0 +1,494 @@
+{
+ "id": "2026-12-30-b",
+ "title": "timing pass",
+ "speaker": "ved",
+ "privacy": "private",
+ "scenes": [
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "The day I found the moon pearl, my own crew cut my rope.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "I was the youngest diver on the *Gull*.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "And never, ever lucky.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Nobody on that boat expected me to find anything.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Then my hand closed on something *warm*.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Hand it up, girl.",
+   "voice": {
+    "voice": "am_onyx",
+    "engine": "delivery",
+    "lang": "en-us",
+    "delivery_scale": 1.15
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "I found it. It's *mine*.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Then keep it... down there.",
+   "voice": {
+    "voice": "am_onyx",
+    "engine": "delivery",
+    "lang": "en-us",
+    "delivery_scale": 1.15
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "One cut. And the ocean *took* me.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "I sank past the sunlight, into the black.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "My chest burned.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "I counted my last heartbeats.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Then the pearl went warm... and I could *breathe*.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "[slow] And the dark... lit up.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "role": "reveal",
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Down here, three of every four creatures make their own light.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Cold light.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Chemistry, burning without fire.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "And every one of them was swimming the same way.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "Toward a city at the bottom of the sea.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "In its temple, a face of light was waiting.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "[slow] It was *my* face.",
+   "voice": {
+    "voice": "bf_lily:0.6,af_nova:0.4",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.12
+   },
+   "role": "reveal",
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "You're late, Mira.",
+   "voice": {
+    "voice": "bf_emma:0.5,af_river:0.5",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.0
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  },
+  {
+   "pad": 0.12,
+   "lead": 0.04,
+   "say": "We've waited a hundred years.",
+   "voice": {
+    "voice": "bf_emma:0.5,af_river:0.5",
+    "engine": "delivery",
+    "lang": "en-gb",
+    "delivery_scale": 1.0
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1,
+     "h": 1,
+     "color": "#222"
+    }
+   ]
+  }
+ ],
+ "meta": {}
+}

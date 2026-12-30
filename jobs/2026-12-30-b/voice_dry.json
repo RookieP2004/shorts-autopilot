@@ -1,0 +1,208 @@
+{
+ "lines": [
+  {
+   "scene": 0,
+   "say": "The day I found the moon pearl, my own crew cut my rope.",
+   "heard": "The day I found the moon pearl, my own crew cut my rope.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 1,
+   "say": "I was the youngest diver on the *Gull*.",
+   "heard": "I was the youngest diver on the gull.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 2,
+   "say": "And never, ever lucky.",
+   "heard": "and never ever lucky.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 3,
+   "say": "Nobody on that boat expected me to find anything.",
+   "heard": "Nobody on that boat expected me to find anything.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 4,
+   "say": "Then my hand closed on something *warm*.",
+   "heard": "Then my hand closed on something warm.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 5,
+   "say": "Hand it up, girl.",
+   "heard": "Hand it up, girl.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 6,
+   "say": "I found it. It's *mine*.",
+   "heard": "I found it. It's mine.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 7,
+   "say": "Then keep it... down there.",
+   "heard": "then keep it down there.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 8,
+   "say": "One cut. And the ocean *took* me.",
+   "heard": "One cut, and the ocean took me.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 9,
+   "say": "I sank past the sunlight, into the black.",
+   "heard": "I sank past the sunlight into the black.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 10,
+   "say": "My chest burned.",
+   "heard": "My chest burned.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 11,
+   "say": "I counted my last heartbeats.",
+   "heard": "I counted my last heartbeats.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 12,
+   "say": "Then the pearl went warm... and I could *breathe*.",
+   "heard": "Then the pearl went warm, and I could breathe.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 13,
+   "say": "[slow] And the dark... lit up.",
+   "heard": "and the dark lit up.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 14,
+   "say": "Down here, three of every four creatures make their own light.",
+   "heard": "Down here, three of every four creatures make their own light.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 15,
+   "say": "Cold light.",
+   "heard": "Cold light",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 16,
+   "say": "Chemistry, burning without fire.",
+   "heard": "Chemistry burning without fire.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 17,
+   "say": "And every one of them was swimming the same way.",
+   "heard": "And every one of them was swimming the same way.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 18,
+   "say": "Toward a city at the bottom of the sea.",
+   "heard": "toward a city at the bottom of the sea.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 19,
+   "say": "In its temple, a face of light was waiting.",
+   "heard": "In its temple, a face of light was waiting.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 20,
+   "say": "[slow] It was *my* face.",
+   "heard": "It was my face.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 21,
+   "say": "You're late, Mira.",
+   "heard": "You're late, Mira.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 22,
+   "say": "We've waited a hundred years.",
+   "heard": "We've waited a hundred years.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "sig_windows": [
+  3.551,
+  3.61,
+  3.644,
+  3.674,
+  3.652,
+  3.706,
+  3.672,
+  3.696,
+  3.671,
+  3.689,
+  3.7,
+  3.712,
+  3.646,
+  3.595,
+  3.554,
+  3.637,
+  3.715
+ ],
+ "pass": true
+}
