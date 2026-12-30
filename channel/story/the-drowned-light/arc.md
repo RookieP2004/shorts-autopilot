@@ -19,7 +19,7 @@ Original story (no source copied). A fictional island sea; no real culture's myt
 ## Episodes (planned: 5)
 1. **The Cut Rope** (pilot): Lena finds the moon pearl; Brannoc demands it, she refuses, he cuts her rope. She sinks,
    the pearl lets her breathe, the dark lights up, the light-makers lead her to a drowned city whose temple shows her
-   own face. "You're late, Lena. We've waited a hundred years." PART 2 · TOMORROW.
+   own face. "You came back, Lena. We've waited a hundred years." PART 2 · TOMORROW.
 2. **The Keepers:** the light-makers are the drowned city's last people, turned to light; the pearl is their
    breath-stone, lost a hundred years ago by a diver with her face (her great-grandmother?). Hook: Brannoc's anchor
    comes down through the city, looking for the pearl.
@@ -32,8 +32,8 @@ Original story (no source copied). A fictional island sea; no real culture's myt
 
 ## Voices (locked when registered)
 - Narrator (Lena, first person, also her spoken lines): `bf_lily:0.6,af_nova:0.4`
-- Captain Brannoc: `am_onyx`
-- The Deep (the temple's voice): `bf_emma:0.5,af_river:0.5`
+- Captain Brannoc: `bm_george` (changed before posting, owner 12-30: am_onyx at the slow landing pace sounded robotic)
+- The Deep (the temple's voice): `af_kore` (changed before posting: the bf_emma/af_river blend was flat, ~6 semitones of pitch range vs ~15)
 
 ## Ved's cameo
 Every episode, once, 1-2 s, in the background, in that shot's style and dressed for the world, never speaking or

@@ -33,7 +33,7 @@
   "format": "story-pilot",
   "series": "the-drowned-light",
   "episode": 1,
-  "topic": "story pilot 'The Drowned Light' part 1: pearl diver Lena finds the moon pearl, Captain Brannoc cuts her rope, the pearl lets her breathe, the deep lights up (3 in 4 open-ocean animals glow, Martini & Haddock 2017; cold chemical light) and leads her to a drowned city whose temple shows her own face: 'You're late, Lena. We've waited a hundred years.'",
+  "topic": "story pilot 'The Drowned Light' part 1: pearl diver Lena finds the moon pearl, Captain Brannoc cuts her rope, the pearl lets her breathe, the deep lights up (3 in 4 open-ocean animals glow, Martini & Haddock 2017; cold chemical light) and leads her to a drowned city whose temple shows her own face: 'You came back, Lena. We've waited a hundred years.'",
   "hook": "danger line (betrayal) in the first second",
   "idea_source": "story day (Wednesday pilot, docs/story-days.md): original myth-like tale built to continue, a betrayal + a mystery that ends on a cliffhanger",
   "lane": "story (Wednesday pilot)",
@@ -53,11 +53,11 @@
   ],
   "voices": {
    "lena": "bf_lily:0.6,af_nova:0.4",
-   "brannoc": "am_onyx",
-   "the deep": "bf_emma:0.5,af_river:0.5"
+   "brannoc": "bm_george",
+   "the deep": "af_kore"
   },
   "no_cast": "a story film with its own puppets and characters (story-days rules): no townspeople",
-  "overrides": "one-off: the storyteller's delivery_scale 1.12 and Brannoc's 1.25 (the pace gate's 2.6 words/s); the deep world keeps a dim teal water column (the dark-frame gate); house grade off (the two lemo looks carry their own grade; the grade crushed the deep to black); max_duration 60 for this story film (story-days: episodes are 45-60 s)",
+  "overrides": "one-off: the storyteller's delivery_scale 1.12 and the cast's 1.25 / 1.1 (lifting the slow 'landing' pace to a natural x1.0 / x0.88; the pace gate's 2.6 words/s); the deep world keeps a dim teal water column (the dark-frame gate); house grade off (the two lemo looks carry their own grade; the grade crushed the deep to black); max_duration 60 for this story film (story-days: episodes are 45-60 s)",
   "sources": [
    "https://www.nature.com/articles/srep45750",
    "https://www.mbari.org/?p=86796",
@@ -356,11 +356,11 @@
   {
    "pad": 0.12,
    "lead": 0.04,
-   "say": "Give it here, girl. Now.",
+   "say": "Give it here, girl, now!",
    "voice": {
-    "voice": "am_onyx",
+    "voice": "bm_george",
     "engine": "delivery",
-    "lang": "en-us",
+    "lang": "en-gb",
     "delivery_scale": 1.25
    },
    "caption_y": 0.8,
@@ -387,7 +387,7 @@
       ]
      },
      {
-      "t": 3.1,
+      "t": 2.133,
       "zoom": 1.0,
       "focus": [
        0.485,
@@ -446,10 +446,10 @@
    "lead": 0.04,
    "say": "Then keep it... down there.",
    "voice": {
-    "voice": "am_onyx",
+    "voice": "bm_george",
     "engine": "delivery",
-    "lang": "en-us",
-    "delivery_scale": 1.15
+    "lang": "en-gb",
+    "delivery_scale": 1.25
    },
    "caption_y": 0.8,
    "layers": [
@@ -475,7 +475,7 @@
       ]
      },
      {
-      "t": 2.733,
+      "t": 2.933,
       "zoom": 1.0,
       "focus": [
        0.485,
@@ -1076,12 +1076,12 @@
   {
    "pad": 0.12,
    "lead": 0.04,
-   "say": "You're late, Lena.",
+   "say": "You came back, Lena.",
    "voice": {
-    "voice": "bf_emma:0.5,af_river:0.5",
+    "voice": "af_kore",
     "engine": "delivery",
     "lang": "en-gb",
-    "delivery_scale": 1.0
+    "delivery_scale": 1.1
    },
    "caption_y": 0.8,
    "layers": [
@@ -1107,7 +1107,7 @@
       ]
      },
      {
-      "t": 1.9,
+      "t": 1.533,
       "zoom": 1.0,
       "focus": [
        0.485,
@@ -1122,10 +1122,10 @@
    "lead": 0.04,
    "say": "We've waited a hundred years.",
    "voice": {
-    "voice": "bf_emma:0.5,af_river:0.5",
+    "voice": "af_kore",
     "engine": "delivery",
     "lang": "en-gb",
-    "delivery_scale": 1.0
+    "delivery_scale": 1.1
    },
    "caption_y": 0.8,
    "layers": [
@@ -1151,7 +1151,7 @@
       ]
      },
      {
-      "t": 2.633,
+      "t": 2.067,
       "zoom": 1.1,
       "focus": [
        0.515,

@@ -433,3 +433,8 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   dark emissive look sets `style_override.grade.enabled: false` and keeps a dim water/sky column (< 80% of pixels under
   luma 26); graphcheck accepts dict treats; write plan.json as built (plan_as_built.py) before graphcheck; true peak is
   measured on every final and fixed on out/scenes/mix.wav (`volume=0.6dB,alimiter=limit=0.72`) before the mux.
+- **Owner, 12-30 (after the first cut):** "the other voices are too robotic". **Cause:** the delivery rules give the last
+  two lines of each voice the slow landing pace (x0.80) and a 0.95 s hold, so a two-line character spoke only at x0.80
+  with a held gap; a blended voice (bf_emma+af_river) had ~6 semitones of pitch range vs ~15 for a single voice.
+  **Rule:** story cast lines run at a natural x0.9-1.0 (delivery_scale ~1.25 for two-line characters); pick cast voices
+  by measured pitch range (>= 12 st) and Whisper; no blends for the cast; keep each spoken line in one take.

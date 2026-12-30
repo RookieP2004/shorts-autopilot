@@ -42,8 +42,8 @@
   },
   {
    "scene": 5,
-   "say": "Give it here, girl. Now.",
-   "heard": "Give it here, girl.  Now...",
+   "say": "Give it here, girl, now!",
+   "heard": "Give it here, girl now.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -59,7 +59,7 @@
   {
    "scene": 7,
    "say": "Then keep it... down there.",
-   "heard": "then keep it down there.",
+   "heard": "Then keep it... down there.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -170,8 +170,8 @@
   },
   {
    "scene": 21,
-   "say": "You're late, Lena.",
-   "heard": "You're late, Lena.",
+   "say": "You came back, Lena.",
+   "heard": "You came back, Lena.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -186,24 +186,23 @@
   }
  ],
  "sig_windows": [
-  3.601,
-  3.6,
-  3.693,
-  3.674,
-  3.667,
-  3.794,
-  3.773,
-  3.734,
-  3.63,
-  3.677,
-  3.666,
   3.611,
-  3.649,
-  3.681,
-  3.681,
+  3.596,
+  3.688,
+  3.73,
+  3.659,
+  3.721,
+  3.663,
   3.634,
-  3.737,
-  3.652
+  3.625,
+  3.676,
+  3.664,
+  3.681,
+  3.552,
+  3.596,
+  3.491,
+  3.631,
+  3.693
  ],
  "pass": true
 }

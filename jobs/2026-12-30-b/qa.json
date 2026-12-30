@@ -25,11 +25,8 @@
   "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
  },
  "problems": [
-  "fixed: 38-40 s the '76% GLOW' chip touched the shot's '3 IN 4 GLOW' text (chip now leaves at 1.55 s)",
-  "fixed: 49-59 s captions sat on Lena's figure in the temple (moved her left and up)",
-  "fixed: 37 s chip overlapped the watermark (moved to y 0.165)",
-  "fixed: deep shots crushed to black by the house grade (grade off for this film)",
-  "open (graphcheck red, 14 of 444): the firefly-pointillism deep (s09-s12, s15, s16, s21) measures low contrast / bloom (small glowing points on dark water: p95-p5 luma 0.17-0.35 vs 0.45); raising it fights the dark-frame gate and the medium itself; s04/s08 hide texture 3.3-3.7 (want 5); s08 dark water saturation 0.69; Ved's cameo contact shadow on the wall"
+  "fixed (owner 12-30): Brannoc and The Deep sounded robotic: new voices bm_george / af_kore at a natural pace (were am_onyx and a flat blend at the slow landing pace)",
+  "open: graphcheck reds in the firefly deep (contrast/bloom), see earlier notes"
  ],
  "soft_runs": [],
  "note": "story film (lemo shadow-puppet + firefly-pointillism): the November bar is read as polish, not as a town set"

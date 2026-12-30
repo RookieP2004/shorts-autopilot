@@ -27,14 +27,14 @@ J = f"jobs/{ID}/"
 A = J + "assets/"
 TIMING = "--timing" in sys.argv
 P = dict(pad=0.12, lead=0.04)
-LANG = {"nia": "en-gb", "brannoc": "en-us", "deep": "en-gb"}
+LANG = {"nia": "en-gb", "brannoc": "en-gb", "deep": "en-gb"}
 CARD_DUR = 1.3
 
 
-SCALE = {"nia": 1.12, "brannoc": 1.25, "deep": 1.0}   # one-off: the storyteller tells it a little brisker (pace gate)
+SCALE = {"nia": 1.12, "brannoc": 1.25, "deep": 1.1}   # owner 12-30: the cast sounded robotic at the slow "landing" pace   # one-off: the storyteller tells it a little brisker (pace gate)
 
 
-LINE_SCALE = {7: 1.15}       # "Then keep it... down there." blurs "keep" above x1.15
+LINE_SCALE = {}
 
 
 def voice(who, i=None):
@@ -108,7 +108,7 @@ job = {"id": ID, "title": "My own crew cut my rope. The deep remembered my face 
                 "topic": "story pilot 'The Drowned Light' part 1: pearl diver Lena finds the moon pearl, Captain "
                          "Brannoc cuts her rope, the pearl lets her breathe, the deep lights up (3 in 4 open-ocean "
                          "animals glow, Martini & Haddock 2017; cold chemical light) and leads her to a drowned city "
-                         "whose temple shows her own face: 'You're late, Lena. We've waited a hundred years.'",
+                         "whose temple shows her own face: 'You came back, Lena. We've waited a hundred years.'",
                 "hook": "danger line (betrayal) in the first second",
                 "idea_source": "story day (Wednesday pilot, docs/story-days.md): original myth-like tale built to "
                                "continue, a betrayal + a mystery that ends on a cliffhanger",
@@ -118,9 +118,9 @@ job = {"id": ID, "title": "My own crew cut my rope. The deep remembered my face 
                                "cloth (scene 1, ~2 s)",
                 "styles": ["lemo:shadow-puppet", "lemo:firefly-pointillism", "treat:riso (cameo scene, light)"],
                 "characters": ["lena (narrator)", "brannoc", "the deep", "ved (cameo)"],
-                "voices": {"lena": "bf_lily:0.6,af_nova:0.4", "brannoc": "am_onyx", "the deep": "bf_emma:0.5,af_river:0.5"},
+                "voices": {"lena": "bf_lily:0.6,af_nova:0.4", "brannoc": "bm_george", "the deep": "af_kore"},
                 "no_cast": "a story film with its own puppets and characters (story-days rules): no townspeople",
-                "overrides": "one-off: the storyteller's delivery_scale 1.12 and Brannoc's 1.25 (the pace gate's "
+                "overrides": "one-off: the storyteller's delivery_scale 1.12 and the cast's 1.25 / 1.1 (lifting the slow 'landing' pace to a natural x1.0 / x0.88; the pace gate's "
                              "2.6 words/s); the deep world keeps a dim teal water column (the dark-frame gate); house grade off (the two lemo looks carry their own grade; the grade crushed the deep to black); max_duration 60 for this story film (story-days: episodes are 45-60 s)",
                 "sources": SRC,
                 "humour": {"trend": "none (story film)", "beat": "none", "scene": None},
