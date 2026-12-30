@@ -12,3 +12,4 @@ praat-parselmouth>=0.4
 pyloudnorm
 onnxruntime>=1.17
 librosa
+sherpa-onnx>=1.10   # story voices: speaker likeness (scripts/voice_match.py)

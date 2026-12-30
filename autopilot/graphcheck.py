@@ -240,6 +240,8 @@ def _style_for_scene(scene, plan_beat=None):
     if plan_beat:
         return plan_beat.get("light", {}).get("kind"), plan_beat
     tr = scene.get("treat")
+    if isinstance(tr, dict):                       # {"type": "riso", "amount": 0.22} as well as "riso"
+        tr = tr.get("type")
     if tr in TREAT_KIND:
         return TREAT_KIND[tr], None
     types = [l.get("type") for l in scene.get("layers", [])]

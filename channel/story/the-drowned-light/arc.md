@@ -2,7 +2,7 @@
 
 Original story (no source copied). A fictional island sea; no real culture's myth is retold.
 
-- **Hero:** Mira, the youngest pearl diver on the boat *Gull*. Small, stubborn, never lucky. Owns one colour in every
+- **Hero:** Lena, the youngest pearl diver on the boat *Gull*. Small, stubborn, never lucky. Owns one colour in every
   style: warm amber (her dyed sash on the shadow screen, her amber points in the deep).
 - **Want:** to be worth something to the crew that never counted her; later, to learn why the deep knows her name.
 - **Enemy:** Captain Brannoc of the *Gull*: a big, solid-faced man (antagonist: a solid face on the shadow screen),
@@ -17,21 +17,21 @@ Original story (no source copied). A fictional island sea; no real culture's myt
   said in the story's voice ("maybe", "legend says").
 
 ## Episodes (planned: 5)
-1. **The Cut Rope** (pilot): Mira finds the moon pearl; Brannoc demands it, she refuses, he cuts her rope. She sinks,
+1. **The Cut Rope** (pilot): Lena finds the moon pearl; Brannoc demands it, she refuses, he cuts her rope. She sinks,
    the pearl lets her breathe, the dark lights up, the light-makers lead her to a drowned city whose temple shows her
-   own face. "You're late, Mira. We've waited a hundred years." PART 2 · TOMORROW.
+   own face. "You're late, Lena. We've waited a hundred years." PART 2 · TOMORROW.
 2. **The Keepers:** the light-makers are the drowned city's last people, turned to light; the pearl is their
    breath-stone, lost a hundred years ago by a diver with her face (her great-grandmother?). Hook: Brannoc's anchor
    comes down through the city, looking for the pearl.
-3. **The Anchor:** Mira and the keepers save the city's light from Brannoc's grappling hooks; she learns the pearl can
+3. **The Anchor:** Lena and the keepers save the city's light from Brannoc's grappling hooks; she learns the pearl can
    call the light upward. Hook: she sees the *Gull*'s hull above and decides to go back up.
-4. **The Night Sea:** Mira surfaces at night and the whole sea glows around the *Gull*; the crew must choose between
+4. **The Night Sea:** Lena surfaces at night and the whole sea glows around the *Gull*; the crew must choose between
    her and Brannoc. Hook: Brannoc takes the pearl.
-5. **The Drowned Light** (finale): without the pearl Mira can't breathe; the keepers' light carries her; Brannoc,
+5. **The Drowned Light** (finale): without the pearl Lena can't breathe; the keepers' light carries her; Brannoc,
    holding the pearl, learns it only breathes for the one it chose. The city rises into the stars. End.
 
 ## Voices (locked when registered)
-- Narrator (Mira, first person, also her spoken lines): `bf_lily:0.6,af_nova:0.4`
+- Narrator (Lena, first person, also her spoken lines): `bf_lily:0.6,af_nova:0.4`
 - Captain Brannoc: `am_onyx`
 - The Deep (the temple's voice): `bf_emma:0.5,af_river:0.5`
 

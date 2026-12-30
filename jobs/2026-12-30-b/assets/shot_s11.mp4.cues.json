@@ -1,0 +1,14 @@
+{
+ "source": "2026-12-30-b shots/cues.py (library takes)",
+ "from": null,
+ "to": null,
+ "cues": [
+  {
+   "t": 0.2,
+   "sfx": "heartbeat",
+   "gain": 0.4,
+   "pattern": true,
+   "dur": 1.9669999999999999
+  }
+ ]
+}

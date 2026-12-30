@@ -418,3 +418,18 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
 - **Rule:** end lines on a strong open syllable, not a fading "-ours."; measure true peak with
   `ffmpeg -af ebur128=peak=true` on every final.mp4 when `ears:` shows "?"; hud chips <= ~14 characters; blur glow
   layers at quarter size in float32.
+
+## 2026-12-30: first story pilot, caught before posting (12-30-b, "The Drowned Light" part 1)
+- **What:** (1) `story likeness` died: `sherpa_onnx` was not in requirements.txt; (2) `story pilot --cast
+  "The Deep=bf_emma:0.5,af_river:0.5"` split the blended voice at its comma and saved "bf_emma:0.5"; (3) the voice check
+  heard the hero's name wrong twice ("Nia" -> "Nier" dry, "Mira" -> "mirror" through the mix): renamed Lena; (4) a stop
+  consonant before a pause ("One cut.") and lines ending on a closed syllable ("girl.", "burned.") measured 11-33% dying
+  syllables; (5) the house teal grade crushed the firefly deep (median luma 27 -> 14), so the gate saw 4 mostly-black
+  stretches; (6) graphcheck crashed on a dict `treat` ({"type": "riso", "amount": 0.22}); (7) without plan.json graphcheck
+  judged the emissive deep as physical 3D; (8) the master measured -0.5 dBTP after AAC (ears printed "?").
+- **Rule:** requirements.txt has sherpa-onnx; the cast parser splits only at ", Name="; test every name with the line's
+  own voice through Whisper before the shots (names are the words recognisers miss); run a plosive word into the next one
+  ("With one cut, the ocean took me.") and end lines on an open syllable ("Now.", "on fire."); a story film in a
+  dark emissive look sets `style_override.grade.enabled: false` and keeps a dim water/sky column (< 80% of pixels under
+  luma 26); graphcheck accepts dict treats; write plan.json as built (plan_as_built.py) before graphcheck; true peak is
+  measured on every final and fixed on out/scenes/mix.wav (`volume=0.6dB,alimiter=limit=0.72`) before the mux.

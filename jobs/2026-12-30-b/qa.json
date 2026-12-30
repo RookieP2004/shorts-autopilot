@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-30-b",
+ "pass": false,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "graphics_red": "yes",
+  "matches_reference": "yes"
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "graphics_red": "Run `python -m autopilot graphcheck jobs/<id>/job.json <video>` and open out/graphcheck.jpg: is any check still red, or does any shot miss its style's light, texture or hot words (the eye lines)?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [
+  "fixed: 38-40 s the '76% GLOW' chip touched the shot's '3 IN 4 GLOW' text (chip now leaves at 1.55 s)",
+  "fixed: 49-59 s captions sat on Lena's figure in the temple (moved her left and up)",
+  "fixed: 37 s chip overlapped the watermark (moved to y 0.165)",
+  "fixed: deep shots crushed to black by the house grade (grade off for this film)",
+  "open (graphcheck red, 14 of 444): the firefly-pointillism deep (s09-s12, s15, s16, s21) measures low contrast / bloom (small glowing points on dark water: p95-p5 luma 0.17-0.35 vs 0.45); raising it fights the dark-frame gate and the medium itself; s04/s08 hide texture 3.3-3.7 (want 5); s08 dark water saturation 0.69; Ved's cameo contact shadow on the wall"
+ ],
+ "soft_runs": [],
+ "note": "story film (lemo shadow-puppet + firefly-pointillism): the November bar is read as polish, not as a town set"
+}

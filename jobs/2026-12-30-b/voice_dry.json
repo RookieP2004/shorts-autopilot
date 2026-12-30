@@ -2,8 +2,8 @@
  "lines": [
   {
    "scene": 0,
-   "say": "The day I found the moon pearl, my own crew cut my rope.",
-   "heard": "The day I found the moon pearl, my own crew cut my rope.",
+   "say": "The day I found the moon pearl, my own crew cut me loose.",
+   "heard": "The day I found the moon pearl, my own crew cut me loose.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -42,8 +42,8 @@
   },
   {
    "scene": 5,
-   "say": "Hand it up, girl.",
-   "heard": "Hand it up, girl.",
+   "say": "Give it here, girl. Now.",
+   "heard": "Give it here, girl.  Now...",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -66,8 +66,8 @@
   },
   {
    "scene": 8,
-   "say": "One cut. And the ocean *took* me.",
-   "heard": "One cut, and the ocean took me.",
+   "say": "With one cut, the ocean *took* me.",
+   "heard": "With one cut, the ocean took me.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -82,8 +82,8 @@
   },
   {
    "scene": 10,
-   "say": "My chest burned.",
-   "heard": "My chest burned.",
+   "say": "My chest was on fire.",
+   "heard": "My chest was on fire.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -170,8 +170,8 @@
   },
   {
    "scene": 21,
-   "say": "You're late, Mira.",
-   "heard": "You're late, Mira.",
+   "say": "You're late, Lena.",
+   "heard": "You're late, Lena.",
    "acc": 1.0,
    "missing": [],
    "ok": true
@@ -186,23 +186,24 @@
   }
  ],
  "sig_windows": [
-  3.551,
-  3.61,
-  3.644,
+  3.601,
+  3.6,
+  3.693,
   3.674,
-  3.652,
-  3.706,
-  3.672,
-  3.696,
-  3.671,
-  3.689,
-  3.7,
-  3.712,
-  3.646,
-  3.595,
-  3.554,
-  3.637,
-  3.715
+  3.667,
+  3.794,
+  3.773,
+  3.734,
+  3.63,
+  3.677,
+  3.666,
+  3.611,
+  3.649,
+  3.681,
+  3.681,
+  3.634,
+  3.737,
+  3.652
  ],
  "pass": true
 }

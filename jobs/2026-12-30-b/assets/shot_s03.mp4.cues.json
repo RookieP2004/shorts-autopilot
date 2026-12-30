@@ -1,0 +1,17 @@
+{
+ "source": "2026-12-30-b shots/cues.py (library takes)",
+ "from": null,
+ "to": null,
+ "cues": [
+  {
+   "t": 0.05,
+   "sfx": "splash",
+   "gain": 0.4
+  },
+  {
+   "t": 0.8,
+   "sfx": "bubbles",
+   "gain": 0.22
+  }
+ ]
+}

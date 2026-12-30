@@ -1,0 +1,1 @@
+Rough cut (checkpoint 2, picture + dry voice, 540p): https://raw.githubusercontent.com/RookieP2004/shorts-autopilot/media/2026-12-30-b-roughcut.mp4 (rebuilt by rough_cut.py; the voice stays out of the main branch)
