@@ -15,7 +15,7 @@
     "Brannoc": "bm_george",
     "The Deep": "af_kore"
    },
-   "status": "pilot",
+   "status": "dropped",
    "pilot_job": "2026-12-30-b",
    "episodes": [
     {
@@ -23,8 +23,13 @@
      "job": "2026-12-30-b"
     }
    ],
-   "qualified": null,
-   "score": 0.0
+   "qualified": false,
+   "score": 0.0,
+   "stats": {
+    "judged": "2027-01-01T17:00+05:30",
+    "by": "owner",
+    "note": "owner 2027-01-01: it did not perform well, leave this idea"
+   }
   }
  ]
 }
