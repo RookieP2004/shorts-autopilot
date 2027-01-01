@@ -1,0 +1,148 @@
+{
+ "lines": [
+  {
+   "scene": 0,
+   "say": "Your hangover is not *thirst* at all.",
+   "heard": "Your hangover is not thirst at all.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 1,
+   "say": "Thirteen studies tried water.",
+   "heard": "13 Studies, Tried Water",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 2,
+   "say": "It does not *fix* a hangover.",
+   "heard": "It does not fix a hangover.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 3,
+   "say": "At *midnight*, here is what the drink is doing.",
+   "heard": "At midnight, here is what the drink is doing.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 4,
+   "say": "It shuts off the hormone that holds your *water*.",
+   "heard": "It shuts off the hormone that holds your water.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 5,
+   "say": "So your kidneys dump it, and you wake up *dry*.",
+   "heard": "so your kidneys dump it and you wake up dry.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 6,
+   "say": "[slow] But the real fight starts *later*.",
+   "heard": "But the real fight starts later.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 7,
+   "say": "The booze runs out.",
+   "heard": "The booze runs out.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 8,
+   "say": "And your body sounds the *alarm*.",
+   "heard": "and your body sounds the alarm.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 9,
+   "say": "Your immune cells flood the blood with *signals*.",
+   "heard": "Your immune cells flood the blood with signals.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 10,
+   "say": "The same kind you feel with the *flu*.",
+   "heard": "the same kind you feel with the flu.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 11,
+   "say": "That's the ache, and the *fog*.",
+   "heard": "That's the ache and the fog.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 12,
+   "say": "Dark bourbon has thirty-seven times more of the extra chemicals than clear vodka.",
+   "heard": "Dark bourbon has 37 times more of the extra chemicals than clear vodka.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 13,
+   "say": "In one test, its mornings felt *worse*.",
+   "heard": "In one test, its mornings felt worse.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 15,
+   "say": "Water fixes the thirst.",
+   "heard": "Water fixes the thirst.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 16,
+   "say": "Your body is still *fighting* last night.",
+   "heard": "Your body is still fighting last night.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "sig_windows": [
+  3.499,
+  3.547,
+  3.592,
+  3.661,
+  3.643,
+  3.613,
+  3.589,
+  3.594,
+  3.496,
+  3.545,
+  3.625,
+  3.589,
+  3.552
+ ],
+ "pass": true
+}

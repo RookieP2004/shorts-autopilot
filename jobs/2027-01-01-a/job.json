@@ -1,0 +1,712 @@
+{
+ "id": "2027-01-01-a",
+ "title": "Your hangover isn't thirst. It's your immune system 🤕",
+ "description": "Why does a hangover feel like the flu? Alcohol switches off vasopressin, the hormone that tells your kidneys to hold on to water, so you lose more water and wake up thirsty. But a 2024 review of 13 studies (Mackus, Verster et al., Alcohol) found that drinking water did not ease the hangover itself: thirst and hangover are two separate things. The hangover peaks as blood alcohol falls back to zero, and studies have measured raised immune signals (cytokines such as IL-10, IL-12 and interferon-gamma, Kim et al. 2003; IL-6 and CRP tracked how bad it felt, Kim et al. 2017) - the same kind of signals that make the flu feel awful. Darker drinks add more: bourbon carries about 37 times the congeners (extra chemicals) of vodka, and in a study of 95 drinkers it gave a worse hangover (Howland, Rohsenow et al., ACER 2010). The studies are small, and the microscope scenes are illustrations. This video explains how the body works; it is not medical advice.\n\nSources: Mackus et al., Alcohol (2024); Kim et al., Alcohol (2003); van de Loo et al., J Clin Med (2020); Howland et al., Alcoholism: Clinical & Experimental Research (2010).",
+ "tags": [
+  "hangover",
+  "new year",
+  "immune system",
+  "cytokines",
+  "alcohol",
+  "vasopressin",
+  "kidneys",
+  "bourbon vs vodka",
+  "congeners",
+  "human body",
+  "science",
+  "explained"
+ ],
+ "hashtags": [
+  "#science",
+  "#hangover"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#hangover",
+   "#humanbody",
+   "#newyear",
+   "#explained"
+  ]
+ },
+ "meta": {
+  "format": "myth-bust",
+  "topic": "a hangover isn't mainly dehydration: alcohol blocks vasopressin so kidneys lose water (thirst); a 2024 review of 13 studies found water did not ease the hangover (Mackus 2024); the hangover peaks as blood alcohol returns to zero, with raised immune cytokines (Kim 2003, 2017) like a flu; bourbon has ~37x vodka's congeners and gave a worse hangover in 95 drinkers (Howland/Rohsenow 2010); payoff 'your body is still fighting last night'",
+  "hook": "contradiction",
+  "idea_source": "trending (New Year's Day: the most hungover morning of the year in the US) + viral-shaped (everyone's own body; the myth 'just drink water' busted) + unique angle (the immune alarm, not thirst); lane the body",
+  "lane": "the body",
+  "role": "field reporter",
+  "explain": "myth vs fact",
+  "role_visual": "Field-reporter Ved with a headset and press badge, reporting live from the microscope slide where the immune 'fight' is happening; the thumbnail shows him in the same kit",
+  "styles": [
+   "sachplakat-object-poster",
+   "stained-glass",
+   "bright-field-microscope",
+   "versus",
+   "treat:silent",
+   "hud",
+   "comic"
+  ],
+  "characters": [
+   "ved"
+  ],
+  "no_cast": "a story inside one viewer's own body the morning after: a bedroom poster, a body window, a microscope slide and a split screen; no town or townspeople (owner 2026-12-29: styles and worlds chosen fresh for each video)",
+  "sources": [
+   "https://research-portal.uu.nl/ws/files/239164724/1-s2.0-S0741832924001009-main.pdf",
+   "https://pubmed.ncbi.nlm.nih.gov/7573805/",
+   "https://pubmed.ncbi.nlm.nih.gov/14693266/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7408936",
+   "https://www.eurekalert.org/news-releases/679771"
+  ],
+  "humour": {
+   "trend": "New Year's Day 'new year, new me' flipped to 'New year. Same me.' (the seasonal US phrase of the day, dry side-eye)",
+   "beat": "side_eye",
+   "scene": 14
+  },
+  "claims": [
+   {
+    "claim": "alcohol suppresses vasopressin (antidiuretic hormone), so more water is lost in urine",
+    "tag": "PROVEN",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/7573805/"
+   },
+   {
+    "claim": "a 2024 review of 13 studies found drinking water was not effective to alleviate the hangover",
+    "tag": "PROVEN",
+    "source": "https://research-portal.uu.nl/ws/files/239164724/1-s2.0-S0741832924001009-main.pdf"
+   },
+   {
+    "claim": "hangover begins as blood alcohol approaches zero; immune cytokines are raised during hangover",
+    "tag": "PROVEN",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/14693266/"
+   },
+   {
+    "claim": "these are the same kind of immune signals that make the flu feel bad; they help explain hangover symptoms (small studies)",
+    "tag": "THEORY",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7408936"
+   },
+   {
+    "claim": "bourbon has 37 times the congeners of vodka and caused a worse hangover in 95 drinkers",
+    "tag": "PROVEN",
+    "source": "https://www.eurekalert.org/news-releases/679771"
+   }
+  ]
+ },
+ "thumbnail": {
+  "title": "NOT *THIRST*",
+  "title_y": 0.2,
+  "title_size": 170,
+  "max_w": 0.95,
+  "blur": 8,
+  "glow": "#fff1c9",
+  "glow_x": 0.5,
+  "glow_y": 0.55,
+  "glow_strength": 0.9,
+  "bg_saturation": 1.1,
+  "tint": [
+   "#1b3f82",
+   "#efa13b"
+  ],
+  "tint_amount": 0.12,
+  "bg": [
+   {
+    "type": "image",
+    "path": "jobs/2027-01-01-a/assets/thumb_bg.png",
+    "x": 0.5,
+    "y": 0.5,
+    "w": 1.0,
+    "enter": "none"
+   }
+  ],
+  "fg": [
+   {
+    "type": "character",
+    "id": "ved",
+    "pose": "surprised",
+    "x": 0.64,
+    "y": 0.95,
+    "h": 0.95,
+    "enter": "none",
+    "acting": "none",
+    "talk": false,
+    "ground": false,
+    "allow_outside_safe": true,
+    "rig_args": {
+     "wear": "headset,badge"
+    }
+   }
+  ]
+ },
+ "music": {
+  "volume": 0.11
+ },
+ "style_override": {
+  "grade": {
+   "enabled": true,
+   "strength": 0.1,
+   "contrast": 0.97
+  }
+ },
+ "privacy": "public",
+ "speaker": "ved",
+ "scenes": [
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Hangovers are not about *thirst*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s00.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "text",
+     "text": "NOT *THIRST*",
+     "font": "display",
+     "x": 0.5,
+     "y": 0.16,
+     "size": 130,
+     "max_w": 0.88,
+     "stroke": "#0b0f12",
+     "stroke_width": 7,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Thirteen studies tried water.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s01.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "Mackus et al., Alcohol, 2024",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.2,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "blue",
+     "text": "13 STUDIES",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "It does not *fix* a hangover.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s02.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.0,
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": 2.2,
+      "zoom": 1.06,
+      "focus": [
+       0.5,
+       0.48
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "At *midnight*, here is what the drink is doing.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s03.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "morph",
+   "sfx": "whoosh"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "It shuts off the hormone that holds your *water*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s04.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "alcohol blocks vasopressin",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 1.0,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "gold",
+     "text": "HORMONE: OFF",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "So your kidneys dump it, and you wake up *dry*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s05.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "[slow] But the real fight starts *later*.",
+   "role": "reveal",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s06.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "illustrated, not to scale",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.5,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "blue",
+     "text": "NEXT MORNING",
+     "indian": false
+    }
+   ],
+   "transition": "zoomblur",
+   "sfx": "whoosh"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Then the booze runs out.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s07.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "blood alcohol",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.05,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "gold",
+     "text": "DOWN TO ZERO",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "And your body sounds the *alarm*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s08.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "explain",
+     "x": 0.83,
+     "y": 0.9,
+     "h": 0.64,
+     "enter": "none",
+     "acting": [
+      [
+       "explain",
+       0
+      ],
+      [
+       "point",
+       0.8
+      ]
+     ],
+     "look_at": 0.35,
+     "allow_outside_safe": true,
+     "ground": false,
+     "rig_args": {
+      "wear": "headset,badge"
+     }
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Your immune cells flood your blood with little *signals*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s09.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "Kim et al., Alcohol, 2003",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.6,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "red",
+     "text": "CYTOKINES UP",
+     "indian": false
+    }
+   ],
+   "transition": "auto",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.03,
+      "focus": [
+       0.53,
+       0.5
+      ]
+     },
+     {
+      "t": 2.9,
+      "zoom": 1.05,
+      "focus": [
+       0.47,
+       0.5
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "The same kind you feel with the *flu*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s10.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "illustrated: a flu virus",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "red",
+     "text": "SAME ALARM",
+     "indian": false
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "That's the ache, and the *fog*.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s11.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Dark bourbon has thirty-seven times more of the extra chemicals than clear vodka does.",
+   "caption_y": 0.405,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s12.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "whip",
+   "sfx": "whoosh"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "In one test, its mornings felt *worse*.",
+   "caption_y": 0.6,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s13.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "95 drinkers, ACER 2010",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.4,
+     "enter": "pop",
+     "sfx": "click",
+     "sfx_gain": 0.45,
+     "tone": "red",
+     "text": "WORSE",
+     "indian": false
+    }
+   ],
+   "transition": "auto",
+   "camera": {
+    "keys": [
+     {
+      "t": 0,
+      "zoom": 1.02,
+      "focus": [
+       0.5,
+       0.53
+      ]
+     },
+     {
+      "t": 2.8,
+      "zoom": 1.04,
+      "focus": [
+       0.5,
+       0.47
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "dur": 1.0,
+   "transition": "auto",
+   "captions": false,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s14.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "side_eye",
+     "x": 0.5,
+     "y": 0.9,
+     "h": 1.05,
+     "enter": "none",
+     "acting": "none",
+     "ground": false,
+     "allow_outside_safe": true
+    }
+   ],
+   "treat": {
+    "type": "silent",
+    "amount": 0.75
+   },
+   "beat": {
+    "kind": "side_eye",
+    "at": 0.1,
+    "dur": 0.85,
+    "who": "ved",
+    "text": "New year. Same *me*.",
+    "text_y": 0.2,
+    "sfx": "none"
+   }
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Water fixes the thirst.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s15.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "auto",
+   "sfx": "whoosh"
+  },
+  {
+   "pad": 0.06,
+   "lead": 0.04,
+   "say": "Your body is still *fighting* last night.",
+   "caption_y": 0.8,
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-01-a/assets/shot_s16.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "character",
+     "id": "ved",
+     "pose": "warm",
+     "x": 0.3,
+     "y": 0.66,
+     "h": 0.5,
+     "enter": "none",
+     "acting": [
+      [
+       "warm",
+       0
+      ]
+     ],
+     "calm": true,
+     "allow_outside_safe": true,
+     "ground": true,
+     "rim": [
+      "#ffb35c",
+      "#ff8a3d"
+     ],
+     "rim_dim": 0.9,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.3,
+       "y": 0.66,
+       "scale": 1.0
+      },
+      {
+       "t": 2.4,
+       "x": 0.46,
+       "y": 0.66,
+       "scale": 0.98,
+       "walk": true
+      }
+     ]
+    }
+   ],
+   "transition": "auto"
+  }
+ ]
+}

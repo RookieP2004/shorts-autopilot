@@ -1,0 +1,985 @@
+{
+ "L1_idea": {
+  "idea": "why a hangover is not thirst: the immune system's alarm as alcohol runs out",
+  "domain": "medical",
+  "format": "question",
+  "mood": "Tender",
+  "alt_mood": "Awe"
+ },
+ "L2_concept": {
+  "angle": "one concrete analogy that makes the hard part easy",
+  "hook_question": "Why does nobody tell you this about why a hangover is not thirst: the immune system's alarm as alcohol runs out?"
+ },
+ "home_style": {
+  "id": "explainer:bio-cellular-micro",
+  "name": "Clinical Anatomy & Cellular Cutaways"
+ },
+ "beats": [
+  {
+   "role": "scene",
+   "purpose": "scene 0",
+   "line": "Hangovers are not about *thirst*.",
+   "mood": "",
+   "style": {
+    "id": "cpp:517",
+    "name": "Sachplakat object poster: one huge glass in flat colour fields on litho paper",
+    "source": "Style Atlas",
+    "why": "the myth is an object (a glass of water), so an object poster; New Year's morning, JAN 1"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [
+    "golden hour"
+   ],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 1",
+   "line": "Thirteen studies tried water.",
+   "mood": "",
+   "style": {
+    "id": "cpp:517",
+    "name": "Sachplakat object poster: one huge glass in flat colour fields on litho paper",
+    "source": "Style Atlas",
+    "why": "the myth is an object (a glass of water), so an object poster; New Year's morning, JAN 1"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [
+    "golden hour"
+   ],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 2",
+   "line": "It does not *fix* a hangover.",
+   "mood": "",
+   "style": {
+    "id": "cpp:517",
+    "name": "Sachplakat object poster: one huge glass in flat colour fields on litho paper",
+    "source": "Style Atlas",
+    "why": "the myth is an object (a glass of water), so an object poster; New Year's morning, JAN 1"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [
+    "golden hour"
+   ],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 3",
+   "line": "At *midnight*, here is what the drink is doing.",
+   "mood": "",
+   "style": {
+    "id": "lemo:stained-glass",
+    "name": "Backlit stained-glass body window, leading along the figure",
+    "source": "Style Atlas",
+    "why": "the mechanism as an old sacred body diagram: light through glass shows what switches off"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Emission + bloom"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 4",
+   "line": "It shuts off the hormone that holds your *water*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:stained-glass",
+    "name": "Backlit stained-glass body window, leading along the figure",
+    "source": "Style Atlas",
+    "why": "the mechanism as an old sacred body diagram: light through glass shows what switches off"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Emission + bloom"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 5",
+   "line": "So your kidneys dump it, and you wake up *dry*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:stained-glass",
+    "name": "Backlit stained-glass body window, leading along the figure",
+    "source": "Style Atlas",
+    "why": "the mechanism as an old sacred body diagram: light through glass shows what switches off"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "emissive",
+    "mood": "",
+    "techniques": [
+     "Emission + bloom"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 6",
+   "line": "[slow] But the real fight starts *later*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:microscope",
+    "name": "Bright-field microscope slide: red cells, lilac white cells, cytokine specks",
+    "source": "Style Atlas",
+    "why": "the real fight is cellular: a slide is where you watch it"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 7",
+   "line": "Then the booze runs out.",
+   "mood": "",
+   "style": {
+    "id": "lemo:microscope",
+    "name": "Bright-field microscope slide: red cells, lilac white cells, cytokine specks",
+    "source": "Style Atlas",
+    "why": "the real fight is cellular: a slide is where you watch it"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 8",
+   "line": "And your body sounds the *alarm*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:microscope",
+    "name": "Bright-field microscope slide: red cells, lilac white cells, cytokine specks",
+    "source": "Style Atlas",
+    "why": "the real fight is cellular: a slide is where you watch it"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 9",
+   "line": "Your immune cells flood your blood with little *signals*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:microscope",
+    "name": "Bright-field microscope slide: red cells, lilac white cells, cytokine specks",
+    "source": "Style Atlas",
+    "why": "the real fight is cellular: a slide is where you watch it"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 10",
+   "line": "The same kind you feel with the *flu*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:microscope",
+    "name": "Bright-field microscope slide: red cells, lilac white cells, cytokine specks",
+    "source": "Style Atlas",
+    "why": "the real fight is cellular: a slide is where you watch it"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 11",
+   "line": "That's the ache, and the *fog*.",
+   "mood": "",
+   "style": {
+    "id": "lemo:microscope",
+    "name": "Bright-field microscope slide: red cells, lilac white cells, cytokine specks",
+    "source": "Style Atlas",
+    "why": "the real fight is cellular: a slide is where you watch it"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 12",
+   "line": "Dark bourbon has thirty-seven times more of the extra chemicals than clear vodka does.",
+   "mood": "",
+   "style": {
+    "id": "house:versus",
+    "name": "/versus split screen, two studios, counters",
+    "source": "Style Atlas",
+    "why": "bourbon vs vodka, 37x vs 1x"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 13",
+   "line": "In one test, its mornings felt *worse*.",
+   "mood": "",
+   "style": {
+    "id": "house:versus",
+    "name": "/versus split screen, two studios, counters",
+    "source": "Style Atlas",
+    "why": "bourbon vs vodka, 37x vs 1x"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 14",
+   "line": "comic beat: side-eye",
+   "mood": "",
+   "style": {
+    "id": "cpp:517",
+    "name": "Ved's flat 2D side-eye over the poster plate + treat:silent with Ved",
+    "source": "Style Atlas",
+    "why": "a silent-film gag card for the comic beat"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "film-archival",
+    "mood": "",
+    "techniques": [
+     "Film grain"
+    ]
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 15",
+   "line": "Water fixes the thirst.",
+   "mood": "",
+   "style": {
+    "id": "cpp:517",
+    "name": "Sachplakat object poster: one huge glass in flat colour fields on litho paper",
+    "source": "Style Atlas",
+    "why": "the myth is an object (a glass of water), so an object poster; New Year's morning, JAN 1"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [
+    "golden hour"
+   ],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  },
+  {
+   "role": "scene",
+   "purpose": "scene 16",
+   "line": "Your body is still *fighting* last night.",
+   "mood": "",
+   "style": {
+    "id": "cpp:517",
+    "name": "Sachplakat object poster: one huge glass in flat colour fields on litho paper",
+    "source": "Style Atlas",
+    "why": "the myth is an object (a glass of water), so an object poster; New Year's morning, JAN 1"
+   },
+   "ved": {
+    "wear": "labcoat,stethoscope,badge",
+    "manner": {
+     "energy": 0.85,
+     "calm": 0.15,
+     "expr": "surprised"
+    },
+    "drawn_as": "2.5D rig shaded by the set's key, contact shadow on its floor",
+    "treat": null,
+    "note": "same Ved (face, quiff, beard, gold pencil); outfit and manner follow the topic and the style"
+   },
+   "shot": {
+    "ved_shot": "low",
+    "camera": "low hero, slight push",
+    "continuous_into_next": false
+   },
+   "light": {
+    "key": "one warm key from top-left, 45 deg",
+    "fill": "cool sky fill at 30%",
+    "rim": "thin rim from behind on the hero",
+    "shadow": "soft contact shadows + ambient occlusion",
+    "extras": "bloom only on the brightest 5%, depth of field on close-ups",
+    "ved": "same key direction on Ved's shading, his contact shadow on the set floor, matching rim",
+    "kind": "flat-graphic",
+    "mood": "",
+    "techniques": []
+   },
+   "transition_out": {
+    "kind": "abrupt",
+    "engine": "whip",
+    "name": "whip pan (entangled jump)",
+    "sound": "whoosh",
+    "globe_distance": 93.6
+   },
+   "hot_words": [
+    "golden hour"
+   ],
+   "sound": {
+    "small": "bubbles",
+    "major": "braam",
+    "transition_in": null,
+    "silence_before": 0.0
+   },
+   "built_as": "rewritten after the build, one beat per scene (lesson 12-26)"
+  }
+ ],
+ "sound": {
+  "voice": "Ved, bm_lewis (never changes)",
+  "music": {
+   "palette": "wonder",
+   "note": "the channel's key and tempo family stay; the palette follows the topic and mood",
+   "duck_under_voice_db": -10
+  },
+  "mix": "voice first (~-14 LUFS), music ducked 8-12 dB, small sounds just audible, major sounds on stressed words"
+ },
+ "checks": {
+  "style_families": 3,
+  "has_3d": true,
+  "has_2d": true,
+  "ved_shot_kinds": 7,
+  "gates": [
+   "director gate (world, style mix, Ved angles)",
+   "autopilot qa sheets",
+   "ears / loudness",
+   "voice check",
+   "postcheck after upload"
+  ]
+ },
+ "publish": "autopilot schedule (heatmap time), thumbnail 10 min after publishedAt, Reel at the YouTube time",
+ "styles_chosen": {
+  "poster": "cpp:517",
+  "glass": "lemo:stained-glass",
+  "micro": "lemo:microscope",
+  "versus": "house:versus",
+  "beat": "cpp:517"
+ }
+}

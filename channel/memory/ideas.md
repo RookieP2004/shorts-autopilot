@@ -25,6 +25,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 (Previous steer 2026-11-15: myth-busts and picturable physics/body questions; "you've been told X" on 2 Shorts — done.)
 
 - [deep-question | philosophy and God] If you were teleported, would the person who arrives be you? · the teleporter puzzle (Parfit) pointed at the viewer's own body, same shape as the Ship of Theseus Short (1,124); review 2026-12-27 experiment · verify
+- [big-question | the body] Why a sip of water feels colder after mint · menthol opens the cold sensor TRPM8 (Nobel 2021, Julius/Patapoutian); runner-up 2027-01-01-a · verify
+- [big-question | the body] Why do resolutions to run die by February? Your muscles' first-week soreness (DOMS) is not lactic acid · myth-bust of the lactic-acid story; New Year tie-in; runner-up 2027-01-01-a · verify
 - [big-question | the body] You breathe out a glass or two of water every day · number-shock on your own body, winter "see your breath" tie-in · verify
 - [big-question | everyday mechanisms] Your fridge is secretly a heater · it moves heat out of the box into your kitchen (the warm coils at the back); contradiction hook, winter angle; steer 2026-12-13 · verify
 - [big-question | the body] Your fingers wrinkle on purpose in the bath · nerve-controlled, not soaking; wrinkled fingers grip wet things better (Kareklas 2013, debated by later studies) · verify

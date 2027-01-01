@@ -438,3 +438,17 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   with a held gap; a blended voice (bf_emma+af_river) had ~6 semitones of pitch range vs ~15 for a single voice.
   **Rule:** story cast lines run at a natural x0.9-1.0 (delivery_scale ~1.25 for two-line characters); pick cast voices
   by measured pitch range (>= 12 st) and Whisper; no blends for the cast; keep each spoken line in one take.
+
+## 2027-01-01: caught before posting (01-01-a, "Your hangover isn't thirst. It's your immune system")
+- **What:** (1) the first voice pass ran 47.9 s at 2.26 words/s: long-word lines ("immune", "chemicals") and short punch
+  lines are slow under the delivery rules, and a 2.5 s-a-shot gate plus 2.6 words/s leaves little room; (2) through the
+  mix, five lines had 8-14% dying syllables, the hook's "thirst *at* all" kept one swallowed "at" (-24 dB) even after the
+  syllable lift; (3) the master measured -1.0 dBTP after AAC (`ears:` printed "?" again); (4) a whole-scene `xray` treat
+  on a stained-glass shot killed its bloom and made two grade-jump reds in graphcheck; (5) `director` flagged two hud
+  chips up for under their reading time (at 0.9 s into a 2.3 s scene).
+- **Rule:** write for the ear in short, mostly one-syllable words, 7-10 words a line (those run ~3 words/s), merge or
+  drop 3-5 word punches; test a risky line (the hook above all) BEFORE the shots by voicing candidates and measuring
+  `voicecheck.weak_syllables(mixbus.syllable_lift(x))` (0.0 is the goal; "Hangovers are not about thirst." measured
+  0.0 where four "Your hangover is not..." versions measured 0.08-0.11); fix true peak on the finished file with
+  `alimiter=limit=0.75:level=disabled` on the AAC track (-14.8 LUFS, -2.1 dBTP); never put `xray`/`thermal` on an
+  emissive look (use a treat whose kind matches, e.g. `silent` on the comic beat); hud chips at <= 0.4 s into a scene.

@@ -1,0 +1,104 @@
+[
+ {
+  "role": "hook",
+  "purpose": "poster",
+  "line": "Your hangover is not really *thirst*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "poster",
+  "line": "Thirteen studies checked.",
+  "mood": "wonder"
+ },
+ {
+  "role": "twist",
+  "purpose": "poster",
+  "line": "Drinking water does not *fix* it.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "glass",
+  "line": "Here is what the drink does to you at *midnight*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "glass",
+  "line": "It shuts off the hormone that holds your *water*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "process",
+  "purpose": "glass",
+  "line": "So your kidneys dump it, and you wake up *dry*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "twist",
+  "purpose": "micro",
+  "line": "[slow] But the real fight starts *later*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "process",
+  "purpose": "micro",
+  "line": "The booze runs out.",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "micro",
+  "line": "And your body sounds the *alarm*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "science",
+  "purpose": "micro",
+  "line": "Your immune cells flood the blood with *signals*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "compare",
+  "purpose": "micro",
+  "line": "The same kind that make a *flu* feel bad.",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "micro",
+  "line": "That's the ache, and the *fog*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "compare",
+  "purpose": "versus",
+  "line": "Dark bourbon has thirty-seven times more of the extra chemicals than clear vodka.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "versus",
+  "line": "In one test, its mornings felt *worse*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "comedy",
+  "purpose": "beat",
+  "line": "comic beat",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "poster",
+  "line": "Water fixes the thirst.",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "poster",
+  "line": "Your body is still *fighting* last night.",
+  "mood": "wonder"
+ }
+]

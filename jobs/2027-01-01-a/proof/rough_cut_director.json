@@ -1,0 +1,50 @@
+{
+  "hook": {
+    "voice_s": 0.04,
+    "first_sound_s": 2.18,
+    "ok": true
+  },
+  "pace": {
+    "scene_cv": 0.32,
+    "breath_s": 5.23,
+    "ok": true
+  },
+  "camera": {
+    "moves": [
+      "pan",
+      "push",
+      "tilt"
+    ],
+    "ok": true
+  },
+  "sound_transitions": {
+    "cuts": 16,
+    "carried_by_sound": 7,
+    "ok": true
+  },
+  "silences": {
+    "at": [
+      [
+        37.7,
+        0.9
+      ]
+    ],
+    "ok": true
+  },
+  "reading": {
+    "too_short": [],
+    "ok": true
+  },
+  "black_frames": {
+    "spans": [],
+    "ok": true
+  },
+  "motion": {
+    "frozen": [],
+    "ok": true
+  },
+  "stings": [],
+  "score": 8,
+  "of": 8,
+  "gate": []
+}
