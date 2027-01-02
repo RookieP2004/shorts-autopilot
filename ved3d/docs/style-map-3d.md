@@ -20,6 +20,9 @@ materials of `engine/lib.py` in the same palette; `kitchen` is saved, a bedroom 
 What makes it work, measured on the film: one steady colour mood (saturation varies 4 times less between shots than in the mountain film),
 a brighter picture (.61 against .49), twice as much camera travel, and action that changes speed about 15% more smoothly.
 
+**The map only grows (owner, 2027-01-02).** "We only progress, we don't delete unless it is required." 921 styles now: 920 and the special one. A used or
+unsuitable style is marked, never removed; an added style, special or not, is counted and gets its dot. `tests/test_style_map.py` guards it.
+
 **Honest limit.** Many styles share a surface and differ in the rest of the recipe, so two can look like cousins. When a film leans on a
 style, write it its own surface in `style3d.py` and point the style at it in `RULES`; the map gets richer with every film.
 

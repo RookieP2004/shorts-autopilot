@@ -29,6 +29,24 @@
    "springs": "camera 2.0-2.6 Hz; hips 2.6, chest 2.4, head 3.2, hands 3.6; faster (up to 9) only when hands hold something",
    "contact": "squash on landing, puff of crumbs, body reacts 2-5 frames later",
    "cut": "same room, same light, so the eye never has to start again"
+  },
+  "globe": {
+   "lat": -10,
+   "lon": -15,
+   "pal": "Teal, cream and orange",
+   "light": "Warm key, bright room",
+   "cam": "close follow",
+   "move": "one object, felt landings",
+   "near": [
+    "house:tiltshift",
+    "cpp:138",
+    "house:nightvision",
+    "house:vhs"
+   ],
+   "far": [
+    "house:blueprint",
+    "house:woodcut"
+   ]
   }
  }
 ]
