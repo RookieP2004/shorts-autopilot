@@ -243,6 +243,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ### 6.1 Assemble
 - 6.1.1 `shots.py` frames -> film finish of the style -> rung 10, bloom and colour grade (`grade.json`, measured and corrected) -> one clip per line (`engine/finish.py`).
 - 6.1.2 `build_job.py` puts each clip full-frame under its line, with the chips and stamps from 4.5.2. Captions as in 2D, at 0.8 height.
+- 6.1.2b The house grade is off in 3D jobs (`style_override.grade.enabled` false): rung 10 has already graded each shot; two grades crush it.
 - 6.1.3 In-picture style changes (4.5.3) are wiped on the stressed word. Travel cuts take a whip or zoom blur; the rest are cuts on movement.
 
 ### 6.2 Checkpoint 2: the rough cut

@@ -29,6 +29,11 @@
  "music": {
   "volume": 0.11
  },
+ "style_override": {
+  "grade": {
+   "enabled": false
+  }
+ },
  "privacy": "private",
  "speaker": "ved",
  "scenes": [

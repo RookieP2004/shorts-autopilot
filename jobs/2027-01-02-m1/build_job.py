@@ -29,7 +29,7 @@ for i, (say, kw) in enumerate(L):
 src = ["https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude", "https://www.e-education.psu.edu/meteo3/", "https://science.nasa.gov/sun/facts/"]
 job = {"id": "2027-01-02-m1", "title": "Closer to the Sun, but freezing? 🏔️", "description": "Mountains are closer to the Sun, so why are they colder? Sunlight mostly passes through the air and heats the ground; the ground heats the air from below. Rising air spreads out, and spreading out costs energy, so it cools: about 3.5 F for every 1,000 feet on average.\n\nSources: UCAR Center for Science Education; Penn State METEO 3; NASA.",
  "tags": ["mountains", "everest", "why is it cold", "atmosphere", "physics", "weather", "science", "explained", "3d animation"], "hashtags": ["#science", "#weather"],
- "instagram": {"hashtags": ["#science", "#mountains", "#everest", "#weather", "#explained"]}, "music": {"volume": .11}, "privacy": "private", "speaker": "ved", "scenes": sc,
+ "instagram": {"hashtags": ["#science", "#mountains", "#everest", "#weather", "#explained"]}, "music": {"volume": .11}, "style_override": {"grade": {"enabled": False}}, "privacy": "private", "speaker": "ved", "scenes": sc,
  "meta": {"format": "myth-bust", "topic": "why mountains are colder", "hook": "contradiction", "idea_source": "viral-shaped", "lane": "nature", "role": "mountaineer", "explain": "analogy demo",
   "role_visual": "a beach holiday on an icy summit", "styles": [], "characters": ["ved"], "sources": src, "overrides": "experimental ved3d branch: full 3D cast, 3D style mixing",
   "humour": {"trend": "timeless dry reaction", "beat": "deadpan", "scene": 5}, "claims": [{"claim": "about 3.5 F per 1,000 ft", "tag": "PROVEN", "source": src[1]}]}}

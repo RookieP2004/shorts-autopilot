@@ -25,6 +25,6 @@ def solve(frames,L,target=(.34,.64),dark=False):
         elif g['mean']>hi: ex*=max(.88,1-(g['mean']-hi)*1.2); ok=False
         if g['con']<(.35 if dark else .46): con+=.10; ok=False
         if g['sat']>.58: sat*=.93; ok=False
-        elif g['sat']<.20: sat*=1.08; ok=False
+        elif g['sat']<.20 and sat<1.2: sat*=1.08; ok=False
         if ok: break
     return dict(ex=ex,con=min(con,.6),sat=sat),log
