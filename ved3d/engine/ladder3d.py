@@ -52,7 +52,7 @@ def real(s):
         w=s.ma('MULTIPLY',w,near)
         if 3 in RUNG: H((w,.55,.0030)); H((s.ma('MULTIPLY',s.noise(420,2),near),.35,.0015))
         if P:
-            sh(dk,mul((s.ss(w,.25,-.9),.20 if k!='denim' else .30))); sh(dk,mul((s.ss(s.noise(3.2,6,None,.8),.52,.80),.20)));
+            sh(dk,mul((s.ss(w,.25,-.9),.20 if k!='denim' else .30))); sh(dk,mul((s.ss(s.noise(3.2,6,None,.8),.52,.80),.20 if k!='weave' else .07)));
             if k=='denim': sh((.42,.46,.56,1),mul((s.ss(s.noise(260,3),.55,.72),.20))); sh((.30,.34,.44,1),mul((s.ss(s.noise(4,4),.50,.75),.28)))
             s.rv=s.noise(30,5); s.floor=.72
         if 2 in RUNG and s.seam is not None and b in('trou','shirt'):
@@ -80,7 +80,7 @@ def real(s):
             sh(dk,s.ma('MULTIPLY',rk,s.ma('MULTIPLY',s.ss(n,.56,.34),.55))); sh((.62,.50,.38,1),s.ma('MULTIPLY',rk,s.ma('MULTIPLY',s.ss(far,.48,.66),.34))); sh(dk,s.ma('MULTIPLY',brk,s.ma('MULTIPLY',s.ss(cr,.03,0),.45))); sh((.42,.58,.80,1),s.ma('MULTIPLY',snow,s.ma('MULTIPLY',s.ss(n,.56,.36),.38))); sh((.80,.76,.72,1),s.ma('MULTIPLY',snow,s.ma('MULTIPLY',s.ss(far,.52,.70),.25))); cl=s.noise(5.5*q,10,None,.8); sh((.10,.17,.05,1),s.ma('MULTIPLY',gs,s.ma('MULTIPLY',s.ss(cl,.56,.36),.62))); sh((.66,.62,.26,1),s.ma('MULTIPLY',gs,s.ma('MULTIPLY',s.ss(far,.50,.68),.45))); sh((.36,.25,.15,1),s.ma('MULTIPLY',gs,s.ma('MULTIPLY',s.ss(n,.60,.72),.55))); s.rv=s.noise(60*q,4); s.floor=.66
     elif k=='cloud':
         n=s.noise(1.1,10,None,.4)
-        if D1: H((n,1,.55)); H((s.noise(5,8),.6,.10))
+        if D1: H((n,1,.55)); H((s.noise(3.4,9,None,.7),1,.30)); H((s.noise(13,8),.7,.06))
         if P: sh((.62,.70,.82,1),mul((s.ss(n,.56,.38),.35))); s.floor=.95
     elif k in('wood','bark'):
         v=s.warp(st(9,9,1.1) if k=='wood' else st(16,16,2.5),1.0,.45); g=s.ma('FRACT',s.ma('MULTIPLY',s.noise(1,3,v),7)); n=s.noise(1,6,st(110,110,7))
@@ -119,8 +119,9 @@ def real(s):
 _init=NT.__init__; _pbr=NT.pbr; _tone=NT.tone
 def _i(s,m,pal,tint=0,mono=0): _init(s,m,pal,tint,mono); real(s) if RUNG else None
 def micro(s,k=1,nr=None):
+    s.own=1
     for h,a,d in s.hs: nr=s.bump(h,abs(a)*k,d*(1 if a>0 else -1),nr)
-    return nr
+    s.own=0; return nr
 def _p(s,col,rough=.5,nor=None,**k):
     if not RUNG or not hasattr(s,'hs'): return _pbr(s,col,rough,nor,**k)
     shiny=s.base in GLOSSY; rough=s.ma('MAXIMUM',rough,s.floor) if not hasattr(rough,'is_output') else s.ma('MAXIMUM',rough,s.floor)
@@ -133,7 +134,9 @@ def _p(s,col,rough=.5,nor=None,**k):
     if nor is not None: nor=s.micnor(nor) if False else nor
     n=micro(s,1,nor); return _pbr(s,col,rough,n,**k)
 def _t(s,nor=None): return _tone(s,nor if nor is not None else (micro(s,.75) if RUNG and getattr(s,'hs',None) else None))
-NT.__init__=_i; NT.pbr=_p; NT.tone=_t
+_bump=NT.bump
+def _b(s,h,st=.3,d=.02,nr=None): return _bump(s,h,st*(.22 if getattr(s,'kind','')=='skin' and RUNG and not getattr(s,'own',0) else 1),d,nr)          # a style may not wrinkle a face
+NT.bump=_b; NT.__init__=_i; NT.pbr=_p; NT.tone=_t
 def haze(objs,col,start,full,mx=.8):
     """rung 7: far things sink into the air"""
     if 7 not in RUNG: return
