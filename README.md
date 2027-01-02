@@ -23,6 +23,10 @@ scripts/push_media.sh  publish a video to the media branch -> public URL for Zap
 scripts/analyze.py     weekly stats summary
 ```
 
+## Two methods, one root
+`docs/methods.md`: the idea process is shared (`docs/idea-root.md`), then a video is made by the 2D method (`docs/method.md`) or the 3D
+method (`ved3d/docs/method-3d.md`). `python3 -m autopilot.method` says which one today is.
+
 ## Commands
 ```bash
 pip install -r requirements.txt && bash scripts/fetch_models.sh      # needs ffmpeg + libcairo

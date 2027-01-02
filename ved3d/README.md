@@ -1,4 +1,5 @@
 # ved3d: the experimental 3D twin of the 2D method
+One of the channel's two methods (`docs/methods.md`); ideas and learning are shared with 2D (`docs/idea-root.md`).
 Start with `docs/method-3d.md` and follow it step by step. The 2D system outside this folder is not changed by anything in here.
 
 | Folder | What |

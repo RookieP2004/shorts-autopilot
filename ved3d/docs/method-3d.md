@@ -10,6 +10,9 @@ assets go into a library (`assets-3d.md`); and the tool list gains the owner's *
 
 Reference build: `ved3d/films/2027-01-02-m1-summit`. First test: `ved3d/films/2027-01-01-m1-toast`.
 
+**The idea comes from the shared root** (`docs/idea-root.md`), the same for 2D and 3D; the choice between them is in `docs/methods.md`. Results go
+back to the same log, ideas and lessons, with `| method: 3d` at the end of the log line.
+
 Order: 1 Idea and facts -> 2 Script -> 3 Voice -> 4 Storyboard, styles and assets -> 5 Shots in Blender -> 6 Edit -> 7 Sound ->
 8 Checks -> 9 Deliver. Do not start a step until the one before it has passed its check.
 
@@ -322,12 +325,12 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 
 ### 9.4 3D only
 - 9.4.1 3D films are experimental: always sent to the owner, never posted, until he says the 3D method goes live.
-- 9.4.2 His notes go into this file the same day. Only the branch `ved3d` is pushed; `main` is left alone.
+- 9.4.2 His notes go into this file the same day. Only `ved3d/`, the film's job folder and the shared memory are committed; 2D files are left alone.
 
 ---
 
 ## Never (3D)
-- Never touch the 2D method, skill, schedule or `main` from here.
+- Never change the 2D method, its skill or its schedule from here.
 - Never reuse an asset that needs an excuse. Build the right one.
 - Never use the same style pair twice.
 - Never do heavy work in the owner's open Blender window.

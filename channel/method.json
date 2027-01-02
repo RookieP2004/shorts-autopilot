@@ -1,0 +1,7 @@
+{
+ "default": "2d",
+ "days": {},
+ "weekdays": {},
+ "post_3d": false,
+ "if_3d_cannot_run": "2d"
+}
