@@ -37,99 +37,321 @@
    "lead": 0.04,
    "say": "You climbed closer to the *Sun*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s00.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ]
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "So why are you *freezing*?",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s01.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "Even in July, Everest's summit averages two below *zero*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s02.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "EVEREST SUMMIT, JULY",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 1.3,
+     "enter": "pop",
+     "sfx": "none",
+     "tone": "blue",
+     "text": "-2 F",
+     "indian": false
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "The Sun is ninety-three million miles *away*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s03.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "TO THE SUN",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.8,
+     "enter": "pop",
+     "sfx": "none",
+     "tone": "gold",
+     "text": "93,000,000 MI",
+     "indian": false
+    }
+   ],
+   "transition": "zoomblur",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "That mountain got you five and a half miles *closer*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s04.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "YOU GOT CLOSER BY",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 1.1,
+     "enter": "pop",
+     "sfx": "none",
+     "tone": "blue",
+     "text": "5.5 MI",
+     "indian": false
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "Basically *nothing*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s05.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "Most sunlight passes straight *through* the air.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s06.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "whip",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "It heats the *ground*, and the ground heats the air.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s07.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "Down here, that air is *squeezed*, like a packed elevator.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s08.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "push",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "But as it rises, the crowd spreads *out*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s09.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "Spreading out costs *energy*. So the air cools.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s10.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "zoomblur",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "[slow] Three and a half degrees, every thousand *feet*.",
    "caption_y": 0.8,
-   "layers": [],
-   "role": "reveal"
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s11.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "hud",
+     "label": "EVERY 1,000 FEET UP",
+     "x": 0.5,
+     "y": 0.17,
+     "at": 0.9,
+     "enter": "pop",
+     "sfx": "none",
+     "tone": "blue",
+     "text": "-3.5 F",
+     "indian": false
+    }
+   ],
+   "role": "reveal",
+   "transition": "cut",
+   "sfx": "none"
   },
   {
    "pad": 0.08,
    "lead": 0.04,
    "say": "You didn't climb toward the *heater*.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s12.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    }
+   ],
+   "transition": "whip",
+   "sfx": "none"
   },
   {
    "pad": 0.95,
    "lead": 0.04,
    "say": "You climbed *away* from it.",
    "caption_y": 0.8,
-   "layers": []
+   "layers": [
+    {
+     "type": "video",
+     "path": "jobs/2027-01-02-m1/assets/shot_s13.mp4",
+     "x": 0.5,
+     "y": 0.5,
+     "w": 1.0,
+     "h": 1.0,
+     "enter": "none"
+    },
+    {
+     "type": "stamp",
+     "text": "WRONG WAY",
+     "x": 0.5,
+     "y": 0.62,
+     "at": 1.25,
+     "sfx": "stamp"
+    }
+   ],
+   "transition": "cut",
+   "sfx": "none"
   }
  ],
  "meta": {

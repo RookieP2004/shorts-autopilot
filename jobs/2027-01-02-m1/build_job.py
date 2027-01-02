@@ -17,7 +17,7 @@ L = [("You climbed closer to the *Sun*.", {}), ("So why are you *freezing*?", {}
 H = lambda lab, txt, x, y, at, tone: {"type": "hud", "label": lab, "x": x, "y": y, "at": at, "enter": "pop", "sfx": "none", "tone": tone, "text": txt, "indian": False}
 X = {2: [H("EVEREST SUMMIT, JULY", "-2 F", .5, .17, 1.3, "blue")], 3: [H("TO THE SUN", "93,000,000 MI", .5, .17, .8, "gold")],
      4: [H("YOU GOT CLOSER BY", "5.5 MI", .5, .17, 1.1, "blue")], 11: [H("EVERY 1,000 FEET UP", "-3.5 F", .5, .17, .9, "blue")],
-     13: [{"type": "stamp", "text": "WRONG WAY", "x": .5, "y": .2, "at": 1.25, "sfx": "stamp"}]}
+     13: [{"type": "stamp", "text": "WRONG WAY", "x": .5, "y": .62, "at": 1.25, "sfx": "stamp"}]}
 TRN = {3: "zoomblur", 6: "whip", 8: "push", 10: "zoomblur", 12: "whip"}
 timing = "--timing" in sys.argv
 sc = []
