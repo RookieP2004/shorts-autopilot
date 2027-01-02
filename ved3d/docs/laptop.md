@@ -3,6 +3,9 @@
 "Whenever you're going for rendering of 3D one, you'll ask permission from me ... I might be doing some work and I do not want my work to be
 disrupted ... mostly in the night when I'm going to sleep ... uploading should be according to the schedule."
 
+**The folder:** `D:\Moon Moves Out` (engine, characters, places and frames in `D:\Moon Moves Out\Ved3D`; that is `--root`). The owner moved it there on
+2027-01-02 and it stays there. The old place in C:\...\Videos no longer exists: never look for it or make it again.
+
 ## Before his yes
 Nothing runs on his PC: no stills, no tests, no copying, no Blender scene, except the small reminder pop-up he asked for. Script, voice, places, assets, styles, acting and all stills are
 made in the cloud (`pip install bpy`, `engine/film.py ... 45 8` on single frames). Calling his Blender once to see if it answers is fine.
@@ -25,7 +28,7 @@ A yes covers the films named in the question, that night only.
 ## After his yes
 0. Read `pc-list.md` and do its open lines first.
 1. `queue3d permit <film> --words "<his words>"`, commit, push.
-2. Only if `night.json` does not say a render is running: ship. Zip `ved3d/engine worlds films/<film> assets atlas laptop`, copy it to `...\Moon Moves Out\` with device_commit_files, unzip into `Ved3D\`
+2. Only if `night.json` does not say a render is running: ship. Zip `ved3d/engine worlds films/<film> assets atlas laptop`, copy it to `D:\Moon Moves Out\` with device_commit_files, unzip into `Ved3D\`
    through Blender MCP (files over 25 MB: split).
 3. Start it detached, through Blender MCP (python.exe is inside Blender's own folder: `<version>\python\bin\python.exe`):
    `subprocess.Popen([py, root+r'\laptop\night.py','--blender',bpy.app.binary_path,'--root',root,'--film',film,'--shots','0,1,1/prev,...','--yes',words],
