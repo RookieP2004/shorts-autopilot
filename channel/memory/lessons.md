@@ -452,3 +452,21 @@ tells the owner what it learned. The owner's words (2026-11-26): "learn from pro
   0.0 where four "Your hangover is not..." versions measured 0.08-0.11); fix true peak on the finished file with
   `alimiter=limit=0.75:level=disabled` on the AAC track (-14.8 LUFS, -2.1 dBTP); never put `xray`/`thermal` on an
   emissive look (use a treat whose kind matches, e.g. `silent` on the comic beat); hud chips at <= 0.4 s into a scene.
+
+## 2027-01-02: caught before posting (01-02-a, "Searches for 'diet' jump 82% on Jan 1. And every Monday")
+- **What:** (1) the first full render failed the gate: 12 one-line scenes in 37 s (needs one shot per 2.5 s), no
+  whole-scene treat, only 2 style families (code-drawn worlds all count as one `video` family); (2) splitting lines to
+  get 15 scenes dropped the pace to 2.55 words/s; (3) the voice check heard "Gym visits" as "Jim visits" (a short line
+  starting on "Gym"); (4) through the mix two lines had 8-11% dying syllables ("But they also jump every Monday",
+  "Goals to start something beat goals to quit something"); a whoosh on the scene's first word and chalk-mark patterns
+  starting under the first words made it worse; (5) a `nohup a && b && c &` chain backgrounded the whole chain, and a
+  second render of the same shot in the foreground broke both (`.part.mp4` clobbered); a `frames` call that hit the tool
+  timeout also killed the render started in the same call; (6) the chalk-restyled Ved (`"style": "chalk"`) read as a
+  pale skeleton on a dark board; (7) shot cameras that pan with zoom < ~1.1 showed reflected borders (fixed with a
+  clamp in the job kit's `camera()`), and pushes moved bottom-of-board text into the caption band.
+- **Rule:** plan 14-16 short lines for a 35-40 s Short from the script step (7-10 words, a few 4-5 word lines) and give
+  every Short a whole-scene `treat` plus a hud chip; test lines that start on a short noun through Whisper; `[fast]` on
+  context/data lines keeps the pace; reword a dying line into concrete one-syllable words ("Goals like start running beat
+  goals like quit sugar" measured 0.0%); no transition sfx on a scene whose first word matters and no pattern cue
+  before the line's last word; start long renders alone with `(setsid nohup ... &)` in their own call; dark boards need
+  `rim_dim` ~0.4-0.55 on Ved instead of the chalk restyle; keep board text above y 0.68 when the shot pushes in.

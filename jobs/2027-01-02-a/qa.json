@@ -1,0 +1,29 @@
+{
+ "id": "2027-01-02-a",
+ "pass": false,
+ "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
+ "answers": {
+  "text_overlaps_text": null,
+  "text_cut_off": null,
+  "covers_ved": null,
+  "props_clip": null,
+  "merged_graphics": null,
+  "ui_zone": null,
+  "blocky_or_cheap": null,
+  "graphics_red": null,
+  "matches_reference": null
+ },
+ "questions": {
+  "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
+  "text_cut_off": "Is any text or graphic cut off by the frame edge (including words on a board, sign or screen in the set), or running past its own card or panel?",
+  "covers_ved": "Does any text or graphic cover Ved's face/body, or does Ved (or a townsperson) stand in front of words the viewer must read, including words on a board, sign or screen in the set?",
+  "props_clip": "Does any prop, plate edge or object pass through Ved, a townsperson or another object?",
+  "merged_graphics": "Do two graphics blend into each other (same colours, stacked panels, half-faded leftovers from the previous shot)?",
+  "ui_zone": "Does anything that matters sit below y 0.78 or right of x 0.86 (YouTube's buttons cover it)?",
+  "blocky_or_cheap": "Does any shot look like plain boxes, bald mannequins or an empty grey room instead of a dressed Blender set with townspeople?",
+  "graphics_red": "Run `python -m autopilot graphcheck jobs/<id>/job.json <video>` and open out/graphcheck.jpg: is any check still red, or does any shot miss its style's light, texture or hot words (the eye lines)?",
+  "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
+ },
+ "problems": [],
+ "soft_runs": []
+}

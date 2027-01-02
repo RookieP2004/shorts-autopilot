@@ -1,0 +1,18 @@
+{
+ "source": "2027-01-02-a shots/cues.py (library takes)",
+ "from": null,
+ "to": null,
+ "cues": [
+  {
+   "t": 0.0,
+   "sfx": "crowd",
+   "gain": 0.13,
+   "dur": 1.7329999999999999
+  },
+  {
+   "t": 0.2,
+   "sfx": "door",
+   "gain": 0.25
+  }
+ ]
+}
