@@ -125,6 +125,7 @@ Order: 1 Idea and facts -> 2 Script -> 3 Voice -> 4 Storyboard, styles and asset
 ### 5.5 Render
 - 5.5.1 Stills in the cloud or on the laptop at 45%. Then a motion check (a strip of frames) of the hardest shots.
 - 5.5.2 Finals on the owner's laptop, in a **separate background Blender**, one shot at a time, frame by frame, so a stop loses nothing.
+  Never two renders at once: his card has 4 GB, and a second one makes both about 15 times slower (2027-01-02).
   Never build or render heavy things inside his open Blender window; it freezes it.
 - 5.5.3 Shots are rendered to the frame count in `timing.json`. If the voice changes, render again; never stretch.
 - 5.5.4 A style change inside a shot: render the overlap twice (`film.py ... prev`) and wipe in the edit.
