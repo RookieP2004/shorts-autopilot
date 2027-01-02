@@ -4,17 +4,22 @@
 disrupted ... mostly in the night when I'm going to sleep ... uploading should be according to the schedule."
 
 ## Before his yes
-Nothing runs on his PC: no stills, no tests, no copying, no Blender scene. Script, voice, places, assets, styles, acting and all stills are
+Nothing runs on his PC: no stills, no tests, no copying, no Blender scene, except the small reminder pop-up he asked for. Script, voice, places, assets, styles, acting and all stills are
 made in the cloud (`pip install bpy`, `engine/film.py ... 45 8` on single frames). Calling his Blender once to see if it answers is fine.
 
 ## Ask (the pop-up)
 1. `python3 -m autopilot.queue3d prepared <film>`, commit, push. Send the storyboard sheet.
-2. PushNotification: "3D video ready to render: <title>. About <h> hours on your PC. Open the chat and say go when you're done for the day."
-3. Ask with AskUserQuestion: "Your 3D video <title> is ready to render on your PC. It takes about <h> hours and will make the PC slow. Start now?"
-   Options: "Start now, the PC is free" / "Later tonight, I'll say go" / "Not tonight". One question for all films of that night.
-4. No answer, or "later": end the turn with one line: "Say **go** in this chat when you go to sleep. Keep the PC on, plugged in, lid open, with
-   Blender open." His "go" in the chat starts it, whatever the hour. Never start on silence, on a schedule, or on an older yes.
-5. "Not tonight": leave the film `prepared`. That day's explainer goes out in 2D; the film is offered again on the next 3D evening.
+2. Show him the question in the chat with **clickable buttons** that do not block the chat: a small widget (show_widget, `sendPrompt`) with the
+   film's name, the hours, and two buttons: "Go, the PC is free" (sends "Go, start rendering <title> now") and "Not tonight" (sends "Not
+   tonight"). No widget tool: ask in plain words, he types go. Do not use AskUserQuestion here: an open question holds up the reminders.
+3. At the same moment: PushNotification, and the pop-up on his PC (`laptop/remind.py` through Blender MCP; `TITLE` and `HOURS` first). If Blender
+   is closed the pop-up cannot show: say so in the chat in one line.
+4. **Night reminders (owner, 2027-01-02: "near 11, 12, 1, 2, and I will click go whenever I think is good").** Set four with send_later for
+   23:00, 00:00, 01:00 and 02:00 IST (skip times already past), then end the turn. Each one: run `queue3d status`; if the film is still `prepared`
+   and he has not answered, do 2 and 3 again in one short message that also says: keep the PC on, plugged in, lid open, Blender open. Nothing else.
+   Once he says go or not tonight, cancel the rest (or let them end silently). After 02:00 no more reminders that night.
+5. Only his click or his words in the chat are a yes. Closing the PC pop-up, silence, a schedule or an older yes are not.
+6. "Not tonight" or no answer: leave the film `prepared`. That day's explainer goes out in 2D; the film is offered again on the next 3D evening.
 A yes covers the films named in the question, that night only.
 
 ## After his yes
