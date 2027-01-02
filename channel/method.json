@@ -1,7 +1,18 @@
 {
  "default": "2d",
- "days": {},
- "weekdays": {},
- "post_3d": false,
+ "days": {
+  "2027-01-03": "2d"
+ },
+ "weekdays": {
+  "monday": "2d",
+  "tuesday": "3d",
+  "wednesday": "2d",
+  "thursday": "2d",
+  "friday": "3d",
+  "saturday": "2d",
+  "sunday": "3d"
+ },
+ "post_3d": true,
+ "ask_before_render": true,
  "if_3d_cannot_run": "2d"
 }

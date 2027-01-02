@@ -211,11 +211,11 @@ def sync(tasks_used, path=LEDGER, style=None):
 
 def story_upload_ok(st):
     """Owner 2026-12-29: the daily explainer (slot a) gets an upload reserved for every day until the reset; the story
-    films (slot b) use only what is left after that, the weekly reviews and one pilot check per Thursday. When this is
+    films (slot b) use only what is left after that, the weekly reviews and a pilot check on Thursdays (2D pilot) and Fridays (3D pilot, 2027-01-02). When this is
     False the story film is uploaded by the owner by hand (the run sends him everything and the time)."""
     if not st["cycle_day"] or st["days_left"] is None:
         return False
     today = dt.datetime.fromisoformat(st["today"]) if isinstance(st.get("today"), str) else None
     d0 = today.date() if today else dt.date.today()
-    thursdays = sum(1 for i in range(st["days_left"]) if (d0 + dt.timedelta(days=i)).weekday() == 3)
+    thursdays = sum(1 for i in range(st["days_left"]) if (d0 + dt.timedelta(days=i)).weekday() in (3, 4))
     return spare(st) - thursdays >= 1

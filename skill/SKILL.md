@@ -427,20 +427,28 @@ Leave it null until they have read it off the billing page; never guess it. If t
 Make every video by `docs/method.md`, one step at a time (owner, permanent, 2026-12-28). The slot, budget and posting
 rules below still apply.
 
-**Story films (owner, permanent, 2026-12-28; schedule 2026-12-29).** Slot `a` is always the daily explainer. Slot `b`
-is the story slot: `python -m autopilot budget --bonus` prints `STORY <kind>` and `BONUS 1 (story)` on story days, and
-`python -m autopilot.story today` says what to make: `PILOT` every Wednesday (a new 45-60 s story with narration
-and/or dialogue, at least 2 never-used art styles, a new narrator voice, Ved only as a Stan Lee-style background cameo);
-`JUDGE` (judge yesterday's pilot with one stats call, then ask again); `EPISODE` / `START` (the next episode, every
-day until the series ends, a running series pausing on Wednesdays for the new pilot); `NONE` (no story; slot b follows
-the bonus budget as before). Rules: `docs/story-days.md`. On story films the explainer-only parts of a scheduled prompt
+**2D or 3D, and the 3D night queue (owner, permanent, 2027-01-02).** Ask before anything else, also on a make-up run:
+`python3 -m autopilot.queue3d due a` (slot `a`) or `due b` (slot `b`). `DELIVER <film>` = tonight's 3D film is finished: do NOT make
+another video; run `python3 -m autopilot.queue3d deliver <film> <slot id>`, look at 4 frames, and do step 9 only (upload at the slot's time,
+thumbnail, Reel), end the log line with `| method: 3d`, then `queue3d posted <film>`. `WAIT` = no story film today: stop quietly. `NONE` =
+make the 2D video below; if its text says a 3D film was planned, say so in the report. The week is in `docs/methods.md`. These slots never touch
+the owner's PC; only the evening 3D run does, and only after his yes (`ved3d/docs/laptop.md`).
+**An approved film is a quality bar and a proof of the method, never a pattern (owner, 2027-01-02).** Never start from an earlier job's folder,
+order, jokes, cameras or styles.
+
+**Story films (owner, permanent, 2026-12-28; schedule 2027-01-02).** Slot `a` is always the daily explainer. Slot `b` is the story slot:
+`python -m autopilot budget --bonus` prints `STORY <kind>` and `BONUS 1 (story)` on story days, and `python -m autopilot.story today`
+says what to do: `PILOT` every Wednesday (a new 45-60 s 2D story with narration and/or dialogue, at least 2 never-used art styles, a new
+narrator voice, Ved only as a Stan Lee-style background cameo); `JUDGE` (judge the last pilot with one stats call, then ask again);
+`EPISODE` / `START` (the next 2D episode, every day until the series ends, no pause); `PILOT3D` / `START3D` / `EPISODE3D` (deliver the rendered
+3D film if there is one); `NONE` (no story; slot b follows the bonus budget as before). Rules: `docs/story-days.md`. On story films the explainer-only parts of a scheduled prompt
 (the November-standard town build, reference builds, research, Ved narrating) do not apply; the gate, the visual check,
 the budget, the upload and the Reel rules still do. Slot `c`: if `--bonus` says `(story)`, that bonus is slot b's:
 stop quietly. Uploads (owner, 2026-12-29): the daily explainer always has its upload reserved until the reset; a story
 film uploads through Zapier only when `budget --need upload --ref <id>-b` says OK (what is left after the explainers,
-the Sunday reviews and the Thursday pilot checks). On `MANUAL`, send the owner the video file, the thumbnail, the title,
+the Sunday reviews and the Thursday and Friday pilot checks). On `MANUAL`, send the owner the video file, the thumbnail, the title,
 description and tags ready to copy, and the exact IST time to publish it, and log `| YT manual (owner)`. Every pilot
-gets its Thursday check (one stats call), always.
+gets its next-day check (one stats call), always.
 
 Slots (owner's YouTube Studio data, 2026-11-27: "When your viewers are on YouTube" shows the peak at 18:00-23:59 IST every
 day, strongest Sat 19:00-22:00 and Sun evening, and the quietest hours 12:00-17:59; 56.6% of views are from the US, then

@@ -12,6 +12,14 @@ The surfaces are hand-written materials in `engine/style3d.py`, in four groups:
   stained glass, low-poly, pixel. Light is turned into ink, with real cast shadows and ink outlines.
 - *Seen by a machine*: blueprint, thermal, neon, hologram, x-ray, wireframe, silhouette.
 
+**Special styles (`atlas/special.json`).** A separate shelf for looks the owner picked himself. They are not part of the 920, never come from the
+planner by chance, and may repeat. First one: **home**, from the toast film, for every scene inside Ved's home. In `needs.json`:
+`{"k":3,"special":"home"}`. In `shots.py` a shot may tune the light: `home={'bgl':1.5,'at':(0,0,0)}`. New rooms are built with the plain
+materials of `engine/lib.py` in the same palette; `kitchen` is saved, a bedroom is built when a story first needs it.
+
+What makes it work, measured on the film: one steady colour mood (saturation varies 4 times less between shots than in the mountain film),
+a brighter picture (.61 against .49), twice as much camera travel, and action that changes speed about 15% more smoothly.
+
 **Honest limit.** Many styles share a surface and differ in the rest of the recipe, so two can look like cousins. When a film leans on a
 style, write it its own surface in `style3d.py` and point the style at it in `RULES`; the map gets richer with every film.
 

@@ -76,7 +76,9 @@ def main(a):
         for k in ("steps", "styles", "map", "ladder", "checks", "skill"):
             print(f"{k:8}{M[m][k]}")
         if m == "3d":
-            print(f"post    {'yes' if c['post_3d'] else 'no: send it to the owner'}\nif the owner's Blender does not answer: make the slot in {c['if_3d_cannot_run']} and tell him")
+            print(f"post    {'yes, at the slot time' if c['post_3d'] else 'no: send it to the owner'}")
+            from . import queue3d
+            print("slot a  " + (queue3d.notice("a") or ": ".join(queue3d.due("a"))))
     elif a[0] == "plan":
         key, val = a[1].lower(), a[2].lower()
         if val not in ("2d", "3d", "clear"):

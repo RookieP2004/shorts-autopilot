@@ -4,7 +4,7 @@ blender -b -P film.py -- <film dir> <out dir> <shots, e.g. 0,3 or 0:20,0:40> <pe
 import sys,os,time,json
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); EN=ROOT+'/engine/'; AR=sys.argv[sys.argv.index('--')+1:]; FD,OUT,WH,PC,SM=AR[0],AR[1],AR[2],int(AR[3]),int(AR[4]); PREV='prev' in AR; SRC={}
 def run(f): exec(compile(open(f,encoding='utf8').read(),f,'exec'),globals())
-run(EN+'lib.py'); from mathutils.bvhtree import BVHTree; run(EN+'rig.py'); run(EN+'cast.py'); run(EN+'style3d.py'); run(EN+'shotkit.py'); run(ROOT+'/worlds/places.py'); run(EN+'ladder3d.py'); clock(FD+'/timing.json'); PLAN={r['k']:r for r in json.load(open(FD+'/plan.json',encoding='utf8'))}
+run(EN+'lib.py'); from mathutils.bvhtree import BVHTree; run(EN+'rig.py'); run(EN+'cast.py'); run(EN+'style3d.py'); run(EN+'shotkit.py'); run(ROOT+'/worlds/places.py'); run(EN+'ladder3d.py'); run(EN+'special.py'); clock(FD+'/timing.json'); PLAN={r['k']:r for r in json.load(open(FD+'/plan.json',encoding='utf8'))}
 run(FD+'/shots.py'); os.makedirs(OUT,exist_ok=True); IN_BL=bpy.app.binary_path and 'python' not in os.path.basename(bpy.app.binary_path)
 want={}
 for x in WH.split(','):
@@ -22,6 +22,14 @@ def build(k):
     if d.get('cast'): load_cast(ROOT+'/assets/cast',d['cast'])
     S.frame_set(1); d['go'](k); O_={o for o in S.objects}; p=dict(PLAN[k]); pv=PLAN.get(k-1,{})
     if PREV: p.update({q:pv[q] for q in('cast','world','finish') if q in pv})
+    if p.get('special') and not PREV:                        # a look the owner keeps: its own materials and light, nothing on top
+        S.view_settings.exposure=0
+        SPECIAL[p['special']](k,d); d.get('after',lambda k:None)(k); r=S.render; r.resolution_x,r.resolution_y=1080,1920; r.resolution_percentage=PC; r.image_settings.file_format='JPEG'; r.image_settings.quality=95; r.engine='CYCLES'; r.use_persistent_data=True
+        c=S.cycles; c.samples=SM; c.use_adaptive_sampling=False; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.denoising_input_passes='RGB_ALBEDO_NORMAL'; c.max_bounces=3; c.diffuse_bounces=2; c.glossy_bounces=2; c.transmission_bounces=1; c.caustics_reflective=c.caustics_refractive=False; c.sample_clamp_indirect=3
+        if IN_BL:
+            pr=bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type='CUDA'; pr.get_devices(); c.device='GPU'; c.denoising_use_gpu=True
+            for q in pr.devices: q.use=q.type=='CUDA'
+        print('BUILT',k,'special',p['special'],round(time.time()-t0,1),flush=True); return 'S'
     pc=p.get('cast') or p['world']; pw=p['world']; fin=p.get('finish') or pw; C_=[o for n in d.get('cast',()) for o in CH[n]['all']]+[o for o in S.objects if o.get('hand')]; Cs={o.name for o in C_}; Wd=[o for o in S.objects if o.name not in Cs and o.type in('MESH','CURVE')]
     drawn=MED[pw['medium']]['eng']=='E' or (bool(C_) and MED[pc['medium']]['eng']=='E'); eng='E' if drawn else 'C'; ok=d.get('lights',['Daylight']); lt=fin['light'] if fin['light'] in ok else pw['light'] if pw['light'] in ok else ok[0]
     globals()['SUN']=tuple(Vector(LIGHT[lt][2]).normalized())

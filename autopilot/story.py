@@ -1,11 +1,10 @@
 """Story days (owner, permanent, 2026-12-28; rules in docs/story-days.md).
 
-Wednesday: a new story pilot (45-60 s) with narration and/or dialogue, mixing at least 2 art styles the channel has
-never used. Every series has its own narrator voice (never Ved's, never another series' narrator) and its own cast
-voices, kept the same in every episode.
-Every other day (owner 2026-12-29): the next episode of the running series, as an EXTRA video beside the daily
-explainer; when none is running, episode 2 of the best pilot (or reserve) that beat the channel's median, judged the
-day after it posts; else no story video. Series run 2-8 episodes.
+Wednesday: a new 2D story pilot (45-60 s) with narration and/or dialogue, mixing at least 2 art styles the channel has never used.
+Judged the next day: if it does well its series runs daily to the end; if not, a new 3D pilot goes out on Thursday and is judged the
+same way; if that is weak too, no more story until next Wednesday (owner 2027-01-02). Every series has its own narrator voice (never
+Ved's, never another series') and its own cast voices, kept the same in every episode. An EXTRA video beside the daily explainer.
+Series run 2-8 episodes. 3D films come from the night queue (autopilot/queue3d.py).
 
     python -m autopilot.story today [--date YYYY-MM-DD]       what this slot makes
     python -m autopilot.story styles [--n 30] [--find words]  art styles never used yet (atlas + skill styles)
@@ -162,27 +161,54 @@ def _find(db, sid):
     raise SystemExit(f"no series {sid}")
 
 
+NEW_FROM = dt.date(2027, 1, 4)    # owner 2027-01-02: Wednesday a 2D pilot; if it drops, Thursday a 3D pilot
+
+
+def _day(job):
+    try:
+        return dt.date.fromisoformat(job[:10])
+    except ValueError:
+        return dt.date.min
+
+
+def next_episode(db=None):
+    """(series, n) of the running series, or of a pilot that just qualified; (None, None) if there is none."""
+    db = db or series_db()
+    s = next((x for x in db["series"] if x["id"] == db.get("running")), None)
+    if not s:
+        c = [x for x in db["series"] if x["status"] in ("pilot", "reserve") and x.get("qualified")]
+        s = max(c, key=lambda x: x.get("score", 0)) if c else None
+    return (s["id"], len(s["episodes"]) + 1) if s else (None, None)
+
+
 def today(date=None):
-    """The story slot (slot b, an extra video on top of the daily explainer; owner 2026-12-29).
-    -> (kind, detail). kind: PILOT | EPISODE | START | NONE.
-    Wednesday: a new pilot (a running series pauses that day). Other days: the running series' next episode; else
-    episode 2 of the best qualified pilot or reserve (judged the day after it posts); else NONE (no story video)."""
+    """The story slot (slot b, an extra video beside the daily explainer). Owner's schedule, 2027-01-02:
+    a series that does well runs every day until its last episode, 2D or 3D, with no pause. Otherwise Wednesday brings a
+    new 2D pilot; if it is judged weak, Thursday brings a new 3D pilot; if that is weak too, nothing until next Wednesday.
+    -> (kind, detail). kind: PILOT | EPISODE | START (2D), PILOT3D | EPISODE3D | START3D (the 3D night queue), JUDGE, NONE."""
     d = date or dt.datetime.now(IST).date()
     db = series_db()
-    if d.weekday() == 2:
-        return "PILOT", "a new story pilot (narration and/or dialogue) with >= 2 never-used art styles (docs/story-days.md)"
+    if any(_day(e["job"]) == d for s in db["series"] for e in s["episodes"]):
+        return "NONE", "today's story film is already made"
+    suf = lambda s: "3D" if s.get("dim") == "3d" else ""
     run = db.get("running")
     if run:
         s = _find(db, run)
         if len(s["episodes"]) < s["planned"]:
-            return "EPISODE", f"{s['id']} episode {len(s['episodes']) + 1} of {s['planned']}"
-    cands = [s for s in db["series"] if s["status"] in ("pilot", "reserve") and s.get("qualified")]
-    if cands:
-        best = max(cands, key=lambda s: s.get("score", 0))
-        return "START", f"{best['id']} episode 2 of {best['planned']} (best qualified: score {best.get('score', 0):.2f})"
+            return "EPISODE" + suf(s), f"{s['id']} episode {len(s['episodes']) + 1} of {s['planned']}"
     pend = [s for s in db["series"] if s["status"] == "pilot" and s.get("qualified") is None]
     if pend:
         return "JUDGE", f"judge {', '.join(s['id'] for s in pend)} first (one stats call), then run `story today` again"
+    cands = [s for s in db["series"] if s["status"] in ("pilot", "reserve") and s.get("qualified")]
+    if cands and not (d.weekday() == 2 and all(s["status"] == "reserve" for s in cands)):
+        best = max(cands, key=lambda s: s.get("score", 0))
+        return "START" + suf(best), f"{best['id']} episode 2 of {best['planned']} (qualified: score {best.get('score', 0):.2f})"
+    if d.weekday() == 2:
+        return "PILOT", "a new 2D story pilot (narration and/or dialogue) with >= 2 never-used art styles (docs/story-days.md)"
+    wed = d - dt.timedelta(days=(d.weekday() - 2) % 7)
+    week = [s for s in db["series"] if _day(s["pilot_job"]) >= wed]
+    if d >= NEW_FROM and d.weekday() in (3, 4, 5) and not any(s.get("qualified") or s.get("dim") == "3d" for s in week):
+        return "PILOT3D", "Wednesday's 2D story did not do well: a new story, in 3D"
     return "NONE", "no story video today (only the daily explainer)"
 
 
@@ -208,13 +234,13 @@ def likeness(voice):
     return out
 
 
-def add_pilot(job, title, logline, styles, planned, narrator=None, cast=None):
+def add_pilot(job, title, logline, styles, planned, narrator=None, cast=None, dim="2d"):
     if not MIN_EPS <= planned <= MAX_EPS:
         raise SystemExit(f"a series has {MIN_EPS}-{MAX_EPS} episodes")
     if len(styles) < 2:
         raise SystemExit("a pilot mixes at least 2 art styles")
     used = _load(USED, {})
-    old = [s for s in styles if s in used]
+    old = [s for s in styles if s in used] if dim == "2d" else []   # 3D has its own map and ledger (ved3d/atlas/used.json)
     if old:
         raise SystemExit(f"already used before: {', '.join(old)} (a pilot's styles must be new)")
     db = series_db()
@@ -230,11 +256,12 @@ def add_pilot(job, title, logline, styles, planned, narrator=None, cast=None):
         raise SystemExit("two characters share a voice")
     sid = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40] or job
     db["series"].append({"id": sid, "title": title, "logline": logline, "styles": styles, "planned": planned,
-                         "narrator": narrator, "cast": cast,
+                         "narrator": narrator, "cast": cast, "dim": dim,
                          "status": "pilot", "pilot_job": job, "episodes": [{"n": 1, "job": job}],
                          "qualified": None, "score": 0.0})
     _save(SERIES, db)
-    mark_used(styles, job)
+    if dim == "2d":
+        mark_used(styles, job)
     return sid
 
 

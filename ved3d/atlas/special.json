@@ -1,0 +1,34 @@
+[
+ {
+  "id": "special:home",
+  "name": "Ved's Home",
+  "from": "ved3d/films/2027-01-01-m1-toast",
+  "approved": "2027-01-02",
+  "where": "inside Ved's home: kitchen, bedroom, living room, hall, bathroom, study",
+  "not_for": "outdoors, space, other people's buildings, drawn history",
+  "share": "every shot inside his home; at least one short home scene in about 1 of 2 3D Ved films when the story allows it",
+  "repeats": true,
+  "look": {
+   "surfaces": "plain soft materials with fine bumps; roughness .45-.9; shine only on hair, glaze, metal, eyes",
+   "palette": {
+    "wall": "#4F8189",
+    "cabinet": "#2F5F68",
+    "cream": "#EFE2C4",
+    "tile": "#D08A55",
+    "wood": "#A9683A",
+    "curtain": "#F2C14E",
+    "accent": "#D4513C"
+   },
+   "light": "one warm key from upper left, weak cool fill, cool and warm rims, bright back wall",
+   "grade": "home: warm highlights, teal shadows, mean brightness about .60, one constant saturation",
+   "depth": "f/2.6-8, people sharp, wall soft"
+  },
+  "motion": {
+   "story": "one object carries the whole film; every shot continues its fall, spin or landing",
+   "camera": "2-5 m away, 31-42 mm, always moving 20-50 cm, a knock on every landing (hits .3-1.4), follows the object when it falls",
+   "springs": "camera 2.0-2.6 Hz; hips 2.6, chest 2.4, head 3.2, hands 3.6; faster (up to 9) only when hands hold something",
+   "contact": "squash on landing, puff of crumbs, body reacts 2-5 frames later",
+   "cut": "same room, same light, so the eye never has to start again"
+  }
+ }
+]

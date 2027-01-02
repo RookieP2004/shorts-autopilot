@@ -20,7 +20,11 @@ def sol(k,pre=''):
     if key not in SOL:
         c=GC.get(str(k if not pre else k-1),{}); L=G.LOOKS[c.get('look','clean')]; n=TI[k]['frames'] if not pre else 30; fs=[rd(f'{IN}/s{k:02d}{pre}_{int(n*u):03d}.jpg') for u in(.1,.5,.9)]; r,lg=G.solve(fs,L,tuple(c.get('mean',(.34,.64))),c.get('dark',False)); SOL[key]=(L,r,c.get('glow',.35)); print('GRADE',k,pre,c.get('look'),lg[0],'->',lg[-1],flush=True)
     return SOL[key]
-def gr(a,k,pre,f,p): L,r,g=sol(k,pre); return G.apply(a,L,f=f,glow=g*(1.7 if 'bloom' in p or 'flare' in p else 1),grain=.020 if 'grain' in p else .011,**r)
+_x=np.arange(0,1.0001,1/1023,'f'); _c=.5+(_x-.5)*1.06; HOME=np.stack([_c+.12*((sh-.5)*2*(1-_c)**2*.6+(hi-.5)*2*_c**2*.5) for sh,hi in((.322,.420),(.290,.702),(.114,1.0))],-1)   # the special home look: the toast film's own grade, BGR
+def gr(a,k,pre,f,p):
+    if PL[k].get('special')=='home' and not pre: q=(np.clip(a,0,1)*1023).astype('i4'); return np.clip(np.stack([HOME[q[...,c],c] for c in range(3)],-1),0,1)
+    return gr_(a,k,pre,f,p)
+def gr_(a,k,pre,f,p): L,r,g=sol(k,pre); return G.apply(a,L,f=f,glow=g*(1.7 if 'bloom' in p or 'flare' in p else 1),grain=.020 if 'grain' in p else .011,**r)
 for k in (range(len(TI)) if WH=='all' else map(int,WH.split(','))):
     n=TI[k]['frames']; o=os.path.join(OUT,f'shot_s{k:02d}.mp4'); e=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','12','-preset','fast','-pix_fmt','yuv420p',o],stdin=subprocess.PIPE); w=WP.get(str(k))
     for f in range(n):

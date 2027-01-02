@@ -315,8 +315,9 @@ def gate(ctx, log=print, final_mp4=None):
     if mov < 8.0:
         miss.append(f"only {mov:.1f} s of real moving 3D (need >= 8 s: Cutaway / native 3D world / animated Blender / motion 3D;"
                     " scene3d blocks do not count)")
-    miss += world_misses(ctx)
-    miss += style_mix_misses(ctx)
+    if job.get("meta", {}).get("method") != "3d":             # 3D films have their own world and style checks (ved3d/docs, step 8)
+        miss += world_misses(ctx)
+        miss += style_mix_misses(ctx)
     miss += ved_angle_misses(ctx)
     m = job.get("meta", {})
     if m.get("role") and not (m.get("role_visual") or "").strip():

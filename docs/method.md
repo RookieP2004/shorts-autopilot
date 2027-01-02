@@ -202,6 +202,9 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 
 ## Step 7. Sound (the explanation always comes first)
 
+The sound to aim for is the toast film's (owner, 2027-01-02): read `docs/sound-reference.md` first, and run `python3 -m autopilot.soundref
+jobs/<id>/job.json` after the mix.
+
 ### 7.1 Effects (`jobs/<id>/shots/cues.py` writes each shot's `sNN.mp4.cues.json`)
 - 7.1.1 Every effect is a real recording from the library or Openverse, checked by ear (earshot) before use, and fits
   the time and place (no glitches or UI beeps in 1859).

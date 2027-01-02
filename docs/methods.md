@@ -24,10 +24,19 @@ The channel has one root and two brothers. The root finds the idea and learns fr
 | Assets | drawn per job | `ved3d/docs/assets-3d.md`, `ved3d/assets/` |
 | Extra tool | | the owner's Blender, through Blender MCP |
 | Skill | shorts-autopilot | ved-3d-explainer |
-| Status | live, daily | experimental; films go to the owner, not to YouTube |
+| Status | live | live since 2027-01-04; renders on the owner's PC at night, only after his yes |
 
-**Choosing.** `python3 -m autopilot.method` says which one today is. `python3 -m autopilot.method plan 2027-01-05 3d` plans a day; a weekday
-or `default` works too. Nothing planned means 2D.
+## The week (owner, 2027-01-02, from Monday 2027-01-04)
+
+| | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---|---|---|---|---|---|---|
+| Ved explainer (slot a) | 2D | 3D | 2D | 2D | 3D | 2D | 3D |
+| Story film (slot b) | | | 2D pilot | 2D next part, or 3D pilot | judge the 3D pilot | next part, if one runs | next part, if one runs |
+| Asked and rendered that night | Tue's Ved | | 3D pilot | Fri's Ved | 3D part | Sun's Ved | |
+
+2D and 3D take turns; Thursday is 2D because a 3D story can go out that day. Stories: `docs/story-days.md`.
+`python3 -m autopilot.method` says which one today is; `python3 -m autopilot.method plan 2027-01-05 2d` changes one day (or a weekday).
+Every evening `python3 -m autopilot.queue3d tomorrow` says what 3D work tomorrow needs.
 
 **Rules**
 1. Run the root first. The topic is picked before the method is looked at, so a good idea is never lost to a technique.
@@ -35,4 +44,6 @@ or `default` works too. Nothing planned means 2D.
 3. Each method decides for itself: its look, styles, shots and checks. Neither may edit the other's files.
 4. What both share is changed only in the root: ideas, lanes, weights, accuracy, tone, Ved's voice, captions, number chips, posting.
 5. A 3D film's log line ends with `| method: 3d`. A line without it is 2D.
-6. If a day is planned as 3D and the owner's Blender does not answer, a daily slot is made in 2D so the channel never misses a day, and he is told.
+6. A 3D film renders only after the owner's yes (`ved3d/docs/laptop.md`). If none is ready on a 3D day, slot a makes a 2D Short, so the channel never
+   misses a day, and he is told.
+7. An approved film sets the quality and proves the formula. It is never the pattern for the next one.

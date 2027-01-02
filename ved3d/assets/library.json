@@ -38,8 +38,9 @@
   "kind": "place",
   "name": "kitchen",
   "tags": "kitchen indoor home table window day",
-  "views": "front low top",
-  "made_for": "2027-01-01-m1"
+  "views": "front low",
+  "made_for": "2027-01-01-m1",
+  "style": "special:home"
  },
  {
   "kind": "cast",

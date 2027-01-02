@@ -62,6 +62,7 @@ def plan(path):
         s=best[1]; got.append(s['id']); mc[s['medium']]=mc.get(s['medium'],0)+1; return s
     for sh in N['shots']:
         r={'k':sh['k']}; av=[]
+        if sh.get('special'): r['special']=sh['special']; out.append(r); continue      # atlas/special.json: a look the owner keeps; it may repeat
         for role in ('cast','world','finish'):
             if sh.get(role):
                 s=pick(sh[role],role,[] if role=='finish' else av); r[role]={k:s[k] for k in ('id','name','medium','scale','pal','tint','light','cam','move','step','post')}
@@ -76,4 +77,4 @@ if __name__=='__main__':
     elif a[0]=='find':
         q=words(a[1]); [print(s['id'],s['name'],'|',s['medium'],s['pal'],s['light']) for s in sorted(J(R3+'/atlas/styles3d.json'),key=lambda s:-len(q&words(s['name']+' '+s['words']+' '+s['medium'])))[:12]]
     else:
-        for r in plan(a[1]): print(r['k'],' + '.join(f"{x}: {r[x]['name']} [{r[x]['medium']}/{r[x]['pal']}/{r[x]['light']}]" for x in ('cast','world','finish') if x in r))
+        for r in plan(a[1]): print(r['k'],'SPECIAL '+r['special'] if r.get('special') else ' + '.join(f"{x}: {r[x]['name']} [{r[x]['medium']}/{r[x]['pal']}/{r[x]['light']}]" for x in ('cast','world','finish') if x in r))

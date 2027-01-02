@@ -1,19 +1,32 @@
-# Story films: Wednesday pilots, daily episodes (owner, permanent, 2026-12-28)
+# Story films: Wednesday pilots, daily episodes (owner, permanent, 2026-12-28; schedule 2027-01-02)
 
 The owner: "every Wednesday ... mix every new art style, minimum 2 different art styles that we have not used up to now,
 and create a story with them, not an informing video ... historical, mythical, fictional, anything ... no limitation
 on Wednesday, only that it should be good and people should engage a lot." Story films have words: a storyteller
 sharing the story with us (like Roblox story mode: "I was betrayed by my own team..."), characters talking to each
 other, or both, with full sound (owner, 2026-12-28 14:08: "there will be words, there will be sound, there will be
-communication"). Schedule (owner, 2026-12-29): the daily explainer always goes out (slot a). The story film is an EXTRA video (slot b):
-a new pilot every Wednesday; if it does well, its next episodes go out every day from Thursday (part 2 Thursday, part 3
-Friday, ...) until the series ends; when it ends before the next Wednesday, that Wednesday brings a new pilot. A series
-still running on a Wednesday pauses that day for the new pilot and goes on Thursday. Owner's choices: each story
-has its own characters and voices; Ved appears only as a Stan Lee-style background cameo in every episode; facts only when they serve the story (2.6);
-episodes are 45-60 s.
+communication"). Schedule (owner, 2027-01-02, replaces 2026-12-29): the daily
+explainer always goes out (slot a); the story film is an EXTRA video (slot b).
 
-`python -m autopilot.story today` says what slot b makes: `PILOT` (Wednesday), `JUDGE` (judge the last pilot first),
-`EPISODE <series> <n>` or `START <series>` (any other day), or `NONE` (no story film that day).
+| Day | What slot b does |
+|---|---|
+| Wednesday | a new **2D** story pilot |
+| Thursday | judge it. Good: its next episode, in 2D, and one every day until the series ends. Weak: drop it, and a **new story in 3D** goes out |
+| Friday | judge the 3D pilot. Good: its next episodes, in 3D, one a day until the series ends (the first one on Saturday: it renders Friday night). Weak: drop it |
+| Until next Wednesday | the running series, or no story film |
+
+A series that does well is never paused and keeps its form (2D stays 2D, 3D stays 3D). Plan at most 7 parts for a 2D series and 5 for a 3D one,
+so the next Wednesday is free for a new pilot; if one is still running, it finishes first. The 3D pilot is prepared and rendered on Wednesday
+night, before the verdict. If Wednesday's pilot wins, the 3D one is kept for the next time it is needed. 3D films come from the night queue
+(`python3 -m autopilot.queue3d due b`, `ved3d/docs/laptop.md`); one he has not let render goes out the day after it does.
+Owner's choices: each story has its own characters and voices; Ved appears only as a Stan Lee-style background cameo in every episode;
+facts only when they serve the story (2.6); episodes are 45-60 s.
+
+`python -m autopilot.story today` says what slot b makes: `PILOT`, `JUDGE` (judge the last pilot first, then ask again),
+`EPISODE <series> <n>` / `START <series>` in 2D; the same words with `3D` mean "deliver the rendered film"; `NONE` means no story film.
+
+**A 3D story film** follows this page for idea, script, voices, cameo and arc, and `ved3d/docs/method-3d.md` for everything made in Blender
+(its own people and places, two or more 3D styles never used). Its `jobs/<film>/story.json` holds title, logline, styles, planned, narrator, cast.
 
 Everything in `docs/method.md` applies, with the changes below.
 
@@ -106,8 +119,7 @@ checks, qa sheets, graphcheck, voice checks and ears must pass.
   then for each pilot: `python -m autopilot.story judge <series> --views V --likes L --median-views M --median-lpk K`.
   A pilot qualifies when it beats the median Short on both views and likes per 1,000 views, or gets 1.5x the median
   views.
-- 1.3 `python -m autopilot.story today` then names the best qualified pilot or reserve (START), or says NONE when none
-  qualified (no story film that day).
+- 1.3 `python -m autopilot.story today` then names the next step: START (it qualified), PILOT3D (Wednesday's was weak), or NONE.
 
 ### 2. Make the episode
 - 2.1 Follow `arc.md`. Open with a 2-3 s "previously" of the last episode's key image, then carry on.
@@ -115,8 +127,7 @@ checks, qa sheets, graphcheck, voice checks and ears must pass.
   new (record it in arc.md).
 - 2.3 The last episode ends the story for real; every other one ends on a hook and "PART N · TOMORROW".
 - 2.4 After the upload: `python -m autopilot.story episode <series> <job id>` and `posted`. When the last episode is
-  made the series ends, and the next day starts the best qualified story waiting in reserve (or the next Wednesday brings a new pilot).
+  made the series ends, and the next Wednesday brings a new pilot.
 
-### While a series runs
-Wednesday pilots keep coming. A pilot that qualifies while another series is running waits in reserve; one that does
-not qualify is dropped. The weekly review compares story days with explainer days and notes what worked.
+### After the week
+The weekly review compares story days with explainer days, and 2D stories with 3D stories, and notes what worked.

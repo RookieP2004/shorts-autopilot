@@ -147,7 +147,15 @@ def merge(n,skip):
     for k,o in list(O.items()):
         if o.type=='EMPTY' and not o.children: O.pop(k); bpy.data.objects.remove(o,do_unlink=True)
     me=bpy.data.meshes.new(n); me.from_pydata(vs,[],fs); [me.materials.append(m) for m in ms]; me.polygons.foreach_set('material_index',mi); me.polygons.foreach_set('use_smooth',sm); a=me.color_attributes.new('Col','FLOAT_COLOR','POINT'); a.data.foreach_set('color',[q for c in cs for q in c]); me.update(); me.set_sharp_from_angle(angle=.6); O[n]=_link(bpy.data.objects.new(n,me))
-PLACES={'summit':summit,'space':space,'street':street,'elevator':elevator,'section':section}
+def kitchen():
+    """Ved's kitchen (room, table, dishes), from worlds/kitchen.py; part of the special home style"""
+    src=open(ROOT+'/worlds/kitchen.py',encoding='utf8').read().split('# ================= toast')[0]; exec(compile(src,'kitchen','exec'),globals())
+    w=O['wall']; dg=bpy.context.evaluated_depsgraph_get(); me=bpy.data.meshes.new_from_object(w.evaluated_get(dg)); w.modifiers.clear(); w.data=me; bpy.data.objects.remove(O.pop('cut'),do_unlink=True)   # the window hole is baked in
+    for i in range(4): O[f'lg{i}'].scale=(1,1,.81)                         # table height .86; shots may change it
+    have={o.name for o in O.values()}
+    for o in list(S.collection.objects):
+        if o.name not in have: O['k_'+o.name]=o
+PLACES={'kitchen':kitchen,'summit':summit,'space':space,'street':street,'elevator':elevator,'section':section}
 def save_world(n,folder):
     """build one place and keep it as its own file, so the library only ever grows"""
     global O; keep=O; O={}; random.seed(1); newmats(); PLACES[n](); c_=bpy.data.collections.new('world_'+n); S.collection.children.link(c_); mm=set()

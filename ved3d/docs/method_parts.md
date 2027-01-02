@@ -1,15 +1,28 @@
 <!--head-->
-# The 3D method: how a Ved film is made in Blender (experimental, 2027-01-02)
+# The 3D method: how a Ved film is made in Blender (live since 2027-01-04)
 
 A copy of the 2D method (`docs/method.md`) with the picture made in 3D. The 2D method, its skill and the daily videos are not
 touched by anything here. The two are merged only when the owner says so.
 
 What stays the same: one step at a time, the voice sets the clock, the script rules, captions, number chips and stamps, process
-graphics, the sound rules, every check, and nothing is posted without the owner.
+graphics, the sound rules, every check.
 What changes: every drawn world becomes a real 3D world; the style globe becomes the **3D Style Map** (`style-map-3d.md`); made
 assets go into a library (`assets-3d.md`); and the tool list gains the owner's **Blender, through Blender MCP**.
 
-Reference build: `ved3d/films/2027-01-02-m1-summit`. First test: `ved3d/films/2027-01-01-m1-toast`.
+**The formula, not the film (owner, 2027-01-02).** He approved the summit film and said: "Don't make this video as the watermark for other
+videos. Otherwise they will again copy the same structure, same style, same things... video should be made from the formula which made this one."
+The formula is this page: nine steps, ten rungs, the checks, and quality at least as good as that film. Everything a viewer sees is new each time:
+opening, places and their order, analogy, joke, payoff, weather, cameras, styles, Ved's role and clothes, how numbers look. Start from
+`films/_blank/`, never from an old film's folder. `engine/fresh.py <film>` measures it and must say PASS before any render.
+
+**Inside Ved's home: the special home look (owner, 2027-01-02).** "This should be the style because it looks good... frequency of this style coming up
+will be more than any other style." Every shot in his kitchen, bedroom or any room of his home uses `"special": "home"` in `needs.json`
+(`style-map-3d.md`, `atlas/special.json`, `engine/special.py`): no other style on top, and it may repeat. About one 3D Ved film in two gets at least
+a short home scene when the story allows it. Its motion is the reference for all 3D films: one object carries the story, the camera stays close and
+follows it, landings are felt. The room, story, jokes and cameras are still new each time; only the look comes back.
+
+**His PC.** Films are prepared in the cloud the day before, he is asked, and they render only after his yes: `laptop.md`.
+**What is still weak.** Read `next-time-3d.md` at step 1 and fix at least two of its lines in this film.
 
 **The idea comes from the shared root** (`docs/idea-root.md`), the same for 2D and 3D; the choice between them is in `docs/methods.md`. Results go
 back to the same log, ideas and lessons, with `| method: 3d` at the end of the log line.
@@ -29,6 +42,9 @@ Order: 1 Idea and facts -> 2 Script -> 3 Voice -> 4 Storyboard, styles and asset
 - 1.4.1 Pick the one physical thing the viewer will see do something strange. If the idea has no thing, find the object that stands
   for it (air = a crowd in an elevator).
 - 1.4.2 List the places the story needs, in words, before looking at what is saved. The story picks the place; the library never does.
+- 1.4.3 Read `next-time-3d.md`; write the two or more lines this film works on into `next.json`.
+- 1.4.4 Write `design.json`: ten one-line ideas (opening, spine, analogy, joke, payoff, journey, weather, cameras, ved, numbers). Read the
+  earlier films' design.json to stay away from them. `python3 ved3d/engine/fresh.py <film>` finds ideas that repeat.
 <!--x2-->
 ### 2.4 3D only
 - 2.4.1 Give every line a verb somebody can do: a body that shivers, hops, squeezes, points. A line with nothing to do is cut.
@@ -124,8 +140,9 @@ Order: 1 Idea and facts -> 2 Script -> 3 Voice -> 4 Storyboard, styles and asset
 - 5.4.4 Surface grain is checked at full size: it must not shimmer when the camera moves.
 
 ### 5.5 Render
-- 5.5.1 Stills in the cloud or on the laptop at 45%. Then a motion check (a strip of frames) of the hardest shots.
-- 5.5.2 Finals on the owner's laptop, in a **separate background Blender**, one shot at a time, frame by frame, so a stop loses nothing.
+- 5.5.1 Stills and the motion check (a strip of frames of the hardest shots) in the cloud, never on the owner's PC.
+- 5.5.1b `engine/fresh.py <film>` says PASS. Then ask the owner and wait for his yes (`laptop.md`).
+- 5.5.2 Finals on the owner's laptop with `laptop/night.py`, one shot at a time, frame by frame, so a stop loses nothing.
   Never two renders at once: his card has 4 GB, and a second one makes both about 15 times slower (2027-01-02).
   Never build or render heavy things inside his open Blender window; it freezes it.
 - 5.5.3 Shots are rendered to the frame count in `timing.json`. If the voice changes, render again; never stretch.
@@ -148,6 +165,7 @@ Order: 1 Idea and facts -> 2 Script -> 3 Voice -> 4 Storyboard, styles and asset
 - 6.2.3 Render again only the shots that need it.
 <!--x7-->
 ### 7.4 3D only
+- 7.4.0 The sound to aim for is the toast film's: `docs/sound-reference.md`. `python3 -m autopilot.soundref jobs/<id>/job.json` after the mix.
 - 7.4.1 The animation writes the cue list: every contact frame in `shots.py` (a step, a drop, a door) is a cue, so sound and picture agree
   to the frame.
 - 7.4.2 The sound may hint at the material (rubber squeak, paper rustle, brass ring), still from real recordings.
@@ -166,15 +184,19 @@ Order: 1 Idea and facts -> 2 Script -> 3 Voice -> 4 Storyboard, styles and asset
 | 8.7 | Ved: recognisable in each style; eyes, hair, shirt right | close still per style |
 | 8.8 | Styles: at least 2 per shot, none used in an earlier film, no pair repeated | `plan.json` against `used.json` |
 | 8.9 | Assets: each one REUSE, VARIANT or NEW for a stated reason; new ones saved | `assets.json`, `library.json` |
+| 8.10 | Fresh: nothing copied from an earlier film | `engine/fresh.py` PASS, and the sheet laid beside the last films' sheets |
 
-- 8.10 A failed gate goes back to the step that owns it, not to a patch at the end.
+- 8.10b A failed gate goes back to the step that owns it, not to a patch at the end.
 - 8.11 What still fails is told to the owner in plain words, with the number.
 <!--x9-->
 ### 9.4 3D only
-- 9.4.1 3D films are experimental: always sent to the owner, never posted, until he says the 3D method goes live.
+- 9.4.1 The night run never uploads. It pushes the film to the `media3d` branch and marks it `ready`; the day's slot posts it at the usual time.
 - 9.4.2 His notes go into this file the same day. Only `ved3d/`, the film's job folder and the shared memory are committed; 2D files are left alone.
+- 9.4.3 Update `next-time-3d.md`: what is fixed, what this film could not do. Save new assets and mark its styles used.
 <!--never-->
 ## Never (3D)
+- Never use an old film as the pattern for a new one: not its order, jokes, cameras, styles, chips or code (owner, 2027-01-02).
+- Never touch the owner's PC for 3D work before he says yes that day. Silence is a no.
 - Never put a style on a bare, smooth model. The ten rungs come first (owner, 2027-01-02: "too smooth, too shiny, like made of glass").
 - Never change the 2D method, its skill or its schedule from here.
 - Never reuse an asset that needs an excuse. Build the right one.

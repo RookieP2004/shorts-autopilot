@@ -157,6 +157,9 @@ def main(argv=None):
                 else f"the last {st['window_days']} days (set zapier.cycle_day in style.json to enable bonus Shorts)")
         print(f"Zapier: {st['calls_used']} calls ({st['tasks_used']} tasks) in {span}; "
               f"cap {st['cap_calls']} calls of the {st['plan_tasks']}-task plan; {st['calls_left']} left")
+        from . import queue3d as _q3          # owner 2027-01-02: a 3D film rendered overnight is delivered, not made again
+        if args.need == "upload" and (args.ref or "").endswith("-a") and _q3.notice("a"):
+            print(_q3.notice("a"))
         if args.bonus:
             from .makeup import check as _mk
             _sid, _why = _mk()
@@ -164,12 +167,19 @@ def main(argv=None):
                 # owner 2026-12-20: today's regular Short is missing (its run never started or died). The bonus run makes
                 # it instead of a bonus Short (skill 3c step 1), so this check never says BONUS 0 for it.
                 print(f"MAKEUP {_sid}: {_why}. Make today's regular Short now with id {_sid} (skill 3c step 1), "
-                      "upload it at this slot's time and tell Sujal it is the make-up.")
+                      "upload it at this slot's time and tell Sujal it is the make-up. " + _q3.notice("a"))
                 print("BONUS 1 (make-up)")
             else:
                 from . import story as _story   # owner 2026-12-29: the story video is slot b's extra video every day it has one
                 _k, _d = _story.today()
-                if _k != "NONE":
+                _w, _x = _q3.due("b") if _k.endswith("3D") else ("", "")
+                if _w == "DELIVER":
+                    print(f"STORY {_k}: {_d}. {_q3.notice('b')} Slot c: this BONUS is slot b's, so stop quietly.")
+                    print("BONUS 1 (story)")
+                elif _w:
+                    print(f"STORY {_w}: {_x}. Do not make a story film in this slot.")
+                    print("BONUS 0")
+                elif _k != "NONE":
                     print(f"STORY {_k}: {_d}. Slot b makes it by docs/story-days.md, whatever the bonus budget says; slot c: this BONUS is slot b's, so stop quietly.")
                     print("BONUS 1 (story)")
                 else:
