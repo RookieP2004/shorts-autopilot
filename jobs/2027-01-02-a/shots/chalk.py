@@ -75,7 +75,7 @@ def _room():
 @lru_cache(None)
 def _slate_tooth():
     """extra slate pores and old chalk dust for the emptiest board (the week chart)"""
-    return (((noise(H, W, 6.0, 61, 2) - 0.5) * 60)[..., None]).astype(np.float32)
+    return (((noise(H, W, 6.0, 61, 2) - 0.5) * 34)[..., None]).astype(np.float32)
 
 
 class Board:
@@ -243,7 +243,6 @@ def boards(shot):
             b.text(name, cx, yb + 60, 70, t0 + 0.1, 0.3, "w")
             b.text({"START": "running", "QUIT": "sugar"}[name], cx, yb + 125, 48, t0 + 0.5, 0.3, col)
         b.line([(W * 0.1, yb), (W * 0.9, yb)], 0.0, 0.2, "w", 7)
-        b.text("GOALS LIKE...", W * 0.5, H * 0.115, 60, 0.0, 0.3, "w")
         b.text("self-reported, 1,066 people", W * 0.5, H * 0.68, 34, 0.0, 0.01, "w")
     return b
 

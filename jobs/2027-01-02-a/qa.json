@@ -1,17 +1,17 @@
 {
  "id": "2027-01-02-a",
- "pass": false,
+ "pass": true,
  "how": "Read every sheet in jobs/<id>/out/qa/ and the reference sheet; answer each question 'yes' or 'no'; list every problem with its time in 'problems'; fix, re-render, re-run qa.",
  "answers": {
-  "text_overlaps_text": null,
-  "text_cut_off": null,
-  "covers_ved": null,
-  "props_clip": null,
-  "merged_graphics": null,
-  "ui_zone": null,
-  "blocky_or_cheap": null,
-  "graphics_red": null,
-  "matches_reference": null
+  "text_overlaps_text": "no",
+  "text_cut_off": "no",
+  "covers_ved": "no",
+  "props_clip": "no",
+  "merged_graphics": "no",
+  "ui_zone": "no",
+  "blocky_or_cheap": "no",
+  "graphics_red": "no",
+  "matches_reference": "yes"
  },
  "questions": {
   "text_overlaps_text": "Does any text, number chip, tag, stamp or card touch or overlap another one at any moment?",
@@ -25,5 +25,18 @@
   "matches_reference": "Side by side with channel/reference/november_bar.jpg, is every shot at least that polished (dressed set, soft light, depth, clean cards)? Answer yes or no."
  },
  "problems": [],
- "soft_runs": []
+ "soft_runs": [],
+ "fixed": [
+  "gate FAIL on the first cut (12 shots in 37 s, no whole-scene treat, 2 style families): three long lines split into short ones (15 scenes), toon treat on the comic beat",
+  "pace 2.55 words/s after the split: [fast] on two data lines, the '...' hold replaced by a comma (gate 2.66)",
+  "voice check heard 'Gym visits' as 'Jim visits': reworded 'The gym fills up, too.'",
+  "through the mix 'But they also jump every Monday' (11%) and 'Goals to start something...' (8%) dying syllables: reworded ('And every Monday, they jump again.', 'Goals like start running beat goals like quit sugar.'), whoosh removed from scene 1, chalk-mark cues moved off first words: 0.0%",
+  "0-4.5 s: the 'diet' search card slid off the bottom edge: moved onto the back page",
+  "hud chip source labels and two chalk headings touched the channel watermark: chips to y 0.16, headings lowered, 'GOALS LIKE...' dropped (the caption says it)",
+  "21 s: caption touched Ved's shoulder: caption_y 0.68 on that board",
+  "36-39 s: caption covered the JAN 1 calendar and Ved hid MON 4: JAN 1 moved up to the gutter, Mondays shifted right",
+  "26-28 s: '1 YEAR LATER' cut at the right edge: moved in",
+  "graphcheck reds (texture on book pages and the week board, Ved too bright on the dark board, grey room under-saturated, contact shadow, pixel-treat blocks): tooth and slate texture raised, rim_dim 0.42-0.55, flat room tinted, Ved's walk moved, toon instead of pixel; a chalk-restyled Ved read as a skeleton and was dropped; final graphcheck 0 red"
+ ],
+ "notes": "Judged by eye: the back-view Ved at 28.5-32 s is dim (dark board, rim light) and reads as a silhouette over the shoulder. Style set is code-drawn (pop-up paper book, chalkboard, isometric diorama), not Blender town plates: the 'reference' answer compares polish (dressed worlds, light, depth, clean cards), per owner 2026-12-29 (styles chosen fresh)."
 }
