@@ -1,0 +1,74 @@
+[
+ {
+  "role": "hook",
+  "purpose": "book",
+  "line": "On January first, searches for *diet* jump eighty-two percent, every year.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "chalk",
+  "line": "But they also jump every *Monday*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "iso",
+  "line": "And gym visits rise by a third at the start of each week.",
+  "mood": "wonder"
+ },
+ {
+  "role": "twist",
+  "purpose": "book",
+  "line": "[slow] Your brain files your life in *chapters*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "process",
+  "purpose": "book",
+  "line": "A new date closes the old one.",
+  "mood": "wonder"
+ },
+ {
+  "role": "people",
+  "purpose": "iso",
+  "line": "So the old you, who skipped the gym, feels like someone *else*.",
+  "mood": "wonder"
+ },
+ {
+  "role": "mechanism",
+  "purpose": "chalk",
+  "line": "Scientists call it the fresh start effect.",
+  "mood": "wonder"
+ },
+ {
+  "role": "numbers",
+  "purpose": "chalk",
+  "line": "A year later, over half of a thousand people said they kept their goal.",
+  "mood": "wonder"
+ },
+ {
+  "role": "compare",
+  "purpose": "chalk",
+  "line": "Goals to *start* something beat goals to *quit* something.",
+  "mood": "wonder"
+ },
+ {
+  "role": "comedy",
+  "purpose": "beat",
+  "line": "comic beat: side-eye",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "book",
+  "line": "So you don't need January.",
+  "mood": "wonder"
+ },
+ {
+  "role": "payoff",
+  "purpose": "book",
+  "line": "Every Monday is a small *January*.",
+  "mood": "wonder"
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "source": "2027-01-02-a shots/cues.py (library takes)",
+ "from": null,
+ "to": null,
+ "cues": [
+  {
+   "t": 0.2,
+   "sfx": "pop",
+   "gain": 0.25
+  },
+  {
+   "t": 0.9,
+   "sfx": "pop",
+   "gain": 0.22
+  }
+ ]
+}

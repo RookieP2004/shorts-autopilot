@@ -1,0 +1,134 @@
+{
+ "lines": [
+  {
+   "scene": 0,
+   "say": "On January first, searches for *diet* jump eighty-two percent, every year.",
+   "heard": "On January 1, searches for diet jump 82% every year.",
+   "acc": 0.917,
+   "missing": [
+    "first"
+   ],
+   "ok": true
+  },
+  {
+   "scene": 1,
+   "say": "And every *Monday*, they jump again.",
+   "heard": "and every Monday, they jump again.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 2,
+   "say": "The gym fills up, too.",
+   "heard": "The gym fills up too.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 3,
+   "say": "[fast] By a *third*, at the start of each week.",
+   "heard": "by a third at the start of each week.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 4,
+   "say": "[slow] Your brain files your life in *chapters*.",
+   "heard": "Your brain files your life in chapters.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 5,
+   "say": "A new date closes the old one.",
+   "heard": "A new date closes the old one.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 6,
+   "say": "So the old you, who skipped the gym,",
+   "heard": "So they old you, who skipped the gym.",
+   "acc": 0.875,
+   "missing": [
+    "the"
+   ],
+   "ok": true
+  },
+  {
+   "scene": 7,
+   "say": "feels like someone *else*.",
+   "heard": "feels like someone else.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 8,
+   "say": "Scientists call it the fresh start effect.",
+   "heard": "Scientists call it the fresh start effect.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 9,
+   "say": "[fast] One study followed a thousand people for a year.",
+   "heard": "One study followed a thousand people for a year.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 10,
+   "say": "Over *half* said they kept their goal.",
+   "heard": "Over half said they kept their goal.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 11,
+   "say": "Goals like *start running* beat goals like *quit sugar*.",
+   "heard": "Goals like start running beat goals, like quit sugar.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 13,
+   "say": "So you don't need January.",
+   "heard": "so you don't need January.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 14,
+   "say": "Every Monday is a small *January*.",
+   "heard": "Every Monday is a small January.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "sig_windows": [
+  3.515,
+  3.487,
+  3.501,
+  3.495,
+  3.502,
+  3.51,
+  3.479,
+  3.589,
+  3.572,
+  3.554,
+  3.469
+ ],
+ "pass": true
+}

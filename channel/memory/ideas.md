@@ -39,7 +39,8 @@ physical thing you can picture; economics only wallet-first. Dark-files at most 
 - [myth-bust | dark side of the real world] "Casinos have no clocks so you lose track of time" · what casino design research actually found (Friedman's maze vs the newer 'playground' layouts); gambling as documentary; runner-up 2026-12-26 · verify
 - [big-question | dark side of the real world] Where do stolen porch packages end up? · holiday tie-in, resale markets, what the data says on how often it happens; runner-up 2026-12-26 · verify
 - [scale-shock | money and power] The $233M gift-card scam year · FTC 2025 record losses, average $7,560 per victim (H1 2026), who asks to be paid in gift cards and why; runner-up 2026-12-26 · https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/
-- [myth-bust | mind and psychology] "Most New Year's resolutions fail by February" · what the studies actually measured (Norcross: resolvers did better than non-resolvers at 6 months); January tie-in; runner-up 2026-12-28 · verify
+- [big-question | mind and psychology] Why do resolutions crash around mid-January? · "Quitter's Day" claims vs what the data shows; runner-up 2027-01-02-a · verify
+- [big-question | mind and psychology] Why does a birthday or a new job make you want to change? · temporal landmarks beyond January (Dai, Milkman & Riis 2014: gym visits +7.5% after birthdays, but down after a 21st); runner-up 2027-01-02-a · verify
 - [big-question | mind and psychology] Why does a song get stuck in your head? · earworms and the brain's unfinished-loop habit; picturable with a looping record; runner-up 2026-12-28 · verify
 - [big-question | mind and psychology] Why do you remember the start and end of a list best? · serial-position effect shown as a shopping list; runner-up 2026-12-28 · verify
 - [myth-bust | the body] "You lose most heat through your head" · roughly its share of skin; winter tie-in · verify (BMJ "Medical myths", 2008)
