@@ -188,6 +188,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ## Step 5. Shots in Blender
 
 ### 5.1 Build the place, one rung at a time (`keyword-ladder-3d.md`)
+- 5.1.0 The ladder is not optional. It runs on every person, prop and place, in code, and its sheet is looked at before the full render.
 - 5.1.1 Big shapes first, in grey: ground, horizon, main form. Check size against Ved (he is 2.1 units tall).
 - 5.1.2 Noise displacement: ground, rock, cloud and cloth stop being perfect.
 - 5.1.3 Procedural modelling: real parts from rules (roofs, windows, awnings, chair slats).
@@ -240,7 +241,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ## Step 6. Edit
 
 ### 6.1 Assemble
-- 6.1.1 `shots.py` frames -> finish (the style's film finish: grain, sepia, tilt-shift...) -> one clip per line (`engine/finish.py`).
+- 6.1.1 `shots.py` frames -> film finish of the style -> rung 10, bloom and colour grade (`grade.json`, measured and corrected) -> one clip per line (`engine/finish.py`).
 - 6.1.2 `build_job.py` puts each clip full-frame under its line, with the chips and stamps from 4.5.2. Captions as in 2D, at 0.8 height.
 - 6.1.3 In-picture style changes (4.5.3) are wiped on the stressed word. Travel cuts take a whip or zoom blur; the rest are cuts on movement.
 
@@ -297,6 +298,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 | 8.3 | Sync: effect against picture | median under 20 ms |
 | 8.4 | Director: hook, reading, pace, camera, silences | its report; each miss fixed or told to the owner |
 | 8.5 | Picture: `graphics-checklist-3d.md` | no red |
+| 8.5b | Surface: full-size crops of skin, cloth, hair and ground; nothing smooth or glassy that is not glass | crops looked at |
 | 8.6 | Motion: no frozen stretch over 0.5 s, no popping, no sliding feet, no limb through a body | strip of every shot looked at |
 | 8.7 | Ved: recognisable in each style; eyes, hair, shirt right | close still per style |
 | 8.8 | Styles: at least 2 per shot, none used in an earlier film, no pair repeated | `plan.json` against `used.json` |
@@ -331,6 +333,7 @@ Check before step 4: timing.json exists, and every line passes 3.3.
 ---
 
 ## Never (3D)
+- Never put a style on a bare, smooth model. The ten rungs come first (owner, 2027-01-02: "too smooth, too shiny, like made of glass").
 - Never change the 2D method, its skill or its schedule from here.
 - Never reuse an asset that needs an excuse. Build the right one.
 - Never use the same style pair twice.

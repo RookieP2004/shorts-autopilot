@@ -69,6 +69,9 @@ class NT:
     def lift(s,k):
         "towards the paper colour, but dark things (hair, beard, trousers) stay dark"
         b=s.n('ShaderNodeRGBToBW'); s.l(s.col,b.inputs[0]); return s.mix(s.col,s.pap,s.ma('MULTIPLY',s.ss(b.outputs[0],.03,.45),k))
+    def pale(s,k):
+        "a pattern painted only on light things, never on hair, skin or trousers"
+        b=s.n('ShaderNodeRGBToBW'); s.l(s.col,b.inputs[0]); return 0 if getattr(s,'kind','') in('skin','hair','beard','denim') else s.ma('MULTIPLY',s.ss(b.outputs[0],.30,.60),k)
     def dark(s,c,k): return s.mix(c,s.ink,k)
 SUN=(-.4,-.6,.7)
 def _glow(s): return s.m.get('emit',0)
@@ -98,7 +101,7 @@ def _(s,k): x,y,z=s.xyz(s.obj); w=s.ma('SINE',s.ma('MULTIPLY',s.ma('ADD',x,y),15
 @medium('wood')
 def _(s,k): v=s.warp(s.obj,2.2*k,.16); x,y,z=s.xyz(v); r_=s.ma('FRACT',s.ma('MULTIPLY',s.ma('ADD',s.ma('ADD',x,s.ma('MULTIPLY',y,.7)),s.ma('MULTIPLY',z,.12)),17*k)); ch=s.vor(16*k,'SMOOTH_F1').outputs[0]; s.pbr(s.mix(s.mix(s.col,(.42,.22,.09,1),.34),s.ink,s.ma('MULTIPLY',s.ss(r_,.35,1),.42)),.48,s.bump(ch,.55,.03,s.bump(r_,.2,.006)),Coat_Weight=.15)
 @medium('porcelain')
-def _(s,k): n=s.ss(s.noise(7*k,3,None,2.2),.60,.64); s.pbr(s.mix(s.lift(.30),s.acc,s.ma('MULTIPLY',n,.40)),.10,None,Coat_Weight=1,Subsurface_Weight=.2,Subsurface_Scale=.04)
+def _(s,k): n=s.ss(s.noise(7*k,3,None,2.2),.60,.64); s.pbr(s.mix(s.lift(.30),(.10,.24,.55,1),s.ma('MULTIPLY',n,s.pale(.42))),.10,None,Coat_Weight=1,Subsurface_Weight=.2,Subsurface_Scale=.04)
 @medium('crackle')
 def _(s,k): e=s.vor(13*k,'DISTANCE_TO_EDGE').outputs[0]; s.pbr(s.mix((.05,.03,.02,1),s.lift(.12),s.ss(e,.006,.022)),.16,s.bump(s.ss(e,0,.03),.3,.01),Coat_Weight=1)
 @medium('marble',hero=False)
