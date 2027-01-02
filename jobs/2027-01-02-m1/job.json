@@ -1,0 +1,203 @@
+{
+ "id": "2027-01-02-m1",
+ "title": "Closer to the Sun, but freezing? 🏔️",
+ "description": "Mountains are closer to the Sun, so why are they colder? Sunlight mostly passes through the air and heats the ground; the ground heats the air from below. Rising air spreads out, and spreading out costs energy, so it cools: about 3.5 F for every 1,000 feet on average.\n\nSources: UCAR Center for Science Education; Penn State METEO 3; NASA.",
+ "tags": [
+  "mountains",
+  "everest",
+  "why is it cold",
+  "atmosphere",
+  "physics",
+  "weather",
+  "science",
+  "explained",
+  "3d animation"
+ ],
+ "hashtags": [
+  "#science",
+  "#weather"
+ ],
+ "instagram": {
+  "hashtags": [
+   "#science",
+   "#mountains",
+   "#everest",
+   "#weather",
+   "#explained"
+  ]
+ },
+ "music": {
+  "volume": 0.11
+ },
+ "privacy": "private",
+ "speaker": "ved",
+ "scenes": [
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "You climbed closer to the *Sun*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "So why are you *freezing*?",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "Even in July, Everest's summit averages two below *zero*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "The Sun is ninety-three million miles *away*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "That mountain got you five and a half miles *closer*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "Basically *nothing*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "Most sunlight passes straight *through* the air.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "It heats the *ground*, and the ground heats the air.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "Down here, that air is *squeezed*, like a packed elevator.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "But as it rises, the crowd spreads *out*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "Spreading out costs *energy*. So the air cools.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "[slow] Three and a half degrees, every thousand *feet*.",
+   "caption_y": 0.8,
+   "layers": [],
+   "role": "reveal"
+  },
+  {
+   "pad": 0.08,
+   "lead": 0.04,
+   "say": "You didn't climb toward the *heater*.",
+   "caption_y": 0.8,
+   "layers": []
+  },
+  {
+   "pad": 0.95,
+   "lead": 0.04,
+   "say": "You climbed *away* from it.",
+   "caption_y": 0.8,
+   "layers": []
+  }
+ ],
+ "meta": {
+  "format": "myth-bust",
+  "topic": "why mountains are colder",
+  "hook": "contradiction",
+  "idea_source": "viral-shaped",
+  "lane": "nature",
+  "role": "mountaineer",
+  "explain": "analogy demo",
+  "role_visual": "a beach holiday on an icy summit",
+  "styles": [
+   "Flock sculpture",
+   "Vintage Paper-Collage Essay",
+   "Sunlight through moving lace",
+   "Porcelain lithophane grotto",
+   "Frost at the nodes",
+   "Soap-film saddle",
+   "Swell cut engraving",
+   "Ukiyo-e woodblock printing",
+   "Sympathetic embroidery",
+   "Hand-bent neon script",
+   "Tin concertina",
+   "Living pin screen",
+   "Tilt-Shift Miniature",
+   "Newspaper comic strip",
+   "Two-colour shadow volumes",
+   "80s Cel Anime",
+   "Stained Glass",
+   "Butter strata",
+   "Thermal Camera",
+   "Heat retained in stone",
+   "Balloon cathedral",
+   "Chased brass marquetry",
+   "Hyperreal macro photography",
+   "Canopy gouache",
+   "Chinese ink wash painting",
+   "Two-way louvre carving",
+   "Blown Glass",
+   "Light Painting",
+   "Burnished graphite",
+   "Botanical cyanotype",
+   "Impasto Oil Painting",
+   "Replacement faces in powder paint",
+   "Dutch Golden Age still life",
+   "Japanese origami",
+   "Low-poly landscape"
+  ],
+  "characters": [
+   "ved"
+  ],
+  "sources": [
+   "https://scied.ucar.edu/learning-zone/atmosphere/change-atmosphere-altitude",
+   "https://www.e-education.psu.edu/meteo3/",
+   "https://science.nasa.gov/sun/facts/"
+  ],
+  "overrides": "experimental ved3d branch: full 3D cast, 3D style mixing",
+  "humour": {
+   "trend": "timeless dry reaction",
+   "beat": "deadpan",
+   "scene": 5
+  },
+  "claims": [
+   {
+    "claim": "about 3.5 F per 1,000 ft",
+    "tag": "PROVEN",
+    "source": "https://www.e-education.psu.edu/meteo3/"
+   }
+  ]
+ }
+}

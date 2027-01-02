@@ -1,0 +1,27 @@
+"""Finish a shot: film finish of its styles, the in-picture style wipe, upscale if needed, one clip per line.
+blender's python is not needed: python3 finish.py <film dir> <frames dir> <out dir> <shot list|all> [wipes.json]   wipes: {"1":[start,length,x,y]}"""
+import sys,os,json,subprocess
+import numpy as np, cv2
+FD,IN,OUT,WH=sys.argv[1:5]; WP=json.load(open(sys.argv[5])) if len(sys.argv)>5 else {}; PL={r['k']:r for r in json.load(open(FD+'/plan.json'))}; TI=json.load(open(FD+'/timing.json'))['scenes']; W,H=1080,1920; os.makedirs(OUT,exist_ok=True)
+Y,X=np.mgrid[0:H,0:W].astype('f'); vig=1-.16*np.clip(((X/W-.5)**2*1.6+(Y/H-.5)**2)*2.2,0,1)[...,None]; rg=np.random.default_rng(3); GR=[cv2.GaussianBlur(rg.normal(0,1,(H,W)).astype('f'),(0,0),.8)[...,None] for _ in range(6)]
+nz=cv2.resize(rg.normal(0,1,(20,12)).astype('f'),(W,H),interpolation=cv2.INTER_CUBIC)
+def post(a,p,f):
+    if 'sepia' in p: g=a@np.array([.11,.59,.30],'f'); a=.55*a+.45*np.stack([g*.72,g*.88,g*1.04],-1)
+    if 'tilt' in p: b=cv2.GaussianBlur(a,(0,0),9); m=np.clip(np.abs(Y/H-.52)*3.2-.55,0,1)[...,None]; a=a*(1-m)+b*m
+    if 'bloom' in p or 'flare' in p: s=cv2.resize(a,(W//4,H//4)); b=cv2.resize(cv2.GaussianBlur(np.clip(s-.72,0,1),(0,0),14),(W,H)); a=a+b*.8
+    if 'split' in p: a=a.copy(); a[:,3:,2]=a[:,:-3,2]; a[:,:-3,0]=a[:,3:,0]
+    if 'vhs' in p: a=a*(.96+.04*np.sin(Y*1.6)[...,None])
+    return np.clip(a*vig+GR[f%6]*(.022 if 'grain' in p else .009),0,1)
+def rd(p): a=cv2.imread(p); a=a if a.shape[0]==H else cv2.resize(a,(W,H),interpolation=cv2.INTER_LANCZOS4); return a.astype('f')/255
+pp=lambda k:[q for r in('cast','world','finish') if r in PL[k] for q in PL[k][r]['post']]
+for k in (range(len(TI)) if WH=='all' else map(int,WH.split(','))):
+    n=TI[k]['frames']; o=os.path.join(OUT,f'shot_s{k:02d}.mp4'); e=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-crf','12','-preset','fast','-pix_fmt','yuv420p',o],stdin=subprocess.PIPE); w=WP.get(str(k))
+    for f in range(n):
+        a=post(rd(f'{IN}/s{k:02d}_{f:03d}.jpg'),pp(k),f)
+        if w and f<w[0]+w[1]:
+            b=post(rd(f'{IN}/s{k:02d}p_{f:03d}.jpg'),pp(k-1),f); u=(f-w[0])/w[1]
+            if u<=0: a=b
+            else:
+                d=np.hypot((X-w[2]*W)/W,(Y-w[3]*H)/W)+.045*nz; r=(u*u*(3-2*u))*2.1; m=np.clip((r-d)/.02,0,1)[...,None]; ed=np.exp(-((r-d)/.035)**2)[...,None]; a=np.clip(a*m+b*(1-m)+ed*.45,0,1)
+        e.stdin.write((a*255+.5).astype('u1').tobytes())
+    e.stdin.close(); e.wait(); print('CLIP',k,n,flush=True)

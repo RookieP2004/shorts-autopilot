@@ -1,0 +1,132 @@
+{
+ "lines": [
+  {
+   "scene": 0,
+   "say": "You climbed closer to the *Sun*.",
+   "heard": "You climbed closer to the sun.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 1,
+   "say": "So why are you *freezing*?",
+   "heard": "So why are you freezing?",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 2,
+   "say": "Even in July, Everest's summit averages two below *zero*.",
+   "heard": "Even in July, Everest Summit averages two below zero.",
+   "acc": 0.889,
+   "missing": [
+    "everests"
+   ],
+   "ok": true
+  },
+  {
+   "scene": 3,
+   "say": "The Sun is ninety-three million miles *away*.",
+   "heard": "The sun is 93 million miles away.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 4,
+   "say": "That mountain got you five and a half miles *closer*.",
+   "heard": "That mountain got you five and a half miles closer.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 5,
+   "say": "Basically *nothing*.",
+   "heard": "basically nothing.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 6,
+   "say": "Most sunlight passes straight *through* the air.",
+   "heard": "Most sunlight passes straight through the air.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 7,
+   "say": "It heats the *ground*, and the ground heats the air.",
+   "heard": "It heats the ground and the ground heats the air.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 8,
+   "say": "Down here, that air is *squeezed*, like a packed elevator.",
+   "heard": "Down here that air is squeezed like a packed elevator.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 9,
+   "say": "But as it rises, the crowd spreads *out*.",
+   "heard": "But as it rises, the crowd spreads out.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 10,
+   "say": "Spreading out costs *energy*. So the air cools.",
+   "heard": "spreading out costs energy, so the air cools.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 11,
+   "say": "[slow] Three and a half degrees, every thousand *feet*.",
+   "heard": "three and a half degrees, every thousand feet.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 12,
+   "say": "You didn't climb toward the *heater*.",
+   "heard": "You didn't climb toward the heater.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  },
+  {
+   "scene": 13,
+   "say": "You climbed *away* from it.",
+   "heard": "You climbed away from it.",
+   "acc": 1.0,
+   "missing": [],
+   "ok": true
+  }
+ ],
+ "sig_windows": [
+  3.435,
+  3.426,
+  3.516,
+  3.557,
+  3.609,
+  3.658,
+  3.692,
+  3.613,
+  3.576,
+  3.548,
+  3.575
+ ],
+ "pass": true
+}

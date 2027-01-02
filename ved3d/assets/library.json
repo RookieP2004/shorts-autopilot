@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "place",
+  "name": "summit",
+  "tags": "mountain summit snow ice outdoor day clouds flag beach-chair umbrella towel ball",
+  "views": "front wide aerial close",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "place",
+  "name": "space",
+  "tags": "space sun earth planet stars mountain-on-planet",
+  "views": "front wide close",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "place",
+  "name": "street",
+  "tags": "city street low-rise shops trees market daytime mountains-behind outdoor",
+  "views": "front low wide",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "place",
+  "name": "elevator",
+  "tags": "elevator lift indoor wood brass sliding-walls floor-dial",
+  "views": "front",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "place",
+  "name": "section",
+  "tags": "mountain valley forest village thermometer height outdoor day bubble molecules",
+  "views": "front wide",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "place",
+  "name": "kitchen",
+  "tags": "kitchen indoor home table window day",
+  "views": "front low top",
+  "made_for": "2027-01-01-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "ved",
+  "tags": "host professor man quiff beard white-shirt",
+  "views": "any",
+  "made_for": "2027-01-01-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "maya",
+  "tags": "woman bun apron orange shopkeeper cook",
+  "views": "any",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "otto",
+  "tags": "old man bald white-beard glasses cap blue",
+  "views": "any",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "lin",
+  "tags": "woman bob yellow",
+  "views": "any",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "samir",
+  "tags": "man curly moustache green",
+  "views": "any",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "tenzin",
+  "tags": "man beanie scarf red mountain guide winter",
+  "views": "any",
+  "made_for": "2027-01-02-m1"
+ },
+ {
+  "kind": "cast",
+  "name": "ada",
+  "tags": "woman bun glasses violet scientist",
+  "views": "any",
+  "made_for": "2027-01-02-m1"
+ }
+]

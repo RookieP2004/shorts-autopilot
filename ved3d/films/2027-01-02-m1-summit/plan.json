@@ -1,0 +1,511 @@
+[
+ {
+  "k": 0,
+  "cast": {
+   "id": "cpp:14",
+   "name": "Flock sculpture",
+   "medium": "felt",
+   "scale": 0.58,
+   "pal": "Teal",
+   "tint": 0.1,
+   "light": "Daylight",
+   "cam": "pull",
+   "move": "Assembly",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "explainer:schooloflife-vintage-collage",
+   "name": "Vintage Paper-Collage Essay",
+   "medium": "paper",
+   "scale": 1.07,
+   "pal": "Violet",
+   "tint": 0.1,
+   "light": "Reflected",
+   "cam": "rack",
+   "move": "Flow",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "cpp:163",
+   "name": "Sunlight through moving lace",
+   "medium": "tapestry",
+   "scale": 0.62,
+   "pal": "Orange",
+   "tint": 0.07,
+   "light": "Sunset",
+   "cam": "track",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 1,
+  "cast": {
+   "id": "cpp:90",
+   "name": "Porcelain lithophane grotto",
+   "medium": "porcelain",
+   "scale": 0.53,
+   "pal": "Orange",
+   "tint": 0.06,
+   "light": "Transmitted",
+   "cam": "push",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:276",
+   "name": "Frost at the nodes",
+   "medium": "ice",
+   "scale": 0.88,
+   "pal": "Orange",
+   "tint": 0.05,
+   "light": "Backlit",
+   "cam": "pull",
+   "move": "Rupture",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "cpp:469",
+   "name": "Soap-film saddle",
+   "medium": "iridescent",
+   "scale": 1.31,
+   "pal": "Blue",
+   "tint": 0.05,
+   "light": "Reflected",
+   "cam": "orbit",
+   "move": "Rupture",
+   "step": 1,
+   "post": [
+    "grain"
+   ]
+  }
+ },
+ {
+  "k": 2,
+  "cast": {
+   "id": "cpp:221",
+   "name": "Swell cut engraving",
+   "medium": "engraving",
+   "scale": 1.05,
+   "pal": "Orange",
+   "tint": 0.07,
+   "light": "Chiaroscuro",
+   "cam": "pull",
+   "move": "Release",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:305",
+   "name": "Ukiyo-e woodblock printing",
+   "medium": "ukiyo",
+   "scale": 0.68,
+   "pal": "Orange",
+   "tint": 0.1,
+   "light": "Sunset",
+   "cam": "track",
+   "move": "Turn",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 3,
+  "world": {
+   "id": "cpp:437",
+   "name": "Sympathetic embroidery",
+   "medium": "embroidery",
+   "scale": 1.6,
+   "pal": "Orange",
+   "tint": 0.14,
+   "light": "Sunset",
+   "cam": "rack",
+   "move": "Transformation",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "cpp:524",
+   "name": "Hand-bent neon script",
+   "medium": "neon",
+   "scale": 0.87,
+   "pal": "Red",
+   "tint": 0.11,
+   "light": "Emissive",
+   "cam": "track",
+   "move": "Reveal",
+   "step": 1,
+   "post": [
+    "bloom"
+   ]
+  }
+ },
+ {
+  "k": 4,
+  "cast": {
+   "id": "cpp:138",
+   "name": "Tin concertina",
+   "medium": "tintoy",
+   "scale": 0.63,
+   "pal": "Orange",
+   "tint": 0.08,
+   "light": "Daylight",
+   "cam": "push",
+   "move": "Rupture",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:41",
+   "name": "Living pin screen",
+   "medium": "enamel",
+   "scale": 1.36,
+   "pal": "Neutral",
+   "tint": 0.07,
+   "light": "Studio",
+   "cam": "pull",
+   "move": "Release",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "lemo:tilt-shift",
+   "name": "Tilt-Shift Miniature",
+   "medium": "clay",
+   "scale": 0.91,
+   "pal": "Red",
+   "tint": 0.08,
+   "light": "Transmitted",
+   "cam": "hand",
+   "move": "Flow",
+   "step": 1,
+   "post": [
+    "tilt"
+   ]
+  }
+ },
+ {
+  "k": 5,
+  "cast": {
+   "id": "cpp:594",
+   "name": "Newspaper comic strip",
+   "medium": "comic",
+   "scale": 1.17,
+   "pal": "Orange",
+   "tint": 0.06,
+   "light": "Studio",
+   "cam": "locked",
+   "move": "Rupture",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:101",
+   "name": "Two-colour shadow volumes",
+   "medium": "riso",
+   "scale": 0.86,
+   "pal": "Blue",
+   "tint": 0.1,
+   "light": "Night",
+   "cam": "push",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 6,
+  "cast": {
+   "id": "lemo:cel-anime-80s",
+   "name": "80s Cel Anime",
+   "medium": "toon",
+   "scale": 0.96,
+   "pal": "Blue",
+   "tint": 0.08,
+   "light": "Reflected",
+   "cam": "rack",
+   "move": "Flow",
+   "step": 2,
+   "post": []
+  },
+  "world": {
+   "id": "lemo:stained-glass",
+   "name": "Stained Glass",
+   "medium": "stainedglass",
+   "scale": 0.87,
+   "pal": "Pink",
+   "tint": 0.14,
+   "light": "Studio",
+   "cam": "orbit",
+   "move": "Flow",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 7,
+  "cast": {
+   "id": "cpp:397",
+   "name": "Butter strata",
+   "medium": "wax",
+   "scale": 1.52,
+   "pal": "Orange",
+   "tint": 0.08,
+   "light": "Studio",
+   "cam": "track",
+   "move": "Rupture",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "lemo:thermal-camera",
+   "name": "Thermal Camera",
+   "medium": "thermal",
+   "scale": 1.01,
+   "pal": "Red",
+   "tint": 0.06,
+   "light": "Sunset",
+   "cam": "orbit",
+   "move": "Flow",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "cpp:182",
+   "name": "Heat retained in stone",
+   "medium": "stone",
+   "scale": 1.02,
+   "pal": "Blue",
+   "tint": 0.09,
+   "light": "False colour",
+   "cam": "overhead",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 8,
+  "cast": {
+   "id": "cpp:145",
+   "name": "Balloon cathedral",
+   "medium": "latex",
+   "scale": 0.65,
+   "pal": "Orange",
+   "tint": 0.11,
+   "light": "Transmitted",
+   "cam": "push",
+   "move": "Unfold",
+   "step": 1,
+   "post": [
+    "bloom"
+   ]
+  },
+  "world": {
+   "id": "cpp:1",
+   "name": "Chased brass marquetry",
+   "medium": "brass",
+   "scale": 1.01,
+   "pal": "Orange",
+   "tint": 0.1,
+   "light": "Reflected",
+   "cam": "pull",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "cpp:285",
+   "name": "Hyperreal macro photography",
+   "medium": "velvet",
+   "scale": 1.59,
+   "pal": "Orange",
+   "tint": 0.09,
+   "light": "Studio",
+   "cam": "track",
+   "move": "Release",
+   "step": 1,
+   "post": [
+    "grain"
+   ]
+  }
+ },
+ {
+  "k": 9,
+  "cast": {
+   "id": "cpp:76",
+   "name": "Canopy gouache",
+   "medium": "gouache",
+   "scale": 0.56,
+   "pal": "Orange",
+   "tint": 0.11,
+   "light": "Sunset",
+   "cam": "push",
+   "move": "Rupture",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:473",
+   "name": "Chinese ink wash painting",
+   "medium": "watercolor",
+   "scale": 0.8,
+   "pal": "Neutral",
+   "tint": 0.05,
+   "light": "Overcast",
+   "cam": "tilt",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 10,
+  "cast": {
+   "id": "cpp:454",
+   "name": "Two-way louvre carving",
+   "medium": "wood",
+   "scale": 0.79,
+   "pal": "Orange",
+   "tint": 0.05,
+   "light": "Daylight",
+   "cam": "orbit",
+   "move": "Transformation",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "codeanim:blown-glass",
+   "name": "Blown Glass",
+   "medium": "glass",
+   "scale": 1.07,
+   "pal": "Teal",
+   "tint": 0.08,
+   "light": "Daylight",
+   "cam": "push",
+   "move": "Flow",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "codeanim:light-painting",
+   "name": "Light Painting",
+   "medium": "oil",
+   "scale": 0.88,
+   "pal": "Red",
+   "tint": 0.08,
+   "light": "Sunset",
+   "cam": "fly",
+   "move": "Flow",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 11,
+  "cast": {
+   "id": "cpp:200",
+   "name": "Burnished graphite",
+   "medium": "pencil",
+   "scale": 0.72,
+   "pal": "Neutral",
+   "tint": 0.13,
+   "light": "Reflected",
+   "cam": "orbit",
+   "move": "Reveal",
+   "step": 1,
+   "post": [
+    "bw"
+   ]
+  },
+  "world": {
+   "id": "cpp:541",
+   "name": "Botanical cyanotype",
+   "medium": "blueprint",
+   "scale": 1.27,
+   "pal": "Blue",
+   "tint": 0.08,
+   "light": "Daylight",
+   "cam": "overhead",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 12,
+  "cast": {
+   "id": "lemo:impasto",
+   "name": "Impasto Oil Painting",
+   "medium": "oil",
+   "scale": 0.96,
+   "pal": "Gold",
+   "tint": 0.09,
+   "light": "Night",
+   "cam": "follow",
+   "move": "Flow",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:167",
+   "name": "Replacement faces in powder paint",
+   "medium": "pastel",
+   "scale": 1.04,
+   "pal": "Orange",
+   "tint": 0.05,
+   "light": "Studio",
+   "cam": "push",
+   "move": "Gesture",
+   "step": 1,
+   "post": []
+  },
+  "finish": {
+   "id": "cpp:396",
+   "name": "Dutch Golden Age still life",
+   "medium": "goldleaf",
+   "scale": 1.06,
+   "pal": "Gold",
+   "tint": 0.05,
+   "light": "Reflected",
+   "cam": "locked",
+   "move": "Balance",
+   "step": 1,
+   "post": []
+  }
+ },
+ {
+  "k": 13,
+  "cast": {
+   "id": "cpp:279",
+   "name": "Japanese origami",
+   "medium": "origami",
+   "scale": 0.8,
+   "pal": "Red",
+   "tint": 0.04,
+   "light": "Sunset",
+   "cam": "follow",
+   "move": "Flight",
+   "step": 1,
+   "post": []
+  },
+  "world": {
+   "id": "cpp:601",
+   "name": "Low-poly landscape",
+   "medium": "lowpoly",
+   "scale": 0.71,
+   "pal": "Red",
+   "tint": 0.13,
+   "light": "Daylight",
+   "cam": "track",
+   "move": "Reveal",
+   "step": 1,
+   "post": []
+  }
+ }
+]
