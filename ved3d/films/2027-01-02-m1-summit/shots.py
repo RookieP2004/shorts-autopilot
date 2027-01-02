@@ -1,7 +1,7 @@
 """Closer to the Sun, but freezing? 14 shots; frame 0 = the start of each line."""
 def beachgear(ice=0,sun=True):
     """sunglasses pushed up, towel round the neck, frost on the beard; all belong to Ved"""
-    use('ved'); hd_,ch_=O['head'],O['chest']; L_=[]
+    use('ved'); hd_,ch_=O['skin'].parent,O['chest']; L_=[]
     if sun:
         for s_ in(-1,1): L_.append(ball(f'sg{s_}',1,(s_*.083,fy(s_*.083,.150)-.022,.158),'black',hd_,(.068,.016,.046),(-.45,0,s_*.16)))
         L_.append(tube('sgb',[(-.03,fy(0,.16)-.03,.168),(0,fy(0,.17)-.036,.172),(.03,fy(0,.16)-.03,.168)],.009,'black',hd_))
@@ -9,11 +9,15 @@ def beachgear(ice=0,sun=True):
     pts=[(-.125,-.235,.16),(-.145,-.215,.36),(-.135,-.085,.515),(0,.095,.575),(.135,-.085,.515),(.145,-.215,.36),(.125,-.235,.20)]; L_.append(tube('tw',pts,.046,'towel',ch_)); L_[-1].scale=(1,1,1)
     if ice:
         random.seed(4)
+        bv=[v.co.copy() for v in (O['beard'].data.shape_keys.key_blocks['Basis'].data if O['beard'].data.shape_keys else O['beard'].data.vertices)]
         for i in range(ice):
-            x=(i-(ice-1)/2)*.030; z=-.235+.022*abs(i-(ice-1)/2)**1.3*.6; bm=bmesh.new(); ln=.085-.011*abs(i-(ice-1)/2)+random.uniform(0,.02); bmesh.ops.create_cone(bm,cap_ends=True,segments=12,radius1=.013,radius2=.001,depth=ln); L_.append(mesh(f'bi{i}',bm,'icec',(x,fy(x,z+.02)+.012,z-ln*.4),hd_,rot=(pi,0,0)))
-        for i in range(26): x=random.uniform(-.12,.12); z=random.uniform(-.24,-.09); L_.append(ball(f'fr{i}',random.uniform(.006,.012),(x,fy(x,z)-.006,z),'snow',hd_,seg=8))
+            j=i-(ice-1)/2; x=j*.026; v=min((v for v in bv if abs(v.x-x)<.012),key=lambda v:v.z+.35*v.y); bm=bmesh.new(); ln=.105-.013*abs(j)+random.uniform(0,.02); bmesh.ops.create_cone(bm,cap_ends=True,segments=12,radius1=.016,radius2=.001,depth=ln); L_.append(mesh(f'bi{i}',bm,'icec',(v.x,v.y+.006,v.z+.012-ln*.5),hd_,rot=(pi,0,0)))
+    if sun:
+        G_=_emp('gls',(0,-.185,.155),hd_)
+        for o in L_:
+            if o.name.startswith('sg'): o.parent=G_; o.matrix_parent_inverse=Matrix.Translation((0,.185,-.155))
     for o in L_: o['hand']=1; o['noink']=1
-    return {o.name.split('.')[0]:o for o in L_}
+    return {**{o.name.split('.')[0]:o for o in L_},**({'gls':G_} if sun else {})}
 def jit(keys,a,f0,f1,st=2):
     """shivering laid on top of a key track"""
     out=[]; i=0
@@ -147,11 +151,11 @@ def s12(k):
     act('tenzin',k,[(0,(.80,.45,.885))],yaw=[(0,-.25)],hd=[(0,(.02,0,-.3)),(40,(.04,0,-.3))]+[(44+i*6,(.05,0,-.3+(.22 if i%2 else -.10))) for i in range(6)],L=[(0,(-.10,-.24,.22))],R=[(0,(.10,-.24,.26))],Ld=[(0,(1,0,.1))],Rd=[(0,(-1,0,.1))],Lpo=(-1,-.1,-.7),Rpo=(1,-.1,-.7),face=[(0,'deadpan')],look=[(0,(-.35,0))],blink=(30,))
     cam(k,[(0,(-1.0,-3.7,.95)),(80,(-.45,-3.0,1.45))],[(0,(.25,0,1.62)),(40,(.25,0,1.5)),(80,(.22,0,1.42))],[(0,33),(80,35)],foc=[(0,V3((0,-.2,1.4)))],fst=6,roll=[(0,.05),(80,-.02)])
 def s13(k):
-    g=beachgear(7); snowfall(k); pennant(k); [setattr(W[n],'location',(0,0,-60)) for n in('chair','umb')]; t=46; b=g['bi3']
-    act('ved',k,[(0,(-.10,-.15,.885))],ch=jit([(0,(.06,0,0)),(20,(.04,0,0))],.03,-14,96),hd=jit([(0,(.14,.06,.1)),(18,(.08,-.06,0)),(t,(.08,-.06,0)),(t+6,(.20,0,0))],.035,-14,96),L=[(0,(-.10,-.27,.33))],R=[(0,(.10,-.30,.42))],Ld=[(0,(1,-.1,.35))],Rd=[(0,(-1,-.1,.35))],Lc=[(0,'hold')],Rc=[(0,'hold')],Lpo=(-1,-.3,-.8),Rpo=(1,-.3,-.8),face=[(0,'worry'),(22,'deadpan')],look=[(0,(0,-.2)),(16,(0,0)),(t,(0,0)),(t+5,(0,-.55)),(t+22,(0,-.55)),(t+26,(0,.02))],blink=(20,42,76),hz=(6,7,7,8))
-    act('tenzin',k,[(0,(.62,.35,.885))],yaw=[(0,-.35)],hd=[(0,(.04,0,-.4)),(t+4,(.30,0,-.4))],L=[(0,(-.30,-.06,0)),(14,(-.30,-.06,0)),(26,(-.52,-.22,.44))],Lc=[(0,'flat')],Lp=[(0,(0,0,-1))],R=[(0,(.31,-.05,0))],face=[(0,'deadpan'),(t+4,'suspect')],look=[(0,(-.35,0)),(t+4,(-.35,-.5))],blink=(36,))
-    z0=b.location.z
-    for f in rng(k): u=max(0,f-t); put(b,BASE[k]+f,(b.location.x,b.location.y-.002*u*(u<30),z0-.0055*u*u),(pi+.10*u,0,0))
+    g=beachgear(7); snowfall(k); pennant(k); [setattr(W[n],'location',(0,0,-60)) for n in('chair','umb')]; t=47
+    act('ved',k,[(0,(-.10,-.15,.885))],ch=jit([(0,(.06,0,0)),(20,(.04,0,0))],.03,-14,96),hd=jit([(0,(.14,.06,.1)),(18,(.08,-.06,0)),(t,(.08,-.06,0)),(t+3,(.20,-.04,0)),(t+12,(.07,-.04,0))],.035,-14,96),L=[(0,(-.10,-.27,.33))],R=[(0,(.10,-.30,.42))],Ld=[(0,(1,-.1,.35))],Rd=[(0,(-1,-.1,.35))],Lc=[(0,'hold')],Rc=[(0,'hold')],Lpo=(-1,-.3,-.8),Rpo=(1,-.3,-.8),face=[(0,'worry'),(22,'deadpan')],look=[(0,(0,-.2)),(16,(0,0))],blink=(20,42),hz=(6,7,7,8))
+    act('tenzin',k,[(0,(.62,.35,.885))],yaw=[(0,-.35)],hd=[(0,(.04,0,-.4)),(t+6,(.10,.10,-.45))],L=[(0,(-.30,-.06,0)),(14,(-.30,-.06,0)),(26,(-.52,-.22,.44))],Lc=[(0,'flat')],Lp=[(0,(0,0,-1))],R=[(0,(.31,-.05,0))],face=[(0,'deadpan'),(t+4,'suspect')],look=[(0,(-.35,0)),(t+4,(-.45,.0))],blink=(36,))
+    gl=g['gls']; dz=spring([0 if f<t else 1 for f in rng(k)],5.2,.38); r0=rng(k)[0]
+    for f in rng(k): u=dz[f-r0]; put(gl,BASE[k]+f,(0,-.185-.066*u,.155-.140*u),(.42*u+.05*(u-1)*(f>=t),0,.05*u))
     cam(k,[(0,(.05,-2.6,1.50)),(30,(.08,-2.2,1.50)),(88,(.10,-1.85,1.47))],[(0,(.12,0,1.48)),(62,(.10,0,1.42))],[(0,36),(62,37)],foc=[(0,V3((-.1,-.25,1.5)))],fst=5,amp=1.2)
 SHOTS={0:dict(place='summit',cast=('ved',),go=s0,lights=['Daylight','Sunset']),1:dict(place='summit',cast=('ved','tenzin'),go=s1,lights=['Overcast','Daylight','Reflected']),2:dict(place='summit',cast=('ved','tenzin'),go=s2,lights=['Daylight'],wl=2),
  3:dict(place='space',go=s3,lights=['Studio','Daylight'],lc=(0,0,-6),lz=3),4:dict(place='space',cast=('ved',),go=s4,lights=['Studio','Daylight','Reflected']),5:dict(place='space',cast=('ved',),go=s5,lights=['Studio','Daylight'],cl=.55),

@@ -16,6 +16,6 @@ The surfaces are hand-written materials in `engine/style3d.py`, in four groups:
 style, write it its own surface in `style3d.py` and point the style at it in `RULES`; the map gets richer with every film.
 
 **Choosing.** `atlas3d.py plan films/<id>/needs.json` picks by meaning, then refuses anything used before: `atlas/used.json` keeps every film's
-styles, surfaces and pairs. `atlas3d.py find "<words>"` looks around by hand.
+styles, surfaces and pairs. The map as a page to browse: `map/` (built by `engine/build_map.py`). `atlas3d.py find "<words>"` looks around by hand.
 
 **Left out:** styles marked excluded, low-fit or needs-skill. Styles named after a place, a person or a studio are read for craft only.
