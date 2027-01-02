@@ -4,7 +4,7 @@ halation, grain. A critic measures the graded frame and moves exposure, contrast
 correction is then used for the whole shot, so nothing flickers."""
 import numpy as np, cv2
 LOOKS={'clean':dict(sh=(1.06,1.0,.95),hi=(.96,1.0,1.05),sat=1.06,con=.20),'golden':dict(sh=(1.14,1.0,.90),hi=(.84,.98,1.10),sat=1.08,con=.24),'icy':dict(sh=(1.16,1.03,.90),hi=(1.05,1.01,.97),sat=.90,con=.22),'print':dict(sh=(.94,.97,1.06),hi=(.93,.99,1.03),sat=1.02,con=.20),
- 'space':dict(sh=(1.20,.98,.92),hi=(.90,1.0,1.06),sat=1.05,con=.18),'pop':dict(sh=(1.05,.98,1.0),hi=(.94,1.0,1.04),sat=1.08,con=.16),'amber':dict(sh=(1.06,1.0,.98),hi=(.84,.98,1.09),sat=1.0,con=.24),'forest':dict(sh=(1.08,1.02,.92),hi=(.90,1.0,1.06),sat=1.04,con=.26)}        # BGR multipliers
+ 'space':dict(sh=(1.20,.98,.92),hi=(.90,1.0,1.06),sat=1.05,con=.18),'pop':dict(sh=(1.05,.98,1.0),hi=(.94,1.0,1.04),sat=1.08,con=.16),'amber':dict(sh=(1.06,1.0,.98),hi=(.84,.98,1.09),sat=1.0,con=.24),'forest':dict(sh=(1.08,1.02,.92),hi=(.90,1.0,1.06),sat=1.34,con=.40)}        # BGR multipliers
 W,H=1080,1920; Y,X=np.mgrid[0:H,0:W].astype('f'); VIG=(1-.11*np.clip(((X/W-.5)**2*1.5+(Y/H-.48)**2)*2.1,0,1))[...,None]; _r=np.random.default_rng(5); GR=[(cv2.GaussianBlur(_r.normal(0,1,(H,W)).astype('f'),(0,0),.9)*1.5)[...,None] for _ in range(8)]
 lum=lambda a:(a@np.array([.0722,.7152,.2126],'f'))[...,None]
 def apply(a,L,ex=1,con=0,sat=1,f=0,grain=.010,glow=.35,ray=None):
